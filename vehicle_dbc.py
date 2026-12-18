@@ -152,7 +152,7 @@ def send_order(reqs: list[dict]) -> list[dict]:
 
 def build_transmit(reqs: list[dict], spacing_ms: int, pad: int = 0xAA, log: bool = False) -> list[dict]:
     """CANedge transmit entries: one request every `spacing_ms`, all in one cycle. Same timing as the OBD tool of the
-    CANedge configuration editor. The vehicle DBC lookup app has the same function (src/data/transmit.ts)."""
+    CANedge configuration editor. The Vehicle DBC lookup web app builds the same lists."""
     entries: list[dict] = []
     session_done = set()
     slots = 0  # a Flow Control frame shares the slot of its request

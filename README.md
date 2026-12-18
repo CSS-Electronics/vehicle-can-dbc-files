@@ -81,6 +81,12 @@ Not looking for car-specific data? See our other DBC files:
 - [OBD2](https://www.csselectronics.com/pages/obd2-dbc-file): Standard data from most cars
 - [CANopen](https://www.csselectronics.com/pages/canopen-dbc-file): Industrial machines and automation
 
+## Contribute
+
+- **Car data:** Add or fix it in the source, e.g. [OBDb](https://github.com/OBDb) (UDS) or [opendbc](https://github.com/commaai/opendbc) (broadcast CAN). All sources: [ATTRIBUTION.md](ATTRIBUTION.md). Our next rebuild includes it
+- **How we build the files:** Open an issue or pull request here
+- **The web app:** Its code is not in this repository, but feedback is welcome as an issue here
+
 ## Licenses
 
 The code is [MIT](LICENSE) licensed. The data keeps the license of its source, see [ATTRIBUTION.md](ATTRIBUTION.md):
