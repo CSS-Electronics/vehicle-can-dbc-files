@@ -1,0 +1,15 @@
+{
+"schema":"vehicle-can-dbc-files/uds-requests/1",
+"vehicle":"maserati-ghibli",
+"make":"Maserati",
+"model":"Ghibli",
+"dbc_files":[{"file":"maserati-ghibli-uds.dbc","years":null,"addressing":"normal"}],
+"license_tree":"cc-by-sa-4.0",
+"sources":[{"source":"obdb","ref":"OBDb/Maserati-Ghibli","commit":"6f51290c2cf57e116449fa4f8f31c9f93cd5ba3e"}],
+"requests":[
+{"ecu":"ECU_4C0","tx_id":"740","rx_id":"4C0","service":"22","did":"A0A5","response_length":4,"suggested_period_s":15,"unverified_years":{"from":2019,"to":2017},"confirmed_years":[2018],"source":"obdb","signals":[{"name":"TP_RL_VALID","description":"Rear left tire pressure, valid","group":"Tires"},{"name":"TP_RR_VALID","description":"Rear right tire pressure, valid","group":"Tires"},{"name":"TP_FR_VALID","description":"Front right tire pressure, valid","group":"Tires"},{"name":"TP_FL_VALID","description":"Front left tire pressure, valid","group":"Tires"}]},
+{"ecu":"UDS_ECU_7E9","tx_id":"7E1","rx_id":"7E9","service":"22","did":"04FE","response_length":4,"suggested_period_s":5,"unverified_years":{"from":2019,"to":2017},"confirmed_years":[2018],"source":"obdb","signals":[{"name":"ATF_T","unit":"degF","description":"Transmission temperature","group":"Transmission"}]},
+{"ecu":"UDS_ECU_7E9","tx_id":"7E1","rx_id":"7E9","service":"22","did":"5503","response_length":4,"suggested_period_s":0.25,"unverified_years":{"from":2019,"to":2017},"confirmed_years":[2018],"source":"obdb","signals":[{"name":"GEAR","description":"Current gear. The automatic transmission gear.","group":"Transmission"}]},
+{"ecu":"UDS_ECU_7E9","tx_id":"7E1","rx_id":"7E9","service":"22","did":"5504","response_length":4,"suggested_period_s":1,"unverified_years":{"from":2019,"to":2017},"confirmed_years":[2018],"source":"obdb","signals":[{"name":"GEAR_TARGET","description":"Target gear. The target gear.","group":"Transmission"}]}
+]
+}

@@ -1,0 +1,11 @@
+{
+"key":"chevrolet-caprice",
+"make":"Chevrolet",
+"model":"Caprice",
+"years":[2013],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/chevrolet-caprice/chevrolet-caprice-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/chevrolet-caprice/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":4,"requests":128,"signals":128,"signals_obd2":0,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Chevrolet-Caprice","commit":"7c90fe7d1a0fe113e6b1507541b2b0ab2c220543","license":"CC-BY-SA-4.0"}]
+}

@@ -1,0 +1,11 @@
+{
+"key":"kia-sportage-hybrid",
+"make":"Kia",
+"model":"Sportage Hybrid",
+"years":[2023],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/kia-sportage-hybrid/kia-sportage-hybrid-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/kia-sportage-hybrid/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":16,"requests":77,"signals":564,"signals_obd2":0,"signals_verified":3,"sources":["obdb"],"validation":"PASS"},
+"can":[{"source":"opendbc","name":"hyundai_canfd_generated","bus":"pt","platforms":["KIA_SPORTAGE_5TH_GEN"],"years":[2023],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/hyundai_canfd_generated.dbc","excluded":false,"modified":true,"fixes":["Sections put in the order of the DBC format (messages, comments, attributes, value tables)","SCC_CONTROL.ZEROS_10 dropped: Overlaps SCC_ObjSta (bits shared in the same frame)"],"messages":88,"signals":760}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Kia-Sportage-HEV","commit":"ae3adf1a3fef6fb74dc39ddbe60098988059cf3a","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

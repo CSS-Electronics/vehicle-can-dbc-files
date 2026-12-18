@@ -1,0 +1,11 @@
+{
+"key":"bmw-ix3",
+"make":"BMW",
+"model":"iX3",
+"years":[2021,2022,2023,2024,2025,2026],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/bmw-ix3/bmw-ix3-uds-extaddr.dbc","years":null,"addressing":"extended"}],"requests_file":"cc-by-sa-4.0/uds/bmw-ix3/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":14,"requests":81,"signals":198,"signals_obd2":0,"signals_verified":67,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/BMW-iX3","commit":"947610c2fe99916b0deba0cc25e784bdc48254b5","license":"CC-BY-SA-4.0"}]
+}

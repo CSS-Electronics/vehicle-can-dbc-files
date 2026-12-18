@@ -1,0 +1,1100 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1549 ECU_60D: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ VSS_INSTR m53824 : 31|16@0+ (1,0) [0|65535] "km/h" Vector__XXX
+
+BO_ 1554 ECU_612: 17 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ LAMBDA m16395 : 71|8@0+ (0.01,0) [0|2.55] "" Vector__XXX
+ SG_ IAT m16405 : 39|8@0+ (1,0) [0|255] "degC" Vector__XXX
+ SG_ ETHANOL_CAN m16587 : 135|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ COOLANT m16670 : 47|8@0+ (1,0) [0|255] "degC" Vector__XXX
+ SG_ AMBIENT_P m16897 : 31|16@0+ (0.00390625,0) [0|255.99609375] "kPa" Vector__XXX
+ SG_ BOOST_P m16901 : 31|16@0+ (0.0078125,0) [0|511.9921875] "kPa" Vector__XXX
+ SG_ MASS_FLOW_THROUGH m16902 : 31|16@0+ (0.03125,0) [0|2047.96875] "kg/h" Vector__XXX
+ SG_ ECT m17152 : 31|8@0+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+ SG_ ELEC_WATER_PMP_TGT m17160 : 31|8@0+ (1,0) [0|255] "rpm" Vector__XXX
+ SG_ CLT_TGT_T m17168 : 31|16@0- (0.01,0) [-327.68|327.67] "" Vector__XXX
+ SG_ OIL_T_AFTER_FLT m17410 : 31|16@0+ (0.75,-48) [-48|49103.25] "degC" Vector__XXX
+ SG_ FUEL_CONS_SINCE_LAST m17411 : 31|32@0+ (0.0001220703125,0) [0|524287.999878] "" Vector__XXX
+ SG_ KILOMETERS_OIL m17412 : 31|16@0+ (10,0) [0|655350] "km" Vector__XXX
+ SG_ OIL_LEVEL_SENS_RAW m17413 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ PERMITTIVITY_SENS m17414 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ OIL_T_SENS_RAW m17415 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ OIL_T_UNFILTERED m17416 : 31|16@0- (0.1,0) [-3276.8|3276.7] "degC" Vector__XXX
+ SG_ UNFILTERED_OIL_LEVEL m17417 : 31|8@0+ (0.29296875,0) [0|74.70703125] "" Vector__XXX
+ SG_ REMAINING_DIST m17425 : 31|16@0- (10,0) [-327680|327670] "" Vector__XXX
+ SG_ OIL_LIFE m17426 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ OIL_COND_SENS_STAT m17432 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ OIL_P_REGULATOR_T m17440 : 31|16@0- (0.1,0) [-3276.8|3276.7] "degC" Vector__XXX
+ SG_ OIL_P_REGULATOR_P m17441 : 31|16@0- (3.0518509476e-05,0) [-1.000030519|1] "" Vector__XXX
+ SG_ OIL_P_REGULATOR_I m17442 : 31|16@0- (3.0518509476e-05,0) [-1.000030519|1] "" Vector__XXX
+ SG_ OIL_P_REGULATOR_D m17443 : 31|16@0- (3.0518509476e-05,0) [-1.000030519|1] "" Vector__XXX
+ SG_ OIL_SUMP_T m17445 : 31|16@0- (0.1,0) [-3276.8|3276.7] "degC" Vector__XXX
+ SG_ OIL_P_CTRL_OP_MODE m17446 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ STAT_REQ_OIL_LEVEL m17447 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ OIL_T_VALID m17450 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ OIL_LEVEL_RAW m17452 : 31|8@0+ (1,0) [0|255] "mm" Vector__XXX
+ SG_ S_4436 m17462 : 31|16@0+ (0.1,0) [0.1|6553.5] "kPa" Vector__XXX
+ SG_ INTEGRATED_OFFSET m17665 : 31|16@0- (0.001,0) [-32.768|32.767] "" Vector__XXX
+ SG_ INT_CAM_TIM_TGT_ANG m17669 : 31|16@0- (0.0078125,0) [-256|255.9921875] "deg" Vector__XXX
+ SG_ OIL_TEMP m17670 : 31|8@0+ (1,0) [0|255] "degC" Vector__XXX
+ SG_ EXH_CAM_POS m17671 : 31|16@0+ (0.1,0) [0|6553.5] "deg" Vector__XXX
+ SG_ CRANK_ADPT_INT_TAKES m17676 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRANK_ADPT_EXH_TAKES m17677 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ VARIABLE_VLV_TIM_POS m17681 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ VARIABLE_VLV_TIM m17682 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ VARIABLE_VLV_TIM_OVERLOAD m17683 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ VARIABLE_VLV_TIM_STOP m17686 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EFFECTIVE_ENG_POWER m17696 : 31|16@0+ (0.0152587890625,0) [0|999.984741211] "" Vector__XXX
+ SG_ FUEL_MASS_FLOW m17697 : 31|16@0+ (0.1,0) [0|6553.5] "kg/h" Vector__XXX
+ SG_ TGT_FUEL_MASS_CYL_1_5 m17698 : 31|16@0+ (0.02119140625,0) [0|1388.77880859] "mg/str" Vector__XXX
+ SG_ TGT_FUEL_MASS_CYL_4_8 m17699 : 31|16@0+ (0.02119140625,0) [0|1388.77880859] "mg/str" Vector__XXX
+ SG_ TGT_FUEL_MASS_CYL_3_6 m17700 : 31|16@0+ (0.02119140625,0) [0|1388.77880859] "mg/str" Vector__XXX
+ SG_ TGT_FUEL_MASS_CYL_2_7 m17701 : 31|16@0+ (0.02119140625,0) [0|1388.77880859] "mg/str" Vector__XXX
+ SG_ EXH_SPREAD_ACT m17708 : 31|16@0- (0.1,0) [-3276.8|3276.7] "deg" Vector__XXX
+ SG_ INT_SPREAD_ACT m17710 : 31|16@0- (0.1,0) [-3276.8|3276.7] "deg" Vector__XXX
+ SG_ INJ_MODE_CYL_1_SLAVE_5 m17712 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ INJ_MODE_CYL_4_SLAVE_8 m17713 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ INJ_MODE_CYL_3_SLAVE_6 m17714 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ INJ_MODE_CYL_2_SLAVE_7 m17715 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ BOOST_P_CTRL_DIFF_1 m17718 : 31|16@0- (0.0125,0) [-409.6|409.5875] "kPa" Vector__XXX
+ SG_ REL_TIME_STROKE_ADPT m17728 : 31|8@0+ (0.00390625,0) [0|0.99609375] "" Vector__XXX
+ SG_ THROTTLE_VLV_ANG_REL m17920 : 31|16@0- (0.0244140625,0) [-800|799.975585938] "%" Vector__XXX
+ SG_ THROTTLE_VLV_ANG_TGT_ON_16 m17921 : 31|16@0+ (0.00152587890625,0) [0|99.998474121] "%" Vector__XXX
+ SG_ INLET_VLV_LIFT_TGT m17923 : 31|16@0+ (0.001,0) [0|65.535] "mm" Vector__XXX
+ SG_ GEN_CURRENT m17924 : 31|16@0- (0.125,0) [-4096|4095.875] "A" Vector__XXX
+ SG_ CURRENT_BAT_V m17930 : 31|16@0+ (0.015,0) [0|983.025] "V" Vector__XXX
+ SG_ BAT_V_RECORDED m17932 : 31|16@0+ (0.023483634699,0) [0|1539] "V" Vector__XXX
+ SG_ SHUTDOWN_CORR m17933 : 31|16@0+ (0.004,-100) [-100|162.14] "%" Vector__XXX
+ SG_ DIST_STARTING m17934 : 31|16@0+ (0.004,-100) [-100|162.14] "%" Vector__XXX
+ SG_ ACCEPTED_GEN_TQ m17943 : 31|16@0- (0.1,0) [-3276.8|3276.7] "Nm" Vector__XXX
+ SG_ NOMINAL_V_GEN_1 m17946 : 31|8@0+ (0.1,10.6) [10.6|36.1] "V" Vector__XXX
+ SG_ S_4650 m18000 : 31|8@0+ (0.75,-48) [-46.5|143.25] "degC" Vector__XXX
+ SG_ WASTEGATE_CTRL_DUTY m18001 : 31|16@0+ (0.00152587890625,0) [0|99.998474121] "%" Vector__XXX
+ SG_ ZERO_GEAR_POS m18048 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ GEARBOX_SPD_SENS_SPD m18050 : 31|16@0- (0.5,0) [-16384|16383.5] "rpm" Vector__XXX
+ SG_ OFFSET_CORRECTED_V m18178 : 31|16@0+ (0.00048828125,0) [0|31.999511719] "V" Vector__XXX
+ SG_ NUM_DENSE_EVAP m18194 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RPM m18439 : 31|16@0- (0.5,0) [-16384|16383.5] "rpm" Vector__XXX
+ SG_ TGT_IDLE_SPD m18440 : 31|16@0+ (0.25,0) [0|16383.75] "rpm" Vector__XXX
+ SG_ PEDAL_POS m18443 : 31|16@0- (0.01220703125,0) [-400|399.987792969] "%" Vector__XXX
+ SG_ ENG_MANAGEMENT_TGT m18444 : 31|16@0+ (0.0234375,0) [0|1535.9765625] "%" Vector__XXX
+ SG_ ROAD_SLOPE_ESTIMATED m18445 : 31|16@0+ (0.05,-64) [-64|3212.75] "deg" Vector__XXX
+ SG_ LONGITUDINAL_SLOPE m18446 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ROAD_SLOPE_QUALITY m18447 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ROAD_BANK_ANG m18448 : 31|16@0+ (0.05,-64) [-64|3212.75] "deg" Vector__XXX
+ SG_ VEH_ACCEL m18449 : 31|8@0- (0.217,0) [-27.776|27.559] "m/s^2" Vector__XXX
+ SG_ VEH_LATERAL_ACCEL m18450 : 31|16@0- (0.0015625,0) [-51.2|51.1984375] "m/s^2" Vector__XXX
+ SG_ MOTOR_SWITCH m18464 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ELEC_FUEL_PMP m18971 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ BRAKE_VACUUM_V m18973 : 31|16@0+ (0.0048828125,0) [0|319.995117188] "V" Vector__XXX
+ SG_ COOLANT_FILT m18977 : 31|16@0- (0.1,-273.15) [-3549.95|3003.55] "degC" Vector__XXX
+ SG_ INT_MAP_MEAS m18989 : 31|16@0+ (0.0078125,0) [0|511.9921875] "kPa" Vector__XXX
+ SG_ UNEVEN_RUNNING_CYL_1_1 m18992 : 31|16@0- (0.0071044921875,0) [-232.8|232.792895508] "" Vector__XXX
+ SG_ UNEVEN_RUNNING_CYL_3_4 m18994 : 31|16@0- (0.0071044921875,0) [-232.8|232.792895508] "" Vector__XXX
+ SG_ UNEVEN_RUNNING_CYL_2_5 m18996 : 31|16@0- (0.0071044921875,0) [-232.8|232.792895508] "" Vector__XXX
+ SG_ UNEVEN_RUNNING_CYL_4_8 m18997 : 31|16@0- (0.0071044921875,0) [-232.8|232.792895508] "" Vector__XXX
+ SG_ NORM_KNOCK_CTRL_1_5 m18999 : 31|16@0+ (0.0048828125,0) [0|319.995117188] "V" Vector__XXX
+ SG_ NORM_KNOCK_CTRL_3_6 m19001 : 31|16@0+ (0.0048828125,0) [0|319.995117188] "V" Vector__XXX
+ SG_ NORM_KNOCK_CTRL_4_8 m19003 : 31|16@0+ (0.0048828125,0) [0|319.995117188] "V" Vector__XXX
+ SG_ NORM_KNOCK_CTRL_2_7 m19004 : 31|16@0+ (0.0048828125,0) [0|319.995117188] "V" Vector__XXX
+ SG_ UNEVEN_RUNNING_CYL_5_6 m19011 : 31|16@0- (0.0071044921875,0) [-232.8|232.792895508] "" Vector__XXX
+ SG_ UNEVEN_RUNNING_CYL_6_3 m19012 : 31|16@0- (0.0071044921875,0) [-232.8|232.792895508] "" Vector__XXX
+ SG_ UNEVEN_RUNNING_CYL_7_7 m19013 : 31|16@0- (0.0071044921875,0) [-232.8|232.792895508] "" Vector__XXX
+ SG_ UNEVEN_RUNNING_CYL_8_2 m19014 : 31|16@0- (0.0071044921875,0) [-232.8|232.792895508] "" Vector__XXX
+ SG_ IGN_ANG_CYL_1_SLAVE_5 m19017 : 31|16@0- (0.1,0) [-3276.8|3276.7] "deg" Vector__XXX
+ SG_ IGN_ANG_CYL_4_SLAVE_8 m19018 : 31|16@0- (0.1,0) [-3276.8|3276.7] "deg" Vector__XXX
+ SG_ IGN_ANG_CYL_3_SLAVE_6 m19020 : 31|16@0- (0.1,0) [-3276.8|3276.7] "deg" Vector__XXX
+ SG_ IGN_ANG_CYL_2_SLAVE_7 m19021 : 31|16@0- (0.1,0) [-3276.8|3276.7] "deg" Vector__XXX
+ SG_ CORR_FACTOR_AMOUNT m19052 : 31|8@0- (0.001,0) [-0.128|0.127] "%" Vector__XXX
+ SG_ OUTPUT_DUTY_TANK m19063 : 31|16@0+ (0.00152587890625,0) [0|99.998474121] "%" Vector__XXX
+ SG_ SAVED_CAM_TGT_ANG m19092 : 31|16@0- (0.0078125,0) [-256|255.9921875] "deg" Vector__XXX
+ SG_ MULTIPLICATIVE m19101 : 31|16@0+ (3.0518509476e-05,0) [0|2.000030519] "" Vector__XXX
+ SG_ BOOST_P_TGT m19120 : 31|16@0+ (0.00390625,0) [0|255.99609375] "kPa" Vector__XXX
+ SG_ VSS2 m19121 : 31|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ OP_HOURS_CNT m19124 : 31|32@0+ (0.1,0) [0|429496729.5] "s" Vector__XXX
+ SG_ FUEL_T m19157 : 31|8@0+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+ SG_ MISFIRE_CNT_1 m19235 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRE_CNT_4B24 m19236 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRE_CNT_4B25 m19237 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRE_CNT_4B30 m19248 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRE_CNT_4B31 m19249 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRE_CNT_4B32 m19250 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_DETECTION_CNT_6 m19251 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_DETECTION_CNT_3 m19252 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_DETECTION_CNT_7 m19253 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_DETECTION_CNT_2 m19264 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ EGT_CALC m19547 : 47|16@0+ (0.1,0) [0|6553.5] "degC" Vector__XXX
+ SG_ LAMBDA_PROBE m22080 : 31|16@0+ (0.000244140625,0) [0|15.999755859] "" Vector__XXX
+ SG_ OIL_TEMP_ALT m22467 : 31|16@0+ (0.1,0) [0|6553.5] "degC" Vector__XXX
+ SG_ TIME_CNT_END_START m22528 : 31|16@0+ (0.1,0) [0|6553.5] "s" Vector__XXX
+ SG_ ECT_DME m22533 : 31|16@0+ (0.1,-273.15) [-273.15|6280.35] "degC" Vector__XXX
+ SG_ FACTOR_LAMBDA_CTRL_1 m22535 : 31|16@0+ (3.0518509476e-05,0) [0|2.000030519] "" Vector__XXX
+ SG_ INT_MAP m22539 : 31|16@0+ (0.00390625,0) [0|255.99609375] "kPa" Vector__XXX
+ SG_ FIRING_ANG_CYL_1 m22542 : 31|8@0- (0.75,0) [-96|95.25] "deg" Vector__XXX
+ SG_ IAT_12 m22543 : 31|8@0+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+ SG_ ENG_OIL_LEVEL m22545 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ AIR_MASS_METER_MASS m22546 : 31|16@0+ (0.1,0) [0|6553.5] "kg/h" Vector__XXX
+ SG_ REL_AIR_FILLING m22547 : 31|8@0+ (0.75,0) [0|191.25] "%" Vector__XXX
+ SG_ BAT_V m22549 : 31|8@0+ (0.0942,0) [0|24.021] "V" Vector__XXX
+ SG_ LAMBDA_SETPOINT m22550 : 31|16@0+ (0.000244140625,0) [0|15.999755859] "" Vector__XXX
+ SG_ AAT_12 m22551 : 31|8@0+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+ SG_ AIR_MASS_FLOW m22552 : 31|8@0+ (4,0) [0|1020] "kg/h" Vector__XXX
+ SG_ INLET_VLV_OPENING m22554 : 31|16@0- (0.0078125,0) [-256|255.9921875] "deg" Vector__XXX
+ SG_ TGT_CAM_ANG_INLET m22555 : 31|16@0- (0.0078125,0) [-256|255.9921875] "deg" Vector__XXX
+ SG_ EXH_VLV_CLOSING_ANG m22556 : 31|16@0- (0.0078125,0) [-256|255.9921875] "deg" Vector__XXX
+ SG_ TGT_CAM_ANG_EXH m22557 : 31|16@0- (0.0078125,0) [-256|255.9921875] "deg" Vector__XXX
+ SG_ IAT_LINEAR_CONVERTED m22558 : 31|8@0+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+ SG_ STAT_TERMINAL_15 m22560 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CTRL_UNIT_T m22561 : 31|8@0+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+ SG_ OIL_TEMP_V2 m22562 : 31|8@0+ (1,-60) [-60|195] "degC" Vector__XXX
+ SG_ SHUTDOWN_TIME m22563 : 31|16@0+ (1,0) [0|65535] "s" Vector__XXX
+ SG_ THROTTLE_VLV_ANG_1 m22566 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ DUTY_LAMBDA_PROBE m22567 : 31|16@0+ (0.0030517578125,0) [0|199.996948242] "%" Vector__XXX
+ SG_ NORM_HEATING_OUTPUT m22569 : 31|8@0+ (0.01,0) [0|2.55] "" Vector__XXX
+ SG_ TQ_CONS_CONV_VIA_CAN m22571 : 31|16@0+ (0.00152587890625,0) [0|99.998474121] "%" Vector__XXX
+ SG_ LAMBDA_PROBE_ACT m22572 : 31|16@0+ (0.000244140625,0) [0|15.999755859] "" Vector__XXX
+ SG_ WIDE_RANGE_LAMBDA_V m22573 : 31|16@0- (0.00048828125,0) [-16|15.999511719] "V" Vector__XXX
+ SG_ EXH_GAS_T_ACCORDING m22575 : 31|8@0+ (5,-50) [-50|1225] "degC" Vector__XXX
+ SG_ WIDE_RANGE_LAMBDA m22576 : 31|16@0+ (0.000244140625,0) [0|15.999755859] "" Vector__XXX
+ SG_ AMBIENT_P_SENS m22580 : 31|16@0+ (0.00390625,0) [0|255.99609375] "kPa" Vector__XXX
+ SG_ REL_TQ_MIS_DETECTION m22584 : 31|8@0+ (0.390625,0) [0|99.609375] "%" Vector__XXX
+ SG_ IAT_START m22586 : 31|8@0+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+ SG_ FUEL_TANK2 m22587 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ OP_HOURS_CNT_12 m22589 : 31|16@0+ (6,0) [0|393210] "min" Vector__XXX
+ SG_ THROTTLE_VLV_ANG_TGT m22590 : 31|16@0+ (0.00152587890625,0) [0|99.998474121] "%" Vector__XXX
+ SG_ THROTTLE_VLV_ANG_TGT_ON_8 m22591 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ THROTTLE_ANG m22592 : 31|16@0+ (0.00152587890625,0) [0|99.998474121] "%" Vector__XXX
+ SG_ CTRL_UNIT_T_SENS_V m22593 : 31|8@0+ (0.01953125,0) [0|4.98046875] "V" Vector__XXX
+ SG_ GEN_1_CHIP_T m22596 : 31|16@0- (0.1,0) [-3276.8|3276.7] "degC" Vector__XXX
+ SG_ WIDE_RANGE_LAMBDA_PROBE_V m22597 : 31|16@0+ (0.0048828125,0) [0|319.995117188] "V" Vector__XXX
+ SG_ THROTTLE_VLV_2_V m22604 : 31|16@0+ (0.001220703125,0) [0|79.998779297] "V" Vector__XXX
+ SG_ TANK_VENTILATION m22605 : 31|16@0+ (0.000390625,0) [0|25.599609375] "kg/h" Vector__XXX
+ SG_ THROTTLE_VLV_1_V m22606 : 31|16@0+ (0.001220703125,0) [0|79.998779297] "V" Vector__XXX
+ SG_ ECT_SENS_SIG_V m22608 : 31|16@0+ (0.0048828125,0) [0|319.995117188] "V" Vector__XXX
+ SG_ BAT_CURRENT_BATSENS m22610 : 31|16@0+ (0.02,-200) [-200|1110.7] "A" Vector__XXX
+ SG_ IBS_VOLTAGE m22611 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ BAT_T_BATSENS m22612 : 31|8@0+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+ SG_ FAST_MEAN_LAMBDA m22613 : 31|16@0+ (3.0518509476e-05,0) [0|2.000030519] "" Vector__XXX
+ SG_ OIL_P_TGT m22626 : 31|16@0+ (0.1,0) [0|6553.5] "kPa" Vector__XXX
+ SG_ REL_LEVEL_ENG_OIL m22630 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ VEH_DIST_VIA_CAN m22631 : 31|16@0+ (10,0) [0|655350] "km" Vector__XXX
+ SG_ STAT_STAND_CONSUMER_1 m22632 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ STAT_STAND_CONSUMER_2 m22633 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ BATTERY_V m22634 : 31|16@0- (0.02,0) [-655.36|655.34] "V" Vector__XXX
+ SG_ TIME_QUIESCENT_0_08_0_2 m22635 : 31|8@0+ (14.9333333333,0) [0|3808] "min" Vector__XXX
+ SG_ TIME_QUIESCENT_0_2_1 m22636 : 31|8@0+ (14.9333333333,0) [0|3808] "min" Vector__XXX
+ SG_ TIME_QUIESCENT_1 m22638 : 31|8@0+ (14.9333333333,0) [0|3808] "min" Vector__XXX
+ SG_ EOP m22639 : 31|16@0+ (0.001,0) [0|65.535] "bar" Vector__XXX
+ SG_ AMBIENT_P_SENS_V m22640 : 31|16@0+ (0.0048828125,0) [0|319.995117188] "V" Vector__XXX
+ SG_ VARIABLE_VLV_TIM_MOTOR m22647 : 31|16@0+ (1,0) [0|65535] "deg" Vector__XXX
+ SG_ VARIABLE_VLV_TIM_TGT m22651 : 31|16@0- (0.006103515625,0) [-200|199.993896484] "A" Vector__XXX
+ SG_ PERIOD_ZERO_SENS_SIG m22652 : 31|16@0+ (0.0001,0) [0|6.5535] "ms" Vector__XXX
+ SG_ STAT_ZEROING_SENS m22653 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ENG_T_REFERENCE m22654 : 31|8@0+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+ SG_ ELEC_FAN_DUTY m22655 : 31|8@0+ (0.390625,0) [0|99.609375] "%" Vector__XXX
+ SG_ ACT_GEAR m22657 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ENG_STARTING_T m22658 : 31|8@0+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+ SG_ KNOCK_V_CYL_1_SLAVE_5 m22659 : 31|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ KNOCK_V_CYL_3_SLAVE_7 m22661 : 31|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ DEGREE_UTILIZATION_1 m22663 : 31|16@0+ (0.005,0) [0|327.675] "" Vector__XXX
+ SG_ KNOCK_V_CYL_4_SLAVE_8 m22664 : 31|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ LAMBDA_ACT m22665 : 31|16@0+ (0.000244140625,0) [0|15.999755859] "" Vector__XXX
+ SG_ TIME_AFTER_START m22667 : 31|16@0+ (0.01,0) [0|655.35] "s" Vector__XXX
+ SG_ WIDE_RANGE_LAMBDA_T m22668 : 31|16@0+ (0.0234375,-273.149994) [-273.149994|1262.8265685] "degC" Vector__XXX
+ SG_ COOLANT_OUTLET m22672 : 31|8@0+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+ SG_ CLU_MOTOR_TQ_ACT m22673 : 31|16@0- (0.5,0) [-16384|16383.5] "Nm" Vector__XXX
+ SG_ DIFF_AMBIENT_P_BRAKE_P m22674 : 31|16@0- (0.00390625,0) [-128|127.99609375] "kPa" Vector__XXX
+ SG_ KNOCK_V_CYL_2_SLAVE_7 m22676 : 31|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ EGT_BEHIND_CAT m22678 : 31|16@0- (0.1,-273.15) [-3549.95|3003.55] "degC" Vector__XXX
+ SG_ ZERO_GEAR_SENS_DUTY m22682 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ VARIABLE_VLV_TIM_ECCENTRIC_TGT m22686 : 31|16@0+ (0.1,0) [0|6553.5] "deg" Vector__XXX
+ SG_ BAT_T m22687 : 31|8@0+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+ SG_ DCHG_DURING m22688 : 31|16@0+ (0.0182040131228,0) [0|1193] "Ah" Vector__XXX
+ SG_ VARIABLE_VLV_TIM_ACT m22690 : 31|16@0+ (0.1,0) [0|6553.5] "deg" Vector__XXX
+ SG_ REL_ECCENTRIC_ANG_HI m22691 : 31|16@0- (0.1,0) [-3276.8|3276.7] "deg" Vector__XXX
+ SG_ REL_ECCENTRIC_ANG m22694 : 31|16@0- (0.1,0) [-3276.8|3276.7] "deg" Vector__XXX
+ SG_ SHUTDOWN_TIME_REL m22695 : 31|16@0+ (1,0) [0|65535] "min" Vector__XXX
+ SG_ REL_ECCENTRIC_ANG_LO m22696 : 31|16@0- (0.1,0) [-3276.8|3276.7] "deg" Vector__XXX
+ SG_ ADJ_RANGE_ECCENTRIC m22698 : 31|16@0+ (0.1,0) [0|6553.5] "deg" Vector__XXX
+ SG_ TERMINAL_V_ELEC m22700 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ OXYGEN_STORAGE_CAP m22701 : 31|16@0+ (0.1,0) [0|6553.5] "" Vector__XXX
+ SG_ PERIOD_DUR_MASS_FLOW m22702 : 31|16@0+ (0.0001,0) [0|6.5535] "ms" Vector__XXX
+ SG_ CURRENT_BRAKE_P m22711 : 31|8@0+ (0.1,0) [0|25.5] "kPa" Vector__XXX
+ SG_ VARIABLE_VLV_TIM_MOTOR_CURRENT m22715 : 31|16@0- (0.006103515625,0) [-200|199.993896484] "A" Vector__XXX
+ SG_ STAT_ERROR_OVERLOAD m22717 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TQ_LOSS_MONITORING m22732 : 31|16@0- (0.0030517578125,0) [-100|99.996948242] "%" Vector__XXX
+ SG_ V_BEHIND_VVT_RELAY m22733 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ START_COND m22740 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ THROTTLE_VLV_ANG_TGT_ACT m22744 : 31|16@0- (0.0244140625,0) [-800|799.975585938] "%" Vector__XXX
+ SG_ THROTTLE_RETURN m22745 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ COORDINATED_TQ m22746 : 31|16@0+ (0.00152587890625,0) [0|99.998474121] "%" Vector__XXX
+ SG_ MISFIRE_CNT_TOTAL m22747 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ INTERVAL_CNT m22748 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BOOST_P_RAW m22749 : 31|16@0+ (0.0078125,0) [0|511.9921875] "kPa" Vector__XXX
+ SG_ P_SENS_V_FRONT m22750 : 31|16@0+ (0.0048828125,0) [0|319.995117188] "V" Vector__XXX
+ SG_ ACT_OP_MODE m22756 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ FILTERED_SPARK_1_5 m22757 : 31|16@0+ (0.001,0) [0|65.535] "ms" Vector__XXX
+ SG_ FILTERED_SPARK_4_8 m22758 : 31|16@0+ (0.001,0) [0|65.535] "ms" Vector__XXX
+ SG_ FILTERED_SPARK_3_6 m22759 : 31|16@0+ (0.001,0) [0|65.535] "ms" Vector__XXX
+ SG_ FILTERED_SPARK_2_7 m22760 : 31|16@0+ (0.001,0) [0|65.535] "ms" Vector__XXX
+ SG_ RECOMMENDED_V_WATER m22761 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ RECOMMENDED_ACT_SPD m22762 : 31|8@0+ (1,0) [0|255] "rpm" Vector__XXX
+ SG_ RECOMMENDED_T_WATER m22764 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ RECOMMENDED_CURRENT m22765 : 31|8@0+ (0.5,0) [0|127.5] "A" Vector__XXX
+ SG_ RAIL_P_FILTERED_ACT m22767 : 31|16@0+ (0.005,0) [0|327.675] "bar" Vector__XXX
+ SG_ RAIL_P_UNFILTERED_ACT m22768 : 31|16@0+ (0.005,0) [0|327.675] "bar" Vector__XXX
+ SG_ UNFILTERED_LOW_P_RAW m22771 : 31|16@0+ (0.1,0) [0|6553.5] "kPa" Vector__XXX
+ SG_ FUEL_LOW_P_SENS_V_1 m22772 : 31|16@0+ (0.0048828125,0) [0|319.995117188] "V" Vector__XXX
+ SG_ VARIABLE_VLV_TIM_POS_TGT_V m22774 : 31|16@0- (0.00078125,0) [-25.6|25.59921875] "V" Vector__XXX
+ SG_ VARIABLE_VLV_TIM_CURRENT m22775 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ DELTA_PROBE_OFFSET m22779 : 31|16@0- (3.0518509476e-05,0) [-1.000030519|1] "" Vector__XXX
+ SG_ DES_WATER_PMP_SPD m22790 : 31|8@0+ (1,0) [0|255] "rpm" Vector__XXX
+ SG_ RPM_HIRES m22826 : 31|16@0- (0.5,0) [-16384|16383.5] "rpm" Vector__XXX
+ SG_ CRANK_ANGULAR_OFFSET m22829 : 31|16@0- (0.02197265625,0) [-720|719.978027344] "deg" Vector__XXX
+ SG_ ENG_STOP_POS m22830 : 31|16@0- (0.02197265625,0) [-720|719.978027344] "deg" Vector__XXX
+ SG_ NUM_VVT_EMERGENCY m22853 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ NUM_VVT_EMERGENCY_RUNS m22854 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ V_BEHIND_INJ_IGN m22869 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ INT_VLV_LIFT m22880 : 31|16@0+ (0.001,0) [0|65.535] "mm" Vector__XXX
+ SG_ INLET_CAM_ANGULAR m22973 : 31|32@0- (0.02197265625,0) [-47185920|47185919.978] "deg" Vector__XXX
+ SG_ EXH_CAM_ANGULAR m22974 : 31|32@0- (0.02197265625,0) [-47185920|47185919.978] "deg" Vector__XXX
+ SG_ INLET_CAM_ANGULAR_OFFSET m22975 : 31|16@0- (0.02197265625,0) [-720|719.978027344] "deg" Vector__XXX
+ SG_ EXH_CAM_ANGULAR_OFFSET m22976 : 31|16@0- (0.02197265625,0) [-720|719.978027344] "deg" Vector__XXX
+ SG_ TOT_GEAR_RAT m22987 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "" Vector__XXX
+ SG_ IAT_PRE_THROTTLE m22996 : 31|16@0- (0.0234375,-273) [-1041|494.9765625] "degC" Vector__XXX
+
+BO_ 1560 ECU_618: 15 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ATF_TEMP m55826 : 31|16@0+ (1,-48) [-48|65486] "degC" Vector__XXX
+ SG_ KICKDOWN m55839 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TQ_CNVRT_LOCKUP m55842 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ODO_LOWRES m55843 : 31|32@0+ (8,0) [0|34359738360] "km" Vector__XXX
+ SG_ EOT m55845 : 31|16@0- (1,-48) [-32816|32719] "degC" Vector__XXX
+ SG_ BRAKE_SWITCH m55848 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TQ_CNVRT_RPM m55850 : 31|16@0- (1,0) [-32768|32767] "rpm" Vector__XXX
+ SG_ TRANS_SHAFT_RPM m55850 : 47|16@0- (1,0) [-32768|32767] "rpm" Vector__XXX
+ SG_ GEAR_SHIFT m55854 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ GEAR m55854 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TIME_D m55863 : 31|32@0+ (1,0) [0|4294967294] "" Vector__XXX
+ SG_ TIME_S m55863 : 63|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ TIME_M m55863 : 95|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 1561 ECU_619: 9 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ AXLE_FRONT_ACTUAL_TORQUE m56114 : 31|16@0- (0.25,0) [-8192|8191.75] "Nm" Vector__XXX
+ SG_ AXLE_FRONT_SETPOINT_TORQUE m56114 : 63|16@0- (0.25,0) [-8192|8191.75] "Nm" Vector__XXX
+
+BO_ 1577 ECU_629: 11 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ FL_SPD m56292 : 31|16@0- (0.01,0) [-327.68|327.67] "km/h" Vector__XXX
+ SG_ FR_SPD m56292 : 47|16@0- (0.01,0) [-327.68|327.67] "km/h" Vector__XXX
+ SG_ RL_SPD m56292 : 63|16@0- (0.01,0) [-327.68|327.67] "km/h" Vector__XXX
+ SG_ RR_SPD m56292 : 79|16@0- (0.01,0) [-327.68|327.67] "km/h" Vector__XXX
+
+BO_ 1594 ECU_63A: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ GEAR_SHIFT_3A m58800 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1600 ECU_640: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ODO_2 m5888 : 31|32@0+ (1,0) [0|4294967295] "km" Vector__XXX
+
+BO_ 1622 ECU_656: 11 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DOOR_DRIVER m56541 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ DOOR_PASSENGER m56541 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ DOOR_DRIVER_REAR m56541 : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ DOOR_PASSENGER_REAR m56541 : 55|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HOOD m56541 : 63|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TRUNK m56541 : 71|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ REAR_WINDOW m56541 : 79|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CENTRAL_LOCK m56541 : 87|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1632 ECU_660: 11 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ VSS m53511 : 31|16@0+ (0.1,0) [0|6553.5] "km/h" Vector__XXX
+ SG_ ODO m53517 : 31|32@0+ (1,0) [0|4294967295] "km" Vector__XXX
+ SG_ ODO_ALT m53517 : 63|32@0+ (1,0) [0|4294967295] "km" Vector__XXX
+ SG_ AAT m53522 : 31|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+
+BO_ 1635 ECU_663: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ GEAR_V2 m53297 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ VSS_63 m53511 : 31|16@0+ (0.1,0) [0|6553.5] "km/h" Vector__XXX
+ SG_ AAT_63 m53522 : 31|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+
+
+CM_ "UDS DBC for BMW X5 M. ISO-TP EXTENDED addressing (address byte in every CAN frame): decode with e.g. python-can + can-isotp; not supported by CSS MF4 decoders / webCAN yet. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/BMW-X5-M (CC BY-SA 4.0).";
+CM_ BO_ 1549 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 0D, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X60D, target_address=0X0D, source_address=0XF1).";
+CM_ SG_ 1549 VSS_INSTR "Vehicle speed, instrument cluster. Instrument cluster vehicle speed. Request 6F1 22 D240.";
+CM_ BO_ 1554 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 12, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X612, target_address=0X12, source_address=0XF1).";
+CM_ SG_ 1554 LAMBDA "Lambda 1, excess air ratio. Request 6F1 22 400B, unverified in source.";
+CM_ SG_ 1554 IAT "Intake air temperature. Request 6F1 22 4015, unverified in source.";
+CM_ SG_ 1554 ETHANOL_CAN "Ethanol content, CAN broadcast, live. Request 6F1 22 40CB, unverified in source.";
+CM_ SG_ 1554 COOLANT "Coolant temperature. Request 6F1 22 411E, unverified in source.";
+CM_ SG_ 1554 AMBIENT_P "Ambient pressure. Request 6F1 22 4201, model years 2015+, unverified in source.";
+CM_ SG_ 1554 BOOST_P "Boost pressure. Request 6F1 22 4205, model years 2015+, unverified in source.";
+CM_ SG_ 1554 MASS_FLOW_THROUGH "Mass flow through throttle valve. Request 6F1 22 4206, model years 2015+, unverified in source.";
+CM_ SG_ 1554 ECT "Coolant temperature. Request 6F1 22 4300, model years 2015+, unverified in source.";
+CM_ SG_ 1554 ELEC_WATER_PMP_TGT "Electric water pump volume flow target, total. Request 6F1 22 4308, model years 2015+, unverified in source.";
+CM_ SG_ 1554 CLT_TGT_T "Coolant target temperature. Request 6F1 22 4310, model years 2015+, unverified in source.";
+CM_ SG_ 1554 OIL_T_AFTER_FLT "Oil temperature after filter. Request 6F1 22 4402, model years 2015+, unverified in source.";
+CM_ SG_ 1554 FUEL_CONS_SINCE_LAST "Fuel consumption since the last oil change. Request 6F1 22 4403, model years 2015+, unverified in source.";
+CM_ SG_ 1554 KILOMETERS_OIL "Kilometers of oil. Request 6F1 22 4404, model years 2015+, unverified in source.";
+CM_ SG_ 1554 OIL_LEVEL_SENS_RAW "Oil level sensor raw value. Request 6F1 22 4405, model years 2015+, unverified in source.";
+CM_ SG_ 1554 PERMITTIVITY_SENS "Permittivity sensor raw value. Request 6F1 22 4406, model years 2015+, unverified in source.";
+CM_ SG_ 1554 OIL_T_SENS_RAW "Oil temperature sensor raw value. Request 6F1 22 4407, model years 2015+, unverified in source.";
+CM_ SG_ 1554 OIL_T_UNFILTERED "Oil temperature unfiltered. Request 6F1 22 4408, model years 2015+, unverified in source.";
+CM_ SG_ 1554 UNFILTERED_OIL_LEVEL "Unfiltered oil level. Request 6F1 22 4409, model years 2015+, unverified in source.";
+CM_ SG_ 1554 REMAINING_DIST "Remaining distance derived from fuel consumption. Request 6F1 22 4411, model years 2015+, unverified in source.";
+CM_ SG_ 1554 OIL_LIFE "Oil life. Request 6F1 22 4412, model years 2015+, unverified in source.";
+CM_ SG_ 1554 OIL_COND_SENS_STAT "Oil condition sensor status. Request 6F1 22 4418, model years 2015+, unverified in source.";
+CM_ SG_ 1554 OIL_P_REGULATOR_T "Oil pressure regulator inlet temperature. Request 6F1 22 4420, model years 2015+, unverified in source.";
+CM_ SG_ 1554 OIL_P_REGULATOR_P "Oil pressure regulator P component. Request 6F1 22 4421, model years 2015+, unverified in source.";
+CM_ SG_ 1554 OIL_P_REGULATOR_I "Oil pressure regulator I component. Request 6F1 22 4422, model years 2015+, unverified in source.";
+CM_ SG_ 1554 OIL_P_REGULATOR_D "Oil pressure regulator D component. Request 6F1 22 4423, model years 2015+, unverified in source.";
+CM_ SG_ 1554 OIL_SUMP_T "Oil sump temperature. Request 6F1 22 4425, model years 2015+, unverified in source.";
+CM_ SG_ 1554 OIL_P_CTRL_OP_MODE "Oil pressure control operating mode. Request 6F1 22 4426, model years 2015+, unverified in source.";
+CM_ SG_ 1554 STAT_REQ_OIL_LEVEL "Status request for oil level measurement. Request 6F1 22 4427, model years 2015+, unverified in source.";
+CM_ SG_ 1554 OIL_T_VALID "Oil temperature valid. Request 6F1 22 442A, model years 2015+, unverified in source.";
+CM_ SG_ 1554 OIL_LEVEL_RAW "Oil level raw value. Request 6F1 22 442C, model years 2015+, unverified in source.";
+CM_ SG_ 1554 S_4436 "Absolute oil pressure. Request 6F1 22 4436, unverified in source.";
+CM_ SG_ 1554 INTEGRATED_OFFSET "Integrated offset stroke adaptation. Request 6F1 22 4501, model years 2015+, unverified in source.";
+CM_ SG_ 1554 INT_CAM_TIM_TGT_ANG "Intake camshaft timing target angle. Request 6F1 22 4505, model years 2015+, unverified in source.";
+CM_ SG_ 1554 OIL_TEMP "Engine oil temperature. Request 6F1 22 4506, unverified in source.";
+CM_ SG_ 1554 EXH_CAM_POS "Exhaust camshaft position. Request 6F1 22 4507, model years 2015+, unverified in source.";
+CM_ SG_ 1554 CRANK_ADPT_INT_TAKES "Crankshaft adaptation intake takes place. Request 6F1 22 450C, model years 2015+, unverified in source.";
+CM_ SG_ 1554 CRANK_ADPT_EXH_TAKES "Crankshaft adaptation exhaust takes place. Request 6F1 22 450D, model years 2015+, unverified in source.";
+CM_ SG_ 1554 VARIABLE_VLV_TIM_POS "Variable valve timing position control, vibration detected. Request 6F1 22 4511, model years 2015+, unverified in source.";
+CM_ SG_ 1554 VARIABLE_VLV_TIM "Variable valve timing overloaded. Request 6F1 22 4512, model years 2015+, unverified in source.";
+CM_ SG_ 1554 VARIABLE_VLV_TIM_OVERLOAD "Variable valve timing overload, stuck actuator. Request 6F1 22 4513, model years 2015+, unverified in source.";
+CM_ SG_ 1554 VARIABLE_VLV_TIM_STOP "Variable valve timing stop learning status. Request 6F1 22 4516, model years 2015+, unverified in source.";
+CM_ SG_ 1554 EFFECTIVE_ENG_POWER "Effective engine power. Request 6F1 22 4520, model years 2015+, unverified in source.";
+CM_ SG_ 1554 FUEL_MASS_FLOW "Fuel mass flow. Request 6F1 22 4521, model years 2015+, unverified in source.";
+CM_ SG_ 1554 TGT_FUEL_MASS_CYL_1_5 "Target fuel mass cylinder 1, slave 5. Request 6F1 22 4522, model years 2015+, unverified in source.";
+CM_ SG_ 1554 TGT_FUEL_MASS_CYL_4_8 "Target fuel mass cylinder 4, slave 8. Request 6F1 22 4523, model years 2015+, unverified in source.";
+CM_ SG_ 1554 TGT_FUEL_MASS_CYL_3_6 "Target fuel mass cylinder 3, slave 6. Request 6F1 22 4524, model years 2015+, unverified in source.";
+CM_ SG_ 1554 TGT_FUEL_MASS_CYL_2_7 "Target fuel mass cylinder 2, slave 7. Request 6F1 22 4525, model years 2015+, unverified in source.";
+CM_ SG_ 1554 EXH_SPREAD_ACT "Exhaust spread actual value. Request 6F1 22 452C, model years 2015+, unverified in source.";
+CM_ SG_ 1554 INT_SPREAD_ACT "Intake spread actual value. Request 6F1 22 452E, model years 2015+, unverified in source.";
+CM_ SG_ 1554 INJ_MODE_CYL_1_SLAVE_5 "Injection mode cylinder 1, slave 5. Request 6F1 22 4530, model years 2015+, unverified in source.";
+CM_ SG_ 1554 INJ_MODE_CYL_4_SLAVE_8 "Injection mode cylinder 4, slave 8. Request 6F1 22 4531, model years 2015+, unverified in source.";
+CM_ SG_ 1554 INJ_MODE_CYL_3_SLAVE_6 "Injection mode cylinder 3, slave 6. Request 6F1 22 4532, model years 2015+, unverified in source.";
+CM_ SG_ 1554 INJ_MODE_CYL_2_SLAVE_7 "Injection mode cylinder 2, slave 7. Request 6F1 22 4533, model years 2015+, unverified in source.";
+CM_ SG_ 1554 BOOST_P_CTRL_DIFF_1 "Boost pressure control difference, bank 1. Request 6F1 22 4536, model years 2015+, unverified in source.";
+CM_ SG_ 1554 REL_TIME_STROKE_ADPT "Relative time of stroke adaptation. Request 6F1 22 4540, model years 2015+, unverified in source.";
+CM_ SG_ 1554 THROTTLE_VLV_ANG_REL "Throttle valve angle relative to lower stop. Request 6F1 22 4600, model years 2015+, unverified in source.";
+CM_ SG_ 1554 THROTTLE_VLV_ANG_TGT_ON_16 "Throttle valve angle target value, based on lower stop, 16-bit. Request 6F1 22 4601, model years 2015+, unverified in source.";
+CM_ SG_ 1554 INLET_VLV_LIFT_TGT "Inlet valve lift target, filtered. Request 6F1 22 4603, model years 2015+, unverified in source.";
+CM_ SG_ 1554 GEN_CURRENT "Generator current. Request 6F1 22 4604, model years 2015+, unverified in source.";
+CM_ SG_ 1554 CURRENT_BAT_V "Current battery voltage. Request 6F1 22 460A, model years 2015+, unverified in source.";
+CM_ SG_ 1554 BAT_V_RECORDED "Battery voltage value recorded by the analog-to-digital converter. Request 6F1 22 460C, model years 2015+, unverified in source.";
+CM_ SG_ 1554 SHUTDOWN_CORR "Shutdown correction value. Request 6F1 22 460D, model years 2015+, unverified in source.";
+CM_ SG_ 1554 DIST_STARTING "Distance to starting ability. Request 6F1 22 460E, model years 2015+, unverified in source.";
+CM_ SG_ 1554 ACCEPTED_GEN_TQ "Accepted generator torque. Request 6F1 22 4617, model years 2015+, unverified in source.";
+CM_ SG_ 1554 NOMINAL_V_GEN_1 "Nominal voltage of generator 1 regulator. Request 6F1 22 461A, model years 2015+, unverified in source.";
+CM_ SG_ 1554 S_4650 "Transmission temperature. Request 6F1 22 4650, unverified in source.";
+CM_ SG_ 1554 WASTEGATE_CTRL_DUTY "Wastegate control duty cycle. Request 6F1 22 4651, model years 2015+, unverified in source.";
+CM_ SG_ 1554 ZERO_GEAR_POS "Zero gear position learned. Request 6F1 22 4680, model years 2015+, unverified in source.";
+CM_ SG_ 1554 GEARBOX_SPD_SENS_SPD "Gearbox speed sensor speed. Request 6F1 22 4682, model years 2015+, unverified in source.";
+CM_ SG_ 1554 OFFSET_CORRECTED_V "Offset-corrected wide-range lambda probe voltage before catalyst. Request 6F1 22 4702, model years 2015+, unverified in source.";
+CM_ SG_ 1554 NUM_DENSE_EVAP "Number of dense EVAP systems recognized by diagnosis. Request 6F1 22 4712, model years 2015+, unverified in source.";
+CM_ SG_ 1554 RPM "Engine speed. Request 6F1 22 4807, unverified in source.";
+CM_ SG_ 1554 TGT_IDLE_SPD "Target idle speed. Request 6F1 22 4808, model years 2015+, unverified in source.";
+CM_ SG_ 1554 PEDAL_POS "Accelerator pedal position. Request 6F1 22 480B, unverified in source.";
+CM_ SG_ 1554 ENG_MANAGEMENT_TGT "Engine management filling target. Request 6F1 22 480C, model years 2015+, unverified in source.";
+CM_ SG_ 1554 ROAD_SLOPE_ESTIMATED "Road slope, estimated. Request 6F1 22 480D, model years 2015+, unverified in source.";
+CM_ SG_ 1554 LONGITUDINAL_SLOPE "Longitudinal slope quality. Request 6F1 22 480E, model years 2015+, unverified in source.";
+CM_ SG_ 1554 ROAD_SLOPE_QUALITY "Road slope quality. Request 6F1 22 480F, model years 2015+, unverified in source.";
+CM_ SG_ 1554 ROAD_BANK_ANG "Road bank angle, estimated. Request 6F1 22 4810, model years 2015+, unverified in source.";
+CM_ SG_ 1554 VEH_ACCEL "Vehicle acceleration. Request 6F1 22 4811, model years 2015+, unverified in source.";
+CM_ SG_ 1554 VEH_LATERAL_ACCEL "Vehicle lateral acceleration. Request 6F1 22 4812, model years 2015+, unverified in source.";
+CM_ SG_ 1554 MOTOR_SWITCH "Motor switch. Request 6F1 22 4820, model years 2015+, unverified in source.";
+CM_ SG_ 1554 ELEC_FUEL_PMP "Electric fuel pump. Request 6F1 22 4A1B, model years 2015+, unverified in source.";
+CM_ SG_ 1554 BRAKE_VACUUM_V "Brake vacuum voltage. Request 6F1 22 4A1D, model years 2015+, unverified in source.";
+CM_ SG_ 1554 COOLANT_FILT "Coolant temperature, filtered. Request 6F1 22 4A21, unverified in source.";
+CM_ SG_ 1554 INT_MAP_MEAS "Intake manifold absolute pressure measured. Request 6F1 22 4A2D, model years 2015+, unverified in source.";
+CM_ SG_ 1554 UNEVEN_RUNNING_CYL_1_1 "Uneven running cylinder logical 1, physical 1. Request 6F1 22 4A30, model years 2015+, unverified in source.";
+CM_ SG_ 1554 UNEVEN_RUNNING_CYL_3_4 "Uneven running cylinder logical 3, physical 4. Request 6F1 22 4A32, model years 2015+, unverified in source.";
+CM_ SG_ 1554 UNEVEN_RUNNING_CYL_2_5 "Uneven running cylinder logical 2, physical 5. Request 6F1 22 4A34, model years 2015+, unverified in source.";
+CM_ SG_ 1554 UNEVEN_RUNNING_CYL_4_8 "Uneven running cylinder logical 4, physical 8. Request 6F1 22 4A35, model years 2015+, unverified in source.";
+CM_ SG_ 1554 NORM_KNOCK_CTRL_1_5 "Normalized knock control reference level cylinder 1, slave 5. Request 6F1 22 4A37, model years 2015+, unverified in source.";
+CM_ SG_ 1554 NORM_KNOCK_CTRL_3_6 "Normalized knock control reference level cylinder 3, slave 6. Request 6F1 22 4A39, model years 2015+, unverified in source.";
+CM_ SG_ 1554 NORM_KNOCK_CTRL_4_8 "Normalized knock control reference level cylinder 4, slave 8. Request 6F1 22 4A3B, model years 2015+, unverified in source.";
+CM_ SG_ 1554 NORM_KNOCK_CTRL_2_7 "Normalized knock control reference level cylinder 2, slave 7. Request 6F1 22 4A3C, model years 2015+, unverified in source.";
+CM_ SG_ 1554 UNEVEN_RUNNING_CYL_5_6 "Uneven running cylinder logical 5, physical 6. Request 6F1 22 4A43, model years 2015+, unverified in source.";
+CM_ SG_ 1554 UNEVEN_RUNNING_CYL_6_3 "Uneven running cylinder logical 6, physical 3. Request 6F1 22 4A44, model years 2015+, unverified in source.";
+CM_ SG_ 1554 UNEVEN_RUNNING_CYL_7_7 "Uneven running cylinder logical 7, physical 7. Request 6F1 22 4A45, model years 2015+, unverified in source.";
+CM_ SG_ 1554 UNEVEN_RUNNING_CYL_8_2 "Uneven running cylinder logical 8, physical 2. Request 6F1 22 4A46, model years 2015+, unverified in source.";
+CM_ SG_ 1554 IGN_ANG_CYL_1_SLAVE_5 "Ignition angle cylinder 1, slave 5. Request 6F1 22 4A49, model years 2015+, unverified in source.";
+CM_ SG_ 1554 IGN_ANG_CYL_4_SLAVE_8 "Ignition angle cylinder 4, slave 8. Request 6F1 22 4A4A, model years 2015+, unverified in source.";
+CM_ SG_ 1554 IGN_ANG_CYL_3_SLAVE_6 "Ignition angle cylinder 3, slave 6. Request 6F1 22 4A4C, model years 2015+, unverified in source.";
+CM_ SG_ 1554 IGN_ANG_CYL_2_SLAVE_7 "Ignition angle cylinder 2, slave 7. Request 6F1 22 4A4D, model years 2015+, unverified in source.";
+CM_ SG_ 1554 CORR_FACTOR_AMOUNT "Correction factor for the amount of fuel. Request 6F1 22 4A6C, model years 2015+, unverified in source.";
+CM_ SG_ 1554 OUTPUT_DUTY_TANK "Output duty cycle for the tank ventilation valve. Request 6F1 22 4A77, model years 2015+, unverified in source.";
+CM_ SG_ 1554 SAVED_CAM_TGT_ANG "Saved camshaft target angle exhaust. Request 6F1 22 4A94, model years 2015+, unverified in source.";
+CM_ SG_ 1554 MULTIPLICATIVE "Multiplicative mixture correction of the mixture adaptation. Request 6F1 22 4A9D, model years 2015+, unverified in source.";
+CM_ SG_ 1554 BOOST_P_TGT "Boost pressure target. Request 6F1 22 4AB0, model years 2015+, unverified in source.";
+CM_ SG_ 1554 VSS2 "Vehicle speed. High resolution vehicle speed. Request 6F1 22 4AB1.";
+CM_ SG_ 1554 OP_HOURS_CNT "Operating hours counter accurate to the second. Request 6F1 22 4AB4, model years 2015+, unverified in source.";
+CM_ SG_ 1554 FUEL_T "Fuel temperature. Request 6F1 22 4AD5, model years 2015+, unverified in source.";
+CM_ SG_ 1554 MISFIRE_CNT_1 "Misfire count, cylinder 1. Request 6F1 22 4B23, unverified in source.";
+CM_ SG_ 1554 MISFIRE_CNT_4B24 "Misfire counter 2. Request 6F1 22 4B24, unverified in source.";
+CM_ SG_ 1554 MISFIRE_CNT_4B25 "Misfire counter 3. Request 6F1 22 4B25, unverified in source.";
+CM_ SG_ 1554 MISFIRE_CNT_4B30 "Misfire counter 4. Request 6F1 22 4B30, unverified in source.";
+CM_ SG_ 1554 MISFIRE_CNT_4B31 "Misfire counter 5. Request 6F1 22 4B31, unverified in source.";
+CM_ SG_ 1554 MISFIRE_CNT_4B32 "Misfire counter 6. Request 6F1 22 4B32, unverified in source.";
+CM_ SG_ 1554 MIS_DETECTION_CNT_6 "Misfire detection counter cylinder 6. Request 6F1 22 4B33, model years 2015+, unverified in source.";
+CM_ SG_ 1554 MIS_DETECTION_CNT_3 "Misfire detection counter cylinder 3. Request 6F1 22 4B34, model years 2015+, unverified in source.";
+CM_ SG_ 1554 MIS_DETECTION_CNT_7 "Misfire detection counter cylinder 7. Request 6F1 22 4B35, model years 2015+, unverified in source.";
+CM_ SG_ 1554 MIS_DETECTION_CNT_2 "Misfire detection counter cylinder 2. Request 6F1 22 4B40, model years 2015+, unverified in source.";
+CM_ SG_ 1554 EGT_CALC "Exhaust gas calculated temperature. Request 6F1 22 4C5B, unverified in source.";
+CM_ SG_ 1554 LAMBDA_PROBE "Actual lambda from probe. Request 6F1 22 5640, unverified in source.";
+CM_ SG_ 1554 OIL_TEMP_ALT "Engine oil temperature, alternate. Request 6F1 22 57C3, unverified in source.";
+CM_ SG_ 1554 TIME_CNT_END_START "Time counter from end of start. Request 6F1 22 5800, model years 2015+, unverified in source.";
+CM_ SG_ 1554 ECT_DME "Engine coolant temperature. Request 6F1 22 5805, unverified in source.";
+CM_ SG_ 1554 FACTOR_LAMBDA_CTRL_1 "Factor from lambda control adaptation for bank 1. Request 6F1 22 5807, model years 2015+, unverified in source.";
+CM_ SG_ 1554 INT_MAP "Intake manifold absolute pressure. Request 6F1 22 580B, model years 2015+, unverified in source.";
+CM_ SG_ 1554 FIRING_ANG_CYL_1 "Firing angle cylinder 1. Request 6F1 22 580E, model years 2015+, unverified in source.";
+CM_ SG_ 1554 IAT_12 "Intake air temperature. Request 6F1 22 580F, model years 2015+, unverified in source.";
+CM_ SG_ 1554 ENG_OIL_LEVEL "Engine oil level. Request 6F1 22 5811, model years 2015+, unverified in source.";
+CM_ SG_ 1554 AIR_MASS_METER_MASS "Air mass meter mass flow. Request 6F1 22 5812, model years 2015+, unverified in source.";
+CM_ SG_ 1554 REL_AIR_FILLING "Relative air filling. Request 6F1 22 5813, model years 2015+, unverified in source.";
+CM_ SG_ 1554 BAT_V "Battery voltage. Request 6F1 22 5815, model years 2015+, unverified in source.";
+CM_ SG_ 1554 LAMBDA_SETPOINT "Lambda target. Request 6F1 22 5816, unverified in source.";
+CM_ SG_ 1554 AAT_12 "Ambient temperature. Request 6F1 22 5817, model years 2015+, unverified in source.";
+CM_ SG_ 1554 AIR_MASS_FLOW "Air mass flow. Request 6F1 22 5818, model years 2015+, unverified in source.";
+CM_ SG_ 1554 INLET_VLV_OPENING "Inlet valve opening angle relative to gas exchange top dead center. Request 6F1 22 581A, model years 2015+, unverified in source.";
+CM_ SG_ 1554 TGT_CAM_ANG_INLET "Target camshaft angle, inlet opens. Request 6F1 22 581B, model years 2015+, unverified in source.";
+CM_ SG_ 1554 EXH_VLV_CLOSING_ANG "Exhaust valve closing angle relative to gas exchange top dead center. Request 6F1 22 581C, model years 2015+, unverified in source.";
+CM_ SG_ 1554 TGT_CAM_ANG_EXH "Target camshaft angle, exhaust closes. Request 6F1 22 581D, model years 2015+, unverified in source.";
+CM_ SG_ 1554 IAT_LINEAR_CONVERTED "Intake air temperature, linear and converted. Request 6F1 22 581E, model years 2015+, unverified in source.";
+CM_ SG_ 1554 STAT_TERMINAL_15 "Status of terminal 15. Request 6F1 22 5820, model years 2015+, unverified in source.";
+CM_ SG_ 1554 CTRL_UNIT_T "Control unit temperature. Request 6F1 22 5821, model years 2015+, unverified in source.";
+CM_ SG_ 1554 OIL_TEMP_V2 "Engine oil temperature, variant 2. Request 6F1 22 5822, unverified in source.";
+CM_ SG_ 1554 SHUTDOWN_TIME "Shutdown time. Request 6F1 22 5823, model years 2015+, unverified in source.";
+CM_ SG_ 1554 THROTTLE_VLV_ANG_1 "Throttle valve angle from potentiometer 1. Request 6F1 22 5826, model years 2015+, unverified in source.";
+CM_ SG_ 1554 DUTY_LAMBDA_PROBE "Duty cycle for lambda probe heating. Request 6F1 22 5827, model years 2015+, unverified in source.";
+CM_ SG_ 1554 NORM_HEATING_OUTPUT "Normalized heating output of the lambda probe behind catalyst. Request 6F1 22 5829, model years 2015+, unverified in source.";
+CM_ SG_ 1554 TQ_CONS_CONV_VIA_CAN "Torque consumption of the converter via CAN. Request 6F1 22 582B, model years 2015+, unverified in source.";
+CM_ SG_ 1554 LAMBDA_PROBE_ACT "Lambda probe actual value. Request 6F1 22 582C, model years 2015+, unverified in source.";
+CM_ SG_ 1554 WIDE_RANGE_LAMBDA_V "Wide-range lambda sensor voltage correction before catalyst. Request 6F1 22 582D, model years 2015+, unverified in source.";
+CM_ SG_ 1554 EXH_GAS_T_ACCORDING "Exhaust gas temperature according to catalyst from model. Request 6F1 22 582F, model years 2015+, unverified in source.";
+CM_ SG_ 1554 WIDE_RANGE_LAMBDA "Wide-range lambda sensor dynamic value. Request 6F1 22 5830, model years 2015+, unverified in source.";
+CM_ SG_ 1554 AMBIENT_P_SENS "Ambient pressure from sensor. Request 6F1 22 5834, model years 2015+, unverified in source.";
+CM_ SG_ 1554 REL_TQ_MIS_DETECTION "Relative torque for misfire detection. Request 6F1 22 5838, model years 2015+, unverified in source.";
+CM_ SG_ 1554 IAT_START "Intake air temperature at start. Request 6F1 22 583A, model years 2015+, unverified in source.";
+CM_ SG_ 1554 FUEL_TANK2 "Fuel tank level #2. Request 6F1 22 583B, unverified in source.";
+CM_ SG_ 1554 OP_HOURS_CNT_12 "Operating hours counter. Request 6F1 22 583D, model years 2015+, unverified in source.";
+CM_ SG_ 1554 THROTTLE_VLV_ANG_TGT "Throttle valve angle target, relative to lower stop. Request 6F1 22 583E, model years 2015+, unverified in source.";
+CM_ SG_ 1554 THROTTLE_VLV_ANG_TGT_ON_8 "Throttle valve angle target value, based on lower stop, 8-bit. Request 6F1 22 583F, model years 2015+, unverified in source.";
+CM_ SG_ 1554 THROTTLE_ANG "Throttle angle of the emergency air position. Request 6F1 22 5840, model years 2015+, unverified in source.";
+CM_ SG_ 1554 CTRL_UNIT_T_SENS_V "Control unit temperature sensor voltage. Request 6F1 22 5841, model years 2015+, unverified in source.";
+CM_ SG_ 1554 GEN_1_CHIP_T "Generator 1 chip temperature. Request 6F1 22 5844, model years 2015+, unverified in source.";
+CM_ SG_ 1554 WIDE_RANGE_LAMBDA_PROBE_V "Wide-range lambda probe voltage before catalyst, ADC value. Request 6F1 22 5845, model years 2015+, unverified in source.";
+CM_ SG_ 1554 THROTTLE_VLV_2_V "Throttle valve potentiometer 2 voltage. Request 6F1 22 584C, model years 2015+, unverified in source.";
+CM_ SG_ 1554 TANK_VENTILATION "Tank ventilation mass flow into the intake manifold. Request 6F1 22 584D, model years 2015+, unverified in source.";
+CM_ SG_ 1554 THROTTLE_VLV_1_V "Throttle valve potentiometer 1 voltage. Request 6F1 22 584E, model years 2015+, unverified in source.";
+CM_ SG_ 1554 ECT_SENS_SIG_V "Coolant temperature sensor signal voltage. Request 6F1 22 5850, model years 2015+, unverified in source.";
+CM_ SG_ 1554 BAT_CURRENT_BATSENS "Battery current from the battery sensor. Request 6F1 22 5852, model years 2015+, unverified in source.";
+CM_ SG_ 1554 IBS_VOLTAGE "Battery voltage (battery sensor). Request 6F1 22 5853, unverified in source.";
+CM_ SG_ 1554 BAT_T_BATSENS "Battery temperature from battery sensor. Request 6F1 22 5854, model years 2015+, unverified in source.";
+CM_ SG_ 1554 FAST_MEAN_LAMBDA "Fast mean value of the lambda control factor. Request 6F1 22 5855, model years 2015+, unverified in source.";
+CM_ SG_ 1554 OIL_P_TGT "Oil pressure target. Request 6F1 22 5862, model years 2015+, unverified in source.";
+CM_ SG_ 1554 REL_LEVEL_ENG_OIL "Relative level of the engine oil. Request 6F1 22 5866, model years 2015+, unverified in source.";
+CM_ SG_ 1554 VEH_DIST_VIA_CAN "Vehicle distance via CAN. Request 6F1 22 5867, model years 2015+, unverified in source.";
+CM_ SG_ 1554 STAT_STAND_CONSUMER_1 "Status stand consumer registered part 1. Request 6F1 22 5868, model years 2015+, unverified in source.";
+CM_ SG_ 1554 STAT_STAND_CONSUMER_2 "Status stand consumer registered part 2. Request 6F1 22 5869, model years 2015+, unverified in source.";
+CM_ SG_ 1554 BATTERY_V "Battery voltage. Request 6F1 22 586A, unverified in source.";
+CM_ SG_ 1554 TIME_QUIESCENT_0_08_0_2 "Time with quiescent current of 0.08 to 0.2 amps. Request 6F1 22 586B, model years 2015+, unverified in source.";
+CM_ SG_ 1554 TIME_QUIESCENT_0_2_1 "Time with quiescent current of 0.2 to 1 amps. Request 6F1 22 586C, model years 2015+, unverified in source.";
+CM_ SG_ 1554 TIME_QUIESCENT_1 "Time with quiescent current above 1 amp. Request 6F1 22 586E, model years 2015+, unverified in source.";
+CM_ SG_ 1554 EOP "Engine oil pressure. Request 6F1 22 586F.";
+CM_ SG_ 1554 AMBIENT_P_SENS_V "Ambient pressure sensor voltage. Request 6F1 22 5870, model years 2015+, unverified in source.";
+CM_ SG_ 1554 VARIABLE_VLV_TIM_MOTOR "Variable valve timing motor rotor position. Request 6F1 22 5877, model years 2015+, unverified in source.";
+CM_ SG_ 1554 VARIABLE_VLV_TIM_TGT "Variable valve timing motor supply current target. Request 6F1 22 587B, model years 2015+, unverified in source.";
+CM_ SG_ 1554 PERIOD_ZERO_SENS_SIG "Period of the zero sensor signal. Request 6F1 22 587C, model years 2015+, unverified in source.";
+CM_ SG_ 1554 STAT_ZEROING_SENS "Status zeroing sensor. Request 6F1 22 587D, model years 2015+, unverified in source.";
+CM_ SG_ 1554 ENG_T_REFERENCE "Engine temperature reference value from model. Request 6F1 22 587E, model years 2015+, unverified in source.";
+CM_ SG_ 1554 ELEC_FAN_DUTY "Electric fan duty cycle. Request 6F1 22 587F, model years 2015+, unverified in source.";
+CM_ SG_ 1554 ACT_GEAR "Actual gear. Request 6F1 22 5881, model years 2015+, unverified in source.";
+CM_ SG_ 1554 ENG_STARTING_T "Engine starting temperature. Request 6F1 22 5882, model years 2015+, unverified in source.";
+CM_ SG_ 1554 KNOCK_V_CYL_1_SLAVE_5 "Knock voltage cylinder 1, slave 5. Request 6F1 22 5883, model years 2015+, unverified in source.";
+CM_ SG_ 1554 KNOCK_V_CYL_3_SLAVE_7 "Knock voltage cylinder 3, slave 7. Request 6F1 22 5885, model years 2015+, unverified in source.";
+CM_ SG_ 1554 DEGREE_UTILIZATION_1 "Degree of utilization of generator 1. Request 6F1 22 5887, model years 2015+, unverified in source.";
+CM_ SG_ 1554 KNOCK_V_CYL_4_SLAVE_8 "Knock voltage cylinder 4, slave 8. Request 6F1 22 5888, model years 2015+, unverified in source.";
+CM_ SG_ 1554 LAMBDA_ACT "Lambda actual value. Request 6F1 22 5889, model years 2015+, unverified in source.";
+CM_ SG_ 1554 TIME_AFTER_START "Time after the start. Request 6F1 22 588B, model years 2015+, unverified in source.";
+CM_ SG_ 1554 WIDE_RANGE_LAMBDA_T "Wide-range lambda sensor ceramic temperature. Request 6F1 22 588C, model years 2015+, unverified in source.";
+CM_ SG_ 1554 COOLANT_OUTLET "Engine radiator outlet coolant temperature. Request 6F1 22 5890, unverified in source.";
+CM_ SG_ 1554 CLU_MOTOR_TQ_ACT "Clutch motor torque actual value. Request 6F1 22 5891, model years 2015+, unverified in source.";
+CM_ SG_ 1554 DIFF_AMBIENT_P_BRAKE_P "Difference between ambient pressure and brake booster pressure, raw value. Request 6F1 22 5892, model years 2015+, unverified in source.";
+CM_ SG_ 1554 KNOCK_V_CYL_2_SLAVE_7 "Knock voltage cylinder 2, slave 7. Request 6F1 22 5894, model years 2015+, unverified in source.";
+CM_ SG_ 1554 EGT_BEHIND_CAT "Exhaust gas temperature behind main catalyst. Request 6F1 22 5896, unverified in source.";
+CM_ SG_ 1554 ZERO_GEAR_SENS_DUTY "Zero gear sensor duty cycle. Request 6F1 22 589A, model years 2015+, unverified in source.";
+CM_ SG_ 1554 VARIABLE_VLV_TIM_ECCENTRIC_TGT "Variable valve timing eccentric angle target. Request 6F1 22 589E, model years 2015+, unverified in source.";
+CM_ SG_ 1554 BAT_T "Battery temperature. Request 6F1 22 589F, model years 2015+, unverified in source.";
+CM_ SG_ 1554 DCHG_DURING "Discharge during quiescent current violation. Request 6F1 22 58A0, model years 2015+, unverified in source.";
+CM_ SG_ 1554 VARIABLE_VLV_TIM_ACT "Variable valve timing eccentric angle actual value. Request 6F1 22 58A2, model years 2015+, unverified in source.";
+CM_ SG_ 1554 REL_ECCENTRIC_ANG_HI "Relative eccentric angle at the upper mechanical stop. Request 6F1 22 58A3, model years 2015+, unverified in source.";
+CM_ SG_ 1554 REL_ECCENTRIC_ANG "Relative eccentric angle. Request 6F1 22 58A6, model years 2015+, unverified in source.";
+CM_ SG_ 1554 SHUTDOWN_TIME_REL "Shutdown time from relative minute counter until engine start. Request 6F1 22 58A7, model years 2015+, unverified in source.";
+CM_ SG_ 1554 REL_ECCENTRIC_ANG_LO "Relative eccentric angle at the lower mechanical stop. Request 6F1 22 58A8, model years 2015+, unverified in source.";
+CM_ SG_ 1554 ADJ_RANGE_ECCENTRIC "Adjustment range of the eccentric angle. Request 6F1 22 58AA, model years 2015+, unverified in source.";
+CM_ SG_ 1554 TERMINAL_V_ELEC "Terminal voltage of the electric machine. Request 6F1 22 58AC, model years 2015+, unverified in source.";
+CM_ SG_ 1554 OXYGEN_STORAGE_CAP "Oxygen storage capacity of the catalyst. Request 6F1 22 58AD, model years 2015+, unverified in source.";
+CM_ SG_ 1554 PERIOD_DUR_MASS_FLOW "Period duration for mass flow from air mass meter. Request 6F1 22 58AE, model years 2015+, unverified in source.";
+CM_ SG_ 1554 CURRENT_BRAKE_P "Current brake pressure. Request 6F1 22 58B7, model years 2015+, unverified in source.";
+CM_ SG_ 1554 VARIABLE_VLV_TIM_MOTOR_CURRENT "Variable valve timing motor current. Request 6F1 22 58BB, model years 2015+, unverified in source.";
+CM_ SG_ 1554 STAT_ERROR_OVERLOAD "Status error overload VVT1. Request 6F1 22 58BD, model years 2015+, unverified in source.";
+CM_ SG_ 1554 TQ_LOSS_MONITORING "Torque loss monitoring. Request 6F1 22 58CC, model years 2015+, unverified in source.";
+CM_ SG_ 1554 V_BEHIND_VVT_RELAY "Voltage behind VVT relay. Request 6F1 22 58CD, model years 2015+, unverified in source.";
+CM_ SG_ 1554 START_COND "Start condition for frictional connection fulfilled. Request 6F1 22 58D4, model years 2015+, unverified in source.";
+CM_ SG_ 1554 THROTTLE_VLV_ANG_TGT_ACT "Throttle valve angle difference, target - actual value. Request 6F1 22 58D8, model years 2015+, unverified in source.";
+CM_ SG_ 1554 THROTTLE_RETURN "Throttle return spring test step counter. Request 6F1 22 58D9, model years 2015+, unverified in source.";
+CM_ SG_ 1554 COORDINATED_TQ "Coordinated torque for filling. Request 6F1 22 58DA, model years 2015+, unverified in source.";
+CM_ SG_ 1554 MISFIRE_CNT_TOTAL "Emission-relevant misfires, all cylinders. Request 6F1 22 58DB, unverified in source.";
+CM_ SG_ 1554 INTERVAL_CNT "Interval counter for emissions-related misfires. Request 6F1 22 58DC, model years 2015+, unverified in source.";
+CM_ SG_ 1554 BOOST_P_RAW "Boost pressure raw value. Request 6F1 22 58DD, model years 2015+, unverified in source.";
+CM_ SG_ 1554 P_SENS_V_FRONT "Pressure sensor voltage in front of throttle valve. Request 6F1 22 58DE, model years 2015+, unverified in source.";
+CM_ SG_ 1554 ACT_OP_MODE "Actual operating mode. Request 6F1 22 58E4, model years 2015+, unverified in source.";
+CM_ SG_ 1554 FILTERED_SPARK_1_5 "Filtered spark burning time cylinder 1, slave 5. Request 6F1 22 58E5, model years 2015+, unverified in source.";
+CM_ SG_ 1554 FILTERED_SPARK_4_8 "Filtered spark burning time cylinder 4, slave 8. Request 6F1 22 58E6, model years 2015+, unverified in source.";
+CM_ SG_ 1554 FILTERED_SPARK_3_6 "Filtered spark burning time cylinder 3, slave 6. Request 6F1 22 58E7, model years 2015+, unverified in source.";
+CM_ SG_ 1554 FILTERED_SPARK_2_7 "Filtered spark burning time cylinder 2, slave 7. Request 6F1 22 58E8, model years 2015+, unverified in source.";
+CM_ SG_ 1554 RECOMMENDED_V_WATER "Recommended voltage from water pump. Request 6F1 22 58E9, model years 2015+, unverified in source.";
+CM_ SG_ 1554 RECOMMENDED_ACT_SPD "Recommended actual speed of water pump. Request 6F1 22 58EA, model years 2015+, unverified in source.";
+CM_ SG_ 1554 RECOMMENDED_T_WATER "Recommended temperature of water pump. Request 6F1 22 58EC, model years 2015+, unverified in source.";
+CM_ SG_ 1554 RECOMMENDED_CURRENT "Recommended current from water pump. Request 6F1 22 58ED, model years 2015+, unverified in source.";
+CM_ SG_ 1554 RAIL_P_FILTERED_ACT "Rail pressure, filtered actual value, absolute. Request 6F1 22 58EF, model years 2015+, unverified in source.";
+CM_ SG_ 1554 RAIL_P_UNFILTERED_ACT "Rail pressure, unfiltered actual value, absolute. Request 6F1 22 58F0, model years 2015+, unverified in source.";
+CM_ SG_ 1554 UNFILTERED_LOW_P_RAW "Unfiltered low pressure raw value. Request 6F1 22 58F3, model years 2015+, unverified in source.";
+CM_ SG_ 1554 FUEL_LOW_P_SENS_V_1 "Fuel low pressure sensor voltage, 1 ms grid. Request 6F1 22 58F4, model years 2015+, unverified in source.";
+CM_ SG_ 1554 VARIABLE_VLV_TIM_POS_TGT_V "Variable valve timing position controller target voltage. Request 6F1 22 58F6, model years 2015+, unverified in source.";
+CM_ SG_ 1554 VARIABLE_VLV_TIM_CURRENT "Variable valve timing current. Request 6F1 22 58F7, model years 2015+, unverified in source.";
+CM_ SG_ 1554 DELTA_PROBE_OFFSET "Delta probe offset master control. Request 6F1 22 58FB, model years 2015+, unverified in source.";
+CM_ SG_ 1554 DES_WATER_PMP_SPD "Desired water pump speed. Request 6F1 22 5906, model years 2015+, unverified in source.";
+CM_ SG_ 1554 RPM_HIRES "Engine speed, high resolution. Request 6F1 22 592A, model years 2015+, unverified in source.";
+CM_ SG_ 1554 CRANK_ANGULAR_OFFSET "Crankshaft angular offset when starting the engine. Request 6F1 22 592D, model years 2015+, unverified in source.";
+CM_ SG_ 1554 ENG_STOP_POS "Engine stop position. Request 6F1 22 592E, model years 2015+, unverified in source.";
+CM_ SG_ 1554 NUM_VVT_EMERGENCY "Number of VVT emergency runs until replacement. Request 6F1 22 5945, model years 2015+, unverified in source.";
+CM_ SG_ 1554 NUM_VVT_EMERGENCY_RUNS "Number of VVT emergency runs. Request 6F1 22 5946, model years 2015+, unverified in source.";
+CM_ SG_ 1554 V_BEHIND_INJ_IGN "Voltage behind injection / ignition relay. Request 6F1 22 5955, model years 2015+, unverified in source.";
+CM_ SG_ 1554 INT_VLV_LIFT "Intake valve lift. Request 6F1 22 5960, model years 2015+, unverified in source.";
+CM_ SG_ 1554 INLET_CAM_ANGULAR "Inlet camshaft angular offset, fine adaptation. Request 6F1 22 59BD, model years 2015+, unverified in source.";
+CM_ SG_ 1554 EXH_CAM_ANGULAR "Exhaust camshaft angular offset, fine adaptation. Request 6F1 22 59BE, model years 2015+, unverified in source.";
+CM_ SG_ 1554 INLET_CAM_ANGULAR_OFFSET "Inlet camshaft angular offset, reference adaptation. Request 6F1 22 59BF, model years 2015+, unverified in source.";
+CM_ SG_ 1554 EXH_CAM_ANGULAR_OFFSET "Exhaust camshaft angular offset, reference adaptation. Request 6F1 22 59C0, model years 2015+, unverified in source.";
+CM_ SG_ 1554 TOT_GEAR_RAT "Total gear ratio. Request 6F1 22 59CB, model years 2015+, unverified in source.";
+CM_ SG_ 1554 IAT_PRE_THROTTLE "Intake air temperature before throttle valve. Request 6F1 22 59D4, unverified in source.";
+CM_ BO_ 1560 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 18, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X618, target_address=0X18, source_address=0XF1).";
+CM_ SG_ 1560 ATF_TEMP "Automatic transmission fluid temperature. Request 6F1 22 DA12.";
+CM_ SG_ 1560 KICKDOWN "Kickdown. Request 6F1 22 DA1F.";
+CM_ SG_ 1560 TQ_CNVRT_LOCKUP "Torque converter lockup. Request 6F1 22 DA22.";
+CM_ SG_ 1560 ODO_LOWRES "Odometer, low resolution. Request 6F1 22 DA23.";
+CM_ SG_ 1560 EOT "Engine oil temperature. Request 6F1 22 DA25.";
+CM_ SG_ 1560 BRAKE_SWITCH "Brake switch. Request 6F1 22 DA28.";
+CM_ SG_ 1560 TQ_CNVRT_RPM "Torque converter speed. Request 6F1 22 DA2A.";
+CM_ SG_ 1560 TRANS_SHAFT_RPM "Transmission output shaft speed. Request 6F1 22 DA2A.";
+CM_ SG_ 1560 GEAR_SHIFT "Shift gear. Request 6F1 22 DA2E.";
+CM_ SG_ 1560 GEAR "Drive mode. Request 6F1 22 DA2E.";
+CM_ SG_ 1560 TIME_D "Time in drive. Request 6F1 22 DA37.";
+CM_ SG_ 1560 TIME_S "Time in sport. Request 6F1 22 DA37.";
+CM_ SG_ 1560 TIME_M "Time in manual. Request 6F1 22 DA37.";
+CM_ BO_ 1561 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 19, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X619, target_address=0X19, source_address=0XF1).";
+CM_ SG_ 1561 AXLE_FRONT_ACTUAL_TORQUE "Front axle, actual torque. Request 6F1 22 DB32.";
+CM_ SG_ 1561 AXLE_FRONT_SETPOINT_TORQUE "Front axle, set point torque. Request 6F1 22 DB32.";
+CM_ BO_ 1577 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 29, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X629, target_address=0X29, source_address=0XF1).";
+CM_ SG_ 1577 FL_SPD "Front left wheel speed. Request 6F1 22 DBE4.";
+CM_ SG_ 1577 FR_SPD "Front right wheel speed. Request 6F1 22 DBE4.";
+CM_ SG_ 1577 RL_SPD "Rear left wheel speed. Request 6F1 22 DBE4.";
+CM_ SG_ 1577 RR_SPD "Rear right wheel speed. Request 6F1 22 DBE4.";
+CM_ BO_ 1594 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 3A, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X63A, target_address=0X3A, source_address=0XF1).";
+CM_ SG_ 1594 GEAR_SHIFT_3A "Shift gear. Gear selector position. D reads the same in B mode, see DB57. The ECU does not answer while DC charging. Layout and readings from the iX1. Request 6F1 22 E5B0, unverified in source.";
+CM_ BO_ 1600 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 40, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X640, target_address=0X40, source_address=0XF1).";
+CM_ SG_ 1600 ODO_2 "Odometer variant. Request 6F1 22 1700.";
+CM_ BO_ 1622 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 56, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X656, target_address=0X56, source_address=0XF1).";
+CM_ SG_ 1622 DOOR_DRIVER "Driver door open. Request 6F1 22 DCDD.";
+CM_ SG_ 1622 DOOR_PASSENGER "Passenger door open. Request 6F1 22 DCDD.";
+CM_ SG_ 1622 DOOR_DRIVER_REAR "Rear driver door open. Request 6F1 22 DCDD.";
+CM_ SG_ 1622 DOOR_PASSENGER_REAR "Rear passenger door open. Request 6F1 22 DCDD.";
+CM_ SG_ 1622 HOOD "Hood open. Request 6F1 22 DCDD.";
+CM_ SG_ 1622 TRUNK "Trunk open. Request 6F1 22 DCDD.";
+CM_ SG_ 1622 REAR_WINDOW "Rear window open. Request 6F1 22 DCDD.";
+CM_ SG_ 1622 CENTRAL_LOCK "Locked. Overall lock state of the vehicle. Request 6F1 22 DCDD.";
+CM_ BO_ 1632 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 60, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X660, target_address=0X60, source_address=0XF1).";
+CM_ SG_ 1632 VSS "Vehicle speed. Speedometer vehicle speed. Request 6F1 22 D107.";
+CM_ SG_ 1632 ODO "Odometer. Request 6F1 22 D10D.";
+CM_ SG_ 1632 ODO_ALT "Odometer, alternative. Request 6F1 22 D10D.";
+CM_ SG_ 1632 AAT "Ambient air temperature. Request 6F1 22 D112.";
+CM_ BO_ 1635 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 63, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X663, target_address=0X63, source_address=0XF1).";
+CM_ SG_ 1635 GEAR_V2 "Current gear. Request 6F1 22 D031.";
+CM_ SG_ 1635 VSS_63 "Vehicle speed. Speedometer vehicle speed Layout and readings from the iX1. Request 6F1 22 D107.";
+CM_ SG_ 1635 AAT_63 "Ambient air temperature. Request 6F1 22 D112.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_ BO_  "IsoTpAddressing" ENUM  "Normal","Extended";
+BA_DEF_ BO_  "IsoTpTxId" INT 0 536870911;
+BA_DEF_ BO_  "IsoTpTxAddress" INT 0 255;
+BA_DEF_ BO_  "IsoTpRxAddress" INT 0 255;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_DEF_DEF_  "IsoTpAddressing" "Normal";
+BA_DEF_DEF_  "IsoTpTxId" 0;
+BA_DEF_DEF_  "IsoTpTxAddress" 0;
+BA_DEF_DEF_  "IsoTpRxAddress" 0;
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/BMW-X5-M";
+BA_ "SignalIgnore" SG_ 1549 R 1;
+BA_ "IsoTpAddressing" BO_ 1549 1;
+BA_ "IsoTpTxId" BO_ 1549 1777;
+BA_ "IsoTpTxAddress" BO_ 1549 13;
+BA_ "IsoTpRxAddress" BO_ 1549 241;
+BA_ "SignalIgnore" SG_ 1549 S 1;
+BA_ "VFrameFormat" BO_ 1549 0;
+BA_ "TransportProtocolType" BO_ 1549 "ISOTP";
+BA_ "SignalIgnore" SG_ 1554 R 1;
+BA_ "IsoTpAddressing" BO_ 1554 1;
+BA_ "IsoTpTxId" BO_ 1554 1777;
+BA_ "IsoTpTxAddress" BO_ 1554 18;
+BA_ "IsoTpRxAddress" BO_ 1554 241;
+BA_ "SignalIgnore" SG_ 1554 S 1;
+BA_ "VFrameFormat" BO_ 1554 0;
+BA_ "TransportProtocolType" BO_ 1554 "ISOTP";
+BA_ "SignalIgnore" SG_ 1560 R 1;
+BA_ "IsoTpAddressing" BO_ 1560 1;
+BA_ "IsoTpTxId" BO_ 1560 1777;
+BA_ "IsoTpTxAddress" BO_ 1560 24;
+BA_ "IsoTpRxAddress" BO_ 1560 241;
+BA_ "SignalIgnore" SG_ 1560 S 1;
+BA_ "VFrameFormat" BO_ 1560 0;
+BA_ "TransportProtocolType" BO_ 1560 "ISOTP";
+BA_ "SignalIgnore" SG_ 1561 R 1;
+BA_ "IsoTpAddressing" BO_ 1561 1;
+BA_ "IsoTpTxId" BO_ 1561 1777;
+BA_ "IsoTpTxAddress" BO_ 1561 25;
+BA_ "IsoTpRxAddress" BO_ 1561 241;
+BA_ "SignalIgnore" SG_ 1561 S 1;
+BA_ "VFrameFormat" BO_ 1561 0;
+BA_ "TransportProtocolType" BO_ 1561 "ISOTP";
+BA_ "SignalIgnore" SG_ 1577 R 1;
+BA_ "IsoTpAddressing" BO_ 1577 1;
+BA_ "IsoTpTxId" BO_ 1577 1777;
+BA_ "IsoTpTxAddress" BO_ 1577 41;
+BA_ "IsoTpRxAddress" BO_ 1577 241;
+BA_ "SignalIgnore" SG_ 1577 S 1;
+BA_ "VFrameFormat" BO_ 1577 0;
+BA_ "TransportProtocolType" BO_ 1577 "ISOTP";
+BA_ "SignalIgnore" SG_ 1594 R 1;
+BA_ "IsoTpAddressing" BO_ 1594 1;
+BA_ "IsoTpTxId" BO_ 1594 1777;
+BA_ "IsoTpTxAddress" BO_ 1594 58;
+BA_ "IsoTpRxAddress" BO_ 1594 241;
+BA_ "SignalIgnore" SG_ 1594 S 1;
+BA_ "VFrameFormat" BO_ 1594 0;
+BA_ "TransportProtocolType" BO_ 1594 "ISOTP";
+BA_ "SignalIgnore" SG_ 1600 R 1;
+BA_ "IsoTpAddressing" BO_ 1600 1;
+BA_ "IsoTpTxId" BO_ 1600 1777;
+BA_ "IsoTpTxAddress" BO_ 1600 64;
+BA_ "IsoTpRxAddress" BO_ 1600 241;
+BA_ "SignalIgnore" SG_ 1600 S 1;
+BA_ "VFrameFormat" BO_ 1600 0;
+BA_ "TransportProtocolType" BO_ 1600 "ISOTP";
+BA_ "SignalIgnore" SG_ 1622 R 1;
+BA_ "IsoTpAddressing" BO_ 1622 1;
+BA_ "IsoTpTxId" BO_ 1622 1777;
+BA_ "IsoTpTxAddress" BO_ 1622 86;
+BA_ "IsoTpRxAddress" BO_ 1622 241;
+BA_ "SignalIgnore" SG_ 1622 S 1;
+BA_ "VFrameFormat" BO_ 1622 0;
+BA_ "TransportProtocolType" BO_ 1622 "ISOTP";
+BA_ "SignalIgnore" SG_ 1632 R 1;
+BA_ "IsoTpAddressing" BO_ 1632 1;
+BA_ "IsoTpTxId" BO_ 1632 1777;
+BA_ "IsoTpTxAddress" BO_ 1632 96;
+BA_ "IsoTpRxAddress" BO_ 1632 241;
+BA_ "SignalIgnore" SG_ 1632 S 1;
+BA_ "VFrameFormat" BO_ 1632 0;
+BA_ "TransportProtocolType" BO_ 1632 "ISOTP";
+BA_ "SignalIgnore" SG_ 1635 R 1;
+BA_ "IsoTpAddressing" BO_ 1635 1;
+BA_ "IsoTpTxId" BO_ 1635 1777;
+BA_ "IsoTpTxAddress" BO_ 1635 99;
+BA_ "IsoTpRxAddress" BO_ 1635 241;
+BA_ "SignalIgnore" SG_ 1635 S 1;
+BA_ "VFrameFormat" BO_ 1635 0;
+BA_ "TransportProtocolType" BO_ 1635 "ISOTP";
+VAL_ 1560 TQ_CNVRT_LOCKUP 0 "OPEN" 1 "CONTROL_LOW" 2 "CONTROL_HIGH" 3 "CLOSED_LOW" 4 "CLOSED_HIGH" 8 "TRANSITION_OPEN" ;
+VAL_ 1560 GEAR_SHIFT 0 "PARK" 1 "REVERSE" 2 "NEUTRAL" 3 "DRIVE" 4 "DRIVE 4" 5 "DRIVE 5" 6 "DRIVE 6" 7 "DRIVE 7" 8 "DRIVE 8" 9 "DRIVE 9" 16 "DRIVE 16" ;
+VAL_ 1560 GEAR 3 "DRIVE" 5 "SPORT" ;
+VAL_ 1594 GEAR_SHIFT_3A 5 "DRIVE" 6 "NEUTRAL" 7 "REVERSE" 8 "PARK" ;
+SG_MUL_VAL_ 1549 R S 98-98;
+SG_MUL_VAL_ 1549 VSS_INSTR R 53824-53824;
+SG_MUL_VAL_ 1554 R S 98-98;
+SG_MUL_VAL_ 1554 LAMBDA R 16395-16395;
+SG_MUL_VAL_ 1554 IAT R 16405-16405;
+SG_MUL_VAL_ 1554 ETHANOL_CAN R 16587-16587;
+SG_MUL_VAL_ 1554 COOLANT R 16670-16670;
+SG_MUL_VAL_ 1554 AMBIENT_P R 16897-16897;
+SG_MUL_VAL_ 1554 BOOST_P R 16901-16901;
+SG_MUL_VAL_ 1554 MASS_FLOW_THROUGH R 16902-16902;
+SG_MUL_VAL_ 1554 ECT R 17152-17152;
+SG_MUL_VAL_ 1554 ELEC_WATER_PMP_TGT R 17160-17160;
+SG_MUL_VAL_ 1554 CLT_TGT_T R 17168-17168;
+SG_MUL_VAL_ 1554 OIL_T_AFTER_FLT R 17410-17410;
+SG_MUL_VAL_ 1554 FUEL_CONS_SINCE_LAST R 17411-17411;
+SG_MUL_VAL_ 1554 KILOMETERS_OIL R 17412-17412;
+SG_MUL_VAL_ 1554 OIL_LEVEL_SENS_RAW R 17413-17413;
+SG_MUL_VAL_ 1554 PERMITTIVITY_SENS R 17414-17414;
+SG_MUL_VAL_ 1554 OIL_T_SENS_RAW R 17415-17415;
+SG_MUL_VAL_ 1554 OIL_T_UNFILTERED R 17416-17416;
+SG_MUL_VAL_ 1554 UNFILTERED_OIL_LEVEL R 17417-17417;
+SG_MUL_VAL_ 1554 REMAINING_DIST R 17425-17425;
+SG_MUL_VAL_ 1554 OIL_LIFE R 17426-17426;
+SG_MUL_VAL_ 1554 OIL_COND_SENS_STAT R 17432-17432;
+SG_MUL_VAL_ 1554 OIL_P_REGULATOR_T R 17440-17440;
+SG_MUL_VAL_ 1554 OIL_P_REGULATOR_P R 17441-17441;
+SG_MUL_VAL_ 1554 OIL_P_REGULATOR_I R 17442-17442;
+SG_MUL_VAL_ 1554 OIL_P_REGULATOR_D R 17443-17443;
+SG_MUL_VAL_ 1554 OIL_SUMP_T R 17445-17445;
+SG_MUL_VAL_ 1554 OIL_P_CTRL_OP_MODE R 17446-17446;
+SG_MUL_VAL_ 1554 STAT_REQ_OIL_LEVEL R 17447-17447;
+SG_MUL_VAL_ 1554 OIL_T_VALID R 17450-17450;
+SG_MUL_VAL_ 1554 OIL_LEVEL_RAW R 17452-17452;
+SG_MUL_VAL_ 1554 S_4436 R 17462-17462;
+SG_MUL_VAL_ 1554 INTEGRATED_OFFSET R 17665-17665;
+SG_MUL_VAL_ 1554 INT_CAM_TIM_TGT_ANG R 17669-17669;
+SG_MUL_VAL_ 1554 OIL_TEMP R 17670-17670;
+SG_MUL_VAL_ 1554 EXH_CAM_POS R 17671-17671;
+SG_MUL_VAL_ 1554 CRANK_ADPT_INT_TAKES R 17676-17676;
+SG_MUL_VAL_ 1554 CRANK_ADPT_EXH_TAKES R 17677-17677;
+SG_MUL_VAL_ 1554 VARIABLE_VLV_TIM_POS R 17681-17681;
+SG_MUL_VAL_ 1554 VARIABLE_VLV_TIM R 17682-17682;
+SG_MUL_VAL_ 1554 VARIABLE_VLV_TIM_OVERLOAD R 17683-17683;
+SG_MUL_VAL_ 1554 VARIABLE_VLV_TIM_STOP R 17686-17686;
+SG_MUL_VAL_ 1554 EFFECTIVE_ENG_POWER R 17696-17696;
+SG_MUL_VAL_ 1554 FUEL_MASS_FLOW R 17697-17697;
+SG_MUL_VAL_ 1554 TGT_FUEL_MASS_CYL_1_5 R 17698-17698;
+SG_MUL_VAL_ 1554 TGT_FUEL_MASS_CYL_4_8 R 17699-17699;
+SG_MUL_VAL_ 1554 TGT_FUEL_MASS_CYL_3_6 R 17700-17700;
+SG_MUL_VAL_ 1554 TGT_FUEL_MASS_CYL_2_7 R 17701-17701;
+SG_MUL_VAL_ 1554 EXH_SPREAD_ACT R 17708-17708;
+SG_MUL_VAL_ 1554 INT_SPREAD_ACT R 17710-17710;
+SG_MUL_VAL_ 1554 INJ_MODE_CYL_1_SLAVE_5 R 17712-17712;
+SG_MUL_VAL_ 1554 INJ_MODE_CYL_4_SLAVE_8 R 17713-17713;
+SG_MUL_VAL_ 1554 INJ_MODE_CYL_3_SLAVE_6 R 17714-17714;
+SG_MUL_VAL_ 1554 INJ_MODE_CYL_2_SLAVE_7 R 17715-17715;
+SG_MUL_VAL_ 1554 BOOST_P_CTRL_DIFF_1 R 17718-17718;
+SG_MUL_VAL_ 1554 REL_TIME_STROKE_ADPT R 17728-17728;
+SG_MUL_VAL_ 1554 THROTTLE_VLV_ANG_REL R 17920-17920;
+SG_MUL_VAL_ 1554 THROTTLE_VLV_ANG_TGT_ON_16 R 17921-17921;
+SG_MUL_VAL_ 1554 INLET_VLV_LIFT_TGT R 17923-17923;
+SG_MUL_VAL_ 1554 GEN_CURRENT R 17924-17924;
+SG_MUL_VAL_ 1554 CURRENT_BAT_V R 17930-17930;
+SG_MUL_VAL_ 1554 BAT_V_RECORDED R 17932-17932;
+SG_MUL_VAL_ 1554 SHUTDOWN_CORR R 17933-17933;
+SG_MUL_VAL_ 1554 DIST_STARTING R 17934-17934;
+SG_MUL_VAL_ 1554 ACCEPTED_GEN_TQ R 17943-17943;
+SG_MUL_VAL_ 1554 NOMINAL_V_GEN_1 R 17946-17946;
+SG_MUL_VAL_ 1554 S_4650 R 18000-18000;
+SG_MUL_VAL_ 1554 WASTEGATE_CTRL_DUTY R 18001-18001;
+SG_MUL_VAL_ 1554 ZERO_GEAR_POS R 18048-18048;
+SG_MUL_VAL_ 1554 GEARBOX_SPD_SENS_SPD R 18050-18050;
+SG_MUL_VAL_ 1554 OFFSET_CORRECTED_V R 18178-18178;
+SG_MUL_VAL_ 1554 NUM_DENSE_EVAP R 18194-18194;
+SG_MUL_VAL_ 1554 RPM R 18439-18439;
+SG_MUL_VAL_ 1554 TGT_IDLE_SPD R 18440-18440;
+SG_MUL_VAL_ 1554 PEDAL_POS R 18443-18443;
+SG_MUL_VAL_ 1554 ENG_MANAGEMENT_TGT R 18444-18444;
+SG_MUL_VAL_ 1554 ROAD_SLOPE_ESTIMATED R 18445-18445;
+SG_MUL_VAL_ 1554 LONGITUDINAL_SLOPE R 18446-18446;
+SG_MUL_VAL_ 1554 ROAD_SLOPE_QUALITY R 18447-18447;
+SG_MUL_VAL_ 1554 ROAD_BANK_ANG R 18448-18448;
+SG_MUL_VAL_ 1554 VEH_ACCEL R 18449-18449;
+SG_MUL_VAL_ 1554 VEH_LATERAL_ACCEL R 18450-18450;
+SG_MUL_VAL_ 1554 MOTOR_SWITCH R 18464-18464;
+SG_MUL_VAL_ 1554 ELEC_FUEL_PMP R 18971-18971;
+SG_MUL_VAL_ 1554 BRAKE_VACUUM_V R 18973-18973;
+SG_MUL_VAL_ 1554 COOLANT_FILT R 18977-18977;
+SG_MUL_VAL_ 1554 INT_MAP_MEAS R 18989-18989;
+SG_MUL_VAL_ 1554 UNEVEN_RUNNING_CYL_1_1 R 18992-18992;
+SG_MUL_VAL_ 1554 UNEVEN_RUNNING_CYL_3_4 R 18994-18994;
+SG_MUL_VAL_ 1554 UNEVEN_RUNNING_CYL_2_5 R 18996-18996;
+SG_MUL_VAL_ 1554 UNEVEN_RUNNING_CYL_4_8 R 18997-18997;
+SG_MUL_VAL_ 1554 NORM_KNOCK_CTRL_1_5 R 18999-18999;
+SG_MUL_VAL_ 1554 NORM_KNOCK_CTRL_3_6 R 19001-19001;
+SG_MUL_VAL_ 1554 NORM_KNOCK_CTRL_4_8 R 19003-19003;
+SG_MUL_VAL_ 1554 NORM_KNOCK_CTRL_2_7 R 19004-19004;
+SG_MUL_VAL_ 1554 UNEVEN_RUNNING_CYL_5_6 R 19011-19011;
+SG_MUL_VAL_ 1554 UNEVEN_RUNNING_CYL_6_3 R 19012-19012;
+SG_MUL_VAL_ 1554 UNEVEN_RUNNING_CYL_7_7 R 19013-19013;
+SG_MUL_VAL_ 1554 UNEVEN_RUNNING_CYL_8_2 R 19014-19014;
+SG_MUL_VAL_ 1554 IGN_ANG_CYL_1_SLAVE_5 R 19017-19017;
+SG_MUL_VAL_ 1554 IGN_ANG_CYL_4_SLAVE_8 R 19018-19018;
+SG_MUL_VAL_ 1554 IGN_ANG_CYL_3_SLAVE_6 R 19020-19020;
+SG_MUL_VAL_ 1554 IGN_ANG_CYL_2_SLAVE_7 R 19021-19021;
+SG_MUL_VAL_ 1554 CORR_FACTOR_AMOUNT R 19052-19052;
+SG_MUL_VAL_ 1554 OUTPUT_DUTY_TANK R 19063-19063;
+SG_MUL_VAL_ 1554 SAVED_CAM_TGT_ANG R 19092-19092;
+SG_MUL_VAL_ 1554 MULTIPLICATIVE R 19101-19101;
+SG_MUL_VAL_ 1554 BOOST_P_TGT R 19120-19120;
+SG_MUL_VAL_ 1554 VSS2 R 19121-19121;
+SG_MUL_VAL_ 1554 OP_HOURS_CNT R 19124-19124;
+SG_MUL_VAL_ 1554 FUEL_T R 19157-19157;
+SG_MUL_VAL_ 1554 MISFIRE_CNT_1 R 19235-19235;
+SG_MUL_VAL_ 1554 MISFIRE_CNT_4B24 R 19236-19236;
+SG_MUL_VAL_ 1554 MISFIRE_CNT_4B25 R 19237-19237;
+SG_MUL_VAL_ 1554 MISFIRE_CNT_4B30 R 19248-19248;
+SG_MUL_VAL_ 1554 MISFIRE_CNT_4B31 R 19249-19249;
+SG_MUL_VAL_ 1554 MISFIRE_CNT_4B32 R 19250-19250;
+SG_MUL_VAL_ 1554 MIS_DETECTION_CNT_6 R 19251-19251;
+SG_MUL_VAL_ 1554 MIS_DETECTION_CNT_3 R 19252-19252;
+SG_MUL_VAL_ 1554 MIS_DETECTION_CNT_7 R 19253-19253;
+SG_MUL_VAL_ 1554 MIS_DETECTION_CNT_2 R 19264-19264;
+SG_MUL_VAL_ 1554 EGT_CALC R 19547-19547;
+SG_MUL_VAL_ 1554 LAMBDA_PROBE R 22080-22080;
+SG_MUL_VAL_ 1554 OIL_TEMP_ALT R 22467-22467;
+SG_MUL_VAL_ 1554 TIME_CNT_END_START R 22528-22528;
+SG_MUL_VAL_ 1554 ECT_DME R 22533-22533;
+SG_MUL_VAL_ 1554 FACTOR_LAMBDA_CTRL_1 R 22535-22535;
+SG_MUL_VAL_ 1554 INT_MAP R 22539-22539;
+SG_MUL_VAL_ 1554 FIRING_ANG_CYL_1 R 22542-22542;
+SG_MUL_VAL_ 1554 IAT_12 R 22543-22543;
+SG_MUL_VAL_ 1554 ENG_OIL_LEVEL R 22545-22545;
+SG_MUL_VAL_ 1554 AIR_MASS_METER_MASS R 22546-22546;
+SG_MUL_VAL_ 1554 REL_AIR_FILLING R 22547-22547;
+SG_MUL_VAL_ 1554 BAT_V R 22549-22549;
+SG_MUL_VAL_ 1554 LAMBDA_SETPOINT R 22550-22550;
+SG_MUL_VAL_ 1554 AAT_12 R 22551-22551;
+SG_MUL_VAL_ 1554 AIR_MASS_FLOW R 22552-22552;
+SG_MUL_VAL_ 1554 INLET_VLV_OPENING R 22554-22554;
+SG_MUL_VAL_ 1554 TGT_CAM_ANG_INLET R 22555-22555;
+SG_MUL_VAL_ 1554 EXH_VLV_CLOSING_ANG R 22556-22556;
+SG_MUL_VAL_ 1554 TGT_CAM_ANG_EXH R 22557-22557;
+SG_MUL_VAL_ 1554 IAT_LINEAR_CONVERTED R 22558-22558;
+SG_MUL_VAL_ 1554 STAT_TERMINAL_15 R 22560-22560;
+SG_MUL_VAL_ 1554 CTRL_UNIT_T R 22561-22561;
+SG_MUL_VAL_ 1554 OIL_TEMP_V2 R 22562-22562;
+SG_MUL_VAL_ 1554 SHUTDOWN_TIME R 22563-22563;
+SG_MUL_VAL_ 1554 THROTTLE_VLV_ANG_1 R 22566-22566;
+SG_MUL_VAL_ 1554 DUTY_LAMBDA_PROBE R 22567-22567;
+SG_MUL_VAL_ 1554 NORM_HEATING_OUTPUT R 22569-22569;
+SG_MUL_VAL_ 1554 TQ_CONS_CONV_VIA_CAN R 22571-22571;
+SG_MUL_VAL_ 1554 LAMBDA_PROBE_ACT R 22572-22572;
+SG_MUL_VAL_ 1554 WIDE_RANGE_LAMBDA_V R 22573-22573;
+SG_MUL_VAL_ 1554 EXH_GAS_T_ACCORDING R 22575-22575;
+SG_MUL_VAL_ 1554 WIDE_RANGE_LAMBDA R 22576-22576;
+SG_MUL_VAL_ 1554 AMBIENT_P_SENS R 22580-22580;
+SG_MUL_VAL_ 1554 REL_TQ_MIS_DETECTION R 22584-22584;
+SG_MUL_VAL_ 1554 IAT_START R 22586-22586;
+SG_MUL_VAL_ 1554 FUEL_TANK2 R 22587-22587;
+SG_MUL_VAL_ 1554 OP_HOURS_CNT_12 R 22589-22589;
+SG_MUL_VAL_ 1554 THROTTLE_VLV_ANG_TGT R 22590-22590;
+SG_MUL_VAL_ 1554 THROTTLE_VLV_ANG_TGT_ON_8 R 22591-22591;
+SG_MUL_VAL_ 1554 THROTTLE_ANG R 22592-22592;
+SG_MUL_VAL_ 1554 CTRL_UNIT_T_SENS_V R 22593-22593;
+SG_MUL_VAL_ 1554 GEN_1_CHIP_T R 22596-22596;
+SG_MUL_VAL_ 1554 WIDE_RANGE_LAMBDA_PROBE_V R 22597-22597;
+SG_MUL_VAL_ 1554 THROTTLE_VLV_2_V R 22604-22604;
+SG_MUL_VAL_ 1554 TANK_VENTILATION R 22605-22605;
+SG_MUL_VAL_ 1554 THROTTLE_VLV_1_V R 22606-22606;
+SG_MUL_VAL_ 1554 ECT_SENS_SIG_V R 22608-22608;
+SG_MUL_VAL_ 1554 BAT_CURRENT_BATSENS R 22610-22610;
+SG_MUL_VAL_ 1554 IBS_VOLTAGE R 22611-22611;
+SG_MUL_VAL_ 1554 BAT_T_BATSENS R 22612-22612;
+SG_MUL_VAL_ 1554 FAST_MEAN_LAMBDA R 22613-22613;
+SG_MUL_VAL_ 1554 OIL_P_TGT R 22626-22626;
+SG_MUL_VAL_ 1554 REL_LEVEL_ENG_OIL R 22630-22630;
+SG_MUL_VAL_ 1554 VEH_DIST_VIA_CAN R 22631-22631;
+SG_MUL_VAL_ 1554 STAT_STAND_CONSUMER_1 R 22632-22632;
+SG_MUL_VAL_ 1554 STAT_STAND_CONSUMER_2 R 22633-22633;
+SG_MUL_VAL_ 1554 BATTERY_V R 22634-22634;
+SG_MUL_VAL_ 1554 TIME_QUIESCENT_0_08_0_2 R 22635-22635;
+SG_MUL_VAL_ 1554 TIME_QUIESCENT_0_2_1 R 22636-22636;
+SG_MUL_VAL_ 1554 TIME_QUIESCENT_1 R 22638-22638;
+SG_MUL_VAL_ 1554 EOP R 22639-22639;
+SG_MUL_VAL_ 1554 AMBIENT_P_SENS_V R 22640-22640;
+SG_MUL_VAL_ 1554 VARIABLE_VLV_TIM_MOTOR R 22647-22647;
+SG_MUL_VAL_ 1554 VARIABLE_VLV_TIM_TGT R 22651-22651;
+SG_MUL_VAL_ 1554 PERIOD_ZERO_SENS_SIG R 22652-22652;
+SG_MUL_VAL_ 1554 STAT_ZEROING_SENS R 22653-22653;
+SG_MUL_VAL_ 1554 ENG_T_REFERENCE R 22654-22654;
+SG_MUL_VAL_ 1554 ELEC_FAN_DUTY R 22655-22655;
+SG_MUL_VAL_ 1554 ACT_GEAR R 22657-22657;
+SG_MUL_VAL_ 1554 ENG_STARTING_T R 22658-22658;
+SG_MUL_VAL_ 1554 KNOCK_V_CYL_1_SLAVE_5 R 22659-22659;
+SG_MUL_VAL_ 1554 KNOCK_V_CYL_3_SLAVE_7 R 22661-22661;
+SG_MUL_VAL_ 1554 DEGREE_UTILIZATION_1 R 22663-22663;
+SG_MUL_VAL_ 1554 KNOCK_V_CYL_4_SLAVE_8 R 22664-22664;
+SG_MUL_VAL_ 1554 LAMBDA_ACT R 22665-22665;
+SG_MUL_VAL_ 1554 TIME_AFTER_START R 22667-22667;
+SG_MUL_VAL_ 1554 WIDE_RANGE_LAMBDA_T R 22668-22668;
+SG_MUL_VAL_ 1554 COOLANT_OUTLET R 22672-22672;
+SG_MUL_VAL_ 1554 CLU_MOTOR_TQ_ACT R 22673-22673;
+SG_MUL_VAL_ 1554 DIFF_AMBIENT_P_BRAKE_P R 22674-22674;
+SG_MUL_VAL_ 1554 KNOCK_V_CYL_2_SLAVE_7 R 22676-22676;
+SG_MUL_VAL_ 1554 EGT_BEHIND_CAT R 22678-22678;
+SG_MUL_VAL_ 1554 ZERO_GEAR_SENS_DUTY R 22682-22682;
+SG_MUL_VAL_ 1554 VARIABLE_VLV_TIM_ECCENTRIC_TGT R 22686-22686;
+SG_MUL_VAL_ 1554 BAT_T R 22687-22687;
+SG_MUL_VAL_ 1554 DCHG_DURING R 22688-22688;
+SG_MUL_VAL_ 1554 VARIABLE_VLV_TIM_ACT R 22690-22690;
+SG_MUL_VAL_ 1554 REL_ECCENTRIC_ANG_HI R 22691-22691;
+SG_MUL_VAL_ 1554 REL_ECCENTRIC_ANG R 22694-22694;
+SG_MUL_VAL_ 1554 SHUTDOWN_TIME_REL R 22695-22695;
+SG_MUL_VAL_ 1554 REL_ECCENTRIC_ANG_LO R 22696-22696;
+SG_MUL_VAL_ 1554 ADJ_RANGE_ECCENTRIC R 22698-22698;
+SG_MUL_VAL_ 1554 TERMINAL_V_ELEC R 22700-22700;
+SG_MUL_VAL_ 1554 OXYGEN_STORAGE_CAP R 22701-22701;
+SG_MUL_VAL_ 1554 PERIOD_DUR_MASS_FLOW R 22702-22702;
+SG_MUL_VAL_ 1554 CURRENT_BRAKE_P R 22711-22711;
+SG_MUL_VAL_ 1554 VARIABLE_VLV_TIM_MOTOR_CURRENT R 22715-22715;
+SG_MUL_VAL_ 1554 STAT_ERROR_OVERLOAD R 22717-22717;
+SG_MUL_VAL_ 1554 TQ_LOSS_MONITORING R 22732-22732;
+SG_MUL_VAL_ 1554 V_BEHIND_VVT_RELAY R 22733-22733;
+SG_MUL_VAL_ 1554 START_COND R 22740-22740;
+SG_MUL_VAL_ 1554 THROTTLE_VLV_ANG_TGT_ACT R 22744-22744;
+SG_MUL_VAL_ 1554 THROTTLE_RETURN R 22745-22745;
+SG_MUL_VAL_ 1554 COORDINATED_TQ R 22746-22746;
+SG_MUL_VAL_ 1554 MISFIRE_CNT_TOTAL R 22747-22747;
+SG_MUL_VAL_ 1554 INTERVAL_CNT R 22748-22748;
+SG_MUL_VAL_ 1554 BOOST_P_RAW R 22749-22749;
+SG_MUL_VAL_ 1554 P_SENS_V_FRONT R 22750-22750;
+SG_MUL_VAL_ 1554 ACT_OP_MODE R 22756-22756;
+SG_MUL_VAL_ 1554 FILTERED_SPARK_1_5 R 22757-22757;
+SG_MUL_VAL_ 1554 FILTERED_SPARK_4_8 R 22758-22758;
+SG_MUL_VAL_ 1554 FILTERED_SPARK_3_6 R 22759-22759;
+SG_MUL_VAL_ 1554 FILTERED_SPARK_2_7 R 22760-22760;
+SG_MUL_VAL_ 1554 RECOMMENDED_V_WATER R 22761-22761;
+SG_MUL_VAL_ 1554 RECOMMENDED_ACT_SPD R 22762-22762;
+SG_MUL_VAL_ 1554 RECOMMENDED_T_WATER R 22764-22764;
+SG_MUL_VAL_ 1554 RECOMMENDED_CURRENT R 22765-22765;
+SG_MUL_VAL_ 1554 RAIL_P_FILTERED_ACT R 22767-22767;
+SG_MUL_VAL_ 1554 RAIL_P_UNFILTERED_ACT R 22768-22768;
+SG_MUL_VAL_ 1554 UNFILTERED_LOW_P_RAW R 22771-22771;
+SG_MUL_VAL_ 1554 FUEL_LOW_P_SENS_V_1 R 22772-22772;
+SG_MUL_VAL_ 1554 VARIABLE_VLV_TIM_POS_TGT_V R 22774-22774;
+SG_MUL_VAL_ 1554 VARIABLE_VLV_TIM_CURRENT R 22775-22775;
+SG_MUL_VAL_ 1554 DELTA_PROBE_OFFSET R 22779-22779;
+SG_MUL_VAL_ 1554 DES_WATER_PMP_SPD R 22790-22790;
+SG_MUL_VAL_ 1554 RPM_HIRES R 22826-22826;
+SG_MUL_VAL_ 1554 CRANK_ANGULAR_OFFSET R 22829-22829;
+SG_MUL_VAL_ 1554 ENG_STOP_POS R 22830-22830;
+SG_MUL_VAL_ 1554 NUM_VVT_EMERGENCY R 22853-22853;
+SG_MUL_VAL_ 1554 NUM_VVT_EMERGENCY_RUNS R 22854-22854;
+SG_MUL_VAL_ 1554 V_BEHIND_INJ_IGN R 22869-22869;
+SG_MUL_VAL_ 1554 INT_VLV_LIFT R 22880-22880;
+SG_MUL_VAL_ 1554 INLET_CAM_ANGULAR R 22973-22973;
+SG_MUL_VAL_ 1554 EXH_CAM_ANGULAR R 22974-22974;
+SG_MUL_VAL_ 1554 INLET_CAM_ANGULAR_OFFSET R 22975-22975;
+SG_MUL_VAL_ 1554 EXH_CAM_ANGULAR_OFFSET R 22976-22976;
+SG_MUL_VAL_ 1554 TOT_GEAR_RAT R 22987-22987;
+SG_MUL_VAL_ 1554 IAT_PRE_THROTTLE R 22996-22996;
+SG_MUL_VAL_ 1560 R S 98-98;
+SG_MUL_VAL_ 1560 ATF_TEMP R 55826-55826;
+SG_MUL_VAL_ 1560 KICKDOWN R 55839-55839;
+SG_MUL_VAL_ 1560 TQ_CNVRT_LOCKUP R 55842-55842;
+SG_MUL_VAL_ 1560 ODO_LOWRES R 55843-55843;
+SG_MUL_VAL_ 1560 EOT R 55845-55845;
+SG_MUL_VAL_ 1560 BRAKE_SWITCH R 55848-55848;
+SG_MUL_VAL_ 1560 TQ_CNVRT_RPM R 55850-55850;
+SG_MUL_VAL_ 1560 TRANS_SHAFT_RPM R 55850-55850;
+SG_MUL_VAL_ 1560 GEAR_SHIFT R 55854-55854;
+SG_MUL_VAL_ 1560 GEAR R 55854-55854;
+SG_MUL_VAL_ 1560 TIME_D R 55863-55863;
+SG_MUL_VAL_ 1560 TIME_S R 55863-55863;
+SG_MUL_VAL_ 1560 TIME_M R 55863-55863;
+SG_MUL_VAL_ 1561 R S 98-98;
+SG_MUL_VAL_ 1561 AXLE_FRONT_ACTUAL_TORQUE R 56114-56114;
+SG_MUL_VAL_ 1561 AXLE_FRONT_SETPOINT_TORQUE R 56114-56114;
+SG_MUL_VAL_ 1577 R S 98-98;
+SG_MUL_VAL_ 1577 FL_SPD R 56292-56292;
+SG_MUL_VAL_ 1577 FR_SPD R 56292-56292;
+SG_MUL_VAL_ 1577 RL_SPD R 56292-56292;
+SG_MUL_VAL_ 1577 RR_SPD R 56292-56292;
+SG_MUL_VAL_ 1594 R S 98-98;
+SG_MUL_VAL_ 1594 GEAR_SHIFT_3A R 58800-58800;
+SG_MUL_VAL_ 1600 R S 98-98;
+SG_MUL_VAL_ 1600 ODO_2 R 5888-5888;
+SG_MUL_VAL_ 1622 R S 98-98;
+SG_MUL_VAL_ 1622 DOOR_DRIVER R 56541-56541;
+SG_MUL_VAL_ 1622 DOOR_PASSENGER R 56541-56541;
+SG_MUL_VAL_ 1622 DOOR_DRIVER_REAR R 56541-56541;
+SG_MUL_VAL_ 1622 DOOR_PASSENGER_REAR R 56541-56541;
+SG_MUL_VAL_ 1622 HOOD R 56541-56541;
+SG_MUL_VAL_ 1622 TRUNK R 56541-56541;
+SG_MUL_VAL_ 1622 REAR_WINDOW R 56541-56541;
+SG_MUL_VAL_ 1622 CENTRAL_LOCK R 56541-56541;
+SG_MUL_VAL_ 1632 R S 98-98;
+SG_MUL_VAL_ 1632 VSS R 53511-53511;
+SG_MUL_VAL_ 1632 ODO R 53517-53517;
+SG_MUL_VAL_ 1632 ODO_ALT R 53517-53517;
+SG_MUL_VAL_ 1632 AAT R 53522-53522;
+SG_MUL_VAL_ 1635 R S 98-98;
+SG_MUL_VAL_ 1635 GEAR_V2 R 53297-53297;
+SG_MUL_VAL_ 1635 VSS_63 R 53511-53511;
+SG_MUL_VAL_ 1635 AAT_63 R 53522-53522;

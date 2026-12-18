@@ -1,0 +1,11 @@
+{
+"key":"mg-comet",
+"make":"MG",
+"model":"Comet",
+"years":[2023,2024],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2023":["0101","011C","0121","0130","0131"],"2024":["0101","011C","0121","0130","0131"]},"request_ids_by_year":{"2023":["7DF"],"2024":["7DF"]}},
+"uds":null,
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/MG-Comet","commit":"258d57d5f653856e33761c9f42d3438d067ba6b9","license":"CC-BY-SA-4.0"}]
+}

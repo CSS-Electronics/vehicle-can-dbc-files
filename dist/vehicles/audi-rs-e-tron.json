@@ -1,0 +1,11 @@
+{
+"key":"audi-rs-e-tron",
+"make":"Audi",
+"model":"RS e-tron",
+"years":[2022,2023],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2022":["0101","0104","0105","010C","010D","011C","011F","0121","0130","0131","0141","0142","0146","0149","014A","0151","015B","019A"],"2023":["0101","0104","0105","010C","010D","011C","011F","0121","0130","0131","0141","0142","0146","0149","014A","0151"]},"request_ids_by_year":{"2022":["7DF"],"2023":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/audi-rs-e-tron/audi-rs-e-tron-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/audi-rs-e-tron/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":13,"requests":408,"signals":938,"signals_obd2":11,"signals_verified":693,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Audi-RS-e-tron","commit":"542d4eea9ab6d7970734c5c1d19ecb34476bd683","license":"CC-BY-SA-4.0"}]
+}

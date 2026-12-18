@@ -1,0 +1,118 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1914 ECU_77A: 11 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_ENERGY m5394 : 31|16@0+ (0.025,0) [0|1638.375] "kWh" Vector__XXX
+ SG_ NV_ENERGY m5394 : 47|8@0+ (0.05,0) [0|12.75] "kWh" Vector__XXX
+ SG_ HIGH_V_EM_HVBAT m5394 : 55|16@0+ (0.05,0) [0|3276.75] "kWh" Vector__XXX
+ SG_ ENERGY_CONTENT m8932 : 31|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ SSB_VT m10752 : 31|8@0+ (0.1,10.6) [10.6|36.1] "V" Vector__XXX
+ SG_ BAT_V_2A07 m10759 : 31|16@0+ (0.001,4) [4.001|69.535] "V" Vector__XXX
+ SG_ BAT_I m10761 : 31|32@0- (0.001,0) [-2147483.648|2147483.647] "A" Vector__XXX
+ SG_ BAT_T m10763 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ BAT_SOC m10764 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ BAT_INT_R m10766 : 31|8@0+ (0.2,0) [0|51] "" Vector__XXX
+ SG_ USE_BAT_CHG m10767 : 31|8@0+ (1,0) [0|255] "Ah" Vector__XXX
+ SG_ BAT_V_AT_REST m10768 : 31|8@0+ (0.1,9) [9|34.5] "V" Vector__XXX
+ SG_ GEN_CURRENT m10780 : 31|16@0+ (0.1,9) [9|6562.5] "A" Vector__XXX
+ SG_ BAT_INTERNAL_RES_RAW m10789 : 31|8@0+ (0.2,0) [0|51] "" Vector__XXX
+ SG_ SSB_TOTAL_CHARGE m10849 : 31|32@0+ (0.1,0) [0|429496729.5] "Ah" Vector__XXX
+ SG_ SSB_TOTAL_DISCHARGE m10849 : 63|32@0+ (0.1,0) [0|429496729.5] "Ah" Vector__XXX
+
+
+CM_ "UDS DBC for Volkswagen Multivan. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Volkswagen-Multivan (CC BY-SA 4.0).";
+CM_ BO_ 1914 "UDS responses from ECU (request ID 710). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1914 HVBAT_ENERGY "High voltage battery energy information. Request 710 22 1512, unverified in source.";
+CM_ SG_ 1914 NV_ENERGY "NV energy requirement. Request 710 22 1512, unverified in source.";
+CM_ SG_ 1914 HIGH_V_EM_HVBAT "High voltage battery energy information. Request 710 22 1512, unverified in source.";
+CM_ SG_ 1914 ENERGY_CONTENT "Energy content. Request 710 22 22E4, unverified in source.";
+CM_ SG_ 1914 SSB_VT "Start/stop battery target voltage. Request 710 22 2A00.";
+CM_ SG_ 1914 BAT_V_2A07 "Battery voltage. Request 710 22 2A07.";
+CM_ SG_ 1914 BAT_I "Battery current. Request 710 22 2A09.";
+CM_ SG_ 1914 BAT_T "Battery temperature. Request 710 22 2A0B.";
+CM_ SG_ 1914 BAT_SOC "Battery charge level. Request 710 22 2A0C.";
+CM_ SG_ 1914 BAT_INT_R "Battery internal resistance. Request 710 22 2A0E.";
+CM_ SG_ 1914 USE_BAT_CHG "Usable battery charge. Request 710 22 2A0F.";
+CM_ SG_ 1914 BAT_V_AT_REST "Battery voltage at rest. Request 710 22 2A10.";
+CM_ SG_ 1914 GEN_CURRENT "Generator current. Request 710 22 2A1C, unverified in source.";
+CM_ SG_ 1914 BAT_INTERNAL_RES_RAW "Battery internal resistance, raw. Request 710 22 2A25, unverified in source.";
+CM_ SG_ 1914 SSB_TOTAL_CHARGE "Start/stop battery total charge. Request 710 22 2A61.";
+CM_ SG_ 1914 SSB_TOTAL_DISCHARGE "Start/stop battery total discharge. Request 710 22 2A61.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Volkswagen-Multivan";
+BA_ "SignalIgnore" SG_ 1914 R 1;
+BA_ "SignalIgnore" SG_ 1914 S 1;
+BA_ "VFrameFormat" BO_ 1914 0;
+BA_ "TransportProtocolType" BO_ 1914 "ISOTP";
+SG_MUL_VAL_ 1914 R S 98-98;
+SG_MUL_VAL_ 1914 HVBAT_ENERGY R 5394-5394;
+SG_MUL_VAL_ 1914 NV_ENERGY R 5394-5394;
+SG_MUL_VAL_ 1914 HIGH_V_EM_HVBAT R 5394-5394;
+SG_MUL_VAL_ 1914 ENERGY_CONTENT R 8932-8932;
+SG_MUL_VAL_ 1914 SSB_VT R 10752-10752;
+SG_MUL_VAL_ 1914 BAT_V_2A07 R 10759-10759;
+SG_MUL_VAL_ 1914 BAT_I R 10761-10761;
+SG_MUL_VAL_ 1914 BAT_T R 10763-10763;
+SG_MUL_VAL_ 1914 BAT_SOC R 10764-10764;
+SG_MUL_VAL_ 1914 BAT_INT_R R 10766-10766;
+SG_MUL_VAL_ 1914 USE_BAT_CHG R 10767-10767;
+SG_MUL_VAL_ 1914 BAT_V_AT_REST R 10768-10768;
+SG_MUL_VAL_ 1914 GEN_CURRENT R 10780-10780;
+SG_MUL_VAL_ 1914 BAT_INTERNAL_RES_RAW R 10789-10789;
+SG_MUL_VAL_ 1914 SSB_TOTAL_CHARGE R 10849-10849;
+SG_MUL_VAL_ 1914 SSB_TOTAL_DISCHARGE R 10849-10849;

@@ -1,0 +1,11 @@
+{
+"key":"mercedes-benz-amg-a-45",
+"make":"Mercedes-Benz",
+"model":"AMG A-45",
+"years":[2022,2026],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2022":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","0111","0113","0115","011C","011F","0121","0123","0130","0131","0133","0141","0142","0145","0146","0147","0149","014A","0151","0156","015C","015E","0162","0163","0165","018E","019D","019E"],"2026":["0101","0103","0104","0105","0106","0107","010A","010B","010C","010D","010E","0111","0113","0115","011C","011F","0121","0123","0130","0131","0133","0134","0141","0142","0145","0146","0147","0149","014A","0151","0156","015C","015E","0162","0163","0165","0168","0175","017A","017C","018B","018E","019D","019E","019F","01A4"]},"request_ids_by_year":{"2022":["18DB33F1"],"2026":["18DB33F1"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mercedes-benz-amg-a-45/mercedes-benz-amg-a-45-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/mercedes-benz-amg-a-45/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":5,"requests":28,"signals":39,"signals_obd2":0,"signals_verified":15,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Mercedes-Benz-AMG-A-45","commit":"11e771ff88f09c7d292783775b8efaa12b5d3a65","license":"CC-BY-SA-4.0"}]
+}

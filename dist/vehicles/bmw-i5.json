@@ -1,0 +1,11 @@
+{
+"key":"bmw-i5",
+"make":"BMW",
+"model":"i5",
+"years":[2024,2025],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/bmw-i5/bmw-i5-uds-extaddr.dbc","years":null,"addressing":"extended"}],"requests_file":"cc-by-sa-4.0/uds/bmw-i5/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":14,"requests":113,"signals":279,"signals_obd2":0,"signals_verified":28,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/BMW-i5","commit":"db5e50ba1f2f328af283bb0f49a075fc65229e92","license":"CC-BY-SA-4.0"}]
+}

@@ -1,0 +1,11 @@
+{
+"key":"hyundai-avante",
+"make":"Hyundai",
+"model":"Avante",
+"years":[2021],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2021":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","012C","012D","012E","012F","0130","0131","0132","0133","0134","013C","0141","0142","0143"]},"request_ids_by_year":{"2021":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/hyundai-avante/hyundai-avante-uds-up-to-2020.dbc","years":"<=2020","addressing":"normal"},{"file":"cc-by-sa-4.0/uds/hyundai-avante/hyundai-avante-uds-2021-on.dbc","years":"2021+","addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/hyundai-avante/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":12,"requests":58,"signals":354,"signals_obd2":0,"signals_verified":92,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Hyundai-Avante","commit":"1f0db075cff0f1a7938821d92bc07842246eac44","license":"CC-BY-SA-4.0"}]
+}

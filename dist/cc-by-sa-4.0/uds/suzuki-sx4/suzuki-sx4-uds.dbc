@@ -1,0 +1,177 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 2024 UDS_ECU_7E8: 11 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CC_VSS m33 : 23|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ CC_S m33 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ CC_DRIVING_FORCE m33 : 39|8@0+ (0.4,-51.2) [-51.2|50.8] "" Vector__XXX
+ SG_ CC_ON m33 : 47|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CC_CC_ON m33 : 46|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CC_CCS_INDICATOR_M_CPU_ON m33 : 45|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CC_CCS_READY_M_CPU_ON m33 : 43|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CC_MAIN_SW_M_CPU_ON m33 : 41|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CC_STOP_LIGHT_SWITCH_1_ON m33 : 55|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CC_STOP_LIGHT_SWITCH_2_ON m33 : 54|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CC_RES_ACC_SWITCH_ON m33 : 52|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CC_LIVE_SET_COAST_SWITCH_ON m33 : 51|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CC_CANCEL_SWITCH_ON m33 : 50|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ POWER_STEERING_SIGNAL m37 : 19|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ STOP_LIGHT_SWITCH m37 : 18|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUISE_CONTROL_LIVE_BRAKE_CANCEL m37 : 17|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ STARTER_SIGNAL m37 : 28|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ STARTER_CONTROL m37 : 27|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ELECTRICAL_LOAD_SIGNAL_1 m37 : 39|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ELECTRICAL_LOAD_SIGNAL_2 m37 : 38|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SHIFT_SW_STATUS_P_RANGE m37 : 47|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SHIFT_SW_STATUS_R_RANGE m37 : 46|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SHIFT_SW_STATUS_N_RANGE m37 : 45|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SHIFT_SW_STATUS_D_RANGE m37 : 44|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SPORTS_MODE_SELECTION_SW m37 : 55|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SPORTS_SHIFT_UP_SW m37 : 54|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SPORTS_SHIFT_DOWN_SW m37 : 53|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ PATTERN_SWITCH_PWR_M m37 : 61|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ NEUTRAL_POSITION_SW_SIGNAL m37 : 66|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TC_TERMINAL m37 : 74|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ A_C_COMPRESSOR m37 : 87|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ S_2128_RAW m40 : 23|24@0+ (1,0) [0|16777213] "" Vector__XXX
+
+
+CM_ "UDS DBC for Suzuki SX4. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Suzuki-SX4 (CC BY-SA 4.0).";
+CM_ BO_ 2024 "UDS responses from ECU (request ID 7E0). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2024 CC_VSS "Cruise control speed. Request 7E0 21 21.";
+CM_ SG_ 2024 CC_S "Cruise control speed. Request 7E0 21 21.";
+CM_ SG_ 2024 CC_DRIVING_FORCE "Requested driving force. Request 7E0 21 21.";
+CM_ SG_ 2024 CC_ON "Cruise control, on. Request 7E0 21 21.";
+CM_ SG_ 2024 CC_CC_ON "Cruise control, activated?. Request 7E0 21 21.";
+CM_ SG_ 2024 CC_CCS_INDICATOR_M_CPU_ON "Cruise control indicator. Request 7E0 21 21.";
+CM_ SG_ 2024 CC_CCS_READY_M_CPU_ON "Cruise control ready?. Request 7E0 21 21.";
+CM_ SG_ 2024 CC_MAIN_SW_M_CPU_ON "Cruise control, main switch. Request 7E0 21 21.";
+CM_ SG_ 2024 CC_STOP_LIGHT_SWITCH_1_ON "Cruise control stop light switch 1. Request 7E0 21 21.";
+CM_ SG_ 2024 CC_STOP_LIGHT_SWITCH_2_ON "Cruise control stop light switch 2. Request 7E0 21 21.";
+CM_ SG_ 2024 CC_RES_ACC_SWITCH_ON "Resume/accelerate switch. Request 7E0 21 21.";
+CM_ SG_ 2024 CC_LIVE_SET_COAST_SWITCH_ON "Coast switch. Request 7E0 21 21.";
+CM_ SG_ 2024 CC_CANCEL_SWITCH_ON "Cancel switch. Request 7E0 21 21.";
+CM_ SG_ 2024 POWER_STEERING_SIGNAL "Power steering. Request 7E0 21 25.";
+CM_ SG_ 2024 STOP_LIGHT_SWITCH "Stop light. Request 7E0 21 25.";
+CM_ SG_ 2024 CRUISE_CONTROL_LIVE_BRAKE_CANCEL "Cruise control live brake cancel. Request 7E0 21 25.";
+CM_ SG_ 2024 STARTER_SIGNAL "Starter signal. Request 7E0 21 25.";
+CM_ SG_ 2024 STARTER_CONTROL "Starter control. Request 7E0 21 25.";
+CM_ SG_ 2024 ELECTRICAL_LOAD_SIGNAL_1 "Electrical load signal 1. Request 7E0 21 25.";
+CM_ SG_ 2024 ELECTRICAL_LOAD_SIGNAL_2 "Electrical load signal 2. Request 7E0 21 25.";
+CM_ SG_ 2024 SHIFT_SW_STATUS_P_RANGE "Shift SW status, parking. Request 7E0 21 25.";
+CM_ SG_ 2024 SHIFT_SW_STATUS_R_RANGE "Shift SW status, reverse. Request 7E0 21 25.";
+CM_ SG_ 2024 SHIFT_SW_STATUS_N_RANGE "Shift SW status, neutral. Request 7E0 21 25.";
+CM_ SG_ 2024 SHIFT_SW_STATUS_D_RANGE "Shift SW status, drive. Request 7E0 21 25.";
+CM_ SG_ 2024 SPORTS_MODE_SELECTION_SW "Sports mode selection. Request 7E0 21 25.";
+CM_ SG_ 2024 SPORTS_SHIFT_UP_SW "Sports shift up. Request 7E0 21 25.";
+CM_ SG_ 2024 SPORTS_SHIFT_DOWN_SW "Sports shift down. Request 7E0 21 25.";
+CM_ SG_ 2024 PATTERN_SWITCH_PWR_M "Pattern switch. Request 7E0 21 25.";
+CM_ SG_ 2024 NEUTRAL_POSITION_SW_SIGNAL "Neutral position. Request 7E0 21 25.";
+CM_ SG_ 2024 TC_TERMINAL "TC. Request 7E0 21 25.";
+CM_ SG_ 2024 A_C_COMPRESSOR "A/C compressor. Request 7E0 21 25.";
+CM_ SG_ 2024 S_2128_RAW "Engine module 2128 first value, raw. Request 7E0 21 28.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Suzuki-SX4";
+BA_ "SignalIgnore" SG_ 2024 R21 1;
+BA_ "SignalIgnore" SG_ 2024 S 1;
+BA_ "VFrameFormat" BO_ 2024 0;
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+VAL_ 2024 CC_ON 0 "Off" 1 "On" ;
+VAL_ 2024 CC_CC_ON 0 "No" 1 "Yes" ;
+VAL_ 2024 CC_CCS_INDICATOR_M_CPU_ON 0 "Off" 1 "On" ;
+VAL_ 2024 CC_CCS_READY_M_CPU_ON 0 "No" 1 "Yes" ;
+VAL_ 2024 CC_MAIN_SW_M_CPU_ON 0 "Off" 1 "On" ;
+VAL_ 2024 CC_STOP_LIGHT_SWITCH_1_ON 0 "Off" 1 "On" ;
+VAL_ 2024 CC_STOP_LIGHT_SWITCH_2_ON 0 "Off" 1 "On" ;
+VAL_ 2024 CC_RES_ACC_SWITCH_ON 0 "Off" 1 "On" ;
+VAL_ 2024 CC_LIVE_SET_COAST_SWITCH_ON 0 "Off" 1 "On" ;
+VAL_ 2024 CC_CANCEL_SWITCH_ON 0 "Off" 1 "On" ;
+VAL_ 2024 A_C_COMPRESSOR 0 "Off" 1 "On" ;
+SG_MUL_VAL_ 2024 R21 S 97-97;
+SG_MUL_VAL_ 2024 CC_VSS R21 33-33;
+SG_MUL_VAL_ 2024 CC_S R21 33-33;
+SG_MUL_VAL_ 2024 CC_DRIVING_FORCE R21 33-33;
+SG_MUL_VAL_ 2024 CC_ON R21 33-33;
+SG_MUL_VAL_ 2024 CC_CC_ON R21 33-33;
+SG_MUL_VAL_ 2024 CC_CCS_INDICATOR_M_CPU_ON R21 33-33;
+SG_MUL_VAL_ 2024 CC_CCS_READY_M_CPU_ON R21 33-33;
+SG_MUL_VAL_ 2024 CC_MAIN_SW_M_CPU_ON R21 33-33;
+SG_MUL_VAL_ 2024 CC_STOP_LIGHT_SWITCH_1_ON R21 33-33;
+SG_MUL_VAL_ 2024 CC_STOP_LIGHT_SWITCH_2_ON R21 33-33;
+SG_MUL_VAL_ 2024 CC_RES_ACC_SWITCH_ON R21 33-33;
+SG_MUL_VAL_ 2024 CC_LIVE_SET_COAST_SWITCH_ON R21 33-33;
+SG_MUL_VAL_ 2024 CC_CANCEL_SWITCH_ON R21 33-33;
+SG_MUL_VAL_ 2024 POWER_STEERING_SIGNAL R21 37-37;
+SG_MUL_VAL_ 2024 STOP_LIGHT_SWITCH R21 37-37;
+SG_MUL_VAL_ 2024 CRUISE_CONTROL_LIVE_BRAKE_CANCEL R21 37-37;
+SG_MUL_VAL_ 2024 STARTER_SIGNAL R21 37-37;
+SG_MUL_VAL_ 2024 STARTER_CONTROL R21 37-37;
+SG_MUL_VAL_ 2024 ELECTRICAL_LOAD_SIGNAL_1 R21 37-37;
+SG_MUL_VAL_ 2024 ELECTRICAL_LOAD_SIGNAL_2 R21 37-37;
+SG_MUL_VAL_ 2024 SHIFT_SW_STATUS_P_RANGE R21 37-37;
+SG_MUL_VAL_ 2024 SHIFT_SW_STATUS_R_RANGE R21 37-37;
+SG_MUL_VAL_ 2024 SHIFT_SW_STATUS_N_RANGE R21 37-37;
+SG_MUL_VAL_ 2024 SHIFT_SW_STATUS_D_RANGE R21 37-37;
+SG_MUL_VAL_ 2024 SPORTS_MODE_SELECTION_SW R21 37-37;
+SG_MUL_VAL_ 2024 SPORTS_SHIFT_UP_SW R21 37-37;
+SG_MUL_VAL_ 2024 SPORTS_SHIFT_DOWN_SW R21 37-37;
+SG_MUL_VAL_ 2024 PATTERN_SWITCH_PWR_M R21 37-37;
+SG_MUL_VAL_ 2024 NEUTRAL_POSITION_SW_SIGNAL R21 37-37;
+SG_MUL_VAL_ 2024 TC_TERMINAL R21 37-37;
+SG_MUL_VAL_ 2024 A_C_COMPRESSOR R21 37-37;
+SG_MUL_VAL_ 2024 S_2128_RAW R21 40-40;

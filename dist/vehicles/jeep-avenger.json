@@ -1,0 +1,11 @@
+{
+"key":"jeep-avenger",
+"make":"Jeep",
+"model":"Avenger",
+"years":[2024,2026],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2024":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","0123","012E","012F","0130","0131","0132","0133","0134","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","014D","014E","014F","0150","0151","0153","0154","0155","0156","015B","015C","015E","0162","0163","0165","0166","0167","0168","0169","016A","016B","016C","016D","016E","0170","0171","0172","0173","0174","0175","0176","0177","0178","0179","017A","017B","017C","017F","0181","0182","0183","0185","0186","0189","018A","018B","018C","018E","018F","0192","0193","0194","0197","019A","019B","019C","019D","019E","019F","01A1","01A3","01A4","01A5","01A6","01A7","01A8","01AB","01AC","01AE","01B0"]},"request_ids_by_year":{"2024":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/jeep-avenger/jeep-avenger-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/jeep-avenger/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":5,"requests":353,"signals":486,"signals_obd2":0,"signals_verified":107,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Jeep-Avenger","commit":"8b859dfeffc36a8265c5e07cba42e3c93517a9b4","license":"CC-BY-SA-4.0"}]
+}

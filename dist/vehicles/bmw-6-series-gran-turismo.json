@@ -1,0 +1,11 @@
+{
+"key":"bmw-6-series-gran-turismo",
+"make":"BMW",
+"model":"6 Series Gran Turismo",
+"years":[2021],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2021":["0101","0104","0105","010C","010D","010F","0110","0111","011C","011F","0121","0130","0131","0133","0141","0142","0145","0146","0149","014A","0161","0162","0169","016D","0170"]},"request_ids_by_year":{"2021":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/bmw-6-series-gran-turismo/bmw-6-series-gran-turismo-uds-extaddr.dbc","years":null,"addressing":"extended"}],"requests_file":"cc-by-sa-4.0/uds/bmw-6-series-gran-turismo/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":14,"requests":628,"signals":719,"signals_obd2":0,"signals_verified":40,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/BMW-6-Series-Gran-Turismo","commit":"001438af8aff30c686e827d000aefc0835e4c11e","license":"CC-BY-SA-4.0"}]
+}

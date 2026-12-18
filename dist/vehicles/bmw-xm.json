@@ -1,0 +1,11 @@
+{
+"key":"bmw-xm",
+"make":"BMW",
+"model":"XM",
+"years":[2024,2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2024":["0101","0103","0104","0105","0106","0107","0108","0109","010A","010B","010C","010D","010F","0111","0113","0115","011C","011F","0121","0122","0123","012E","012F","0130","0131","0133","013D","013F","0141","0142"],"2025":["0101","0103","0104","0105","0106","0107","0108","0109","010A","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","0122","0123","012E","012F","0130","0131","0133","013C","013E","0141"]},"request_ids_by_year":{"2024":["7DF"],"2025":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/bmw-xm/bmw-xm-uds-extaddr.dbc","years":null,"addressing":"extended"}],"requests_file":"cc-by-sa-4.0/uds/bmw-xm/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":13,"requests":111,"signals":262,"signals_obd2":0,"signals_verified":34,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/BMW-XM","commit":"3e06ca548675660a12f7f9589fe12405181b6372","license":"CC-BY-SA-4.0"}]
+}

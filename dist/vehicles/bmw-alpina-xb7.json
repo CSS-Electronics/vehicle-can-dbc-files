@@ -1,0 +1,11 @@
+{
+"key":"bmw-alpina-xb7",
+"make":"BMW",
+"model":"ALPINA XB7",
+"years":[2024],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2024":["0101","0103","0104","0105","0106","0107","0108","0109","010A","010B","010C","010D","010E","010F","0111","0113","0115","0119","011C","011F","0121","0122","0123","012E","012F","0130","0131","0133","0134","013C","013D","013E","013F","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","0151","0156","0158","015C","0162","0163","0167","0168","018E","019D","019E","01A6"]},"request_ids_by_year":{"2024":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/bmw-alpina-xb7/bmw-alpina-xb7-uds-extaddr.dbc","years":null,"addressing":"extended"}],"requests_file":"cc-by-sa-4.0/uds/bmw-alpina-xb7/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":13,"requests":317,"signals":459,"signals_obd2":0,"signals_verified":30,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/BMW-ALPINA-XB7","commit":"06c6e7baa7bacfd9c43db628cfe29514ab9e2dd5","license":"CC-BY-SA-4.0"}]
+}

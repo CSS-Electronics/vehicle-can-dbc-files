@@ -1,0 +1,11 @@
+{
+"key":"chevrolet-express",
+"make":"Chevrolet",
+"model":"Express",
+"years":[2007,2009,2012,2019],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2009":["0101","0103","0104","0105","0106","0107","0108","0109","010B","010C","010D","010E","010F","0110","0111","0113","0114","0115","0118","0119","011C","011F","0121","012E","012F","0130","0131","0132","0133","013C"],"2012":["0101","0103","0104","0105","0106","0107","0108","0109","010B","010C","010D","010E","010F","0110","0111","0113","0114","0115","0118","0119","011C","011F","0121","012E","012F","0130","0131","0132","0133","013C"],"2019":["0101","0103","0104","0105","0106","0107","0108","0109","010A","010B","010C","010D","010E","010F","0110","0111","0113","0114","0115","011C","011F","0121","0123","012E","012F","0130","0131","0132","0133","013C","013D","0141","0142"]},"request_ids_by_year":{"2009":["7DF"],"2012":["7DF"],"2019":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/chevrolet-express/chevrolet-express-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/chevrolet-express/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":1,"requests":98,"signals":98,"signals_obd2":0,"signals_verified":2,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Chevrolet-Express","commit":"5fe5aa1689ed6a8e75d47f6908d3fcfc02246429","license":"CC-BY-SA-4.0"}]
+}

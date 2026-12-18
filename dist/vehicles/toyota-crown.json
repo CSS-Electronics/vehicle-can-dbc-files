@@ -1,0 +1,11 @@
+{
+"key":"toyota-crown",
+"make":"Toyota",
+"model":"Crown",
+"years":[2006,2023],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2023":["0101","0103","0104","0105","0106","0107","010C","010D","010E","010F","0110","0111","0113","011C","011F","0121","012E","0130","0131","0133","0134","0135","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","014D","014E","0151","0155","0156","015B","015C","0162","0163","0165","0167","0169","016D","0170","018E","019A","019D","019E","01A6"]},"request_ids_by_year":{"2023":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/toyota-crown/toyota-crown-uds.dbc","years":null,"addressing":"normal"},{"file":"cc-by-sa-4.0/uds/toyota-crown/toyota-crown-uds-extaddr.dbc","years":null,"addressing":"extended"}],"requests_file":"cc-by-sa-4.0/uds/toyota-crown/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":12,"requests":250,"signals":656,"signals_obd2":0,"signals_verified":145,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Toyota-Crown","commit":"8f349928ebe2eb0c8203d2d8fdf66b90b96682ab","license":"CC-BY-SA-4.0"}]
+}

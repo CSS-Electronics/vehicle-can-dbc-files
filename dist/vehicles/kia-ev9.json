@@ -1,0 +1,11 @@
+{
+"key":"kia-ev9",
+"make":"Kia",
+"model":"EV9",
+"years":[2024,2025,2026],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2024":["0101","010D","011C","011F","0121","0130","0131","0142","0146","0149","014A","0151","015B","019A","01A6"],"2025":["0101","0121","0130","0131","015B","019A"],"2026":["0101","0103","0104","0105","0107","010C","010D","0113","011C","011F","0121","012F","0130","0131","0133","0141","0142","0144","0146","0149","014A","0151","015B","0167","019A","019D","01A6","01AA"]},"request_ids_by_year":{"2024":["7DF"],"2025":["7DF"],"2026":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/kia-ev9/kia-ev9-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/kia-ev9/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":11,"requests":39,"signals":326,"signals_obd2":0,"signals_verified":318,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Kia-EV9","commit":"3b21b4256ff96433cb11785296bbf29f04c79b92","license":"CC-BY-SA-4.0"}]
+}

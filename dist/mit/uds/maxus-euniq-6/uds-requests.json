@@ -1,0 +1,18 @@
+{
+"schema":"vehicle-can-dbc-files/uds-requests/1",
+"vehicle":"maxus-euniq-6",
+"make":"Maxus",
+"model":"Euniq 6",
+"dbc_files":[{"file":"maxus-euniq-6-uds.dbc","years":null,"addressing":"normal"}],
+"license_tree":"mit",
+"sources":[{"source":"ovms","ref":"openvehicles/Open-Vehicle-Monitoring-System-3#curated/ovms/maxus-euniq-6.yaml","commit":"230e2de9956b74dfb92371a4ce6de0aeeabc70b2"}],
+"requests":[
+{"ecu":"TPMS_780","tx_id":"700","rx_id":"780","service":"22","did":"B110","response_length":5,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_maxus_euniq6/src/vehicle_me6.cpp#L43","signals":[{"name":"TIRE_PRESSURE_FL","unit":"kPa","description":"Tire pressure FL"}]},
+{"ecu":"TPMS_780","tx_id":"700","rx_id":"780","service":"22","did":"B111","response_length":5,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_maxus_euniq6/src/vehicle_me6.cpp#L44","signals":[{"name":"TIRE_PRESSURE_FR","unit":"kPa","description":"Tire pressure FR"}]},
+{"ecu":"TPMS_780","tx_id":"700","rx_id":"780","service":"22","did":"B112","response_length":5,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_maxus_euniq6/src/vehicle_me6.cpp#L45","signals":[{"name":"TIRE_PRESSURE_RR","unit":"kPa","description":"Tire pressure RR"}]},
+{"ecu":"TPMS_780","tx_id":"700","rx_id":"780","service":"22","did":"B113","response_length":5,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_maxus_euniq6/src/vehicle_me6.cpp#L46","signals":[{"name":"TIRE_PRESSURE_RL","unit":"kPa","description":"Tire pressure RL"}]},
+{"ecu":"BMS_7C8","tx_id":"748","rx_id":"7C8","service":"22","did":"E004","response_length":5,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_maxus_euniq6/src/vehicle_me6.cpp#L49","signals":[{"name":"HVBAT_VOLTAGE","unit":"V","description":"HV battery voltage"}]},
+{"ecu":"BMS_7C8","tx_id":"748","rx_id":"7C8","service":"22","did":"E010","response_length":5,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_maxus_euniq6/src/vehicle_me6.cpp#L48","signals":[{"name":"HVBAT_CURRENT","unit":"A","description":"HV battery current ((raw - 5000) / 10)"}]},
+{"ecu":"BMS_7C8","tx_id":"748","rx_id":"7C8","service":"22","did":"E014","response_length":5,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_maxus_euniq6/src/vehicle_me6.cpp#L50","signals":[{"name":"HVBAT_SOC","unit":"%","description":"HV battery state of charge"}]}
+]
+}

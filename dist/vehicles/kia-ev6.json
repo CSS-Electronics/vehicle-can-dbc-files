@@ -1,0 +1,11 @@
+{
+"key":"kia-ev6",
+"make":"Kia",
+"model":"EV6",
+"years":[2021,2022,2023,2024,2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2021":["0101","0121","0130","0131","015B","019A"],"2022":["0101","0121","0130","0131","015B","019A"],"2023":["0101","0121","0130","0131","015B","019A"],"2024":["0101","0103","0104","0105","0106","0107","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","0124","012E","0130","0131","0133","0134","013C","013E","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","014D","014E","0151","0153","0154","0155","0156","015B","0162","0163","0165","0169","018E","019A","019D","019E","01A6"],"2025":["0101","0121","0130","0131","015B","019A"]},"request_ids_by_year":{"2021":["7DF"],"2022":["7DF"],"2023":["7DF"],"2024":["7DF"],"2025":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/kia-ev6/kia-ev6-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/kia-ev6/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":13,"requests":43,"signals":415,"signals_obd2":0,"signals_verified":399,"sources":["abrp","obdb"],"validation":"PASS"},
+"can":[{"source":"opendbc","name":"hyundai_canfd_generated","bus":"pt","platforms":["KIA_EV6"],"years":[2022,2023,2024],"variants":["Southeast Asia only","with HDA II","without HDA II"],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/hyundai_canfd_generated.dbc","excluded":false,"modified":true,"fixes":["Sections put in the order of the DBC format (messages, comments, attributes, value tables)","SCC_CONTROL.ZEROS_10 dropped: Overlaps SCC_ObjSta (bits shared in the same frame)"],"messages":88,"signals":760}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Kia-EV6","commit":"f1c56e33964fe7e0d8a7edba69803a75d3865e93","license":"CC-BY-SA-4.0"},{"source":"abrp","ref":"Iternio-Planning-AB/ev-obd-pids/hkmc/Ioniq5.json","commit":"1cb4f34b1d50208d99de5a0d019667a5340f9f25","license":"Apache-2.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

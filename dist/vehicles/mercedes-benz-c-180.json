@@ -1,0 +1,11 @@
+{
+"key":"mercedes-benz-c-180",
+"make":"Mercedes-Benz",
+"model":"C-180",
+"years":[2015],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2015":["0101","0104","0105","010B","010C","010D","010F","0110","0111","011C","011F","0121","0123","0124","012F","0130","0131","0133","0142","0145","0146","0149","014A","014D","0151","0185","0188"]},"request_ids_by_year":{"2015":["7DF"]}},
+"uds":null,
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Mercedes-Benz-C-180","commit":"9d28900a7a2960da020a52410db638a73376b69a","license":"CC-BY-SA-4.0"}]
+}

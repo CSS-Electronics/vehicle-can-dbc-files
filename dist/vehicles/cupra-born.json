@@ -1,0 +1,11 @@
+{
+"key":"cupra-born",
+"make":"Cupra",
+"model":"Born",
+"years":[2021,2022,2023,2024,2025,2026],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2022":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"],"2023":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"],"2024":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"],"2025":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"],"2026":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"]},"request_ids_by_year":{"2022":["18DB33F1"],"2023":["18DB33F1"],"2024":["18DB33F1"],"2025":["18DB33F1"],"2026":["18DB33F1"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/cupra-born/cupra-born-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/cupra-born/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":10,"requests":236,"signals":274,"signals_obd2":3,"signals_verified":267,"sources":["obdb"],"validation":"PASS"},
+"can":[{"source":"opendbc","name":"vw_meb_generated","bus":"pt","platforms":["CUPRA_BORN_MK1"],"years":[2021,2022,2023],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/vw_meb_generated.dbc","excluded":false,"modified":true,"fixes":["Sections put in the order of the DBC format (messages, comments, attributes, value tables)","24 message(s) with a 29-bit ID: Extended flag (bit 31) set","ESC_50.Motion_State dropped: Overlaps Standstill (bits shared in the same frame)"],"messages":132,"signals":1850}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Cupra-Born","commit":"c5ab20b0581f2b137ccd1c9a3a5c1d4ca393605e","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

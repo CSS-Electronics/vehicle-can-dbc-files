@@ -1,0 +1,160 @@
+# Hand-extracted from OVMS v3 vehicle module C++ code (poll tables + IncomingPollReply decoders).
+# start_byte = byte offset in the payload AFTER the response service + DID echo.
+# start_bit: 7 = MSB of the byte; big endian -> MSB of the value, little endian -> LSB of the value.
+# OVMS module: Maxus Euniq 5 6-seats (ME56).
+source: ovms
+repo: openvehicles/Open-Vehicle-Monitoring-System-3
+commit: 230e2de9956b74dfb92371a4ce6de0aeeabc70b2
+license: MIT
+vehicle: {key: maxus-euniq-5, make: Maxus, model: "Euniq 5"}
+requests:
+  - ecu: VCU
+    tx_id: 0x7E3
+    rx_id: 0x7EB
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xE019
+    source_ref: vehicle/OVMS.V3/components/vehicle_maxus_euniq56/src/vehicle_me56.cpp#L74
+    signals:
+      - {name: HVBAT_VOLTAGE_VCU, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.1, offset: 0, unit: "V", description: "HV pack voltage (VCU)"}
+  - ecu: BMS
+    tx_id: 0x748
+    rx_id: 0x7C8
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xE113
+    source_ref: vehicle/OVMS.V3/components/vehicle_maxus_euniq56/src/vehicle_me56.cpp#L80
+    signals:
+      - {name: HVBAT_CELL_V_01, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 1 voltage"}
+      - {name: HVBAT_CELL_V_02, start_byte: 2, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 2 voltage"}
+      - {name: HVBAT_CELL_V_03, start_byte: 4, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 3 voltage"}
+      - {name: HVBAT_CELL_V_04, start_byte: 6, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 4 voltage"}
+      - {name: HVBAT_CELL_V_05, start_byte: 8, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 5 voltage"}
+      - {name: HVBAT_CELL_V_06, start_byte: 10, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 6 voltage"}
+      - {name: HVBAT_CELL_V_07, start_byte: 12, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 7 voltage"}
+      - {name: HVBAT_CELL_V_08, start_byte: 14, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 8 voltage"}
+      - {name: HVBAT_CELL_V_09, start_byte: 16, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 9 voltage"}
+      - {name: HVBAT_CELL_V_10, start_byte: 18, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 10 voltage"}
+      - {name: HVBAT_CELL_V_11, start_byte: 20, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 11 voltage"}
+      - {name: HVBAT_CELL_V_12, start_byte: 22, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 12 voltage"}
+      - {name: HVBAT_CELL_V_13, start_byte: 24, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 13 voltage"}
+      - {name: HVBAT_CELL_V_14, start_byte: 26, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 14 voltage"}
+      - {name: HVBAT_CELL_V_15, start_byte: 28, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 15 voltage"}
+      - {name: HVBAT_CELL_V_16, start_byte: 30, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 16 voltage"}
+      - {name: HVBAT_CELL_V_17, start_byte: 32, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 17 voltage"}
+      - {name: HVBAT_CELL_V_18, start_byte: 34, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 18 voltage"}
+      - {name: HVBAT_CELL_V_19, start_byte: 36, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 19 voltage"}
+      - {name: HVBAT_CELL_V_20, start_byte: 38, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 20 voltage"}
+      - {name: HVBAT_CELL_V_21, start_byte: 40, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 21 voltage"}
+      - {name: HVBAT_CELL_V_22, start_byte: 42, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 22 voltage"}
+      - {name: HVBAT_CELL_V_23, start_byte: 44, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 23 voltage"}
+      - {name: HVBAT_CELL_V_24, start_byte: 46, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 24 voltage"}
+      - {name: HVBAT_CELL_V_25, start_byte: 48, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 25 voltage"}
+      - {name: HVBAT_CELL_V_26, start_byte: 50, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 26 voltage"}
+      - {name: HVBAT_CELL_V_27, start_byte: 52, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 27 voltage"}
+      - {name: HVBAT_CELL_V_28, start_byte: 54, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 28 voltage"}
+      - {name: HVBAT_CELL_V_29, start_byte: 56, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 29 voltage"}
+      - {name: HVBAT_CELL_V_30, start_byte: 58, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 30 voltage"}
+      - {name: HVBAT_CELL_V_31, start_byte: 60, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 31 voltage"}
+      - {name: HVBAT_CELL_V_32, start_byte: 62, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 32 voltage"}
+      - {name: HVBAT_CELL_V_33, start_byte: 64, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 33 voltage"}
+      - {name: HVBAT_CELL_V_34, start_byte: 66, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 34 voltage"}
+      - {name: HVBAT_CELL_V_35, start_byte: 68, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 35 voltage"}
+      - {name: HVBAT_CELL_V_36, start_byte: 70, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 36 voltage"}
+      - {name: HVBAT_CELL_V_37, start_byte: 72, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 37 voltage"}
+      - {name: HVBAT_CELL_V_38, start_byte: 74, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 38 voltage"}
+      - {name: HVBAT_CELL_V_39, start_byte: 76, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 39 voltage"}
+      - {name: HVBAT_CELL_V_40, start_byte: 78, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 40 voltage"}
+      - {name: HVBAT_CELL_V_41, start_byte: 80, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 41 voltage"}
+      - {name: HVBAT_CELL_V_42, start_byte: 82, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 42 voltage"}
+      - {name: HVBAT_CELL_V_43, start_byte: 84, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 43 voltage"}
+      - {name: HVBAT_CELL_V_44, start_byte: 86, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 44 voltage"}
+      - {name: HVBAT_CELL_V_45, start_byte: 88, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 45 voltage"}
+      - {name: HVBAT_CELL_V_46, start_byte: 90, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 46 voltage"}
+      - {name: HVBAT_CELL_V_47, start_byte: 92, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 47 voltage"}
+      - {name: HVBAT_CELL_V_48, start_byte: 94, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 48 voltage"}
+      - {name: HVBAT_CELL_V_49, start_byte: 96, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 49 voltage"}
+      - {name: HVBAT_CELL_V_50, start_byte: 98, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 50 voltage"}
+      - {name: HVBAT_CELL_V_51, start_byte: 100, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 51 voltage"}
+      - {name: HVBAT_CELL_V_52, start_byte: 102, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 52 voltage"}
+      - {name: HVBAT_CELL_V_53, start_byte: 104, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 53 voltage"}
+      - {name: HVBAT_CELL_V_54, start_byte: 106, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 54 voltage"}
+      - {name: HVBAT_CELL_V_55, start_byte: 108, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 55 voltage"}
+      - {name: HVBAT_CELL_V_56, start_byte: 110, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 56 voltage"}
+      - {name: HVBAT_CELL_V_57, start_byte: 112, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 57 voltage"}
+      - {name: HVBAT_CELL_V_58, start_byte: 114, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 58 voltage"}
+      - {name: HVBAT_CELL_V_59, start_byte: 116, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 59 voltage"}
+      - {name: HVBAT_CELL_V_60, start_byte: 118, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 60 voltage"}
+      - {name: HVBAT_CELL_V_61, start_byte: 120, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 61 voltage"}
+      - {name: HVBAT_CELL_V_62, start_byte: 122, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 62 voltage"}
+      - {name: HVBAT_CELL_V_63, start_byte: 124, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 63 voltage"}
+      - {name: HVBAT_CELL_V_64, start_byte: 126, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 64 voltage"}
+      - {name: HVBAT_CELL_V_65, start_byte: 128, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 65 voltage"}
+      - {name: HVBAT_CELL_V_66, start_byte: 130, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 66 voltage"}
+      - {name: HVBAT_CELL_V_67, start_byte: 132, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 67 voltage"}
+      - {name: HVBAT_CELL_V_68, start_byte: 134, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 68 voltage"}
+      - {name: HVBAT_CELL_V_69, start_byte: 136, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 69 voltage"}
+      - {name: HVBAT_CELL_V_70, start_byte: 138, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 70 voltage"}
+      - {name: HVBAT_CELL_V_71, start_byte: 140, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 71 voltage"}
+      - {name: HVBAT_CELL_V_72, start_byte: 142, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 72 voltage"}
+      - {name: HVBAT_CELL_V_73, start_byte: 144, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 73 voltage"}
+      - {name: HVBAT_CELL_V_74, start_byte: 146, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 74 voltage"}
+      - {name: HVBAT_CELL_V_75, start_byte: 148, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 75 voltage"}
+      - {name: HVBAT_CELL_V_76, start_byte: 150, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 76 voltage"}
+      - {name: HVBAT_CELL_V_77, start_byte: 152, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 77 voltage"}
+      - {name: HVBAT_CELL_V_78, start_byte: 154, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 78 voltage"}
+      - {name: HVBAT_CELL_V_79, start_byte: 156, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 79 voltage"}
+      - {name: HVBAT_CELL_V_80, start_byte: 158, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 80 voltage"}
+      - {name: HVBAT_CELL_V_81, start_byte: 160, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 81 voltage"}
+      - {name: HVBAT_CELL_V_82, start_byte: 162, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 82 voltage"}
+      - {name: HVBAT_CELL_V_83, start_byte: 164, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 83 voltage"}
+      - {name: HVBAT_CELL_V_84, start_byte: 166, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 84 voltage"}
+      - {name: HVBAT_CELL_V_85, start_byte: 168, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 85 voltage"}
+      - {name: HVBAT_CELL_V_86, start_byte: 170, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 86 voltage"}
+      - {name: HVBAT_CELL_V_87, start_byte: 172, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 87 voltage"}
+      - {name: HVBAT_CELL_V_88, start_byte: 174, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 88 voltage"}
+      - {name: HVBAT_CELL_V_89, start_byte: 176, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 89 voltage"}
+      - {name: HVBAT_CELL_V_90, start_byte: 178, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 90 voltage"}
+      - {name: HVBAT_CELL_V_91, start_byte: 180, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 91 voltage"}
+      - {name: HVBAT_CELL_V_92, start_byte: 182, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 92 voltage"}
+      - {name: HVBAT_CELL_V_93, start_byte: 184, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 93 voltage"}
+      - {name: HVBAT_CELL_V_94, start_byte: 186, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 94 voltage"}
+      - {name: HVBAT_CELL_V_95, start_byte: 188, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 95 voltage"}
+      - {name: HVBAT_CELL_V_96, start_byte: 190, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Cell 96 voltage"}
+  - ecu: BMS
+    tx_id: 0x748
+    rx_id: 0x7C8
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xE014
+    source_ref: vehicle/OVMS.V3/components/vehicle_maxus_euniq56/src/vehicle_me56.cpp#L82
+    signals:
+      - {name: HVBAT_SOC, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.01, offset: 0, unit: "%", description: "HV battery state of charge (BMS)"}
+  - ecu: BMS
+    tx_id: 0x748
+    rx_id: 0x7C8
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xE053
+    source_ref: vehicle/OVMS.V3/components/vehicle_maxus_euniq56/src/vehicle_me56.cpp#L83
+    signals:
+      - {name: HVBAT_SOH, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "%", description: "HV battery state of health (labelled 'SOH??' in source)"}
+  - ecu: BMS
+    tx_id: 0x748
+    rx_id: 0x7C8
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xE096
+    source_ref: vehicle/OVMS.V3/components/vehicle_maxus_euniq56/src/vehicle_me56.cpp#L84
+    signals:
+      - {name: HVBAT_SOC_RAW, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.01, offset: 0, unit: "%", description: "HV battery raw state of charge (BMS)"}

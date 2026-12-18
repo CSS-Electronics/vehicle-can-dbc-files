@@ -1,0 +1,107 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1216 ECU_4C0: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TP_RL_VALID m41125 : 27|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TP_RR_VALID m41125 : 26|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TP_FR_VALID m41125 : 25|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TP_FL_VALID m41125 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 2025 UDS_ECU_7E9: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ATF_T m1278 : 31|8@0+ (1.8,-40) [-40|419] "degF" Vector__XXX
+ SG_ GEAR m21763 : 27|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ GEAR_TARGET m21764 : 27|4@0+ (1,0) [0|15] "" Vector__XXX
+
+
+CM_ "UDS DBC for Maserati Ghibli. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Maserati-Ghibli (CC BY-SA 4.0).";
+CM_ BO_ 1216 "UDS responses from ECU (request ID 740). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1216 TP_RL_VALID "Rear left tire pressure, valid. Request 740 22 A0A5.";
+CM_ SG_ 1216 TP_RR_VALID "Rear right tire pressure, valid. Request 740 22 A0A5.";
+CM_ SG_ 1216 TP_FR_VALID "Front right tire pressure, valid. Request 740 22 A0A5.";
+CM_ SG_ 1216 TP_FL_VALID "Front left tire pressure, valid. Request 740 22 A0A5.";
+CM_ BO_ 2025 "UDS responses from ECU (request ID 7E1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2025 ATF_T "Transmission temperature. Request 7E1 22 04FE.";
+CM_ SG_ 2025 GEAR "Current gear. The automatic transmission gear. Request 7E1 22 5503.";
+CM_ SG_ 2025 GEAR_TARGET "Target gear. The target gear. Request 7E1 22 5504.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Maserati-Ghibli";
+BA_ "SignalIgnore" SG_ 1216 R 1;
+BA_ "SignalIgnore" SG_ 1216 S 1;
+BA_ "VFrameFormat" BO_ 1216 0;
+BA_ "TransportProtocolType" BO_ 1216 "ISOTP";
+BA_ "SignalIgnore" SG_ 2025 R 1;
+BA_ "SignalIgnore" SG_ 2025 S 1;
+BA_ "VFrameFormat" BO_ 2025 0;
+BA_ "TransportProtocolType" BO_ 2025 "ISOTP";
+VAL_ 1216 TP_RL_VALID 0 "No" 1 "Yes" ;
+VAL_ 1216 TP_RR_VALID 0 "No" 1 "Yes" ;
+VAL_ 1216 TP_FR_VALID 0 "No" 1 "Yes" ;
+VAL_ 1216 TP_FL_VALID 0 "No" 1 "Yes" ;
+VAL_ 2025 GEAR 0 "NEUTRAL" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" 10 "10" 11 "REVERSE" 13 "PARK" ;
+VAL_ 2025 GEAR_TARGET 0 "NEUTRAL" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" 10 "10" 11 "REAR" 13 "PARK" ;
+SG_MUL_VAL_ 1216 R S 98-98;
+SG_MUL_VAL_ 1216 TP_RL_VALID R 41125-41125;
+SG_MUL_VAL_ 1216 TP_RR_VALID R 41125-41125;
+SG_MUL_VAL_ 1216 TP_FR_VALID R 41125-41125;
+SG_MUL_VAL_ 1216 TP_FL_VALID R 41125-41125;
+SG_MUL_VAL_ 2025 R S 98-98;
+SG_MUL_VAL_ 2025 ATF_T R 1278-1278;
+SG_MUL_VAL_ 2025 GEAR R 21763-21763;
+SG_MUL_VAL_ 2025 GEAR_TARGET R 21764-21764;

@@ -1,0 +1,11 @@
+{
+"key":"kia-niro-ev",
+"make":"Kia",
+"model":"Niro EV",
+"years":[2019,2020,2021,2022,2023,2024,2025,2026],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2019":["0101","0121","0130","0131","015B"],"2021":["0131"],"2022":["0101","0121","0130","0131","015B"],"2023":["0101","0121","0130","0131","015B","019A"],"2024":["0101","0121","0130","0131","015B","019A"],"2026":["0101","0121","0130","0131","015B","019A"]},"request_ids_by_year":{"2019":["7DF"],"2021":["7DF"],"2022":["7DF"],"2023":["7DF"],"2024":["7DF"],"2026":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/kia-niro-ev/kia-niro-ev-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/kia-niro-ev/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":16,"requests":75,"signals":664,"signals_obd2":0,"signals_verified":425,"sources":["obdb"],"validation":"PASS"},
+"can":[{"source":"opendbc","name":"hyundai_can_generated","bus":"pt","platforms":["KIA_NIRO_EV"],"years":[2019,2020,2021,2022],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/hyundai_can_generated.dbc","excluded":false,"modified":true,"fixes":["CM_ <id> \"...\" without object type -> CM_ BO_ <id>","Sections put in the order of the DBC format (messages, comments, attributes, value tables)"],"messages":146,"signals":1325},{"source":"opendbc","name":"hyundai_canfd_generated","bus":"pt","platforms":["KIA_NIRO_EV_2ND_GEN"],"years":[2023,2024,2025],"variants":["with HDA II","without HDA II"],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/hyundai_canfd_generated.dbc","excluded":false,"modified":true,"fixes":["Sections put in the order of the DBC format (messages, comments, attributes, value tables)","SCC_CONTROL.ZEROS_10 dropped: Overlaps SCC_ObjSta (bits shared in the same frame)"],"messages":88,"signals":760}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Kia-Niro-EV","commit":"893f626c194a34dd924b2910da8894dd8694f88d","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

@@ -1,0 +1,11 @@
+{
+"key":"cupra-terramar",
+"make":"Cupra",
+"model":"Terramar",
+"years":[2024,2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2024":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","0151","0153","0154","0156","015E","0162"],"2025":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","0151","0153","0154","0156","015E","0162"]},"request_ids_by_year":{"2024":["18DB33F1"],"2025":["18DB33F1"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/cupra-terramar/cupra-terramar-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/cupra-terramar/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":7,"requests":54,"signals":84,"signals_obd2":0,"signals_verified":75,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Cupra-Terramar","commit":"442e6e93cd5e19b00890a69b42de3a09fec1b845","license":"CC-BY-SA-4.0"}]
+}

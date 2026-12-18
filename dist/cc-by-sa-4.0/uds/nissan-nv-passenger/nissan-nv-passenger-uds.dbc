@@ -1,0 +1,203 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1831 ECU_727: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TURN_SIGNAL_RIGHT m259 : 31|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TURN_SIGNAL_LEFT m259 : 30|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1845 ECU_735: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ YAW_RATE m257 : 31|16@0- (0.1,0) [-3276.8|3276.7] "deg" Vector__XXX
+ SG_ RADAR_DISTANCE m263 : 31|16@0+ (0.1,0) [0|6553.5] "m" Vector__XXX
+ SG_ RADAR_SPEED m264 : 31|16@0- (0.1,0) [-3276.8|3276.7] "m/s" Vector__XXX
+ SG_ STEER_ANGLE m272 : 31|16@0- (0.1,0) [-3276.8|3276.7] "deg" Vector__XXX
+
+BO_ 1888 ECU_760: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ABS_FL_VSS m4354 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ ABS_FR_VSS m4355 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ ABS_RL_VSS m4356 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ ABS_RR_VSS m4357 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ APP m4373 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ BRAKE_MC_P m4617 : 31|16@0+ (0.651041666667,0) [0|42666.015625] "" Vector__XXX
+
+BO_ 1892 ECU_764: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ AC_STATUS m16391 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ AAT m16392 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ ECT m62567 : 31|8@0+ (1,-40) [-39|215] "degC" Vector__XXX
+
+BO_ 1912 ECU_778: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ WHL_1_P m16 : 39|8@0+ (0.5,0) [0.5|127.5] "psi" Vector__XXX
+ SG_ WHL_2_P m16 : 47|8@0+ (0.5,0) [0.5|127.5] "psi" Vector__XXX
+ SG_ WHL_3_P m16 : 55|8@0+ (0.5,0) [0.5|127.5] "psi" Vector__XXX
+ SG_ WHL_4_P m16 : 63|8@0+ (0.5,0) [0.5|127.5] "psi" Vector__XXX
+
+BO_ 2024 UDS_Engine_7E8: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ F_RAT_ADJ_B2 m4388 : 31|8@0+ (1,-100) [-100|155] "%" Vector__XXX
+ SG_ CAM_ADV_ANG_B2 m4407 : 31|8@0+ (0.5,-64) [-64|63.5] "deg" Vector__XXX
+ SG_ CAM_VLV_DUTY_B2 m4409 : 31|8@0+ (0.390625,0) [0|99.609375] "%" Vector__XXX
+ SG_ MAF_V_B2 m4613 : 31|16@0+ (0.005,0) [0|327.675] "V" Vector__XXX
+ SG_ AC_COMP m4871 : 30|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ IDLE_CTRL_MODE m4871 : 25|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ COOLING_FAN_LOW m4883 : 26|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ COOLING_FAN_HIGH m4883 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+
+
+CM_ "UDS DBC for Nissan NV Passenger. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Nissan-NV-Passenger (CC BY-SA 4.0).";
+CM_ BO_ 1831 "UDS responses from ECU (request ID 707). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1831 TURN_SIGNAL_RIGHT "Right turn signal. Request 707 22 0103, unverified in source.";
+CM_ SG_ 1831 TURN_SIGNAL_LEFT "Left turn signal. Request 707 22 0103, unverified in source.";
+CM_ BO_ 1845 "UDS responses from ECU (request ID 723). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1845 YAW_RATE "Yaw rate. Request 723 22 0101, unverified in source.";
+CM_ SG_ 1845 RADAR_DISTANCE "Radar distance. Request 723 22 0107, unverified in source.";
+CM_ SG_ 1845 RADAR_SPEED "Relative speed. Request 723 22 0108, unverified in source.";
+CM_ SG_ 1845 STEER_ANGLE "Steering wheel angle. Negative values are clockwise, positive values are counter-clockwise. Request 723 22 0110, unverified in source.";
+CM_ BO_ 1888 "UDS responses from ECU (request ID 740). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1888 ABS_FL_VSS "Front left wheel speed. Request 740 22 1102, unverified in source.";
+CM_ SG_ 1888 ABS_FR_VSS "Front right wheel speed. Request 740 22 1103, unverified in source.";
+CM_ SG_ 1888 ABS_RL_VSS "Rear left wheel speed. Request 740 22 1104, unverified in source.";
+CM_ SG_ 1888 ABS_RR_VSS "Rear right wheel speed. Request 740 22 1105, unverified in source.";
+CM_ SG_ 1888 APP "Accelerator pedal position. Request 740 22 1115, unverified in source.";
+CM_ SG_ 1888 BRAKE_MC_P "Brake master cylinder pressure. Request 740 22 1209, unverified in source.";
+CM_ BO_ 1892 "UDS responses from ECU (request ID 744). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1892 AC_STATUS "Air conditioning status code. Request 744 22 4007, unverified in source.";
+CM_ SG_ 1892 AAT "Ambient air temperature. Request 744 22 4008, unverified in source.";
+CM_ SG_ 1892 ECT "Engine coolant temperature. Request 744 22 F467, unverified in source.";
+CM_ BO_ 1912 "UDS responses from ECU (request ID 758). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1912 WHL_1_P "Wheel 1 pressure. Request 758 21 10, unverified in source.";
+CM_ SG_ 1912 WHL_2_P "Wheel 2 pressure. Request 758 21 10, unverified in source.";
+CM_ SG_ 1912 WHL_3_P "Wheel 3 pressure. Request 758 21 10, unverified in source.";
+CM_ SG_ 1912 WHL_4_P "Wheel 4 pressure. Request 758 21 10, unverified in source.";
+CM_ BO_ 2024 "UDS responses from Engine (request ID 7E0). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2024 F_RAT_ADJ_B2 "Air/fuel ratio adjustment, bank 2. Request 7E0 22 1124, unverified in source.";
+CM_ SG_ 2024 CAM_ADV_ANG_B2 "Camshaft advance angle, bank 2. Request 7E0 22 1137, unverified in source.";
+CM_ SG_ 2024 CAM_VLV_DUTY_B2 "Camshaft valve duty, bank 2. Request 7E0 22 1139, unverified in source.";
+CM_ SG_ 2024 MAF_V_B2 "Mass air flow sensor voltage, bank 2. Request 7E0 22 1205, unverified in source.";
+CM_ SG_ 2024 AC_COMP "Air conditioning compressor. Request 7E0 22 1307, unverified in source.";
+CM_ SG_ 2024 IDLE_CTRL_MODE "Idle control mode. Request 7E0 22 1307, unverified in source.";
+CM_ SG_ 2024 COOLING_FAN_LOW "Cooling fan low. Request 7E0 22 1313, unverified in source.";
+CM_ SG_ 2024 COOLING_FAN_HIGH "Cooling fan high. Request 7E0 22 1313, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Nissan-NV-Passenger";
+BA_ "SignalIgnore" SG_ 1831 R 1;
+BA_ "SignalIgnore" SG_ 1831 S 1;
+BA_ "VFrameFormat" BO_ 1831 0;
+BA_ "TransportProtocolType" BO_ 1831 "ISOTP";
+BA_ "SignalIgnore" SG_ 1845 R 1;
+BA_ "SignalIgnore" SG_ 1845 S 1;
+BA_ "VFrameFormat" BO_ 1845 0;
+BA_ "TransportProtocolType" BO_ 1845 "ISOTP";
+BA_ "SignalIgnore" SG_ 1888 R 1;
+BA_ "SignalIgnore" SG_ 1888 S 1;
+BA_ "VFrameFormat" BO_ 1888 0;
+BA_ "TransportProtocolType" BO_ 1888 "ISOTP";
+BA_ "SignalIgnore" SG_ 1892 R 1;
+BA_ "SignalIgnore" SG_ 1892 S 1;
+BA_ "VFrameFormat" BO_ 1892 0;
+BA_ "TransportProtocolType" BO_ 1892 "ISOTP";
+BA_ "SignalIgnore" SG_ 1912 R21 1;
+BA_ "SignalIgnore" SG_ 1912 S 1;
+BA_ "VFrameFormat" BO_ 1912 0;
+BA_ "TransportProtocolType" BO_ 1912 "ISOTP";
+BA_ "SignalIgnore" SG_ 2024 R 1;
+BA_ "SignalIgnore" SG_ 2024 S 1;
+BA_ "VFrameFormat" BO_ 2024 0;
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+VAL_ 1831 TURN_SIGNAL_RIGHT 0 "Off" 1 "On" ;
+VAL_ 1831 TURN_SIGNAL_LEFT 0 "Off" 1 "On" ;
+SG_MUL_VAL_ 1831 R S 98-98;
+SG_MUL_VAL_ 1831 TURN_SIGNAL_RIGHT R 259-259;
+SG_MUL_VAL_ 1831 TURN_SIGNAL_LEFT R 259-259;
+SG_MUL_VAL_ 1845 R S 98-98;
+SG_MUL_VAL_ 1845 YAW_RATE R 257-257;
+SG_MUL_VAL_ 1845 RADAR_DISTANCE R 263-263;
+SG_MUL_VAL_ 1845 RADAR_SPEED R 264-264;
+SG_MUL_VAL_ 1845 STEER_ANGLE R 272-272;
+SG_MUL_VAL_ 1888 R S 98-98;
+SG_MUL_VAL_ 1888 ABS_FL_VSS R 4354-4354;
+SG_MUL_VAL_ 1888 ABS_FR_VSS R 4355-4355;
+SG_MUL_VAL_ 1888 ABS_RL_VSS R 4356-4356;
+SG_MUL_VAL_ 1888 ABS_RR_VSS R 4357-4357;
+SG_MUL_VAL_ 1888 APP R 4373-4373;
+SG_MUL_VAL_ 1888 BRAKE_MC_P R 4617-4617;
+SG_MUL_VAL_ 1892 R S 98-98;
+SG_MUL_VAL_ 1892 AC_STATUS R 16391-16391;
+SG_MUL_VAL_ 1892 AAT R 16392-16392;
+SG_MUL_VAL_ 1892 ECT R 62567-62567;
+SG_MUL_VAL_ 1912 R21 S 97-97;
+SG_MUL_VAL_ 1912 WHL_1_P R21 16-16;
+SG_MUL_VAL_ 1912 WHL_2_P R21 16-16;
+SG_MUL_VAL_ 1912 WHL_3_P R21 16-16;
+SG_MUL_VAL_ 1912 WHL_4_P R21 16-16;
+SG_MUL_VAL_ 2024 R S 98-98;
+SG_MUL_VAL_ 2024 F_RAT_ADJ_B2 R 4388-4388;
+SG_MUL_VAL_ 2024 CAM_ADV_ANG_B2 R 4407-4407;
+SG_MUL_VAL_ 2024 CAM_VLV_DUTY_B2 R 4409-4409;
+SG_MUL_VAL_ 2024 MAF_V_B2 R 4613-4613;
+SG_MUL_VAL_ 2024 AC_COMP R 4871-4871;
+SG_MUL_VAL_ 2024 IDLE_CTRL_MODE R 4871-4871;
+SG_MUL_VAL_ 2024 COOLING_FAN_LOW R 4883-4883;
+SG_MUL_VAL_ 2024 COOLING_FAN_HIGH R 4883-4883;

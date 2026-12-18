@@ -1,0 +1,7 @@
+* text=auto
+# Published files: keep every byte as the build wrote it (DBC files have CRLF line endings)
+dist/** -text
+LICENSES/** -text
+# Generated: GitHub collapses the diffs and leaves the files out of the language statistics
+dist/** linguist-generated
+reports/** linguist-generated

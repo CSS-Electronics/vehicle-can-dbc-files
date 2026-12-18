@@ -1,0 +1,11 @@
+{
+"key":"volvo-xc40-recharge",
+"make":"Volvo",
+"model":"XC40 Recharge",
+"years":[2021,2024],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2021":["010D","011C","0142","0146","0149","014A","0151","015B"],"2024":["010D","011C","0142","0146","0149","014A","0151","015B"]},"request_ids_by_year":{"2021":["18DB33F1"],"2024":["18DB33F1"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/volvo-xc40-recharge/volvo-xc40-recharge-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/volvo-xc40-recharge/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":12,"requests":94,"signals":107,"signals_obd2":2,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Volvo-XC40-Recharge","commit":"ee03d4e411e25f0c5cb24e2d2638c5141b4d1141","license":"CC-BY-SA-4.0"}]
+}

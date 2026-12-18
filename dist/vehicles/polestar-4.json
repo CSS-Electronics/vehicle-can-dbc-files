@@ -1,0 +1,11 @@
+{
+"key":"polestar-4",
+"make":"Polestar",
+"model":"4",
+"years":[2024,2025,2026],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/polestar-4/polestar-4-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/polestar-4/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":1,"requests":1,"signals":1,"signals_obd2":0,"signals_verified":1,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Polestar-4","commit":"0fa697f00d9444ded7e67d6670ec4eaa1e3310a0","license":"CC-BY-SA-4.0"}]
+}

@@ -1,0 +1,110 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1666 VCU_682: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ AMBIENT_TEMP m54324 : 31|8@0- (1,0) [-128|127] "degC" Vector__XXX
+ SG_ DCDC_TEMP m55502 : 39|8@0- (1,0) [-128|127] "degC" Vector__XXX
+ SG_ CHARGER_TEMP m55521 : 39|8@0- (1,0) [-128|127] "degC" Vector__XXX
+ SG_ HVBAT_TEMP m55535 : 31|8@0- (1,0) [-128|127] "degC" Vector__XXX
+
+BO_ 1684 BMS_694: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_VOLTAGE m55317 : 31|16@0+ (0.0625,0) [0|4095.9375] "V" Vector__XXX
+ SG_ HVBAT_CURRENT m55318 : 39|24@0+ (0.015625,-1200) [-1200|260943.984375] "A" Vector__XXX
+ SG_ HVBAT_SOH m55392 : 31|24@0+ (0.0625,-4096) [-4096|1044479.9375] "%" Vector__XXX
+ SG_ HVBAT_ENERGY m55397 : 31|16@0+ (0.015625,0) [0|1023.984375] "kWh" Vector__XXX
+ SG_ HVBAT_CELL_V_MIN m55407 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_MAX m55408 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+
+
+CM_ "UDS DBC for Fiat e-Doblo. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3 (MIT).";
+CM_ BO_ 1666 "UDS responses from VCU (request ID 6A2). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1666 AMBIENT_TEMP "Ambient temperature. Request 6A2 22 D434.";
+CM_ SG_ 1666 DCDC_TEMP "DC-DC converter temperature. Request 6A2 22 D8CE.";
+CM_ SG_ 1666 CHARGER_TEMP "On-board charger temperature. Request 6A2 22 D8E1.";
+CM_ SG_ 1666 HVBAT_TEMP "HV battery temperature. Request 6A2 22 D8EF.";
+CM_ BO_ 1684 "UDS responses from BMS (request ID 6B4). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1684 HVBAT_VOLTAGE "HV battery voltage. Request 6B4 22 D815.";
+CM_ SG_ 1684 HVBAT_CURRENT "HV battery current (raw / 64 - 1200). Request 6B4 22 D816.";
+CM_ SG_ 1684 HVBAT_SOH "HV battery state of health ((raw - 65536) / 16). Request 6B4 22 D860.";
+CM_ SG_ 1684 HVBAT_ENERGY "HV battery energy available. Request 6B4 22 D865.";
+CM_ SG_ 1684 HVBAT_CELL_V_MIN "Lowest cell voltage. Request 6B4 22 D86F.";
+CM_ SG_ 1684 HVBAT_CELL_V_MAX "Highest cell voltage. Request 6B4 22 D870.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3";
+BA_ "SignalIgnore" SG_ 1666 R 1;
+BA_ "SignalIgnore" SG_ 1666 S 1;
+BA_ "VFrameFormat" BO_ 1666 0;
+BA_ "TransportProtocolType" BO_ 1666 "ISOTP";
+BA_ "SignalIgnore" SG_ 1684 R 1;
+BA_ "SignalIgnore" SG_ 1684 S 1;
+BA_ "VFrameFormat" BO_ 1684 0;
+BA_ "TransportProtocolType" BO_ 1684 "ISOTP";
+SG_MUL_VAL_ 1666 R S 98-98;
+SG_MUL_VAL_ 1666 AMBIENT_TEMP R 54324-54324;
+SG_MUL_VAL_ 1666 DCDC_TEMP R 55502-55502;
+SG_MUL_VAL_ 1666 CHARGER_TEMP R 55521-55521;
+SG_MUL_VAL_ 1666 HVBAT_TEMP R 55535-55535;
+SG_MUL_VAL_ 1684 R S 98-98;
+SG_MUL_VAL_ 1684 HVBAT_VOLTAGE R 55317-55317;
+SG_MUL_VAL_ 1684 HVBAT_CURRENT R 55318-55318;
+SG_MUL_VAL_ 1684 HVBAT_SOH R 55392-55392;
+SG_MUL_VAL_ 1684 HVBAT_ENERGY R 55397-55397;
+SG_MUL_VAL_ 1684 HVBAT_CELL_V_MIN R 55407-55407;
+SG_MUL_VAL_ 1684 HVBAT_CELL_V_MAX R 55408-55408;

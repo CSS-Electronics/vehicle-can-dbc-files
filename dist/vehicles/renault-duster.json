@@ -1,0 +1,11 @@
+{
+"key":"renault-duster",
+"make":"Renault",
+"model":"Duster",
+"years":[2017],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2017":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0114","0115","011C","011F","0121","0123","0124","012E","012F","0130","0131","0133","0141","0142","0143","0144","0145","0146","0147"]},"request_ids_by_year":{"2017":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/renault-duster/renault-duster-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/renault-duster/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":2,"requests":111,"signals":120,"signals_obd2":1,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Renault-Duster","commit":"d115bc1c3b9586273eb13d2f84a269ba2835fb29","license":"CC-BY-SA-4.0"}]
+}

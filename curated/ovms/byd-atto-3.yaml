@@ -1,0 +1,75 @@
+# Hand-extracted from OVMS v3 vehicle module C++ code (poll tables + IncomingPollReply decoders).
+# start_byte = byte offset in the payload AFTER the response service + DID echo.
+# start_bit: 7 = MSB of the byte; big endian -> MSB of the value, little endian -> LSB of the value.
+source: ovms
+repo: openvehicles/Open-Vehicle-Monitoring-System-3
+commit: 230e2de9956b74dfb92371a4ce6de0aeeabc70b2
+license: MIT
+vehicle: {key: byd-atto-3, make: BYD, model: "Atto 3"}
+requests:
+  - ecu: BMS
+    tx_id: 0x7E7
+    rx_id: 0x7EF
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x0008
+    source_ref: vehicle/OVMS.V3/components/vehicle_byd_atto3/src/vehicle_byd_atto3.cpp#L111
+    signals:
+      - {name: HVBAT_VOLTAGE, start_byte: 0, start_bit: 0, length: 16, byte_order: little_endian, signed: false, scale: 1, offset: 0, unit: "V", description: "HV battery voltage"}
+  - ecu: BMS
+    tx_id: 0x7E7
+    rx_id: 0x7EF
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x0009
+    source_ref: vehicle/OVMS.V3/components/vehicle_byd_atto3/src/vehicle_byd_atto3.cpp#L112
+    signals:
+      - {name: HVBAT_CURRENT, start_byte: 0, start_bit: 0, length: 16, byte_order: little_endian, signed: false, scale: 0.1, offset: -500, unit: "A", description: "HV battery current ((raw - 5000) / 10)"}
+  - ecu: BMS
+    tx_id: 0x7E7
+    rx_id: 0x7EF
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x0005
+    source_ref: vehicle/OVMS.V3/components/vehicle_byd_atto3/src/vehicle_byd_atto3.cpp#L113
+    signals:
+      - {name: HVBAT_SOC, start_byte: 0, start_bit: 0, length: 8, byte_order: little_endian, signed: false, scale: 1, offset: 0, unit: "%", description: "HV battery state of charge"}
+  - ecu: BMS
+    tx_id: 0x7E7
+    rx_id: 0x7EF
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x002F
+    source_ref: vehicle/OVMS.V3/components/vehicle_byd_atto3/src/vehicle_byd_atto3.cpp#L114
+    signals:
+      - {name: HVBAT_TEMP_MIN, start_byte: 0, start_bit: 0, length: 8, byte_order: little_endian, signed: false, scale: 1, offset: -40, unit: "degC", description: "Lowest cell temperature"}
+  - ecu: BMS
+    tx_id: 0x7E7
+    rx_id: 0x7EF
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x0031
+    source_ref: vehicle/OVMS.V3/components/vehicle_byd_atto3/src/vehicle_byd_atto3.cpp#L115
+    signals:
+      - {name: HVBAT_TEMP_MAX, start_byte: 0, start_bit: 0, length: 8, byte_order: little_endian, signed: false, scale: 1, offset: -40, unit: "degC", description: "Highest cell temperature"}
+  - ecu: BMS
+    tx_id: 0x7E7
+    rx_id: 0x7EF
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x0032
+    source_ref: vehicle/OVMS.V3/components/vehicle_byd_atto3/src/vehicle_byd_atto3.cpp#L116
+    signals:
+      - {name: HVBAT_TEMP_AVG, start_byte: 0, start_bit: 0, length: 8, byte_order: little_endian, signed: false, scale: 1, offset: -40, unit: "degC", description: "Average battery pack temperature"}

@@ -1,0 +1,11 @@
+{
+"key":"honda-prologue",
+"make":"Honda",
+"model":"Prologue",
+"years":[2024,2025,2026],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2024":["0101","0103","0104","0105","0106","0107","0108","0109","010A","010B","010C","010D","010E","010F","0110","0111","0112","0113","0114","0115","0118","0119","011C","011E","011F","0121","012C","012D","012E","012F","0130","0131","0132","0133","013C","013D","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","0151","0152","015B","0167","017F","019A","019D","01A6"],"2025":["0101","0103","0104","0105","0106","0107","0108","0109","010A","010B","010C","010D","010E","010F","0110","0111","0112","0113","0114","0115","0118","0119","011C","011E","011F","0121","012C","012D","012E","012F","0130","0131","0132","0133","013C","013D","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","0152","017F","01A6"]},"request_ids_by_year":{"2024":["7DF","18DB33F1"],"2025":["18DB33F1"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/honda-prologue/honda-prologue-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/honda-prologue/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":5,"requests":25,"signals":30,"signals_obd2":0,"signals_verified":12,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[{"flag":"can-bus-security","years":"2024-2026","source":"opendbc docs/CARS.md","note":"Prologue 2024-26: CAN bus security (e.g. SecOC message authentication)"}],
+"sources":[{"source":"obdb","ref":"OBDb/Honda-Prologue","commit":"70b768b3a1230d74f919a3e0fa5a53658aeed0f9","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

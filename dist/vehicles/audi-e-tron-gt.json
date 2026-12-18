@@ -1,0 +1,11 @@
+{
+"key":"audi-e-tron-gt",
+"make":"Audi",
+"model":"e-tron GT",
+"years":[2022,2024],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2022":["0101","0104","0105","010C","010D","011C","011F","0121","0130","0131","0141","0142","0146","0149","014A","0151","015B"],"2024":["0101","0104","0105","010C","010D","011C","011F","0121","0130","0131","0141","0142","0146","0149","014A","0151"]},"request_ids_by_year":{"2022":["7DF"],"2024":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/audi-e-tron-gt/audi-e-tron-gt-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/audi-e-tron-gt/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":11,"requests":253,"signals":736,"signals_obd2":9,"signals_verified":701,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Audi-e-tron-GT","commit":"8e025f9eba21e4882be26ba1affa3f078a51cae9","license":"CC-BY-SA-4.0"}]
+}

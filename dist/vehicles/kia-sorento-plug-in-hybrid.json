@@ -1,0 +1,11 @@
+{
+"key":"kia-sorento-plug-in-hybrid",
+"make":"Kia",
+"model":"Sorento Plug-in Hybrid",
+"years":[2022,2023],
+"obd2":null,
+"uds":null,
+"can":[{"source":"opendbc","name":"hyundai_canfd_generated","bus":"pt","platforms":["KIA_SORENTO_HEV_4TH_GEN"],"years":[2022,2023],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/hyundai_canfd_generated.dbc","excluded":false,"modified":true,"fixes":["Sections put in the order of the DBC format (messages, comments, attributes, value tables)","SCC_CONTROL.ZEROS_10 dropped: Overlaps SCC_ObjSta (bits shared in the same frame)"],"messages":88,"signals":760}],
+"flags":[],
+"sources":[{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

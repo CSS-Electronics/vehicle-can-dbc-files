@@ -1,0 +1,11 @@
+{
+"key":"renault-kadjar",
+"make":"Renault",
+"model":"Kadjar",
+"years":[],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/renault-kadjar/renault-kadjar-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/renault-kadjar/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":1,"requests":1,"signals":1,"signals_obd2":0,"signals_verified":1,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Renault-Kadjar","commit":"e428494b38636526a040e45901ec0a43635301f8","license":"CC-BY-SA-4.0"}]
+}

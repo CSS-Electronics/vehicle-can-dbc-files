@@ -1,0 +1,11 @@
+{
+"key":"ford-puma",
+"make":"Ford",
+"model":"Puma",
+"years":[2021,2023,2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2021":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","0123","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146"],"2023":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","0123","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146","0149","014A"],"2025":["0101","0105","010D","011C","011F","0121","0130","0131","0133","0141","0142","0146","0149","014A","0167","019A","01A6","01AA"]},"request_ids_by_year":{"2021":["7DF"],"2023":["7DF"],"2025":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/ford-puma/ford-puma-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/ford-puma/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":5,"requests":202,"signals":197,"signals_obd2":19,"signals_verified":84,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Ford-Puma","commit":"df3df14255da2cf157b52cae0fbd02d62ad62ec1","license":"CC-BY-SA-4.0"}]
+}

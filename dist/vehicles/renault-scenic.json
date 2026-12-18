@@ -1,0 +1,11 @@
+{
+"key":"renault-scenic",
+"make":"Renault",
+"model":"Scenic",
+"years":[2006,2007,2018,2023,2024,2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2006":["0101","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0114","0115","011C","0121"],"2007":["0101","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0114","0115","011C","0121"],"2018":["0101","0104","0105","010B","010C","010D","010F","0110","0111","0113","011C","011E","011F","0121","0123","0124","012C","012D","0130","0131","0133","013C","013E","0141","0142","0145","0146","0149","014A","014C","014F","015C"],"2023":["0151","015B","019A","01B2","01BE"],"2024":["0151","015B","019A","01B2"],"2025":["0151","015B","019A","01B2"]},"request_ids_by_year":{"2006":["7DF"],"2007":["7DF"],"2018":["7DF"],"2023":["18DB33F1"],"2024":["18DB33F1"],"2025":["18DB33F1"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/renault-scenic/renault-scenic-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/renault-scenic/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":10,"requests":316,"signals":343,"signals_obd2":1,"signals_verified":204,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Renault-Scenic","commit":"d37b904547482ea6cdccbee56b529e57bad1cd70","license":"CC-BY-SA-4.0"}]
+}

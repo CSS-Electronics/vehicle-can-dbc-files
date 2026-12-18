@@ -1,0 +1,11 @@
+{
+"key":"mazda-cx-7",
+"make":"Mazda",
+"model":"CX-7",
+"years":[2007,2009],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2007":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","0123","012C","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143"],"2009":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","0123","012C","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143"]},"request_ids_by_year":{"2007":["7DF"],"2009":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mazda-cx-7/mazda-cx-7-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/mazda-cx-7/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":3,"requests":108,"signals":117,"signals_obd2":25,"signals_verified":62,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Mazda-CX-7","commit":"d9a7299c0a7a30261b119adc1ef1e629edf0c2d3","license":"CC-BY-SA-4.0"}]
+}

@@ -1,0 +1,11 @@
+{
+"key":"kia-sonet",
+"make":"Kia",
+"model":"Sonet",
+"years":[2026],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2026":["0101","0103","0104","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","012E","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146","0147","0149"]},"request_ids_by_year":{"2026":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/kia-sonet/kia-sonet-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/kia-sonet/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":15,"requests":99,"signals":448,"signals_obd2":0,"signals_verified":98,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Kia-Sonet","commit":"3c7fe48bec85979a0ed6096bd07f17bac809c4af","license":"CC-BY-SA-4.0"}]
+}

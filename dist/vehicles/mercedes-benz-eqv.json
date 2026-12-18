@@ -1,0 +1,11 @@
+{
+"key":"mercedes-benz-eqv",
+"make":"Mercedes-Benz",
+"model":"EQV",
+"years":[2024],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mercedes-benz-eqv/mercedes-benz-eqv-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/mercedes-benz-eqv/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":1,"requests":20,"signals":20,"signals_obd2":0,"signals_verified":6,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Mercedes-Benz-EQV","commit":"9e6f6cb9ecceec3d615383d07ae54c6d14a5cb98","license":"CC-BY-SA-4.0"}]
+}

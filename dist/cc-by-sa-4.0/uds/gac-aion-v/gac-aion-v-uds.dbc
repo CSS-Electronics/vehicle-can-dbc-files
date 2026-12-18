@@ -1,0 +1,703 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1952 BodyControl_7A0: 11 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TIRE_1_PRESSURE m4607 : 31|8@0+ (0.2,0) [0|51] "psi" Vector__XXX
+ SG_ TIRE_1_TEMPERATURE m4607 : 39|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ TIRE_2_PRESSURE m4607 : 47|8@0+ (0.2,0) [0|51] "psi" Vector__XXX
+ SG_ TIRE_2_TEMPERATURE m4607 : 55|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ TIRE_3_PRESSURE m4607 : 63|8@0+ (0.2,0) [0|51] "psi" Vector__XXX
+ SG_ TIRE_3_TEMPERATURE m4607 : 71|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ TIRE_4_PRESSURE m4607 : 79|8@0+ (0.2,0) [0|51] "psi" Vector__XXX
+ SG_ TIRE_4_TEMPERATURE m4607 : 87|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+
+BO_ 2026 UDS_Battery_7EA: 227 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BMS_SUPPLY_V m4096 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ CELL_MAX_INDEX m4353 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CELL_MIN_INDEX m4355 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ PACK_V_COPY m4357 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ CELL_SUM_V m4358 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ CELL_CHARGE_AVG m4372 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ TEMP_MAX_INDEX m4373 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TEMP_MIN_INDEX m4374 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ SOC m4378 : 31|16@0+ (1,0) [0|65535] "%" Vector__XXX
+ SG_ SOH m4382 : 31|16@0+ (1,0) [0|65535] "%" Vector__XXX
+ SG_ CC2_V m4406 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ ENERGY_IN m4429 : 31|24@0+ (0.1,0) [0|1677721.5] "kWh" Vector__XXX
+ SG_ TEMP_SENSOR_001 m4432 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_002 m4432 : 39|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_003 m4432 : 47|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_004 m4432 : 55|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_005 m4432 : 63|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_006 m4432 : 71|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_007 m4432 : 79|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_008 m4432 : 87|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_009 m4432 : 95|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_010 m4432 : 103|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_011 m4432 : 111|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_012 m4432 : 119|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_013 m4432 : 127|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_014 m4432 : 135|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_015 m4432 : 143|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_016 m4432 : 151|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_017 m4432 : 159|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_018 m4432 : 167|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_019 m4432 : 175|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_020 m4432 : 183|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_021 m4432 : 191|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_022 m4432 : 199|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_023 m4432 : 207|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TEMP_SENSOR_024 m4432 : 215|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CELL_001 m4433 : 31|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_002 m4433 : 47|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_003 m4433 : 63|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_004 m4433 : 79|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_005 m4433 : 95|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_006 m4433 : 111|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_007 m4433 : 127|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_008 m4433 : 143|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_009 m4433 : 159|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_010 m4433 : 175|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_011 m4433 : 191|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_012 m4433 : 207|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_013 m4433 : 223|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_014 m4433 : 239|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_015 m4433 : 255|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_016 m4433 : 271|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_017 m4433 : 287|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_018 m4433 : 303|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_019 m4433 : 319|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_020 m4433 : 335|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_021 m4433 : 351|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_022 m4433 : 367|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_023 m4433 : 383|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_024 m4433 : 399|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_025 m4433 : 415|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_026 m4433 : 431|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_027 m4433 : 447|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_028 m4433 : 463|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_029 m4433 : 479|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_030 m4433 : 495|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_031 m4433 : 511|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_032 m4433 : 527|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_033 m4433 : 543|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_034 m4433 : 559|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_035 m4433 : 575|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_036 m4433 : 591|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_037 m4433 : 607|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_038 m4433 : 623|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_039 m4433 : 639|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_040 m4433 : 655|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_041 m4433 : 671|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_042 m4433 : 687|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_043 m4433 : 703|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_044 m4433 : 719|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_045 m4433 : 735|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_046 m4433 : 751|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_047 m4433 : 767|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_048 m4433 : 783|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_049 m4433 : 799|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_050 m4433 : 815|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_051 m4433 : 831|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_052 m4433 : 847|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_053 m4433 : 863|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_054 m4433 : 879|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_055 m4433 : 895|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_056 m4433 : 911|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_057 m4433 : 927|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_058 m4433 : 943|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_059 m4433 : 959|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_060 m4433 : 975|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_061 m4433 : 991|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_062 m4433 : 1007|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_063 m4433 : 1023|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_064 m4433 : 1039|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_065 m4433 : 1055|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_066 m4433 : 1071|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_067 m4433 : 1087|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_068 m4433 : 1103|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_069 m4433 : 1119|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_070 m4433 : 1135|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_071 m4433 : 1151|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_072 m4433 : 1167|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_073 m4433 : 1183|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_074 m4433 : 1199|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_075 m4433 : 1215|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_076 m4433 : 1231|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_077 m4433 : 1247|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_078 m4433 : 1263|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_079 m4433 : 1279|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_080 m4433 : 1295|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_081 m4433 : 1311|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_082 m4433 : 1327|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_083 m4433 : 1343|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_084 m4433 : 1359|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_085 m4433 : 1375|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_086 m4433 : 1391|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_087 m4433 : 1407|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_088 m4433 : 1423|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_089 m4433 : 1439|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_090 m4433 : 1455|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_091 m4433 : 1471|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_092 m4433 : 1487|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_093 m4433 : 1503|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_094 m4433 : 1519|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_095 m4433 : 1535|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_096 m4433 : 1551|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_097 m4433 : 1567|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_098 m4433 : 1583|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_099 m4433 : 1599|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_100 m4433 : 1615|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_101 m4433 : 1631|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_102 m4433 : 1647|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_103 m4433 : 1663|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_104 m4433 : 1679|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_105 m4433 : 1695|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_106 m4433 : 1711|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_107 m4433 : 1727|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_108 m4433 : 1743|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_109 m4433 : 1759|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_110 m4433 : 1775|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_111 m4433 : 1791|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_112 m4433 : 1807|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ RAW_7E2_117D m4477 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CONTROLLER_TEMP_001 m4480 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CONTROLLER_TEMP_002 m4480 : 39|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CONTROLLER_TEMP_003 m4480 : 47|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CONTROLLER_TEMP_004 m4480 : 55|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CONTROLLER_TEMP_005 m4480 : 63|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CONTROLLER_TEMP_006 m4480 : 71|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CONTROLLER_TEMP_007 m4480 : 79|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CONTROLLER_TEMP_008 m4480 : 87|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CONTROLLER_TEMP_009 m4480 : 95|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CONTROLLER_TEMP_010 m4480 : 103|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CONTROLLER_TEMP_011 m4480 : 111|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CONTROLLER_TEMP_012 m4480 : 119|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CONTROLLER_TEMP_013 m4480 : 127|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CONTROLLER_TEMP_014 m4480 : 135|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CONTROLLER_TEMP_015 m4480 : 143|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CONTROLLER_TEMP_016 m4480 : 151|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CONTROLLER_TEMP_MAX m4481 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CONTROLLER_TEMP_MIN m4482 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CONTROLLER_TEMP_AVG m4483 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CONTROLLER_MAX_INDEX m4484 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ENERGY_OUT m4489 : 31|24@0+ (0.1,0) [0|1677721.5] "kWh" Vector__XXX
+ SG_ RAW_7E2_1400 m5120 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ PACK_V m5121 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ RAW_7E2_1402 m5122 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_7E2_1404 m5124 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ SOC_COPY m5150 : 31|16@0+ (1,0) [0|65535] "%" Vector__XXX
+ SG_ CELL_MAX_MV m8224 : 31|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_MIN_MV m8226 : 31|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ CELL_AVG_MV m8227 : 31|16@0+ (1,-5000) [-5000|60535] "mV" Vector__XXX
+ SG_ BAT_TEMP_MAX m8228 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ BAT_TEMP_MIN m8230 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+
+BO_ 2027 UDS_VehicleControl_7EB: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ VCU_SUPPLY_V m4096 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ VCU_PACK_V m5186 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ MOTOR_TEMP_1 m5197 : 31|16@0+ (1,-40) [-40|65495] "degC" Vector__XXX
+ SG_ MOTOR_TEMP_2 m5198 : 31|16@0+ (1,-40) [-40|65495] "degC" Vector__XXX
+ SG_ VCU_SOC m5227 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ WHEEL_SPEED_1 m5239 : 31|16@0+ (0.005,0) [0|327.675] "km/h" Vector__XXX
+ SG_ WHEEL_SPEED_2 m5240 : 31|16@0+ (0.005,0) [0|327.675] "km/h" Vector__XXX
+ SG_ WHEEL_SPEED_3 m5241 : 31|16@0+ (0.005,0) [0|327.675] "km/h" Vector__XXX
+ SG_ WHEEL_SPEED_4 m5242 : 31|16@0+ (0.005,0) [0|327.675] "km/h" Vector__XXX
+ SG_ RAW_7E3_2313 m8979 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2028 UDS_Motor_7EC: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MOTOR_SUPPLY_V m4096 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ INVERTER_V m4352 : 31|16@0+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ MOTOR_TEMP_COPY m4356 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+
+
+CM_ "UDS DBC for GAC Aion V. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/GAC-Aion-V (CC BY-SA 4.0).";
+CM_ BO_ 1952 "UDS responses from BodyControl (request ID 720). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1952 TIRE_1_PRESSURE "Tire channel 1 pressure. TPMS pressure (psi); channel 1 mapped to front left. Values may update only while driving. Request 720 22 11FF.";
+CM_ SG_ 1952 TIRE_1_TEMPERATURE "Tire channel 1 temperature. TPMS temperature (C); channel 1 mapped to front left. Values may update only while driving. Request 720 22 11FF.";
+CM_ SG_ 1952 TIRE_2_PRESSURE "Tire channel 2 pressure. TPMS pressure (psi); channel 2 mapped to rear right. Values may update only while driving. Request 720 22 11FF.";
+CM_ SG_ 1952 TIRE_2_TEMPERATURE "Tire channel 2 temperature. TPMS temperature (C); channel 2 mapped to rear right. Values may update only while driving. Request 720 22 11FF.";
+CM_ SG_ 1952 TIRE_3_PRESSURE "Tire channel 3 pressure. TPMS pressure (psi); channel 3 mapped to front right. Values may update only while driving. Request 720 22 11FF.";
+CM_ SG_ 1952 TIRE_3_TEMPERATURE "Tire channel 3 temperature. TPMS temperature (C); channel 3 mapped to front right. Values may update only while driving. Request 720 22 11FF.";
+CM_ SG_ 1952 TIRE_4_PRESSURE "Tire channel 4 pressure. TPMS pressure (psi); channel 4 mapped to rear left. Values may update only while driving. Request 720 22 11FF.";
+CM_ SG_ 1952 TIRE_4_TEMPERATURE "Tire channel 4 temperature. TPMS temperature (C); channel 4 mapped to rear left. Values may update only while driving. Request 720 22 11FF.";
+CM_ BO_ 2026 "UDS responses from Battery (request ID 7E2). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2026 BMS_SUPPLY_V "Battery management system 12 V supply voltage. BMS 12 V supply voltage; not a standalone 12 V battery health test. Tested on two Aion V vehicles from different countries. Request 7E2 22 1000.";
+CM_ SG_ 2026 CELL_MAX_INDEX "Highest-voltage cell reported index. Raw index of the highest-voltage cell; indexing base unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1101.";
+CM_ SG_ 2026 CELL_MIN_INDEX "Lowest-voltage cell reported index. Raw index of the lowest-voltage cell; indexing base unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1103.";
+CM_ SG_ 2026 PACK_V_COPY "Battery pack voltage, second reading. Secondary BMS reading of high-voltage battery voltage. Tested on two Aion V vehicles from different countries. Request 7E2 22 1105.";
+CM_ SG_ 2026 CELL_SUM_V "Sum of cell voltages. Sum of cell voltages reported by the BMS. Request 7E2 22 1106.";
+CM_ SG_ 2026 CELL_CHARGE_AVG "Average cell charge. Average cell charge reported by the BMS; not the dashboard SOC. Request 7E2 22 1114.";
+CM_ SG_ 2026 TEMP_MAX_INDEX "Hottest battery sensor reported index. Raw index of the hottest battery temperature sensor; indexing base unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1115.";
+CM_ SG_ 2026 TEMP_MIN_INDEX "Coolest battery sensor reported index. Raw index of the coolest battery temperature sensor; indexing base unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1116.";
+CM_ SG_ 2026 SOC "Displayed battery state of charge. Dashboard state of charge (SOC). Request 7E2 22 111A.";
+CM_ SG_ 2026 SOH "Battery state of health. BMS state of health (DID 111E). Medium-high confidence; not a direct capacity measurement. More tests are needed. Request 7E2 22 111E.";
+CM_ SG_ 2026 CC2_V "Charging plug CC2 detection voltage. Charging connector CC2 detection voltage. Tested on two Aion V vehicles from different countries. Request 7E2 22 1136.";
+CM_ SG_ 2026 ENERGY_IN "Lifetime battery energy charged. Cumulative energy charged into the battery (kWh). Tested on two Aion V vehicles from different countries. Request 7E2 22 114D.";
+CM_ SG_ 2026 TEMP_SENSOR_001 "Battery temperature slot 1. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_002 "Battery temperature slot 2. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_003 "Battery temperature slot 3. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_004 "Battery temperature slot 4. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_005 "Battery temperature slot 5. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_006 "Battery temperature slot 6. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_007 "Battery temperature slot 7. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_008 "Battery temperature slot 8. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_009 "Battery temperature slot 9. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_010 "Battery temperature slot 10. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_011 "Battery temperature slot 11. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_012 "Battery temperature slot 12. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_013 "Battery temperature slot 13. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_014 "Battery temperature slot 14. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_015 "Battery temperature slot 15. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_016 "Battery temperature slot 16. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_017 "Battery temperature slot 17. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_018 "Battery temperature slot 18. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_019 "Battery temperature slot 19. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_020 "Battery temperature slot 20. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_021 "Battery temperature slot 21. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_022 "Battery temperature slot 22. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_023 "Battery temperature slot 23. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 TEMP_SENSOR_024 "Battery temperature slot 24. Battery temperature sensor slot; 24 populated slots in a 54-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1150.";
+CM_ SG_ 2026 CELL_001 "Cell voltage slot 1. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_002 "Cell voltage slot 2. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_003 "Cell voltage slot 3. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_004 "Cell voltage slot 4. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_005 "Cell voltage slot 5. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_006 "Cell voltage slot 6. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_007 "Cell voltage slot 7. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_008 "Cell voltage slot 8. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_009 "Cell voltage slot 9. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_010 "Cell voltage slot 10. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_011 "Cell voltage slot 11. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_012 "Cell voltage slot 12. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_013 "Cell voltage slot 13. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_014 "Cell voltage slot 14. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_015 "Cell voltage slot 15. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_016 "Cell voltage slot 16. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_017 "Cell voltage slot 17. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_018 "Cell voltage slot 18. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_019 "Cell voltage slot 19. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_020 "Cell voltage slot 20. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_021 "Cell voltage slot 21. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_022 "Cell voltage slot 22. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_023 "Cell voltage slot 23. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_024 "Cell voltage slot 24. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_025 "Cell voltage slot 25. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_026 "Cell voltage slot 26. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_027 "Cell voltage slot 27. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_028 "Cell voltage slot 28. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_029 "Cell voltage slot 29. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_030 "Cell voltage slot 30. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_031 "Cell voltage slot 31. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_032 "Cell voltage slot 32. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_033 "Cell voltage slot 33. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_034 "Cell voltage slot 34. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_035 "Cell voltage slot 35. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_036 "Cell voltage slot 36. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_037 "Cell voltage slot 37. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_038 "Cell voltage slot 38. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_039 "Cell voltage slot 39. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_040 "Cell voltage slot 40. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_041 "Cell voltage slot 41. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_042 "Cell voltage slot 42. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_043 "Cell voltage slot 43. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_044 "Cell voltage slot 44. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_045 "Cell voltage slot 45. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_046 "Cell voltage slot 46. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_047 "Cell voltage slot 47. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_048 "Cell voltage slot 48. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_049 "Cell voltage slot 49. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_050 "Cell voltage slot 50. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_051 "Cell voltage slot 51. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_052 "Cell voltage slot 52. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_053 "Cell voltage slot 53. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_054 "Cell voltage slot 54. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_055 "Cell voltage slot 55. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_056 "Cell voltage slot 56. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_057 "Cell voltage slot 57. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_058 "Cell voltage slot 58. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_059 "Cell voltage slot 59. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_060 "Cell voltage slot 60. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_061 "Cell voltage slot 61. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_062 "Cell voltage slot 62. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_063 "Cell voltage slot 63. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_064 "Cell voltage slot 64. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_065 "Cell voltage slot 65. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_066 "Cell voltage slot 66. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_067 "Cell voltage slot 67. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_068 "Cell voltage slot 68. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_069 "Cell voltage slot 69. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_070 "Cell voltage slot 70. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_071 "Cell voltage slot 71. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_072 "Cell voltage slot 72. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_073 "Cell voltage slot 73. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_074 "Cell voltage slot 74. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_075 "Cell voltage slot 75. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_076 "Cell voltage slot 76. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_077 "Cell voltage slot 77. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_078 "Cell voltage slot 78. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_079 "Cell voltage slot 79. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_080 "Cell voltage slot 80. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_081 "Cell voltage slot 81. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_082 "Cell voltage slot 82. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_083 "Cell voltage slot 83. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_084 "Cell voltage slot 84. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_085 "Cell voltage slot 85. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_086 "Cell voltage slot 86. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_087 "Cell voltage slot 87. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_088 "Cell voltage slot 88. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_089 "Cell voltage slot 89. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_090 "Cell voltage slot 90. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_091 "Cell voltage slot 91. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_092 "Cell voltage slot 92. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_093 "Cell voltage slot 93. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_094 "Cell voltage slot 94. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_095 "Cell voltage slot 95. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_096 "Cell voltage slot 96. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_097 "Cell voltage slot 97. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_098 "Cell voltage slot 98. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_099 "Cell voltage slot 99. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_100 "Cell voltage slot 100. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_101 "Cell voltage slot 101. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_102 "Cell voltage slot 102. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_103 "Cell voltage slot 103. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_104 "Cell voltage slot 104. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_105 "Cell voltage slot 105. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_106 "Cell voltage slot 106. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_107 "Cell voltage slot 107. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_108 "Cell voltage slot 108. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_109 "Cell voltage slot 109. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_110 "Cell voltage slot 110. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_111 "Cell voltage slot 111. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 CELL_112 "Cell voltage slot 112. Battery cell voltage slot; 112 populated slots in a 300-byte response. Physical cell order unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1151.";
+CM_ SG_ 2026 RAW_7E2_117D "Raw first byte of 7E2 22 117D. Captured to learn this reply's layout. Candidate: high voltage battery inlet temperature. Request 7E2 22 117D, unverified in source.";
+CM_ SG_ 2026 CONTROLLER_TEMP_001 "Battery controller temperature slot 1. Battery controller temperature slot; 16 slots in a 32-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1180.";
+CM_ SG_ 2026 CONTROLLER_TEMP_002 "Battery controller temperature slot 2. Battery controller temperature slot; 16 slots in a 32-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1180.";
+CM_ SG_ 2026 CONTROLLER_TEMP_003 "Battery controller temperature slot 3. Battery controller temperature slot; 16 slots in a 32-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1180.";
+CM_ SG_ 2026 CONTROLLER_TEMP_004 "Battery controller temperature slot 4. Battery controller temperature slot; 16 slots in a 32-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1180.";
+CM_ SG_ 2026 CONTROLLER_TEMP_005 "Battery controller temperature slot 5. Battery controller temperature slot; 16 slots in a 32-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1180.";
+CM_ SG_ 2026 CONTROLLER_TEMP_006 "Battery controller temperature slot 6. Battery controller temperature slot; 16 slots in a 32-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1180.";
+CM_ SG_ 2026 CONTROLLER_TEMP_007 "Battery controller temperature slot 7. Battery controller temperature slot; 16 slots in a 32-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1180.";
+CM_ SG_ 2026 CONTROLLER_TEMP_008 "Battery controller temperature slot 8. Battery controller temperature slot; 16 slots in a 32-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1180.";
+CM_ SG_ 2026 CONTROLLER_TEMP_009 "Battery controller temperature slot 9. Battery controller temperature slot; 16 slots in a 32-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1180.";
+CM_ SG_ 2026 CONTROLLER_TEMP_010 "Battery controller temperature slot 10. Battery controller temperature slot; 16 slots in a 32-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1180.";
+CM_ SG_ 2026 CONTROLLER_TEMP_011 "Battery controller temperature slot 11. Battery controller temperature slot; 16 slots in a 32-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1180.";
+CM_ SG_ 2026 CONTROLLER_TEMP_012 "Battery controller temperature slot 12. Battery controller temperature slot; 16 slots in a 32-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1180.";
+CM_ SG_ 2026 CONTROLLER_TEMP_013 "Battery controller temperature slot 13. Battery controller temperature slot; 16 slots in a 32-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1180.";
+CM_ SG_ 2026 CONTROLLER_TEMP_014 "Battery controller temperature slot 14. Battery controller temperature slot; 16 slots in a 32-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1180.";
+CM_ SG_ 2026 CONTROLLER_TEMP_015 "Battery controller temperature slot 15. Battery controller temperature slot; 16 slots in a 32-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1180.";
+CM_ SG_ 2026 CONTROLLER_TEMP_016 "Battery controller temperature slot 16. Battery controller temperature slot; 16 slots in a 32-byte response. Physical position unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1180.";
+CM_ SG_ 2026 CONTROLLER_TEMP_MAX "Highest battery controller temperature. Highest battery controller temperature (C). Request 7E2 22 1181.";
+CM_ SG_ 2026 CONTROLLER_TEMP_MIN "Lowest battery controller temperature. Lowest battery controller temperature (C). Request 7E2 22 1182.";
+CM_ SG_ 2026 CONTROLLER_TEMP_AVG "Average battery controller temperature. Average battery controller temperature (C). Request 7E2 22 1183.";
+CM_ SG_ 2026 CONTROLLER_MAX_INDEX "Hottest battery controller reported index. Raw index of the hottest battery controller; indexing base unverified. Tested on two Aion V vehicles from different countries. Request 7E2 22 1184.";
+CM_ SG_ 2026 ENERGY_OUT "Lifetime battery energy discharged. Cumulative energy discharged from the battery (kWh). Tested on two Aion V vehicles from different countries. Request 7E2 22 1189.";
+CM_ SG_ 2026 RAW_7E2_1400 "Raw first byte of 7E2 22 1400. Captured to learn this reply's layout. Candidate: odometer. Request 7E2 22 1400, unverified in source.";
+CM_ SG_ 2026 PACK_V "Battery pack voltage. BMS-reported high-voltage battery voltage. Request 7E2 22 1401.";
+CM_ SG_ 2026 RAW_7E2_1402 "Raw first byte of 7E2 22 1402. Captured to learn this reply's layout. Candidate: high voltage battery remaining energy. Request 7E2 22 1402, unverified in source.";
+CM_ SG_ 2026 RAW_7E2_1404 "Raw first byte of 7E2 22 1404. Captured to learn this reply's layout. Candidate: high voltage battery current. Request 7E2 22 1404, unverified in source.";
+CM_ SG_ 2026 SOC_COPY "Battery state of charge, second reading. Secondary BMS state-of-charge reading. Request 7E2 22 141E.";
+CM_ SG_ 2026 CELL_MAX_MV "Highest cell voltage. Highest battery cell voltage (mV). Request 7E2 22 2020.";
+CM_ SG_ 2026 CELL_MIN_MV "Lowest cell voltage. Lowest battery cell voltage (mV). Request 7E2 22 2022.";
+CM_ SG_ 2026 CELL_AVG_MV "Average cell voltage. Average battery cell voltage (mV). Request 7E2 22 2023.";
+CM_ SG_ 2026 BAT_TEMP_MAX "Highest battery temperature. Highest battery temperature (C). Request 7E2 22 2024.";
+CM_ SG_ 2026 BAT_TEMP_MIN "Lowest battery temperature. Lowest battery temperature (C). Request 7E2 22 2026.";
+CM_ BO_ 2027 "UDS responses from VehicleControl (request ID 7E3). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2027 VCU_SUPPLY_V "Vehicle control unit 12 V supply voltage. Vehicle control unit 12 V supply voltage. Tested on two Aion V vehicles from different countries. Request 7E3 22 1000.";
+CM_ SG_ 2027 VCU_PACK_V "Vehicle control unit battery pack voltage. Traction battery voltage reported by the vehicle control unit. Request 7E3 22 1442.";
+CM_ SG_ 2027 MOTOR_TEMP_1 "Drive motor temperature 1. Motor temperature sensor 1 (C). Tested on two Aion V vehicles from different countries. Request 7E3 22 144D.";
+CM_ SG_ 2027 MOTOR_TEMP_2 "Drive motor temperature 2. Motor temperature sensor 2 (C). Tested on two Aion V vehicles from different countries. Request 7E3 22 144E.";
+CM_ SG_ 2027 VCU_SOC "Vehicle control unit battery state of charge. State of charge reported by the vehicle control unit. Tested on two Aion V vehicles from different countries. Request 7E3 22 146B.";
+CM_ SG_ 2027 WHEEL_SPEED_1 "Wheel speed channel 1. Wheel speed channel; physical wheel position unverified. Request 7E3 22 1477.";
+CM_ SG_ 2027 WHEEL_SPEED_2 "Wheel speed channel 2. Wheel speed channel; physical wheel position unverified. Request 7E3 22 1478.";
+CM_ SG_ 2027 WHEEL_SPEED_3 "Wheel speed channel 3. Wheel speed channel; physical wheel position unverified. Request 7E3 22 1479.";
+CM_ SG_ 2027 WHEEL_SPEED_4 "Wheel speed channel 4. Wheel speed channel; physical wheel position unverified. Request 7E3 22 147A.";
+CM_ SG_ 2027 RAW_7E3_2313 "Raw first byte of 7E3 22 2313. Captured to learn this reply's layout. Candidate: high voltage battery voltage. Request 7E3 22 2313, unverified in source.";
+CM_ BO_ 2028 "UDS responses from Motor (request ID 7E4). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2028 MOTOR_SUPPLY_V "Motor controller 12 V supply voltage. Motor controller 12 V supply voltage. Tested on two Aion V vehicles from different countries. Request 7E4 22 1000.";
+CM_ SG_ 2028 INVERTER_V "Inverter DC bus voltage. Traction inverter voltage. Tested on two Aion V vehicles from different countries. Request 7E4 22 1100.";
+CM_ SG_ 2028 MOTOR_TEMP_COPY "Motor or inverter temperature, second reading. Secondary motor temperature reading (C). Tested on two Aion V vehicles from different countries. Request 7E4 22 1104.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/GAC-Aion-V";
+BA_ "SignalIgnore" SG_ 1952 R 1;
+BA_ "SignalIgnore" SG_ 1952 S 1;
+BA_ "VFrameFormat" BO_ 1952 0;
+BA_ "TransportProtocolType" BO_ 1952 "ISOTP";
+BA_ "SignalIgnore" SG_ 2026 R 1;
+BA_ "SignalIgnore" SG_ 2026 S 1;
+BA_ "VFrameFormat" BO_ 2026 0;
+BA_ "TransportProtocolType" BO_ 2026 "ISOTP";
+BA_ "SignalIgnore" SG_ 2027 R 1;
+BA_ "SignalIgnore" SG_ 2027 S 1;
+BA_ "VFrameFormat" BO_ 2027 0;
+BA_ "TransportProtocolType" BO_ 2027 "ISOTP";
+BA_ "SignalIgnore" SG_ 2028 R 1;
+BA_ "SignalIgnore" SG_ 2028 S 1;
+BA_ "VFrameFormat" BO_ 2028 0;
+BA_ "TransportProtocolType" BO_ 2028 "ISOTP";
+SG_MUL_VAL_ 1952 R S 98-98;
+SG_MUL_VAL_ 1952 TIRE_1_PRESSURE R 4607-4607;
+SG_MUL_VAL_ 1952 TIRE_1_TEMPERATURE R 4607-4607;
+SG_MUL_VAL_ 1952 TIRE_2_PRESSURE R 4607-4607;
+SG_MUL_VAL_ 1952 TIRE_2_TEMPERATURE R 4607-4607;
+SG_MUL_VAL_ 1952 TIRE_3_PRESSURE R 4607-4607;
+SG_MUL_VAL_ 1952 TIRE_3_TEMPERATURE R 4607-4607;
+SG_MUL_VAL_ 1952 TIRE_4_PRESSURE R 4607-4607;
+SG_MUL_VAL_ 1952 TIRE_4_TEMPERATURE R 4607-4607;
+SG_MUL_VAL_ 2026 R S 98-98;
+SG_MUL_VAL_ 2026 BMS_SUPPLY_V R 4096-4096;
+SG_MUL_VAL_ 2026 CELL_MAX_INDEX R 4353-4353;
+SG_MUL_VAL_ 2026 CELL_MIN_INDEX R 4355-4355;
+SG_MUL_VAL_ 2026 PACK_V_COPY R 4357-4357;
+SG_MUL_VAL_ 2026 CELL_SUM_V R 4358-4358;
+SG_MUL_VAL_ 2026 CELL_CHARGE_AVG R 4372-4372;
+SG_MUL_VAL_ 2026 TEMP_MAX_INDEX R 4373-4373;
+SG_MUL_VAL_ 2026 TEMP_MIN_INDEX R 4374-4374;
+SG_MUL_VAL_ 2026 SOC R 4378-4378;
+SG_MUL_VAL_ 2026 SOH R 4382-4382;
+SG_MUL_VAL_ 2026 CC2_V R 4406-4406;
+SG_MUL_VAL_ 2026 ENERGY_IN R 4429-4429;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_001 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_002 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_003 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_004 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_005 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_006 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_007 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_008 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_009 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_010 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_011 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_012 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_013 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_014 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_015 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_016 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_017 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_018 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_019 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_020 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_021 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_022 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_023 R 4432-4432;
+SG_MUL_VAL_ 2026 TEMP_SENSOR_024 R 4432-4432;
+SG_MUL_VAL_ 2026 CELL_001 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_002 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_003 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_004 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_005 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_006 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_007 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_008 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_009 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_010 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_011 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_012 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_013 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_014 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_015 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_016 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_017 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_018 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_019 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_020 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_021 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_022 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_023 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_024 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_025 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_026 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_027 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_028 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_029 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_030 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_031 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_032 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_033 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_034 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_035 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_036 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_037 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_038 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_039 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_040 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_041 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_042 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_043 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_044 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_045 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_046 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_047 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_048 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_049 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_050 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_051 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_052 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_053 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_054 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_055 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_056 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_057 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_058 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_059 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_060 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_061 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_062 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_063 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_064 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_065 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_066 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_067 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_068 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_069 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_070 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_071 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_072 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_073 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_074 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_075 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_076 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_077 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_078 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_079 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_080 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_081 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_082 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_083 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_084 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_085 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_086 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_087 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_088 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_089 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_090 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_091 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_092 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_093 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_094 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_095 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_096 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_097 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_098 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_099 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_100 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_101 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_102 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_103 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_104 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_105 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_106 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_107 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_108 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_109 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_110 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_111 R 4433-4433;
+SG_MUL_VAL_ 2026 CELL_112 R 4433-4433;
+SG_MUL_VAL_ 2026 RAW_7E2_117D R 4477-4477;
+SG_MUL_VAL_ 2026 CONTROLLER_TEMP_001 R 4480-4480;
+SG_MUL_VAL_ 2026 CONTROLLER_TEMP_002 R 4480-4480;
+SG_MUL_VAL_ 2026 CONTROLLER_TEMP_003 R 4480-4480;
+SG_MUL_VAL_ 2026 CONTROLLER_TEMP_004 R 4480-4480;
+SG_MUL_VAL_ 2026 CONTROLLER_TEMP_005 R 4480-4480;
+SG_MUL_VAL_ 2026 CONTROLLER_TEMP_006 R 4480-4480;
+SG_MUL_VAL_ 2026 CONTROLLER_TEMP_007 R 4480-4480;
+SG_MUL_VAL_ 2026 CONTROLLER_TEMP_008 R 4480-4480;
+SG_MUL_VAL_ 2026 CONTROLLER_TEMP_009 R 4480-4480;
+SG_MUL_VAL_ 2026 CONTROLLER_TEMP_010 R 4480-4480;
+SG_MUL_VAL_ 2026 CONTROLLER_TEMP_011 R 4480-4480;
+SG_MUL_VAL_ 2026 CONTROLLER_TEMP_012 R 4480-4480;
+SG_MUL_VAL_ 2026 CONTROLLER_TEMP_013 R 4480-4480;
+SG_MUL_VAL_ 2026 CONTROLLER_TEMP_014 R 4480-4480;
+SG_MUL_VAL_ 2026 CONTROLLER_TEMP_015 R 4480-4480;
+SG_MUL_VAL_ 2026 CONTROLLER_TEMP_016 R 4480-4480;
+SG_MUL_VAL_ 2026 CONTROLLER_TEMP_MAX R 4481-4481;
+SG_MUL_VAL_ 2026 CONTROLLER_TEMP_MIN R 4482-4482;
+SG_MUL_VAL_ 2026 CONTROLLER_TEMP_AVG R 4483-4483;
+SG_MUL_VAL_ 2026 CONTROLLER_MAX_INDEX R 4484-4484;
+SG_MUL_VAL_ 2026 ENERGY_OUT R 4489-4489;
+SG_MUL_VAL_ 2026 RAW_7E2_1400 R 5120-5120;
+SG_MUL_VAL_ 2026 PACK_V R 5121-5121;
+SG_MUL_VAL_ 2026 RAW_7E2_1402 R 5122-5122;
+SG_MUL_VAL_ 2026 RAW_7E2_1404 R 5124-5124;
+SG_MUL_VAL_ 2026 SOC_COPY R 5150-5150;
+SG_MUL_VAL_ 2026 CELL_MAX_MV R 8224-8224;
+SG_MUL_VAL_ 2026 CELL_MIN_MV R 8226-8226;
+SG_MUL_VAL_ 2026 CELL_AVG_MV R 8227-8227;
+SG_MUL_VAL_ 2026 BAT_TEMP_MAX R 8228-8228;
+SG_MUL_VAL_ 2026 BAT_TEMP_MIN R 8230-8230;
+SG_MUL_VAL_ 2027 R S 98-98;
+SG_MUL_VAL_ 2027 VCU_SUPPLY_V R 4096-4096;
+SG_MUL_VAL_ 2027 VCU_PACK_V R 5186-5186;
+SG_MUL_VAL_ 2027 MOTOR_TEMP_1 R 5197-5197;
+SG_MUL_VAL_ 2027 MOTOR_TEMP_2 R 5198-5198;
+SG_MUL_VAL_ 2027 VCU_SOC R 5227-5227;
+SG_MUL_VAL_ 2027 WHEEL_SPEED_1 R 5239-5239;
+SG_MUL_VAL_ 2027 WHEEL_SPEED_2 R 5240-5240;
+SG_MUL_VAL_ 2027 WHEEL_SPEED_3 R 5241-5241;
+SG_MUL_VAL_ 2027 WHEEL_SPEED_4 R 5242-5242;
+SG_MUL_VAL_ 2027 RAW_7E3_2313 R 8979-8979;
+SG_MUL_VAL_ 2028 R S 98-98;
+SG_MUL_VAL_ 2028 MOTOR_SUPPLY_V R 4096-4096;
+SG_MUL_VAL_ 2028 INVERTER_V R 4352-4352;
+SG_MUL_VAL_ 2028 MOTOR_TEMP_COPY R 4356-4356;

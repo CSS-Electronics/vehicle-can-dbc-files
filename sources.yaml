@@ -1,0 +1,108 @@
+# Upstream sources. Hand-edited. Pinned commits live in sources.lock.json (written by `python -m vcdb.fetch --update`).
+#
+# role: data       -> feeds dist/ (license must allow redistribution)
+#       crosscheck -> only used to compare against in reports/ (GPL / no license: never copied into dist/)
+#       disabled   -> not fetched and not in dist/ (the adapter code stays)
+# license_tree: folder under dist/ that output derived from this source goes to.
+# priority: lower wins when two sources define the same UDS signal for a vehicle.
+
+# Data release (year.month, then .1, .2 for more in one month), written to dist/index.json. Bump it for every published data update.
+release: "2026.12.1"
+
+sources:
+  opendbc:
+    repo: commaai/opendbc
+    license: MIT
+    license_tree: mit
+    role: data
+    adapter: opendbc
+    url: https://github.com/commaai/opendbc
+
+  model3dbc:
+    repo: joshwardell/model3dbc
+    license: MIT
+    license_tree: mit
+    role: data
+    adapter: model3dbc
+    url: https://github.com/joshwardell/model3dbc
+
+  obdb:
+    org: OBDb                 # one git repo per vehicle (Make-Model)
+    license: CC-BY-SA-4.0
+    license_tree: cc-by-sa-4.0
+    role: data
+    adapter: obdb
+    priority: 1
+    url: https://github.com/OBDb
+    meta_repos: [SAEJ1979]    # standard Service 01 PIDs (used to name supported PIDs)
+    # Vehicle repos to fetch. "all" = every CC-BY-SA vehicle repo in the org (bulk build).
+    # The pilot list is taken from catalog/vehicles.yaml (obdb aliases of pilot vehicles).
+    repos: pilot
+
+  abrp:
+    repo: Iternio-Planning-AB/ev-obd-pids
+    license: Apache-2.0
+    license_tree: apache-2.0
+    role: data
+    adapter: abrp
+    priority: 2
+    url: https://github.com/Iternio-Planning-AB/ev-obd-pids
+
+  mg_ev_pids:
+    repo: peternixon/MG-EV-OBD-PID
+    license: Apache-2.0
+    license_tree: apache-2.0
+    role: data
+    adapter: mg
+    priority: 3
+    url: https://github.com/peternixon/MG-EV-OBD-PID
+
+  psa_re:
+    repo: prototux/PSA-RE
+    license: Apache-2.0
+    license_tree: apache-2.0
+    role: disabled            # left out of the first release; set to "data" to publish it
+    adapter: psa
+    priority: 2
+    url: https://github.com/prototux/PSA-RE
+    # Peugeot / Citroen / DS / Opel (PSA platforms AEE2004, AEE2010): broadcast frames + UDS/KWP diagnostics (YAML)
+
+  tesla_boggyver:
+    repo: BogGyver/opendbc
+    branch: tesla_unity_dev
+    license: MIT
+    license_tree: mit
+    role: data
+    adapter: tesla_fork
+    url: https://github.com/BogGyver/opendbc/tree/tesla_unity_dev
+    # Community fork of opendbc with extended Tesla Model S/X DBCs; published as a separate, marked variant
+
+  ovms:
+    repo: openvehicles/Open-Vehicle-Monitoring-System-3
+    license: MIT
+    license_tree: mit
+    role: data
+    adapter: curated
+    priority: 4
+    url: https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3
+    # Poll tables live in C++ code: extracted once by hand into curated/ovms/*.yaml (pinned commit + file refs);
+    # the fetch is only for re-checking the extraction when OVMS changes.
+
+  # --- cross-check only (GPL or no license) ---
+  leaf_can_bus_messages:
+    repo: dalathegreat/leaf_can_bus_messages
+    license: GPL-3.0
+    role: crosscheck
+    url: https://github.com/dalathegreat/leaf_can_bus_messages
+
+  canze:
+    repo: fesch/CanZE
+    license: GPL-3.0
+    role: crosscheck
+    url: https://github.com/fesch/CanZE
+
+  jejusoul:
+    repo: JejuSoul/OBD-PIDs-for-HKMC-EVs
+    license: none
+    role: crosscheck
+    url: https://github.com/JejuSoul/OBD-PIDs-for-HKMC-EVs

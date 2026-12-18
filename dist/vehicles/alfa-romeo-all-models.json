@@ -1,0 +1,11 @@
+{
+"key":"alfa-romeo-all-models",
+"make":"Alfa Romeo",
+"model":"(all models)",
+"years":[],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/alfa-romeo-all-models/alfa-romeo-all-models-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/alfa-romeo-all-models/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":9,"requests":28,"signals":63,"signals_obd2":0,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Alfa-Romeo","commit":"5b7e950aac2faed7bc758b0b871a88781c5ecc66","license":"CC-BY-SA-4.0"}]
+}

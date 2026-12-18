@@ -1,0 +1,11 @@
+{
+"key":"kia-xceed",
+"make":"Kia",
+"model":"XCeed",
+"years":[2019],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2019":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","0123","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145"]},"request_ids_by_year":{"2019":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/kia-xceed/kia-xceed-uds-up-to-2024.dbc","years":"<=2024","addressing":"normal"},{"file":"cc-by-sa-4.0/uds/kia-xceed/kia-xceed-uds-2025-on.dbc","years":"2025+","addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/kia-xceed/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":8,"requests":68,"signals":324,"signals_obd2":0,"signals_verified":101,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Kia-XCeed","commit":"770f4fa98a65f6289102df496c2af61bfb381ed6","license":"CC-BY-SA-4.0"}]
+}

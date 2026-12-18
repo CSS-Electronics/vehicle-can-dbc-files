@@ -1,0 +1,11 @@
+{
+"key":"mg-5-ev",
+"make":"MG",
+"model":"5 EV",
+"years":[2021],
+"obd2":null,
+"uds":null,
+"can":[{"source":"opendbc","name":"mg","bus":"pt","platforms":["MG_5_EV"],"years":[2021],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/mg.dbc","excluded":false,"modified":false,"fixes":[],"messages":18,"signals":169}],
+"flags":[],
+"sources":[{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

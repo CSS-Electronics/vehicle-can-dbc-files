@@ -1,0 +1,11 @@
+{
+"key":"volkswagen-id5",
+"make":"Volkswagen",
+"model":"ID.5",
+"years":[2022,2023,2025,2026],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2022":["0101","0104","0105","010C","010D","011C"],"2023":["0101","0104","0105","010C","010D","011C"],"2025":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"]},"request_ids_by_year":{"2022":["18DB33F1"],"2023":["18DB33F1"],"2025":["18DB33F1"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/volkswagen-id5/volkswagen-id5-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/volkswagen-id5/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":9,"requests":239,"signals":274,"signals_obd2":3,"signals_verified":244,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Volkswagen-ID5","commit":"8318dd338a44ca7db9e9c665073686136de2d526","license":"CC-BY-SA-4.0"}]
+}

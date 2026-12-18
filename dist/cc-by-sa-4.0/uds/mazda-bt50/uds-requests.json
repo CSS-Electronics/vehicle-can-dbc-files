@@ -1,0 +1,30 @@
+{
+"schema":"vehicle-can-dbc-files/uds-requests/1",
+"vehicle":"mazda-bt50",
+"make":"Mazda",
+"model":"BT50",
+"dbc_files":[{"file":"mazda-bt50-uds.dbc","years":null,"addressing":"normal"}],
+"license_tree":"cc-by-sa-4.0",
+"sources":[{"source":"obdb","ref":"OBDb/Mazda-BT50","commit":"c4d30fddd34a1a262c7967d0c8187684a78fec7a"}],
+"requests":[
+{"ecu":"ECU_680","tx_id":"600","rx_id":"680","service":"22","did":"0C09","response_length":4,"suggested_period_s":0.25,"unverified":true,"source":"obdb","signals":[{"name":"FL_WHL_SPD","unit":"km/h","description":"Front left wheel speed","group":"Tires"}]},
+{"ecu":"ECU_680","tx_id":"600","rx_id":"680","service":"22","did":"0C0A","response_length":4,"suggested_period_s":0.25,"unverified":true,"source":"obdb","signals":[{"name":"FR_WHL_SPD","unit":"km/h","description":"Front right wheel speed","group":"Tires"}]},
+{"ecu":"ECU_680","tx_id":"600","rx_id":"680","service":"22","did":"0C0B","response_length":4,"suggested_period_s":0.25,"unverified":true,"source":"obdb","signals":[{"name":"RL_WHL_SPD","unit":"km/h","description":"Rear left wheel speed","group":"Tires"}]},
+{"ecu":"ECU_680","tx_id":"600","rx_id":"680","service":"22","did":"0C0C","response_length":4,"suggested_period_s":0.25,"unverified":true,"source":"obdb","signals":[{"name":"RR_WHL_SPD","unit":"km/h","description":"Rear right wheel speed","group":"Tires"}]},
+{"ecu":"ECU_6A0","tx_id":"620","rx_id":"6A0","service":"22","did":"1086","response_length":5,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"BOOST_P","unit":"kPa","description":"Boost pressure","group":"Engine"}]},
+{"ecu":"ECU_6A0","tx_id":"620","rx_id":"6A0","service":"22","did":"1102","response_length":5,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"MAIN_FUEL_INJ_QTY","description":"Main fuel injection quantity","group":"Fuel"}]},
+{"ecu":"ECU_6A0","tx_id":"620","rx_id":"6A0","service":"22","did":"1144","response_length":5,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"CYL_1_FUEL","description":"Cylinder 1 fuel compensation","group":"Fuel"}]},
+{"ecu":"ECU_6A0","tx_id":"620","rx_id":"6A0","service":"22","did":"1145","response_length":5,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"CYL_2_FUEL","description":"Cylinder 2 fuel compensation","group":"Fuel"}]},
+{"ecu":"ECU_6A0","tx_id":"620","rx_id":"6A0","service":"22","did":"1146","response_length":5,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"CYL_3_FUEL","description":"Cylinder 3 fuel compensation","group":"Fuel"}]},
+{"ecu":"ECU_6A0","tx_id":"620","rx_id":"6A0","service":"22","did":"1147","response_length":5,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"CYL_4_FUEL","description":"Cylinder 4 fuel compensation","group":"Fuel"}]},
+{"ecu":"ECU_6A0","tx_id":"620","rx_id":"6A0","service":"22","did":"1211","response_length":4,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"FUEL_T","unit":"degC","description":"Fuel temperature","group":"Fuel"}]},
+{"ecu":"ECU_6A0","tx_id":"620","rx_id":"6A0","service":"22","did":"1217","response_length":5,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"TURBOCHARGER_OUTLET_T","unit":"degC","description":"Turbocharger outlet temperature","group":"Engine"}]},
+{"ecu":"ECU_6A1","tx_id":"621","rx_id":"6A1","service":"22","did":"200A","response_length":4,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"ATF_T_1","unit":"degC","description":"Transmission fluid temperature 1","group":"Transmission"}]},
+{"ecu":"ECU_6A1","tx_id":"621","rx_id":"6A1","service":"22","did":"2014","response_length":4,"suggested_period_s":0.25,"unverified":true,"source":"obdb","signals":[{"name":"GEAR_RAT","description":"Gear ratio","group":"Transmission"}]},
+{"ecu":"ECU_6A1","tx_id":"621","rx_id":"6A1","service":"22","did":"2016","response_length":4,"suggested_period_s":0.25,"unverified":true,"source":"obdb","signals":[{"name":"ACT_GEAR","description":"Actual gear code","group":"Transmission"}]},
+{"ecu":"ECU_6A1","tx_id":"621","rx_id":"6A1","service":"22","did":"2017","response_length":4,"suggested_period_s":0.25,"unverified":true,"source":"obdb","signals":[{"name":"CMD_GEAR","description":"Commanded gear","group":"Transmission"}]},
+{"ecu":"ECU_6A1","tx_id":"621","rx_id":"6A1","service":"22","did":"2018","response_length":5,"suggested_period_s":0.25,"unverified":true,"source":"obdb","signals":[{"name":"ACT_ENG_TQ","unit":"Nm","description":"Actual engine torque","group":"Engine"}]},
+{"ecu":"ECU_6A1","tx_id":"621","rx_id":"6A1","service":"22","did":"2022","response_length":4,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"ATF_T_2","unit":"degC","description":"Transmission fluid temperature 2","group":"Transmission"}]},
+{"ecu":"ECU_6A1","tx_id":"621","rx_id":"6A1","service":"22","did":"203A","response_length":5,"suggested_period_s":0.25,"unverified":true,"source":"obdb","signals":[{"name":"TQ_CONV_SLIP","unit":"rpm","description":"Torque converter slip","group":"Transmission"}]}
+]
+}

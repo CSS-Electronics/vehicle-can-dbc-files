@@ -1,0 +1,11 @@
+{
+"key":"haval-h6-phev",
+"make":"Haval",
+"model":"H6 PHEV",
+"years":[],
+"obd2":null,
+"uds":null,
+"can":[{"source":"opendbc","name":"gwm_haval_h6_phev_2024","bus":"pt","platforms":[],"years":[2024],"variants":[],"note":"Community DBC in opendbc, not tied to an openpilot platform (mapped in catalog/vehicles.yaml). Bus and coverage vary.","file":"mit/opendbc/gwm_haval_h6_phev_2024.dbc","excluded":false,"modified":true,"fixes":["Missing header lines added (VERSION, NS_, BS_, BU_)","1 message name(s) > 32 chars shortened; full name in SystemMessageLongSymbol","CAR_OVERALL_SIGNALS.DRIVE_MODE dropped: Overlaps DRIVE_MODE_SIGNAL3 (bits shared in the same frame)","BRAKE.REQ_REVIEW_BRAKE_PRESSURE dropped: Overlaps BRAKE_PRESSURE (bits shared in the same frame)","UNDEFINED_INTERESTING_SIGNALS.UNDEFINED_ACCUMULATOR2 dropped: Overlaps UNDEFINED_ACCUMULATOR (bits shared in the same frame)"],"messages":27,"signals":132}],
+"flags":[],
+"sources":[{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

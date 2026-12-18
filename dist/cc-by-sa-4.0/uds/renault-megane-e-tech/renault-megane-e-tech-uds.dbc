@@ -1,0 +1,191 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1867 ECU_74B: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ E_ODO_KM m519 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+
+BO_ 1891 ECU_763: 20 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ E_PARKING_BRAKE m16 : 23|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ E_BRAKE_NIVOCODE_WARN m16 : 22|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ E_SEATBELT_WARN m16 : 35|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ E_12_V_AFTER_IGN m16 : 44|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ E_DRIVER_S_SEAT_BELT m16 : 55|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ E_OIL_P_SWITCH m16 : 53|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ E_RPM_743 m16 : 79|16@0+ (1,0) [0|65535] "rpm" Vector__XXX
+ SG_ E_VSS_743 m16 : 95|16@0+ (1,0) [0|65535] "km/h" Vector__XXX
+ SG_ E_WATER_T_743 m16 : 143|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ E_OIL_CHANGE_INTERVAL m17 : 151|8@0+ (1000,0) [0|255000] "km" Vector__XXX
+ SG_ E_OIL_CHANGE_INTERVAL_MONTHS m17 : 159|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ E_FLI m18 : 39|16@0+ (0.01,0) [0|655.35] "L" Vector__XXX
+ SG_ E_FUEL_GAUGE_RESISTOR m18 : 71|16@0+ (1,0) [0|65535] "Ohm" Vector__XXX
+ SG_ E_FUEL_USED_SINCE_ADAC m18 : 135|16@0+ (0.05,0) [0|3276.75] "L" Vector__XXX
+ SG_ E_FUEL_FLOW m18 : 151|8@0+ (1,0) [0|255] "L" Vector__XXX
+ SG_ E_ODOMETERS m24 : 23|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ E_OIL_CHANGE_RANGE m25 : 23|16@0+ (1,0) [0|65535] "km" Vector__XXX
+ SG_ E_OIL_CHANGE_RANGE_CURRENT m26 : 23|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ E_DIST_UNITS m260 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ E_CONS_MEASUREMENT m261 : 25|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ E_ADAC_DISPLAY_TYPE m262 : 25|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ E_OIL_CHANGE_INTERVAL_KM m513 : 31|16@0+ (0.621359223301,0) [0|40720.776699] "mi" Vector__XXX
+ SG_ E_OIL_CHANGE_FREQUENCY m514 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ E_OIL_CHANGE_RANGE_CURRENT_KM m515 : 31|16@0+ (0.621359223301,0) [0|40720.776699] "mi" Vector__XXX
+ SG_ E_OIL_SERVICE_INTERVAL m516 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ E_MAINTENANCE_AUTONOMY m523 : 31|16@0+ (0.621359223301,0) [0|40720.776699] "mi" Vector__XXX
+ SG_ E_MAINTENANCE_AUTONOMY_INTERVAL m524 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ E_MAINTENANCE_AUTONOMY_CURRENT_K m525 : 31|16@0+ (0.621359223301,0) [0|40720.776699] "mi" Vector__XXX
+ SG_ E_MAINTENANCE_AUTONOMY_CURRENT_D m526 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BAT_V m8198 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ E_OIL_P_SWITCH_743 m8200 : 25|2@0+ (1,0) [0|3] "" Vector__XXX
+ SG_ E_CURRENT_FLI m8705 : 31|16@0+ (0.01,0) [0|655.35] "L" Vector__XXX
+ SG_ E_FLI_DISPLAYED m8707 : 31|16@0+ (0.01,0) [0|655.35] "L" Vector__XXX
+
+
+CM_ "UDS DBC for Renault Megane E-Tech. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Renault-Megane-E-Tech (CC BY-SA 4.0).";
+CM_ BO_ 1867 "UDS responses from ECU (request ID 743). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1867 E_ODO_KM "Odometer. Request 743 22 0207.";
+CM_ BO_ 1891 "UDS responses from ECU (request ID 743). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1891 E_PARKING_BRAKE "Parking brake. Request 743 21 10, unverified in source.";
+CM_ SG_ 1891 E_BRAKE_NIVOCODE_WARN "Brake fluid level warning. Request 743 21 10, unverified in source.";
+CM_ SG_ 1891 E_SEATBELT_WARN "Seatbelt warning. Request 743 21 10, unverified in source.";
+CM_ SG_ 1891 E_12_V_AFTER_IGN "+ 12 v after ignition. Request 743 21 10, unverified in source.";
+CM_ SG_ 1891 E_DRIVER_S_SEAT_BELT "Driver's seat belt switch. Request 743 21 10, unverified in source.";
+CM_ SG_ 1891 E_OIL_P_SWITCH "Oil pressure switch. Request 743 21 10, unverified in source.";
+CM_ SG_ 1891 E_RPM_743 "Engine speed. Request 743 21 10, unverified in source.";
+CM_ SG_ 1891 E_VSS_743 "Vehicle speed. Request 743 21 10, unverified in source.";
+CM_ SG_ 1891 E_WATER_T_743 "Water temperature. Request 743 21 10, unverified in source.";
+CM_ SG_ 1891 E_OIL_CHANGE_INTERVAL "Oil change interval in km. Request 743 21 11, unverified in source.";
+CM_ SG_ 1891 E_OIL_CHANGE_INTERVAL_MONTHS "Oil change interval in months. Request 743 21 11, unverified in source.";
+CM_ SG_ 1891 E_FLI "Fuel level. Request 743 21 12, unverified in source.";
+CM_ SG_ 1891 E_FUEL_GAUGE_RESISTOR "Fuel gauge resistor. Request 743 21 12, unverified in source.";
+CM_ SG_ 1891 E_FUEL_USED_SINCE_ADAC "Fuel used since trip computer reset. Request 743 21 12, unverified in source.";
+CM_ SG_ 1891 E_FUEL_FLOW "Fuel flow. Request 743 21 12, unverified in source.";
+CM_ SG_ 1891 E_ODOMETERS "Odometers. Request 743 21 18, unverified in source.";
+CM_ SG_ 1891 E_OIL_CHANGE_RANGE "Oil change range/current value in km. Request 743 21 19, unverified in source.";
+CM_ SG_ 1891 E_OIL_CHANGE_RANGE_CURRENT "Oil change range/current value in months. Request 743 21 1A, unverified in source.";
+CM_ SG_ 1891 E_DIST_UNITS "Distance units. Request 743 22 0104, unverified in source.";
+CM_ SG_ 1891 E_CONS_MEASUREMENT "Consumption measurement units. Request 743 22 0105, unverified in source.";
+CM_ SG_ 1891 E_ADAC_DISPLAY_TYPE "Trip computer display type. Request 743 22 0106, unverified in source.";
+CM_ SG_ 1891 E_OIL_CHANGE_INTERVAL_KM "Oil change interval in km. Request 743 22 0201, unverified in source.";
+CM_ SG_ 1891 E_OIL_CHANGE_FREQUENCY "Oil change frequency in days. Request 743 22 0202, unverified in source.";
+CM_ SG_ 1891 E_OIL_CHANGE_RANGE_CURRENT_KM "Oil change range/current value in km. Request 743 22 0203, unverified in source.";
+CM_ SG_ 1891 E_OIL_SERVICE_INTERVAL "Oil service interval in days. Request 743 22 0204, unverified in source.";
+CM_ SG_ 1891 E_MAINTENANCE_AUTONOMY "Maintenance autonomy interval in km. Request 743 22 020B, unverified in source.";
+CM_ SG_ 1891 E_MAINTENANCE_AUTONOMY_INTERVAL "Maintenance autonomy interval in days. Request 743 22 020C, unverified in source.";
+CM_ SG_ 1891 E_MAINTENANCE_AUTONOMY_CURRENT_K "Maintenance autonomy/current value in km. Request 743 22 020D, unverified in source.";
+CM_ SG_ 1891 E_MAINTENANCE_AUTONOMY_CURRENT_D "Maintenance autonomy/current value days. Request 743 22 020E, unverified in source.";
+CM_ SG_ 1891 BAT_V "Battery voltage. Request 743 22 2006, unverified in source.";
+CM_ SG_ 1891 E_OIL_P_SWITCH_743 "Oil pressure switch. Request 743 22 2008, unverified in source.";
+CM_ SG_ 1891 E_CURRENT_FLI "Current fuel level. Request 743 22 2201, unverified in source.";
+CM_ SG_ 1891 E_FLI_DISPLAYED "Fuel level displayed. Request 743 22 2203, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Renault-Megane-E-Tech";
+BA_ "SignalIgnore" SG_ 1867 R 1;
+BA_ "SignalIgnore" SG_ 1867 S 1;
+BA_ "VFrameFormat" BO_ 1867 0;
+BA_ "TransportProtocolType" BO_ 1867 "ISOTP";
+BA_ "SignalIgnore" SG_ 1891 R 1;
+BA_ "SignalIgnore" SG_ 1891 R21 1;
+BA_ "SignalIgnore" SG_ 1891 S 1;
+BA_ "VFrameFormat" BO_ 1891 0;
+BA_ "TransportProtocolType" BO_ 1891 "ISOTP";
+VAL_ 1891 E_PARKING_BRAKE 0 "Off" 1 "On" ;
+VAL_ 1891 E_BRAKE_NIVOCODE_WARN 0 "Off" 1 "On" ;
+VAL_ 1891 E_SEATBELT_WARN 0 "Off" 1 "On" ;
+VAL_ 1891 E_12_V_AFTER_IGN 0 "Off" 1 "On" ;
+VAL_ 1891 E_DRIVER_S_SEAT_BELT 0 "Off" 1 "On" ;
+VAL_ 1891 E_DIST_UNITS 0 "Off" 1 "On" ;
+SG_MUL_VAL_ 1867 R S 98-98;
+SG_MUL_VAL_ 1867 E_ODO_KM R 519-519;
+SG_MUL_VAL_ 1891 R S 98-98;
+SG_MUL_VAL_ 1891 R21 S 97-97;
+SG_MUL_VAL_ 1891 E_PARKING_BRAKE R21 16-16;
+SG_MUL_VAL_ 1891 E_BRAKE_NIVOCODE_WARN R21 16-16;
+SG_MUL_VAL_ 1891 E_SEATBELT_WARN R21 16-16;
+SG_MUL_VAL_ 1891 E_12_V_AFTER_IGN R21 16-16;
+SG_MUL_VAL_ 1891 E_DRIVER_S_SEAT_BELT R21 16-16;
+SG_MUL_VAL_ 1891 E_OIL_P_SWITCH R21 16-16;
+SG_MUL_VAL_ 1891 E_RPM_743 R21 16-16;
+SG_MUL_VAL_ 1891 E_VSS_743 R21 16-16;
+SG_MUL_VAL_ 1891 E_WATER_T_743 R21 16-16;
+SG_MUL_VAL_ 1891 E_OIL_CHANGE_INTERVAL R21 17-17;
+SG_MUL_VAL_ 1891 E_OIL_CHANGE_INTERVAL_MONTHS R21 17-17;
+SG_MUL_VAL_ 1891 E_FLI R21 18-18;
+SG_MUL_VAL_ 1891 E_FUEL_GAUGE_RESISTOR R21 18-18;
+SG_MUL_VAL_ 1891 E_FUEL_USED_SINCE_ADAC R21 18-18;
+SG_MUL_VAL_ 1891 E_FUEL_FLOW R21 18-18;
+SG_MUL_VAL_ 1891 E_ODOMETERS R21 24-24;
+SG_MUL_VAL_ 1891 E_OIL_CHANGE_RANGE R21 25-25;
+SG_MUL_VAL_ 1891 E_OIL_CHANGE_RANGE_CURRENT R21 26-26;
+SG_MUL_VAL_ 1891 E_DIST_UNITS R 260-260;
+SG_MUL_VAL_ 1891 E_CONS_MEASUREMENT R 261-261;
+SG_MUL_VAL_ 1891 E_ADAC_DISPLAY_TYPE R 262-262;
+SG_MUL_VAL_ 1891 E_OIL_CHANGE_INTERVAL_KM R 513-513;
+SG_MUL_VAL_ 1891 E_OIL_CHANGE_FREQUENCY R 514-514;
+SG_MUL_VAL_ 1891 E_OIL_CHANGE_RANGE_CURRENT_KM R 515-515;
+SG_MUL_VAL_ 1891 E_OIL_SERVICE_INTERVAL R 516-516;
+SG_MUL_VAL_ 1891 E_MAINTENANCE_AUTONOMY R 523-523;
+SG_MUL_VAL_ 1891 E_MAINTENANCE_AUTONOMY_INTERVAL R 524-524;
+SG_MUL_VAL_ 1891 E_MAINTENANCE_AUTONOMY_CURRENT_K R 525-525;
+SG_MUL_VAL_ 1891 E_MAINTENANCE_AUTONOMY_CURRENT_D R 526-526;
+SG_MUL_VAL_ 1891 BAT_V R 8198-8198;
+SG_MUL_VAL_ 1891 E_OIL_P_SWITCH_743 R 8200-8200;
+SG_MUL_VAL_ 1891 E_CURRENT_FLI R 8705-8705;
+SG_MUL_VAL_ 1891 E_FLI_DISPLAYED R 8707-8707;

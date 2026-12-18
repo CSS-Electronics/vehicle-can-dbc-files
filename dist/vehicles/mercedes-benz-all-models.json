@@ -1,0 +1,11 @@
+{
+"key":"mercedes-benz-all-models",
+"make":"Mercedes-Benz",
+"model":"(all models)",
+"years":[],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mercedes-benz-all-models/mercedes-benz-all-models-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/mercedes-benz-all-models/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":3,"requests":11,"signals":19,"signals_obd2":0,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Mercedes-Benz","commit":"371e2ee10f900cf0aa9183e107c1c204343957cc","license":"CC-BY-SA-4.0"}]
+}

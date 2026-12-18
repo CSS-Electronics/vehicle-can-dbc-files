@@ -1,0 +1,11 @@
+{
+"key":"kia-k8-hybrid",
+"make":"Kia",
+"model":"K8 Hybrid",
+"years":[2023],
+"obd2":null,
+"uds":null,
+"can":[{"source":"opendbc","name":"hyundai_canfd_generated","bus":"pt","platforms":["KIA_K8_HEV_1ST_GEN"],"years":[2023],"variants":["with HDA II"],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/hyundai_canfd_generated.dbc","excluded":false,"modified":true,"fixes":["Sections put in the order of the DBC format (messages, comments, attributes, value tables)","SCC_CONTROL.ZEROS_10 dropped: Overlaps SCC_ObjSta (bits shared in the same frame)"],"messages":88,"signals":760}],
+"flags":[],
+"sources":[{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

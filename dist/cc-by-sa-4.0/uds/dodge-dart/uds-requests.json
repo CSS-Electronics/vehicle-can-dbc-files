@@ -1,0 +1,23 @@
+{
+"schema":"vehicle-can-dbc-files/uds-requests/1",
+"vehicle":"dodge-dart",
+"make":"Dodge",
+"model":"Dart",
+"dbc_files":[{"file":"dodge-dart-uds.dbc","years":null,"addressing":"normal"}],
+"license_tree":"cc-by-sa-4.0",
+"sources":[{"source":"obdb","ref":"OBDb/Dodge-Dart","commit":"07b9701b5c89fb1ae08d327f5ed33ffb693dfd84"}],
+"requests":[
+{"ecu":"UDS_Engine_18DAF110","tx_id":"18DA10F1","rx_id":"18DAF110","service":"22","did":"1002","response_length":5,"session":"03","suggested_period_s":30,"unverified_years":{"from":2014},"confirmed_years":[2013],"source":"obdb","signals":[{"name":"ENGINE_STATUS","description":"Engine operational status","group":"Engine"}]},
+{"ecu":"UDS_Engine_18DAF110","tx_id":"18DA10F1","rx_id":"18DAF110","service":"22","did":"1003","response_length":5,"session":"03","suggested_period_s":5,"unverified":true,"confirmed_years":[2013],"source":"obdb","signals":[{"name":"ECT_ECU","unit":"degC","description":"Coolant temperature","group":"Engine"}]},
+{"ecu":"UDS_Engine_18DAF110","tx_id":"18DA10F1","rx_id":"18DAF110","service":"22","did":"1009","response_length":5,"session":"03","suggested_period_s":3600,"unverified_years":{"from":2015},"confirmed_years":[2013,2014],"source":"obdb","signals":[{"name":"WATER_FUEL_DIST","unit":"km","description":"Distance with water in fuel warning","group":"DTCs"}]},
+{"ecu":"UDS_Transmission_18DAF118","tx_id":"18DA18F1","rx_id":"18DAF118","service":"22","did":"04FE","response_length":4,"suggested_period_s":5,"unverified_years":{"from":2015},"confirmed_years":[2013,2014],"source":"obdb","signals":[{"name":"ATF_T","unit":"degC","description":"Transmission fluid temperature","group":"Transmission"}]},
+{"ecu":"UDS_Transmission_18DAF118","tx_id":"18DA18F1","rx_id":"18DAF118","service":"22","did":"051A","response_length":4,"suggested_period_s":0.25,"unverified_years":{"from":2015},"confirmed_years":[2013,2014],"source":"obdb","signals":[{"name":"GEAR_RAW_CNT","description":"Gear, raw count","group":"Transmission"}]},
+{"ecu":"UDS_Transmission_18DAF118","tx_id":"18DA18F1","rx_id":"18DAF118","service":"22","did":"1018","response_length":5,"suggested_period_s":2,"unverified_years":{"from":2014},"confirmed_years":[2013],"source":"obdb","signals":[{"name":"TCM_TORQUE","unit":"Nm","description":"Transmission-reported torque","group":"Transmission"}]},
+{"ecu":"UDS_ECU_18DAF130","tx_id":"18DA30F1","rx_id":"18DAF130","service":"22","did":"0885","response_length":5,"suggested_period_s":0.1,"unverified_years":{"from":2016},"confirmed_years":[2013,2014,2015],"source":"obdb","signals":[{"name":"STEER_ANGLE","unit":"deg","description":"Steering wheel angle","group":"Control"}]},
+{"ecu":"UDS_ECU_18DAF140","tx_id":"18DA40F1","rx_id":"18DAF140","service":"22","did":"1004","response_length":4,"suggested_period_s":30,"unverified_years":{"from":2014},"confirmed_years":[2013],"source":"obdb","signals":[{"name":"BATT_V_BCM","unit":"V","description":"Battery voltage, body computer","group":"Battery"}]},
+{"ecu":"UDS_ECU_18DAF1C7","tx_id":"18DAC7F1","rx_id":"18DAF1C7","service":"22","did":"0123","response_length":7,"suggested_period_s":86400,"unverified":true,"source":"obdb","signals":[{"name":"TID_FL","description":"Front left tire sensor id","group":"Tires"}]},
+{"ecu":"UDS_ECU_18DAF1C7","tx_id":"18DAC7F1","rx_id":"18DAF1C7","service":"22","did":"0124","response_length":7,"suggested_period_s":86400,"unverified":true,"source":"obdb","signals":[{"name":"TID_FR","description":"Front right tire sensor id","group":"Tires"}]},
+{"ecu":"UDS_ECU_18DAF1C7","tx_id":"18DAC7F1","rx_id":"18DAF1C7","service":"22","did":"0125","response_length":7,"suggested_period_s":86400,"unverified_years":{"from":2016},"confirmed_years":[2013,2014,2015],"source":"obdb","signals":[{"name":"TID_RL","description":"Rear left tire sensor id","group":"Tires"}]},
+{"ecu":"UDS_ECU_18DAF1C7","tx_id":"18DAC7F1","rx_id":"18DAF1C7","service":"22","did":"0127","response_length":7,"suggested_period_s":86400,"unverified_years":{"from":2016,"years":[2014]},"confirmed_years":[2013,2015],"source":"obdb","signals":[{"name":"TID_RR","description":"Rear right tire sensor id","group":"Tires"}]}
+]
+}

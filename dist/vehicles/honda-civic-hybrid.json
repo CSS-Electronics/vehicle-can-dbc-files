@@ -1,0 +1,11 @@
+{
+"key":"honda-civic-hybrid",
+"make":"Honda",
+"model":"Civic Hybrid",
+"years":[2025,2026],
+"obd2":null,
+"uds":null,
+"can":[{"source":"opendbc","name":"honda_bosch_radarless_generated","bus":"radar","platforms":["HONDA_CIVIC_2022"],"years":[2025,2026],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/honda_bosch_radarless_generated.dbc","excluded":false,"modified":true,"fixes":["CM_ SG_ <id> \"...\" without signal name -> CM_ BO_ (message comment)","1 comment removed: Refers to a message or signal that is not in the file","Sections put in the order of the DBC format (messages, comments, attributes, value tables)","Missing header lines added (VERSION, NS_, BS_, BU_)","3 message(s) with a 29-bit ID: Extended flag (bit 31) set"],"messages":53,"signals":415}],
+"flags":[],
+"sources":[{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

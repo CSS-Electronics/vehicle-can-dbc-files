@@ -1,0 +1,11 @@
+{
+"key":"volvo-v50",
+"make":"Volvo",
+"model":"V50",
+"years":[2006,2008],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2006":["0101","0103","0104","0105","0106","0107","010A","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","012E","0130","0131","0133","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C"],"2008":["0101","0103","0104","0105","0106","0107","010A","010B","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","0123","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","0155","0156"]},"request_ids_by_year":{"2006":["18DB33F1"],"2008":["18DB33F1"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/volvo-v50/volvo-v50-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/volvo-v50/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":2,"requests":4,"signals":3,"signals_obd2":1,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Volvo-V50","commit":"665621b14cce7a710eb7e56276693600c48351a9","license":"CC-BY-SA-4.0"}]
+}

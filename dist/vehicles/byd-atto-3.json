@@ -1,0 +1,11 @@
+{
+"key":"byd-atto-3",
+"make":"BYD",
+"model":"Atto 3",
+"years":[2022,2023,2024,2025,2026],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2022":["010D"],"2023":["010D"],"2024":["010D"],"2025":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","0123","012E","012F","0130","0131","0132","0133","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","0156","01A6"]},"request_ids_by_year":{"2022":["7DF"],"2023":["7DF"],"2024":["7DF"],"2025":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/byd-atto-3/byd-atto-3-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/byd-atto-3/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":6,"requests":133,"signals":142,"signals_obd2":0,"signals_verified":69,"sources":["obdb"],"validation":"PASS"},
+"can":[{"source":"opendbc","name":"byd_atto3","bus":"pt","platforms":["BYD_ATTO_3"],"years":[2022,2023,2024,2025],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/byd_atto3.dbc","excluded":false,"modified":true,"fixes":["ACC_HUD_ADAS.ACC_ON2 dropped: Overlaps ACC_STATE (bits shared in the same frame)"],"messages":14,"signals":102}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/BYD-Atto-3","commit":"a60699eac1a10e82b74b8d98730be23f3e136d6f","license":"CC-BY-SA-4.0"},{"source":"ovms","ref":"openvehicles/Open-Vehicle-Monitoring-System-3#curated/ovms/byd-atto-3.yaml","commit":"230e2de9956b74dfb92371a4ce6de0aeeabc70b2","license":"MIT"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

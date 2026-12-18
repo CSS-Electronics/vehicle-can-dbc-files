@@ -1,0 +1,11 @@
+{
+"key":"volkswagen-teramont-cross-sport",
+"make":"Volkswagen",
+"model":"Teramont Cross Sport",
+"years":[2021,2022],
+"obd2":null,
+"uds":null,
+"can":[{"source":"opendbc","name":"vw_mqb","bus":"pt","platforms":["VOLKSWAGEN_ATLAS_MK1"],"years":[2021,2022],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/vw_mqb.dbc","excluded":false,"modified":true,"fixes":["17 comments removed: Refers to a message or signal that is not in the file"],"messages":113,"signals":1348}],
+"flags":[],
+"sources":[{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

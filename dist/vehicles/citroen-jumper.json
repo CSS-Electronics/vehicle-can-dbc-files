@@ -1,0 +1,11 @@
+{
+"key":"citroen-jumper",
+"make":"Citroen",
+"model":"Jumper",
+"years":[2024],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2024":["0101","0104","0105","010B","010C","010D","010F","0110","0111","0113","011C","011F","0121","0123","012C","012D","0130","0131","0133","0134","013C","0142","0146","0149","014A","014C","014D","014E","014F","0150","015D","015E","0172","019D"]},"request_ids_by_year":{"2024":["18DB33F1"]}},
+"uds":null,
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Citroen-Jumper","commit":"ce434c61402f91a042c8ee288390b70eb03bddeb","license":"CC-BY-SA-4.0"}]
+}

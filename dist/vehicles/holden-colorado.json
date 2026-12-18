@@ -1,0 +1,11 @@
+{
+"key":"holden-colorado",
+"make":"Holden",
+"model":"Colorado",
+"years":[2017,2018],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2017":["0101","0102","0104","0105","010B","010C","010D","010F","0110","011C","011F","0121","0123","012C","012D","012F","0130","0131","0133","0141","0142","0146","0149","014A","014F","0168","017F"],"2018":["0101","0102","0104","0105","010B","010C","010D","010F","0110","011C","011F","0121","0123","012C","012D","012F","0130","0131","0133","0141","0142","0146","0149","014A","014F","017F"]},"request_ids_by_year":{"2017":["7DF"],"2018":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/holden-colorado/holden-colorado-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/holden-colorado/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":3,"requests":114,"signals":114,"signals_obd2":0,"signals_verified":4,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Holden-Colorado","commit":"d1276b425d882ca0dd40b71deda9b0c85844562b","license":"CC-BY-SA-4.0"}]
+}

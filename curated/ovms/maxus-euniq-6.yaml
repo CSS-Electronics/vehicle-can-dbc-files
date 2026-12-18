@@ -1,0 +1,86 @@
+# Hand-extracted from OVMS v3 vehicle module C++ code (poll tables + IncomingPollReply decoders).
+# start_byte = byte offset in the payload AFTER the response service + DID echo.
+# start_bit: 7 = MSB of the byte; big endian -> MSB of the value, little endian -> LSB of the value.
+source: ovms
+repo: openvehicles/Open-Vehicle-Monitoring-System-3
+commit: 230e2de9956b74dfb92371a4ce6de0aeeabc70b2
+license: MIT
+vehicle: {key: maxus-euniq-6, make: Maxus, model: "Euniq 6"}
+requests:
+  - ecu: TPMS
+    tx_id: 0x700
+    rx_id: 0x780
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xB110
+    source_ref: vehicle/OVMS.V3/components/vehicle_maxus_euniq6/src/vehicle_me6.cpp#L43
+    signals:
+      - {name: TIRE_PRESSURE_FL, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 3.122, offset: -29.26, unit: "kPa", description: "Tire pressure FL"}
+  - ecu: TPMS
+    tx_id: 0x700
+    rx_id: 0x780
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xB111
+    source_ref: vehicle/OVMS.V3/components/vehicle_maxus_euniq6/src/vehicle_me6.cpp#L44
+    signals:
+      - {name: TIRE_PRESSURE_FR, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 3.122, offset: -29.26, unit: "kPa", description: "Tire pressure FR"}
+  - ecu: TPMS
+    tx_id: 0x700
+    rx_id: 0x780
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xB112
+    source_ref: vehicle/OVMS.V3/components/vehicle_maxus_euniq6/src/vehicle_me6.cpp#L45
+    signals:
+      - {name: TIRE_PRESSURE_RR, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 3.122, offset: -29.26, unit: "kPa", description: "Tire pressure RR"}
+  - ecu: TPMS
+    tx_id: 0x700
+    rx_id: 0x780
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xB113
+    source_ref: vehicle/OVMS.V3/components/vehicle_maxus_euniq6/src/vehicle_me6.cpp#L46
+    signals:
+      - {name: TIRE_PRESSURE_RL, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 3.122, offset: -29.26, unit: "kPa", description: "Tire pressure RL"}
+  - ecu: BMS
+    tx_id: 0x748
+    rx_id: 0x7C8
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xE010
+    source_ref: vehicle/OVMS.V3/components/vehicle_maxus_euniq6/src/vehicle_me6.cpp#L48
+    signals:
+      - {name: HVBAT_CURRENT, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.1, offset: -500, unit: "A", description: "HV battery current ((raw - 5000) / 10)"}
+  - ecu: BMS
+    tx_id: 0x748
+    rx_id: 0x7C8
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xE004
+    source_ref: vehicle/OVMS.V3/components/vehicle_maxus_euniq6/src/vehicle_me6.cpp#L49
+    signals:
+      - {name: HVBAT_VOLTAGE, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.1, offset: 0, unit: "V", description: "HV battery voltage"}
+  - ecu: BMS
+    tx_id: 0x748
+    rx_id: 0x7C8
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xE014
+    source_ref: vehicle/OVMS.V3/components/vehicle_maxus_euniq6/src/vehicle_me6.cpp#L50
+    signals:
+      - {name: HVBAT_SOC, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.01, offset: 0, unit: "%", description: "HV battery state of charge"}

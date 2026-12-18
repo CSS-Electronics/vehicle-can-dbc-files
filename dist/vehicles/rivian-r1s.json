@@ -1,0 +1,11 @@
+{
+"key":"rivian-r1s",
+"make":"Rivian",
+"model":"R1S",
+"years":[2022,2023,2024],
+"obd2":null,
+"uds":null,
+"can":[{"source":"opendbc","name":"rivian_primary_actuator","bus":"pt","platforms":["RIVIAN_R1"],"years":[2022,2023,2024],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/rivian_primary_actuator.dbc","excluded":false,"modified":true,"fixes":["1 comment removed: Refers to a message or signal that is not in the file","1 value table removed: Refers to a message or signal that is not in the file","1 signal name(s) > 32 chars shortened; full name in SystemSignalLongSymbol"],"messages":67,"signals":392}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Rivian-R1S","commit":"4ec1b03c38f2725a0fc12a4f7e5b2bc315818471","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

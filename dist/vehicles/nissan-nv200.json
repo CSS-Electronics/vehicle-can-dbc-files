@@ -1,0 +1,11 @@
+{
+"key":"nissan-nv200",
+"make":"Nissan",
+"model":"NV200",
+"years":[2016],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2016":["0101","0103","0104","0105","0106","0107","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","0124","012E","0130","0131","013C","0141","0142","0143","0144","0145","0147","0149","014A"]},"request_ids_by_year":{"2016":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/nissan-nv200/nissan-nv200-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/nissan-nv200/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":1,"requests":32,"signals":40,"signals_obd2":0,"signals_verified":33,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Nissan-NV200","commit":"a1e940a29dc5a95d533878a712414af1c5da2759","license":"CC-BY-SA-4.0"}]
+}

@@ -1,0 +1,11 @@
+{
+"key":"mini-cooper-se",
+"make":"MINI",
+"model":"Cooper SE",
+"years":[],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mini-cooper-se/mini-cooper-se-uds-extaddr.dbc","years":null,"addressing":"extended"}],"requests_file":"cc-by-sa-4.0/uds/mini-cooper-se/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":13,"requests":48,"signals":136,"signals_obd2":0,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/MINI-Cooper-SE","commit":"261aecabe1c31438d54e10a3704d2d069ccc0be7","license":"CC-BY-SA-4.0"}]
+}

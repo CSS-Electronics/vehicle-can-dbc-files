@@ -1,0 +1,11 @@
+{
+"key":"audi-q4-e-tron",
+"make":"Audi",
+"model":"Q4 e-tron",
+"years":[2021,2022,2023,2024,2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2021":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"],"2022":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"],"2023":["0101","0104","0105","010C","010D","011C"],"2024":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"],"2025":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"]},"request_ids_by_year":{"2021":["18DB33F1"],"2022":["18DB33F1"],"2023":["18DB33F1"],"2024":["18DB33F1"],"2025":["18DB33F1"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/audi-q4-e-tron/audi-q4-e-tron-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/audi-q4-e-tron/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":8,"requests":250,"signals":286,"signals_obd2":3,"signals_verified":257,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Audi-Q4-e-tron","commit":"95895478c399c75c845c1ad471af8cb170dc88dd","license":"CC-BY-SA-4.0"}]
+}

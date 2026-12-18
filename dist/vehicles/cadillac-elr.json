@@ -1,0 +1,11 @@
+{
+"key":"cadillac-elr",
+"make":"Cadillac",
+"model":"ELR",
+"years":[2014],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2014":["0101","0103","0104","0105","0106","0107","010A","010B","010C","010D","010E","010F","0110","0111","0112","0113","0114","0115","011C","011F","0121","012E","012F","0130","0131","0132","0133","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","015B"]},"request_ids_by_year":{"2014":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/cadillac-elr/cadillac-elr-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/cadillac-elr/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":9,"requests":274,"signals":274,"signals_obd2":0,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Cadillac-ELR","commit":"491c4368d0df416273e7ab7a2100657d9a0a093e","license":"CC-BY-SA-4.0"}]
+}

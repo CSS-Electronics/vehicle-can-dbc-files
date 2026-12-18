@@ -1,0 +1,11 @@
+{
+"key":"ford-focus-electric",
+"make":"Ford",
+"model":"Focus Electric",
+"years":[2018],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/ford-focus-electric/ford-focus-electric-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/ford-focus-electric/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":6,"requests":51,"signals":59,"signals_obd2":1,"signals_verified":59,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Ford-Focus-Electric","commit":"fb0dc47b7abdd63923f081dff5eb8262208cb3e7","license":"CC-BY-SA-4.0"}]
+}

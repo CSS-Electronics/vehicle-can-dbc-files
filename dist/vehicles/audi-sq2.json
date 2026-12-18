@@ -1,0 +1,11 @@
+{
+"key":"audi-sq2",
+"make":"Audi",
+"model":"SQ2",
+"years":[2019],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2019":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","0123","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146"]},"request_ids_by_year":{"2019":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/audi-sq2/audi-sq2-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/audi-sq2/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":9,"requests":925,"signals":976,"signals_obd2":18,"signals_verified":236,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Audi-SQ2","commit":"15442bc0bf7aa2f3bbc61b43726d49cd538009c0","license":"CC-BY-SA-4.0"}]
+}

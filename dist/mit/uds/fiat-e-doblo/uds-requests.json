@@ -1,0 +1,21 @@
+{
+"schema":"vehicle-can-dbc-files/uds-requests/1",
+"vehicle":"fiat-e-doblo",
+"make":"Fiat",
+"model":"e-Doblo",
+"dbc_files":[{"file":"fiat-e-doblo-uds.dbc","years":null,"addressing":"normal"}],
+"license_tree":"mit",
+"sources":[{"source":"ovms","ref":"openvehicles/Open-Vehicle-Monitoring-System-3#curated/ovms/fiat-e-doblo.yaml","commit":"230e2de9956b74dfb92371a4ce6de0aeeabc70b2"}],
+"requests":[
+{"ecu":"VCU_682","tx_id":"6A2","rx_id":"682","service":"22","did":"D434","response_length":4,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_fiatedoblo/src/vehicle_fiatedoblo.cpp#L64","signals":[{"name":"AMBIENT_TEMP","unit":"degC","description":"Ambient temperature"}]},
+{"ecu":"VCU_682","tx_id":"6A2","rx_id":"682","service":"22","did":"D8CE","response_length":5,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_fiatedoblo/src/vehicle_fiatedoblo.cpp#L67","signals":[{"name":"DCDC_TEMP","unit":"degC","description":"DC-DC converter temperature"}]},
+{"ecu":"VCU_682","tx_id":"6A2","rx_id":"682","service":"22","did":"D8E1","response_length":5,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_fiatedoblo/src/vehicle_fiatedoblo.cpp#L68","signals":[{"name":"CHARGER_TEMP","unit":"degC","description":"On-board charger temperature"}]},
+{"ecu":"VCU_682","tx_id":"6A2","rx_id":"682","service":"22","did":"D8EF","response_length":4,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_fiatedoblo/src/vehicle_fiatedoblo.cpp#L65","signals":[{"name":"HVBAT_TEMP","unit":"degC","description":"HV battery temperature"}]},
+{"ecu":"BMS_694","tx_id":"6B4","rx_id":"694","service":"22","did":"D815","response_length":5,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_fiatedoblo/src/vehicle_fiatedoblo.cpp#L50","signals":[{"name":"HVBAT_VOLTAGE","unit":"V","description":"HV battery voltage"}]},
+{"ecu":"BMS_694","tx_id":"6B4","rx_id":"694","service":"22","did":"D816","response_length":7,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_fiatedoblo/src/vehicle_fiatedoblo.cpp#L51","signals":[{"name":"HVBAT_CURRENT","unit":"A","description":"HV battery current (raw / 64 - 1200)"}]},
+{"ecu":"BMS_694","tx_id":"6B4","rx_id":"694","service":"22","did":"D860","response_length":6,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_fiatedoblo/src/vehicle_fiatedoblo.cpp#L58","signals":[{"name":"HVBAT_SOH","unit":"%","description":"HV battery state of health ((raw - 65536) / 16)"}]},
+{"ecu":"BMS_694","tx_id":"6B4","rx_id":"694","service":"22","did":"D865","response_length":5,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_fiatedoblo/src/vehicle_fiatedoblo.cpp#L57","signals":[{"name":"HVBAT_ENERGY","unit":"kWh","description":"HV battery energy available"}]},
+{"ecu":"BMS_694","tx_id":"6B4","rx_id":"694","service":"22","did":"D86F","response_length":5,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_fiatedoblo/src/vehicle_fiatedoblo.cpp#L52","signals":[{"name":"HVBAT_CELL_V_MIN","unit":"V","description":"Lowest cell voltage"}]},
+{"ecu":"BMS_694","tx_id":"6B4","rx_id":"694","service":"22","did":"D870","response_length":5,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_fiatedoblo/src/vehicle_fiatedoblo.cpp#L53","signals":[{"name":"HVBAT_CELL_V_MAX","unit":"V","description":"Highest cell voltage"}]}
+]
+}

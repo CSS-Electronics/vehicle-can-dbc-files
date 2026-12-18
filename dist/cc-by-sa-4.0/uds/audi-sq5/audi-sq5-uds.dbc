@@ -1,0 +1,224 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1811 ECU_713: 9 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TP_FR m6304 : 71|8@0+ (0.025,0) [0|6.375] "bar" Vector__XXX
+ SG_ TP_FL m6305 : 71|8@0+ (0.025,0) [0|6.375] "bar" Vector__XXX
+ SG_ TP_RL m6306 : 71|8@0+ (0.025,0) [0|6.375] "bar" Vector__XXX
+ SG_ TP_RR m6307 : 71|8@0+ (0.025,0) [0|6.375] "bar" Vector__XXX
+
+BO_ 1816 ECU_718: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ODO m10762 : 31|32@0+ (1,0) [0|4294967295] "km" Vector__XXX
+
+BO_ 1820 ECU_71C: 47 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ EOT m8239 : 31|8@0+ (1,-58) [-58|197] "" Vector__XXX
+ SG_ ODO_DASH m8707 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ RANGE m8852 : 31|16@0+ (1,0) [0|65535] "km" Vector__XXX
+ SG_ FLV m8858 : 31|16@0+ (0.125,0) [0|8191.875] "L" Vector__XXX
+ SG_ FLI_VOL m8880 : 367|16@0+ (0.1,0) [0|6553.5] "L" Vector__XXX
+ SG_ IAT m9747 : 31|16@0+ (0.1,0) [0|6553.5] "degC" Vector__XXX
+
+BO_ 1821 ECU_71D: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CRSH_FRONT m9043 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRASH_CNT_DRVR m9044 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRASH_CNT_PSNGR m9045 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRASH_CNT_REAR m9046 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRASH_CNT_ROLL m9047 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1870 ECU_74E: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ WNDSHLD_TEMP m10180 : 31|8@0+ (0.576,-38.8) [-38.8|108.08] "degC" Vector__XXX
+
+BO_ 2024 UDS_Engine_7E8: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ODO_3 m4320 : 31|32@0+ (1,0) [0|2147483646] "km" Vector__XXX
+ SG_ OIL_LEVEL m4538 : 31|16@0+ (0.004,0) [0|262.14] "" Vector__XXX
+ SG_ OIL_MAX m4548 : 31|16@0+ (0.004,0) [0|262.14] "centimeters" Vector__XXX
+ SG_ OIL_MIN m4549 : 31|16@0+ (0.004,0) [0|262.14] "centimeters" Vector__XXX
+ SG_ ODO_2 m10586 : 31|32@0+ (1,0) [0|4294967295] "km" Vector__XXX
+
+BO_ 2025 UDS_Transmission_7E9: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DRIVE_TIME m770 : 31|16@0+ (0.25,0) [0|16383.75] "h" Vector__XXX
+ SG_ DRIVE_TIME_ECO m771 : 31|8@0+ (0.4,0) [0|102] "%" Vector__XXX
+ SG_ DRIVE_TIME_SPORT m772 : 31|8@0+ (0.4,0) [0|102] "%" Vector__XXX
+ SG_ DRIVE_TIME_MANUAL m773 : 31|8@0+ (0.4,0) [0|102] "%" Vector__XXX
+ SG_ GEAR m8463 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TIRE_FL_SPD m11035 : 31|16@0+ (0.1,0) [0|409.3] "km/h" Vector__XXX
+ SG_ TIRE_FR_SPD m11036 : 31|16@0+ (0.1,0) [0|409.3] "km/h" Vector__XXX
+ SG_ TIRE_RL_SPD m11037 : 31|16@0+ (0.1,0) [0|409.3] "km/h" Vector__XXX
+ SG_ TIRE_RR_SPD m11038 : 31|16@0+ (0.1,0) [0|409.3] "km/h" Vector__XXX
+
+
+CM_ "UDS DBC for Audi SQ5. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Audi-SQ5 (CC BY-SA 4.0).";
+CM_ BO_ 1811 "UDS responses from ECU (request ID 70B). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1811 TP_FR "Front right tire pressure. Request 70B 22 18A0, unverified in source.";
+CM_ SG_ 1811 TP_FL "Front left tire pressure. Request 70B 22 18A1, unverified in source.";
+CM_ SG_ 1811 TP_RL "Rear left tire pressure. Request 70B 22 18A2, unverified in source.";
+CM_ SG_ 1811 TP_RR "Rear right tire pressure. Request 70B 22 18A3, unverified in source.";
+CM_ BO_ 1816 "UDS responses from ECU (request ID 710). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1816 ODO "Odometer. Request 710 22 2A0A, unverified in source.";
+CM_ BO_ 1820 "UDS responses from ECU (request ID 714). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1820 EOT "Engine oil temperature. Request 714 22 202F, unverified in source.";
+CM_ SG_ 1820 ODO_DASH "Odometer (dash). Request 714 22 2203, unverified in source.";
+CM_ SG_ 1820 RANGE "Range remaining. Request 714 22 2294, unverified in source.";
+CM_ SG_ 1820 FLV "Fuel remaining. Request 714 22 229A, unverified in source.";
+CM_ SG_ 1820 FLI_VOL "Fuel level (volume). Request 714 22 22B0, unverified in source.";
+CM_ SG_ 1820 IAT "Interior air temperature. Request 714 22 2613, unverified in source.";
+CM_ BO_ 1821 "UDS responses from ECU (request ID 715). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1821 CRSH_FRONT "Crashes, front. Request 715 22 2353, unverified in source.";
+CM_ SG_ 1821 CRASH_CNT_DRVR "Crashes, driver side. Request 715 22 2354, unverified in source.";
+CM_ SG_ 1821 CRASH_CNT_PSNGR "Crashes, passenger side. Request 715 22 2355, unverified in source.";
+CM_ SG_ 1821 CRASH_CNT_REAR "Crashes, rear. Request 715 22 2356, unverified in source.";
+CM_ SG_ 1821 CRASH_CNT_ROLL "Crashes, rollover. Request 715 22 2357, unverified in source.";
+CM_ BO_ 1870 "UDS responses from ECU (request ID 746). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1870 WNDSHLD_TEMP "Windshield temperature. Request 746 22 27C4, unverified in source.";
+CM_ BO_ 2024 "UDS responses from Engine (request ID 7E0). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2024 ODO_3 "Odometer (alternative 2). Request 7E0 22 10E0.";
+CM_ SG_ 2024 OIL_LEVEL "Oil level. Request 7E0 22 11BA.";
+CM_ SG_ 2024 OIL_MAX "Oil level (max). Request 7E0 22 11C4.";
+CM_ SG_ 2024 OIL_MIN "Oil level (min). Request 7E0 22 11C5.";
+CM_ SG_ 2024 ODO_2 "Odometer (alternative). Request 7E0 22 295A, unverified in source.";
+CM_ BO_ 2025 "UDS responses from Transmission (request ID 7E1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2025 DRIVE_TIME "Total drive time. Request 7E1 22 0302.";
+CM_ SG_ 2025 DRIVE_TIME_ECO "Driving time (eco). Value may be wrong, needs more validation. Proportion of time spent driving in eco mode. Request 7E1 22 0303.";
+CM_ SG_ 2025 DRIVE_TIME_SPORT "Driving time (sport). Value may be wrong, needs more validation. Proportion of time spent driving in sport mode. Request 7E1 22 0304.";
+CM_ SG_ 2025 DRIVE_TIME_MANUAL "Driving time (manual). Value may be wrong, needs more validation. Proportion of time spent driving in manual mode. Request 7E1 22 0305.";
+CM_ SG_ 2025 GEAR "Gear. Request 7E1 22 210F.";
+CM_ SG_ 2025 TIRE_FL_SPD "Front left wheel speed. Request 7E1 22 2B1B.";
+CM_ SG_ 2025 TIRE_FR_SPD "Front right wheel speed. Request 7E1 22 2B1C.";
+CM_ SG_ 2025 TIRE_RL_SPD "Rear left wheel speed. Request 7E1 22 2B1D.";
+CM_ SG_ 2025 TIRE_RR_SPD "Rear right wheel speed. Request 7E1 22 2B1E.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Audi-SQ5";
+BA_ "SignalIgnore" SG_ 1811 R 1;
+BA_ "SignalIgnore" SG_ 1811 S 1;
+BA_ "VFrameFormat" BO_ 1811 0;
+BA_ "TransportProtocolType" BO_ 1811 "ISOTP";
+BA_ "SignalIgnore" SG_ 1816 R 1;
+BA_ "SignalIgnore" SG_ 1816 S 1;
+BA_ "VFrameFormat" BO_ 1816 0;
+BA_ "TransportProtocolType" BO_ 1816 "ISOTP";
+BA_ "SignalIgnore" SG_ 1820 R 1;
+BA_ "SignalIgnore" SG_ 1820 S 1;
+BA_ "VFrameFormat" BO_ 1820 0;
+BA_ "TransportProtocolType" BO_ 1820 "ISOTP";
+BA_ "SignalIgnore" SG_ 1821 R 1;
+BA_ "SignalIgnore" SG_ 1821 S 1;
+BA_ "VFrameFormat" BO_ 1821 0;
+BA_ "TransportProtocolType" BO_ 1821 "ISOTP";
+BA_ "SignalIgnore" SG_ 1870 R 1;
+BA_ "SignalIgnore" SG_ 1870 S 1;
+BA_ "VFrameFormat" BO_ 1870 0;
+BA_ "TransportProtocolType" BO_ 1870 "ISOTP";
+BA_ "SignalIgnore" SG_ 2024 R 1;
+BA_ "SignalIgnore" SG_ 2024 S 1;
+BA_ "VFrameFormat" BO_ 2024 0;
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+BA_ "SignalIgnore" SG_ 2025 R 1;
+BA_ "SignalIgnore" SG_ 2025 S 1;
+BA_ "VFrameFormat" BO_ 2025 0;
+BA_ "TransportProtocolType" BO_ 2025 "ISOTP";
+VAL_ 2025 GEAR 1 "REVERSE" 3 "1" 4 "2" 5 "3" 6 "4" 7 "5" 8 "6" 9 "7" 10 "8" ;
+SG_MUL_VAL_ 1811 R S 98-98;
+SG_MUL_VAL_ 1811 TP_FR R 6304-6304;
+SG_MUL_VAL_ 1811 TP_FL R 6305-6305;
+SG_MUL_VAL_ 1811 TP_RL R 6306-6306;
+SG_MUL_VAL_ 1811 TP_RR R 6307-6307;
+SG_MUL_VAL_ 1816 R S 98-98;
+SG_MUL_VAL_ 1816 ODO R 10762-10762;
+SG_MUL_VAL_ 1820 R S 98-98;
+SG_MUL_VAL_ 1820 EOT R 8239-8239;
+SG_MUL_VAL_ 1820 ODO_DASH R 8707-8707;
+SG_MUL_VAL_ 1820 RANGE R 8852-8852;
+SG_MUL_VAL_ 1820 FLV R 8858-8858;
+SG_MUL_VAL_ 1820 FLI_VOL R 8880-8880;
+SG_MUL_VAL_ 1820 IAT R 9747-9747;
+SG_MUL_VAL_ 1821 R S 98-98;
+SG_MUL_VAL_ 1821 CRSH_FRONT R 9043-9043;
+SG_MUL_VAL_ 1821 CRASH_CNT_DRVR R 9044-9044;
+SG_MUL_VAL_ 1821 CRASH_CNT_PSNGR R 9045-9045;
+SG_MUL_VAL_ 1821 CRASH_CNT_REAR R 9046-9046;
+SG_MUL_VAL_ 1821 CRASH_CNT_ROLL R 9047-9047;
+SG_MUL_VAL_ 1870 R S 98-98;
+SG_MUL_VAL_ 1870 WNDSHLD_TEMP R 10180-10180;
+SG_MUL_VAL_ 2024 R S 98-98;
+SG_MUL_VAL_ 2024 ODO_3 R 4320-4320;
+SG_MUL_VAL_ 2024 OIL_LEVEL R 4538-4538;
+SG_MUL_VAL_ 2024 OIL_MAX R 4548-4548;
+SG_MUL_VAL_ 2024 OIL_MIN R 4549-4549;
+SG_MUL_VAL_ 2024 ODO_2 R 10586-10586;
+SG_MUL_VAL_ 2025 R S 98-98;
+SG_MUL_VAL_ 2025 DRIVE_TIME R 770-770;
+SG_MUL_VAL_ 2025 DRIVE_TIME_ECO R 771-771;
+SG_MUL_VAL_ 2025 DRIVE_TIME_SPORT R 772-772;
+SG_MUL_VAL_ 2025 DRIVE_TIME_MANUAL R 773-773;
+SG_MUL_VAL_ 2025 GEAR R 8463-8463;
+SG_MUL_VAL_ 2025 TIRE_FL_SPD R 11035-11035;
+SG_MUL_VAL_ 2025 TIRE_FR_SPD R 11036-11036;
+SG_MUL_VAL_ 2025 TIRE_RL_SPD R 11037-11037;
+SG_MUL_VAL_ 2025 TIRE_RR_SPD R 11038-11038;

@@ -1,0 +1,11 @@
+{
+"key":"volkswagen-taigo",
+"make":"Volkswagen",
+"model":"Taigo",
+"years":[2022,2023],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2022":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146","0147"],"2023":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","012E","012F","0130","0131","0133","013C","0141","0142","0143","0144","0145","0146","0147"]},"request_ids_by_year":{"2022":["7DF"],"2023":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/volkswagen-taigo/volkswagen-taigo-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/volkswagen-taigo/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":3,"requests":1050,"signals":1071,"signals_obd2":17,"signals_verified":16,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Volkswagen-Taigo","commit":"0c5f16222a96f560fcd8a6e77259d5e0bd9467b5","license":"CC-BY-SA-4.0"}]
+}

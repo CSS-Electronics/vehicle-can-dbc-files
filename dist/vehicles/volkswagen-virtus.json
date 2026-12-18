@@ -1,0 +1,11 @@
+{
+"key":"volkswagen-virtus",
+"make":"Volkswagen",
+"model":"Virtus",
+"years":[2022,2024,2026],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2024":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","012E","012F","0130","0131","0133","013C","0141","0142","0143","0144","0145","0146","0147"],"2026":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0112","0113","0115","011C","011F","0121","012E","012F","0130","0131","0133","013C","0141","0142","0143","0144","0145","0146"]},"request_ids_by_year":{"2024":["7DF"],"2026":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/volkswagen-virtus/volkswagen-virtus-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/volkswagen-virtus/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":5,"requests":1104,"signals":1154,"signals_obd2":17,"signals_verified":77,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Volkswagen-Virtus","commit":"803a644bc0e7b8846c08d4a0d21e58bc6ecb7d24","license":"CC-BY-SA-4.0"}]
+}

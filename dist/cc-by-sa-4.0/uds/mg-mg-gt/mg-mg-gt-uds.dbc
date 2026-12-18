@@ -1,0 +1,126 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1816 ECU_718: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ GWM_ODO m47393 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ GWM_STATUS m53249 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2024 UDS_Engine_7E8: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ EO_T m45108 : 31|8@0+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+ SG_ EOP m45110 : 31|16@0+ (0.0229,0) [0|1500.7515] "kPa" Vector__XXX
+ SG_ FUEL_TANK_LEVEL m45123 : 31|16@0+ (0.1,0) [0|6553.5] "L" Vector__XXX
+ SG_ KNOCK_SNS_V m45376 : 31|8@0+ (0.0196078431373,0) [0|5] "V" Vector__XXX
+ SG_ MISFIRES_C1 m45379 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRES_C2 m45380 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRES_C3 m45381 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRES_C4 m45382 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+
+BO_ 2025 UDS_Transmission_7E9: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ATF_T_ECU_10513229 m6464 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ ATF_T_ECU_10472701_11194479 m46115 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+
+
+CM_ "UDS DBC for MG MG GT. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/MG-MG-GT (CC BY-SA 4.0).";
+CM_ BO_ 1816 "UDS responses from ECU (request ID 710). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1816 GWM_ODO "Odometer. Request 710 22 B921.";
+CM_ SG_ 1816 GWM_STATUS "Vehicle gateway status. Request 710 22 D001.";
+CM_ BO_ 2024 "UDS responses from Engine (request ID 7E0). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2024 EO_T "Engine oil temperature. Request 7E0 22 B034, unverified in source.";
+CM_ SG_ 2024 EOP "Engine oil pressure. Request 7E0 22 B036, unverified in source.";
+CM_ SG_ 2024 FUEL_TANK_LEVEL "Fuel tank level. Request 7E0 22 B043.";
+CM_ SG_ 2024 KNOCK_SNS_V "Knock sensor voltage. Request 7E0 22 B140, unverified in source.";
+CM_ SG_ 2024 MISFIRES_C1 "Misfires, cylinder 1. Request 7E0 22 B143, unverified in source.";
+CM_ SG_ 2024 MISFIRES_C2 "Misfires, cylinder 2. Request 7E0 22 B144, unverified in source.";
+CM_ SG_ 2024 MISFIRES_C3 "Misfires, cylinder 3. Request 7E0 22 B145, unverified in source.";
+CM_ SG_ 2024 MISFIRES_C4 "Misfires, cylinder 4. Request 7E0 22 B146, unverified in source.";
+CM_ BO_ 2025 "UDS responses from Transmission (request ID 7E1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2025 ATF_T_ECU_10513229 "Transmission fluid temperature, ECU 10513229. Request 7E1 22 1940, unverified in source.";
+CM_ SG_ 2025 ATF_T_ECU_10472701_11194479 "Transmission fluid temperature, ECU 10472701 and 11194479. Request 7E1 22 B423, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/MG-MG-GT";
+BA_ "SignalIgnore" SG_ 1816 R 1;
+BA_ "SignalIgnore" SG_ 1816 S 1;
+BA_ "VFrameFormat" BO_ 1816 0;
+BA_ "TransportProtocolType" BO_ 1816 "ISOTP";
+BA_ "SignalIgnore" SG_ 2024 R 1;
+BA_ "SignalIgnore" SG_ 2024 S 1;
+BA_ "VFrameFormat" BO_ 2024 0;
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+BA_ "SignalIgnore" SG_ 2025 R 1;
+BA_ "SignalIgnore" SG_ 2025 S 1;
+BA_ "VFrameFormat" BO_ 2025 0;
+BA_ "TransportProtocolType" BO_ 2025 "ISOTP";
+SG_MUL_VAL_ 1816 R S 98-98;
+SG_MUL_VAL_ 1816 GWM_ODO R 47393-47393;
+SG_MUL_VAL_ 1816 GWM_STATUS R 53249-53249;
+SG_MUL_VAL_ 2024 R S 98-98;
+SG_MUL_VAL_ 2024 EO_T R 45108-45108;
+SG_MUL_VAL_ 2024 EOP R 45110-45110;
+SG_MUL_VAL_ 2024 FUEL_TANK_LEVEL R 45123-45123;
+SG_MUL_VAL_ 2024 KNOCK_SNS_V R 45376-45376;
+SG_MUL_VAL_ 2024 MISFIRES_C1 R 45379-45379;
+SG_MUL_VAL_ 2024 MISFIRES_C2 R 45380-45380;
+SG_MUL_VAL_ 2024 MISFIRES_C3 R 45381-45381;
+SG_MUL_VAL_ 2024 MISFIRES_C4 R 45382-45382;
+SG_MUL_VAL_ 2025 R S 98-98;
+SG_MUL_VAL_ 2025 ATF_T_ECU_10513229 R 6464-6464;
+SG_MUL_VAL_ 2025 ATF_T_ECU_10472701_11194479 R 46115-46115;

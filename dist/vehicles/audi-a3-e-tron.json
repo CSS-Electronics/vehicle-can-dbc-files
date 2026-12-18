@@ -1,0 +1,11 @@
+{
+"key":"audi-a3-e-tron",
+"make":"Audi",
+"model":"A3 e-tron",
+"years":[2017,2018],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2017":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0112","0113","0115","011C","011F","0121","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146","0149","015B","019A"],"2018":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0112","0113","0115","011C","011F","0121","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146"]},"request_ids_by_year":{"2017":["7DF"],"2018":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/audi-a3-e-tron/audi-a3-e-tron-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/audi-a3-e-tron/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":17,"requests":1203,"signals":1284,"signals_obd2":18,"signals_verified":407,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Audi-A3-e-tron","commit":"535efafd5375bb1ba590466fa7aa8c9e694019d8","license":"CC-BY-SA-4.0"}]
+}

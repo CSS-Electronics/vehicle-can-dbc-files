@@ -1,0 +1,235 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1850 ECU_73A: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ PARKED m55592 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CONTACT_READY m55850 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1851 ECU_73B: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ AAT m39204 : 31|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ CABIN_T_733 m56580 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+
+BO_ 1881 ECU_759: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TP_FL m8310 : 31|16@0+ (0.01373,0) [0|899.79555] "bar" Vector__XXX
+ SG_ TP_FR m8311 : 31|16@0+ (0.01373,0) [0|899.79555] "bar" Vector__XXX
+ SG_ TP_RR m8312 : 31|16@0+ (0.01373,0) [0|899.79555] "bar" Vector__XXX
+ SG_ TP_RL m8313 : 31|16@0+ (0.01373,0) [0|899.79555] "bar" Vector__XXX
+ SG_ TT_FL m10762 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ TT_FR m10763 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ TT_RL m10764 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ TT_RR m10765 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+
+BO_ 2025 UDS_ECU_7E9: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ GEAR_CMD m7698 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ GEAR_ENGAGED m7711 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TRANS_FLUID_OVER_T m7781 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ENG_OIL_OVER_T_CNT m7782 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TRANS_OUTPUT_SHFT m7784 : 31|8@0+ (32,0) [0|8160] "rpm" Vector__XXX
+ SG_ ATF_T m7785 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ ENG_CLT_OVER_T_CNT m7793 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TURBINE_SPD m7794 : 31|8@0+ (32,0) [0|8160] "rpm" Vector__XXX
+ SG_ TOT_DIST m7804 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ TQ_CONV_T m7954 : 31|8@0+ (2,-40) [-40|470] "degC" Vector__XXX
+ SG_ TRANSFER_CASE_HIGH_1_0 m8220 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ DD01_RAW m56577 : 31|24@0+ (1,0) [0|16777215] "" Vector__XXX
+
+BO_ 2028 UDS_ECU_7EC: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BATTERY_T_MAX m18693 : 31|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ BATTERY_T_MIN m18694 : 31|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ SOC_MIN m18705 : 31|16@0+ (1,0) [0|65535] "%" Vector__XXX
+ SG_ MAX_DISCHARGE m18706 : 31|16@0+ (1,0) [0|65535] "kW" Vector__XXX
+ SG_ BATTERY_MAX_REGEN m18707 : 31|16@0+ (0.01,0) [0|655.35] "kW" Vector__XXX
+ SG_ SOC_MAX m18708 : 31|16@0+ (1,0) [0|65535] "%" Vector__XXX
+ SG_ BATTERY_SOH_POWER m18709 : 31|8@0+ (0.5,0) [0|127.5] "" Vector__XXX
+ SG_ BATTERY_SOH_POWER_MIN m18710 : 31|8@0+ (0.5,0) [0|127.5] "" Vector__XXX
+ SG_ BATTERY_SOH_POWER_MAX m18711 : 31|8@0+ (0.5,0) [0|127.5] "" Vector__XXX
+ SG_ BATTERY_SOH_CAPACITY_MIN m18713 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ BATTERY_SOH_CAPACITY_MAX m18714 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ BATTERY_COOLANT_OUT m18715 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ BATTERY_COOLANT_IN m18716 : 31|8@0+ (1,0) [0|255] "degC" Vector__XXX
+ SG_ ELAPSED m56576 : 31|32@0+ (1,0) [0|4294967295] "s" Vector__XXX
+ SG_ ODO m56577 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ CABIN_T m56580 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ VSS m56585 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+
+
+CM_ "UDS DBC for Jaguar XF. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Jaguar-XF (CC BY-SA 4.0).";
+CM_ BO_ 1850 "UDS responses from ECU (request ID 732). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1850 PARKED "Parked?. Request 732 22 D928.";
+CM_ SG_ 1850 CONTACT_READY "Contact ready. Request 732 22 DA2A, unverified in source.";
+CM_ BO_ 1851 "UDS responses from ECU (request ID 733). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1851 AAT "Outside temperature. Request 733 22 9924.";
+CM_ SG_ 1851 CABIN_T_733 "Cabin temperature. Request 733 22 DD04, unverified in source.";
+CM_ BO_ 1881 "UDS responses from ECU (request ID 751). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1881 TP_FL "Front left tire pressure. Request 751 22 2076.";
+CM_ SG_ 1881 TP_FR "Front right tire pressure. Request 751 22 2077.";
+CM_ SG_ 1881 TP_RR "Rear right tire pressure. Request 751 22 2078.";
+CM_ SG_ 1881 TP_RL "Rear left tire pressure. Request 751 22 2079.";
+CM_ SG_ 1881 TT_FL "Front left tire temperature. Request 751 22 2A0A, unverified in source.";
+CM_ SG_ 1881 TT_FR "Front right tire temperature. Request 751 22 2A0B, unverified in source.";
+CM_ SG_ 1881 TT_RL "Rear left tire temperature. Request 751 22 2A0C, unverified in source.";
+CM_ SG_ 1881 TT_RR "Rear right tire temperature. Request 751 22 2A0D, unverified in source.";
+CM_ BO_ 2025 "UDS responses from ECU (request ID 7E1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2025 GEAR_CMD "Gear, commanded. Request 7E1 22 1E12, unverified in source.";
+CM_ SG_ 2025 GEAR_ENGAGED "Gear engaged. Request 7E1 22 1E1F, unverified in source.";
+CM_ SG_ 2025 TRANS_FLUID_OVER_T "Transmission fluid over temperature counter. Request 7E1 22 1E65, unverified in source.";
+CM_ SG_ 2025 ENG_OIL_OVER_T_CNT "Engine oil over temperature counter. Request 7E1 22 1E66, unverified in source.";
+CM_ SG_ 2025 TRANS_OUTPUT_SHFT "Transmission output shaft speed. Request 7E1 22 1E68, unverified in source.";
+CM_ SG_ 2025 ATF_T "Transmission fluid temperature. Request 7E1 22 1E69, unverified in source.";
+CM_ SG_ 2025 ENG_CLT_OVER_T_CNT "Engine coolant over temperature counter. Request 7E1 22 1E71, unverified in source.";
+CM_ SG_ 2025 TURBINE_SPD "Turbine speed. Request 7E1 22 1E72, unverified in source.";
+CM_ SG_ 2025 TOT_DIST "Total distance. Request 7E1 22 1E7C, unverified in source.";
+CM_ SG_ 2025 TQ_CONV_T "Torque converter temperature. Request 7E1 22 1F12, unverified in source.";
+CM_ SG_ 2025 TRANSFER_CASE_HIGH_1_0 "Transfer case high, 1/low, 0 range. Request 7E1 22 201C, unverified in source.";
+CM_ SG_ 2025 DD01_RAW "DD01 raw. Request 7E1 22 DD01.";
+CM_ BO_ 2028 "UDS responses from ECU (request ID 7E4). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2028 BATTERY_T_MAX "Battery temperature, maximum. Request 7E4 22 4905, unverified in source.";
+CM_ SG_ 2028 BATTERY_T_MIN "Battery temperature, minimum. Request 7E4 22 4906, unverified in source.";
+CM_ SG_ 2028 SOC_MIN "State of charge, minimum. Request 7E4 22 4911, unverified in source.";
+CM_ SG_ 2028 MAX_DISCHARGE "Max discharge. Request 7E4 22 4912, unverified in source.";
+CM_ SG_ 2028 BATTERY_MAX_REGEN "Battery, maximum regen. Request 7E4 22 4913, unverified in source.";
+CM_ SG_ 2028 SOC_MAX "State of charge, maximum. Request 7E4 22 4914, unverified in source.";
+CM_ SG_ 2028 BATTERY_SOH_POWER "Battery power. Request 7E4 22 4915, unverified in source.";
+CM_ SG_ 2028 BATTERY_SOH_POWER_MIN "Battery power, minimum. Request 7E4 22 4916, unverified in source.";
+CM_ SG_ 2028 BATTERY_SOH_POWER_MAX "Battery power, maximum. Request 7E4 22 4917, unverified in source.";
+CM_ SG_ 2028 BATTERY_SOH_CAPACITY_MIN "Battery capacity, minimum. Request 7E4 22 4919, unverified in source.";
+CM_ SG_ 2028 BATTERY_SOH_CAPACITY_MAX "Battery capacity, maximum. Request 7E4 22 491A, unverified in source.";
+CM_ SG_ 2028 BATTERY_COOLANT_OUT "Battery coolant out. Request 7E4 22 491B, unverified in source.";
+CM_ SG_ 2028 BATTERY_COOLANT_IN "Battery coolant in. Request 7E4 22 491C, unverified in source.";
+CM_ SG_ 2028 ELAPSED "Elapsed. Request 7E4 22 DD00, unverified in source.";
+CM_ SG_ 2028 ODO "Odometer. Request 7E4 22 DD01.";
+CM_ SG_ 2028 CABIN_T "Cabin temperature. Request 7E4 22 DD04, unverified in source.";
+CM_ SG_ 2028 VSS "Vehicle speed. Request 7E4 22 DD09.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Jaguar-XF";
+BA_ "SignalIgnore" SG_ 1850 R 1;
+BA_ "SignalIgnore" SG_ 1850 S 1;
+BA_ "VFrameFormat" BO_ 1850 0;
+BA_ "TransportProtocolType" BO_ 1850 "ISOTP";
+BA_ "SignalIgnore" SG_ 1851 R 1;
+BA_ "SignalIgnore" SG_ 1851 S 1;
+BA_ "VFrameFormat" BO_ 1851 0;
+BA_ "TransportProtocolType" BO_ 1851 "ISOTP";
+BA_ "SignalIgnore" SG_ 1881 R 1;
+BA_ "SignalIgnore" SG_ 1881 S 1;
+BA_ "VFrameFormat" BO_ 1881 0;
+BA_ "TransportProtocolType" BO_ 1881 "ISOTP";
+BA_ "SignalIgnore" SG_ 2025 R 1;
+BA_ "SignalIgnore" SG_ 2025 S 1;
+BA_ "VFrameFormat" BO_ 2025 0;
+BA_ "TransportProtocolType" BO_ 2025 "ISOTP";
+BA_ "SignalIgnore" SG_ 2028 R 1;
+BA_ "SignalIgnore" SG_ 2028 S 1;
+BA_ "VFrameFormat" BO_ 2028 0;
+BA_ "TransportProtocolType" BO_ 2028 "ISOTP";
+VAL_ 1850 PARKED 0 "No" 1 "Yes" ;
+VAL_ 2025 TRANSFER_CASE_HIGH_1_0 0 "Off" 1 "On" ;
+SG_MUL_VAL_ 1850 R S 98-98;
+SG_MUL_VAL_ 1850 PARKED R 55592-55592;
+SG_MUL_VAL_ 1850 CONTACT_READY R 55850-55850;
+SG_MUL_VAL_ 1851 R S 98-98;
+SG_MUL_VAL_ 1851 AAT R 39204-39204;
+SG_MUL_VAL_ 1851 CABIN_T_733 R 56580-56580;
+SG_MUL_VAL_ 1881 R S 98-98;
+SG_MUL_VAL_ 1881 TP_FL R 8310-8310;
+SG_MUL_VAL_ 1881 TP_FR R 8311-8311;
+SG_MUL_VAL_ 1881 TP_RR R 8312-8312;
+SG_MUL_VAL_ 1881 TP_RL R 8313-8313;
+SG_MUL_VAL_ 1881 TT_FL R 10762-10762;
+SG_MUL_VAL_ 1881 TT_FR R 10763-10763;
+SG_MUL_VAL_ 1881 TT_RL R 10764-10764;
+SG_MUL_VAL_ 1881 TT_RR R 10765-10765;
+SG_MUL_VAL_ 2025 R S 98-98;
+SG_MUL_VAL_ 2025 GEAR_CMD R 7698-7698;
+SG_MUL_VAL_ 2025 GEAR_ENGAGED R 7711-7711;
+SG_MUL_VAL_ 2025 TRANS_FLUID_OVER_T R 7781-7781;
+SG_MUL_VAL_ 2025 ENG_OIL_OVER_T_CNT R 7782-7782;
+SG_MUL_VAL_ 2025 TRANS_OUTPUT_SHFT R 7784-7784;
+SG_MUL_VAL_ 2025 ATF_T R 7785-7785;
+SG_MUL_VAL_ 2025 ENG_CLT_OVER_T_CNT R 7793-7793;
+SG_MUL_VAL_ 2025 TURBINE_SPD R 7794-7794;
+SG_MUL_VAL_ 2025 TOT_DIST R 7804-7804;
+SG_MUL_VAL_ 2025 TQ_CONV_T R 7954-7954;
+SG_MUL_VAL_ 2025 TRANSFER_CASE_HIGH_1_0 R 8220-8220;
+SG_MUL_VAL_ 2025 DD01_RAW R 56577-56577;
+SG_MUL_VAL_ 2028 R S 98-98;
+SG_MUL_VAL_ 2028 BATTERY_T_MAX R 18693-18693;
+SG_MUL_VAL_ 2028 BATTERY_T_MIN R 18694-18694;
+SG_MUL_VAL_ 2028 SOC_MIN R 18705-18705;
+SG_MUL_VAL_ 2028 MAX_DISCHARGE R 18706-18706;
+SG_MUL_VAL_ 2028 BATTERY_MAX_REGEN R 18707-18707;
+SG_MUL_VAL_ 2028 SOC_MAX R 18708-18708;
+SG_MUL_VAL_ 2028 BATTERY_SOH_POWER R 18709-18709;
+SG_MUL_VAL_ 2028 BATTERY_SOH_POWER_MIN R 18710-18710;
+SG_MUL_VAL_ 2028 BATTERY_SOH_POWER_MAX R 18711-18711;
+SG_MUL_VAL_ 2028 BATTERY_SOH_CAPACITY_MIN R 18713-18713;
+SG_MUL_VAL_ 2028 BATTERY_SOH_CAPACITY_MAX R 18714-18714;
+SG_MUL_VAL_ 2028 BATTERY_COOLANT_OUT R 18715-18715;
+SG_MUL_VAL_ 2028 BATTERY_COOLANT_IN R 18716-18716;
+SG_MUL_VAL_ 2028 ELAPSED R 56576-56576;
+SG_MUL_VAL_ 2028 ODO R 56577-56577;
+SG_MUL_VAL_ 2028 CABIN_T R 56580-56580;
+SG_MUL_VAL_ 2028 VSS R 56585-56585;

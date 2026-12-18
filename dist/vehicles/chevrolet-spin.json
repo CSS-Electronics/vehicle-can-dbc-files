@@ -1,0 +1,11 @@
+{
+"key":"chevrolet-spin",
+"make":"Chevrolet",
+"model":"Spin",
+"years":[2014],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2014":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0114","0115","011C","011F","0121","012E","012F","0130","0131","0132","0133","013C","0141","0142","0143","0144"]},"request_ids_by_year":{"2014":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/chevrolet-spin/chevrolet-spin-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/chevrolet-spin/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":2,"requests":92,"signals":92,"signals_obd2":0,"signals_verified":16,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Chevrolet-Spin","commit":"f9140e4508d797b4b80a1ad13d4ab5b535a6aeb9","license":"CC-BY-SA-4.0"}]
+}

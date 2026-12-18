@@ -1,0 +1,11 @@
+{
+"key":"mg-zs-ev",
+"make":"MG",
+"model":"ZS EV",
+"years":[2020,2021,2022,2023,2024],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2020":["0101","0105","010C","010D","011C","011F","0121","0130","0131","0142","0146","014E","0151","015A"],"2021":["0101","0105","010C","010D","011C","011F","0121","0130","0131","0142","0146","014E","0151","015A"],"2022":["0101","0105","010C","010D","011C","011F","0121","0130","0131","0142","0146","014E","0151","015A"],"2023":["0101","0105","010C","010D","010F","011C","011F","0121","0130","0131","0142","0146","014E","0151","015A"],"2024":["0101","0105","010C","010D","011C","011F","0121","0130","0131","0142","0146","014E","0151","015A"]},"request_ids_by_year":{"2020":["7DF"],"2021":["7DF"],"2022":["7DF"],"2023":["7DF"],"2024":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mg-zs-ev/mg-zs-ev-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/mg-zs-ev/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":14,"requests":118,"signals":247,"signals_obd2":0,"signals_verified":220,"sources":["abrp","mg_ev_pids","obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/MG-ZS-EV","commit":"1383a501b4569122c20656f88f89e63087785bb0","license":"CC-BY-SA-4.0"},{"source":"abrp","ref":"Iternio-Planning-AB/ev-obd-pids/mg/mgzsev.json","commit":"1cb4f34b1d50208d99de5a0d019667a5340f9f25","license":"Apache-2.0"},{"source":"mg_ev_pids","ref":"peternixon/MG-EV-OBD-PID/extendedpids/MG ZS EV.csv","commit":"2f485fcbffa2259d9e1db92d14483c1bef55dcca","license":"Apache-2.0"}]
+}

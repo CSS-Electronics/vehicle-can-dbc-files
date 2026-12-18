@@ -1,0 +1,143 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 2564485392 UDS_ECU_18DAF110: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CANISTER_DUTY m6176 : 31|16@0+ (0.1,0) [0|6553.5] "%" Vector__XXX
+ SG_ CANISTER_CHG m6213 : 31|16@0+ (0.1,0) [0|6553.5] "%" Vector__XXX
+ SG_ THROTTLE_BODY m6247 : 31|16@0+ (0.1,0) [0|6553.5] "%" Vector__XXX
+ SG_ TGT_RPM m6251 : 31|16@0+ (0.25,0) [0|16383.75] "rpm" Vector__XXX
+ SG_ KNOCK_V_CYL_1 m6289 : 31|16@0+ (5,0) [0|327675] "mV" Vector__XXX
+ SG_ KNOCK_V_CYL_2 m6290 : 31|16@0+ (5,0) [0|327675] "mV" Vector__XXX
+ SG_ KNOCK_V_CYL_3 m6291 : 31|16@0+ (5,0) [0|327675] "mV" Vector__XXX
+ SG_ KNOCK_V_CYL_4 m6292 : 31|16@0+ (5,0) [0|327675] "mV" Vector__XXX
+ SG_ ENG_TQ m6317 : 31|16@0+ (0.1,0) [0|6553.5] "Nm" Vector__XXX
+ SG_ CRUISE_CTRL_TGT m6443 : 31|16@0+ (1,0) [0|65535] "km/h" Vector__XXX
+ SG_ AC_P m6447 : 31|16@0+ (10,0) [0|655350] "" Vector__XXX
+ SG_ TURBO_BOOST_ACTUATOR m6458 : 31|8@0- (0.7813,0) [-100.0064|99.2251] "%" Vector__XXX
+ SG_ INSTANT_FUEL_FLOW m6466 : 31|16@0+ (0.002,0) [0|131.07] "L" Vector__XXX
+ SG_ FUEL_RAMP_P_ADC m6472 : 31|16@0+ (0.1,0) [0|6553.5] "mV" Vector__XXX
+ SG_ TURBO_BOOST_CMD m6489 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TURBO_BOOST_ADC m6491 : 31|16@0+ (0.1,0) [0|6553.5] "mV" Vector__XXX
+ SG_ VARIABLE_VLV_TIM m6512 : 31|16@0+ (0.1,0) [0|6553.5] "%" Vector__XXX
+ SG_ BAT_ST_CHG m6589 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ ODO_DA10 m8193 : 31|24@0+ (0.1,0) [0|1677721.5] "km" Vector__XXX
+ SG_ MAX_RPM_REACHED m8197 : 31|8@0- (40,0) [-5120|5080] "degC" Vector__XXX
+
+BO_ 2564485440 UDS_ECU_18DAF140: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BATT_V_BCM m4100 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+
+
+CM_ "UDS DBC for Fiat Qubo. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/FIAT-Qubo (CC BY-SA 4.0).";
+CM_ BO_ 2564485392 "UDS responses from ECU (request ID 18DA10F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485392 CANISTER_DUTY "Canister duty cycle. Request 18DA10F1 22 1820, unverified in source.";
+CM_ SG_ 2564485392 CANISTER_CHG "Canister charge. Request 18DA10F1 22 1845, unverified in source.";
+CM_ SG_ 2564485392 THROTTLE_BODY "Throttle body opening. Request 18DA10F1 22 1867, unverified in source.";
+CM_ SG_ 2564485392 TGT_RPM "Target engine speed. Request 18DA10F1 22 186B, unverified in source.";
+CM_ SG_ 2564485392 KNOCK_V_CYL_1 "Knock voltage, cylinder 1. Request 18DA10F1 22 1891, unverified in source.";
+CM_ SG_ 2564485392 KNOCK_V_CYL_2 "Knock voltage, cylinder 2. Request 18DA10F1 22 1892, unverified in source.";
+CM_ SG_ 2564485392 KNOCK_V_CYL_3 "Knock voltage, cylinder 3. Request 18DA10F1 22 1893, unverified in source.";
+CM_ SG_ 2564485392 KNOCK_V_CYL_4 "Knock voltage, cylinder 4. Request 18DA10F1 22 1894, unverified in source.";
+CM_ SG_ 2564485392 ENG_TQ "Engine torque. Request 18DA10F1 22 18AD, unverified in source.";
+CM_ SG_ 2564485392 CRUISE_CTRL_TGT "Cruise control, target. Request 18DA10F1 22 192B, unverified in source.";
+CM_ SG_ 2564485392 AC_P "Air conditioning pressure. Request 18DA10F1 22 192F, unverified in source.";
+CM_ SG_ 2564485392 TURBO_BOOST_ACTUATOR "Turbo boost actuator duty. Request 18DA10F1 22 193A, unverified in source.";
+CM_ SG_ 2564485392 INSTANT_FUEL_FLOW "Instant fuel flow. Request 18DA10F1 22 1942, unverified in source.";
+CM_ SG_ 2564485392 FUEL_RAMP_P_ADC "Fuel ramp pressure ADC. Request 18DA10F1 22 1948, unverified in source.";
+CM_ SG_ 2564485392 TURBO_BOOST_CMD "Turbo boost, commanded. Request 18DA10F1 22 1959, unverified in source.";
+CM_ SG_ 2564485392 TURBO_BOOST_ADC "Turbo boost ADC. Request 18DA10F1 22 195B, unverified in source.";
+CM_ SG_ 2564485392 VARIABLE_VLV_TIM "Variable valve timing phase duty. Request 18DA10F1 22 1970, unverified in source.";
+CM_ SG_ 2564485392 BAT_ST_CHG "Battery state of charge. Request 18DA10F1 22 19BD, unverified in source.";
+CM_ SG_ 2564485392 ODO_DA10 "Odometer. Request 18DA10F1 22 2001, unverified in source.";
+CM_ SG_ 2564485392 MAX_RPM_REACHED "Max RPM reached. Request 18DA10F1 22 2005, unverified in source.";
+CM_ BO_ 2564485440 "UDS responses from ECU (request ID 18DA40F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485440 BATT_V_BCM "Battery voltage, BCM. Request 18DA40F1 22 1004.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/FIAT-Qubo";
+BA_ "SignalIgnore" SG_ 2564485392 R 1;
+BA_ "SignalIgnore" SG_ 2564485392 S 1;
+BA_ "VFrameFormat" BO_ 2564485392 1;
+BA_ "TransportProtocolType" BO_ 2564485392 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485440 R 1;
+BA_ "SignalIgnore" SG_ 2564485440 S 1;
+BA_ "VFrameFormat" BO_ 2564485440 1;
+BA_ "TransportProtocolType" BO_ 2564485440 "ISOTP";
+SG_MUL_VAL_ 2564485392 R S 98-98;
+SG_MUL_VAL_ 2564485392 CANISTER_DUTY R 6176-6176;
+SG_MUL_VAL_ 2564485392 CANISTER_CHG R 6213-6213;
+SG_MUL_VAL_ 2564485392 THROTTLE_BODY R 6247-6247;
+SG_MUL_VAL_ 2564485392 TGT_RPM R 6251-6251;
+SG_MUL_VAL_ 2564485392 KNOCK_V_CYL_1 R 6289-6289;
+SG_MUL_VAL_ 2564485392 KNOCK_V_CYL_2 R 6290-6290;
+SG_MUL_VAL_ 2564485392 KNOCK_V_CYL_3 R 6291-6291;
+SG_MUL_VAL_ 2564485392 KNOCK_V_CYL_4 R 6292-6292;
+SG_MUL_VAL_ 2564485392 ENG_TQ R 6317-6317;
+SG_MUL_VAL_ 2564485392 CRUISE_CTRL_TGT R 6443-6443;
+SG_MUL_VAL_ 2564485392 AC_P R 6447-6447;
+SG_MUL_VAL_ 2564485392 TURBO_BOOST_ACTUATOR R 6458-6458;
+SG_MUL_VAL_ 2564485392 INSTANT_FUEL_FLOW R 6466-6466;
+SG_MUL_VAL_ 2564485392 FUEL_RAMP_P_ADC R 6472-6472;
+SG_MUL_VAL_ 2564485392 TURBO_BOOST_CMD R 6489-6489;
+SG_MUL_VAL_ 2564485392 TURBO_BOOST_ADC R 6491-6491;
+SG_MUL_VAL_ 2564485392 VARIABLE_VLV_TIM R 6512-6512;
+SG_MUL_VAL_ 2564485392 BAT_ST_CHG R 6589-6589;
+SG_MUL_VAL_ 2564485392 ODO_DA10 R 8193-8193;
+SG_MUL_VAL_ 2564485392 MAX_RPM_REACHED R 8197-8197;
+SG_MUL_VAL_ 2564485440 R S 98-98;
+SG_MUL_VAL_ 2564485440 BATT_V_BCM R 4100-4100;

@@ -1,0 +1,11 @@
+{
+"key":"porsche-cayman",
+"make":"Porsche",
+"model":"Cayman",
+"years":[2006,2009,2014,2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2009":["0101","0103","0104","0105","0106","0107","0108","0109","010C","010D","010E","010F","0110","0111","0112","0113","0115","0119","011C","011F","0121","012E","012F","0130","0131","0133","0134","013C","013D","0141"],"2014":["0101","0103","0104","0105","0106","0107","0108","0109","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","0123","012E","012F","0130","0131","0133","013C","013D","0141","0142","0143"],"2025":["0101","0103","0104","0105","0106","0107","0108","0109","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","0123","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143"]},"request_ids_by_year":{"2009":["7DF"],"2014":["7DF"],"2025":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/porsche-cayman/porsche-cayman-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/porsche-cayman/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":3,"requests":526,"signals":537,"signals_obd2":19,"signals_verified":16,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Porsche-Cayman","commit":"6a39d75c3c99968f851ba1baf7a5129eea198960","license":"CC-BY-SA-4.0"}]
+}

@@ -1,0 +1,11 @@
+{
+"key":"kia-soul-ev",
+"make":"Kia",
+"model":"Soul EV",
+"years":[2016,2021],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2016":["0101","0130","0131"],"2021":["0131"]},"request_ids_by_year":{"2016":["7DF"],"2021":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/kia-soul-ev/kia-soul-ev-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/kia-soul-ev/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":8,"requests":34,"signals":258,"signals_obd2":0,"signals_verified":179,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Kia-Soul-EV","commit":"11fa59d661ed2d9b33257722ef16c7f4b4d7a7ac","license":"CC-BY-SA-4.0"}]
+}

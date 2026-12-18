@@ -1,0 +1,11 @@
+{
+"key":"toyota-allion",
+"make":"Toyota",
+"model":"Allion",
+"years":[2010],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2010":["0101","0103","0104","0105","0106","0107","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","0124","012C","012E","0130","0131","0133","0134","013C","013E","0142","0143","0144","0145","0146","0147","0149","014A","014C","014D","014E"]},"request_ids_by_year":{"2010":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/toyota-allion/toyota-allion-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/toyota-allion/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":4,"requests":77,"signals":203,"signals_obd2":0,"signals_verified":93,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Toyota-Allion","commit":"c1d9f15727413eb0550049542500d18cfc24f709","license":"CC-BY-SA-4.0"}]
+}

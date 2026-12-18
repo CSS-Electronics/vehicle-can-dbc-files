@@ -1,0 +1,153 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1831 ECU_727: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TURN_SIGNAL_RIGHT m259 : 31|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TURN_SIGNAL_LEFT m259 : 30|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1845 ECU_735: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ YAW_RATE m257 : 31|16@0- (0.1,0) [-3276.8|3276.7] "deg" Vector__XXX
+ SG_ RADAR_DISTANCE m263 : 31|16@0+ (0.1,0) [0|6553.5] "m" Vector__XXX
+ SG_ RADAR_SPEED m264 : 31|16@0- (0.1,0) [-3276.8|3276.7] "m/s" Vector__XXX
+ SG_ STEER_ANGLE m272 : 31|16@0- (0.1,0) [-3276.8|3276.7] "deg" Vector__XXX
+
+BO_ 1891 ECU_763: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ METER_VSS_OUT m3584 : 31|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ ODO_0E01 m3585 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ METER_FUEL m3587 : 31|8@0+ (0.8,0) [0|204] "L" Vector__XXX
+ SG_ METER_ECT m3588 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ METER_AAT m3593 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TP_FR m3621 : 31|8@0+ (0.25,0) [0.25|63.75] "psi" Vector__XXX
+ SG_ TP_FL m3622 : 31|8@0+ (0.25,0) [0.25|63.75] "psi" Vector__XXX
+ SG_ TP_RR m3623 : 31|8@0+ (0.25,0) [0.25|63.75] "psi" Vector__XXX
+ SG_ TP_RL m3624 : 31|8@0+ (0.25,0) [0.25|63.75] "psi" Vector__XXX
+ SG_ METER_VSS m62477 : 31|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+
+BO_ 2024 UDS_ECU_7E8: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ S_7E0_122B_RAW m4651 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+
+
+CM_ "UDS DBC for Nissan Navara. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Nissan-Navara (CC BY-SA 4.0).";
+CM_ BO_ 1831 "UDS responses from ECU (request ID 707). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1831 TURN_SIGNAL_RIGHT "Right turn signal. Request 707 22 0103.";
+CM_ SG_ 1831 TURN_SIGNAL_LEFT "Left turn signal. Request 707 22 0103.";
+CM_ BO_ 1845 "UDS responses from ECU (request ID 723). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1845 YAW_RATE "Yaw rate. Request 723 22 0101.";
+CM_ SG_ 1845 RADAR_DISTANCE "Radar distance. Request 723 22 0107.";
+CM_ SG_ 1845 RADAR_SPEED "Relative speed. Request 723 22 0108.";
+CM_ SG_ 1845 STEER_ANGLE "Steering wheel angle. Negative values are clockwise, positive values are counter-clockwise. Request 723 22 0110.";
+CM_ BO_ 1891 "UDS responses from ECU (request ID 743). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1891 METER_VSS_OUT "Vehicle speed output. Request 743 22 0E00, unverified in source.";
+CM_ SG_ 1891 ODO_0E01 "Odometer. Request 743 22 0E01.";
+CM_ SG_ 1891 METER_FUEL "Fuel gauge volume. Request 743 22 0E03, unverified in source.";
+CM_ SG_ 1891 METER_ECT "Coolant temperature gauge. Request 743 22 0E04, unverified in source.";
+CM_ SG_ 1891 METER_AAT "Outside air temperature. Request 743 22 0E09, unverified in source.";
+CM_ SG_ 1891 TP_FR "Front right tire pressure. Request 743 22 0E25, unverified in source.";
+CM_ SG_ 1891 TP_FL "Front left tire pressure. Request 743 22 0E26, unverified in source.";
+CM_ SG_ 1891 TP_RR "Rear right tire pressure. Request 743 22 0E27, unverified in source.";
+CM_ SG_ 1891 TP_RL "Rear left tire pressure. Request 743 22 0E28, unverified in source.";
+CM_ SG_ 1891 METER_VSS "Speedometer speed. Request 743 22 F40D, unverified in source.";
+CM_ BO_ 2024 "UDS responses from ECU (request ID 7E0). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2024 S_7E0_122B_RAW "Engine read 122B, raw. Request 7E0 22 122B.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Nissan-Navara";
+BA_ "SignalIgnore" SG_ 1831 R 1;
+BA_ "SignalIgnore" SG_ 1831 S 1;
+BA_ "VFrameFormat" BO_ 1831 0;
+BA_ "TransportProtocolType" BO_ 1831 "ISOTP";
+BA_ "SignalIgnore" SG_ 1845 R 1;
+BA_ "SignalIgnore" SG_ 1845 S 1;
+BA_ "VFrameFormat" BO_ 1845 0;
+BA_ "TransportProtocolType" BO_ 1845 "ISOTP";
+BA_ "SignalIgnore" SG_ 1891 R 1;
+BA_ "SignalIgnore" SG_ 1891 S 1;
+BA_ "VFrameFormat" BO_ 1891 0;
+BA_ "TransportProtocolType" BO_ 1891 "ISOTP";
+BA_ "SignalIgnore" SG_ 2024 R 1;
+BA_ "SignalIgnore" SG_ 2024 S 1;
+BA_ "VFrameFormat" BO_ 2024 0;
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+VAL_ 1831 TURN_SIGNAL_RIGHT 0 "Off" 1 "On" ;
+VAL_ 1831 TURN_SIGNAL_LEFT 0 "Off" 1 "On" ;
+SG_MUL_VAL_ 1831 R S 98-98;
+SG_MUL_VAL_ 1831 TURN_SIGNAL_RIGHT R 259-259;
+SG_MUL_VAL_ 1831 TURN_SIGNAL_LEFT R 259-259;
+SG_MUL_VAL_ 1845 R S 98-98;
+SG_MUL_VAL_ 1845 YAW_RATE R 257-257;
+SG_MUL_VAL_ 1845 RADAR_DISTANCE R 263-263;
+SG_MUL_VAL_ 1845 RADAR_SPEED R 264-264;
+SG_MUL_VAL_ 1845 STEER_ANGLE R 272-272;
+SG_MUL_VAL_ 1891 R S 98-98;
+SG_MUL_VAL_ 1891 METER_VSS_OUT R 3584-3584;
+SG_MUL_VAL_ 1891 ODO_0E01 R 3585-3585;
+SG_MUL_VAL_ 1891 METER_FUEL R 3587-3587;
+SG_MUL_VAL_ 1891 METER_ECT R 3588-3588;
+SG_MUL_VAL_ 1891 METER_AAT R 3593-3593;
+SG_MUL_VAL_ 1891 TP_FR R 3621-3621;
+SG_MUL_VAL_ 1891 TP_FL R 3622-3622;
+SG_MUL_VAL_ 1891 TP_RR R 3623-3623;
+SG_MUL_VAL_ 1891 TP_RL R 3624-3624;
+SG_MUL_VAL_ 1891 METER_VSS R 62477-62477;
+SG_MUL_VAL_ 2024 R S 98-98;
+SG_MUL_VAL_ 2024 S_7E0_122B_RAW R 4651-4651;

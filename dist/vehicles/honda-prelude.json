@@ -1,0 +1,11 @@
+{
+"key":"honda-prelude",
+"make":"Honda",
+"model":"Prelude",
+"years":[1997,2026],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/honda-prelude/honda-prelude-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/honda-prelude/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":5,"requests":20,"signals":127,"signals_obd2":0,"signals_verified":122,"sources":["obdb"],"validation":"PASS"},
+"can":[{"source":"opendbc","name":"honda_bosch_radarless_generated","bus":"radar","platforms":["HONDA_PRELUDE_6G"],"years":[2026],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/honda_bosch_radarless_generated.dbc","excluded":false,"modified":true,"fixes":["CM_ SG_ <id> \"...\" without signal name -> CM_ BO_ (message comment)","1 comment removed: Refers to a message or signal that is not in the file","Sections put in the order of the DBC format (messages, comments, attributes, value tables)","Missing header lines added (VERSION, NS_, BS_, BU_)","3 message(s) with a 29-bit ID: Extended flag (bit 31) set"],"messages":53,"signals":415}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Honda-Prelude","commit":"611f7739f6fbe2636f0cd38c2e8dfe9e709e8313","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

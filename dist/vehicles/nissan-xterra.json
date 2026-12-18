@@ -1,0 +1,11 @@
+{
+"key":"nissan-xterra",
+"make":"Nissan",
+"model":"Xterra",
+"years":[2002,2009,2011,2013,2021],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2009":["0101","0103","0104","0105","0106","0107","0108","0109","010C","010D","010E","010F","0110","0111","0113","0115","0119","011C","011F","0121","0124","012E","012F","0130","0131","0132","0133","013C","013D","0141","0142","0143","0144","0145","0147","0149","014A","014C","014D","014E"],"2011":["0101","0103","0104","0105","0106","0107","0108","0109","010C","010D","010E","010F","0110","0111","0113","0115","0119","011C","011F","0121","0124","012E","012F","0130","0131","0132","0133","013C","013D","0141","0142","0143","0144","0145","0147","0149","014A","014C","014D","014E"],"2021":["0101","0103","0104","0105","0106","0107","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","0124","012E","0130","0131","0133","013C","0141","0142","0143","0144","0145","0147","0149","014A","014C","014D","0151"]},"request_ids_by_year":{"2009":["7DF"],"2011":["7DF"],"2021":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/nissan-xterra/nissan-xterra-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/nissan-xterra/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":2,"requests":88,"signals":98,"signals_obd2":0,"signals_verified":19,"sources":["obdb"],"validation":"PASS"},
+"can":[{"source":"opendbc","name":"nissan_xterra_2011","bus":"pt","platforms":[],"years":[2011],"variants":[],"note":"Community DBC in opendbc, not tied to an openpilot platform (mapped in catalog/vehicles.yaml). Bus and coverage vary.","file":"mit/opendbc/nissan_xterra_2011.dbc","excluded":false,"modified":true,"fixes":["Line break added at the end of the file","ABS_1.WHEEL_2 dropped: Overlaps WHEEL_1 (bits shared in the same frame)","ABS_2.WHEEL_4 dropped: Overlaps WHEEL_3 (bits shared in the same frame)"],"messages":15,"signals":28}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Nissan-Xterra","commit":"2f2fda1f55b898fbe2fdfc22de21746f491ec102","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

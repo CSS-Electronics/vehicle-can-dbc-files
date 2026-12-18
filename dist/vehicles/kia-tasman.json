@@ -1,0 +1,11 @@
+{
+"key":"kia-tasman",
+"make":"Kia",
+"model":"Tasman",
+"years":[2026],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2026":["0101","0104","0105","010B","010C","010D","010F","0110","0113","011C","011F","0121","0123","012D","0130","0131","0133","0134","013C","013E","0142","0146","0149","014A","014F","0150","0159","015C","015D","015E"]},"request_ids_by_year":{"2026":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/kia-tasman/kia-tasman-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/kia-tasman/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":10,"requests":50,"signals":253,"signals_obd2":0,"signals_verified":84,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Kia-Tasman","commit":"9cded97ce86d1165a6dee00bce6fe71e50d56295","license":"CC-BY-SA-4.0"}]
+}

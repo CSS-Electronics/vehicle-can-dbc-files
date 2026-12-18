@@ -1,0 +1,11 @@
+{
+"key":"mazda-tribute",
+"make":"Mazda",
+"model":"Tribute",
+"years":[2010],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2010":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","012C","012E","012F","0130","0131","0132","0133","0134","013C","0141","0142","0143","0144"]},"request_ids_by_year":{"2010":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mazda-tribute/mazda-tribute-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/mazda-tribute/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":4,"requests":91,"signals":71,"signals_obd2":23,"signals_verified":71,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Mazda-Tribute","commit":"5068f7732bb77919132ce1fb71ab3116644ab013","license":"CC-BY-SA-4.0"}]
+}

@@ -1,0 +1,11 @@
+{
+"key":"daihatsu-terios",
+"make":"Daihatsu",
+"model":"Terios",
+"years":[2025],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/daihatsu-terios/daihatsu-terios-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/daihatsu-terios/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":3,"requests":79,"signals":303,"signals_obd2":0,"signals_verified":13,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Daihatsu-Terios","commit":"2c33e1922272718841c6427b582d4bb106592041","license":"CC-BY-SA-4.0"}]
+}

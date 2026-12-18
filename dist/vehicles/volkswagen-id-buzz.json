@@ -1,0 +1,11 @@
+{
+"key":"volkswagen-id-buzz",
+"make":"Volkswagen",
+"model":"ID. Buzz",
+"years":[2022,2025,2026,2027],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2022":["0101","0104","0105","010C","010D"],"2025":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"],"2026":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"]},"request_ids_by_year":{"2022":["18DB33F1"],"2025":["18DB33F1"],"2026":["18DB33F1"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/volkswagen-id-buzz/volkswagen-id-buzz-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/volkswagen-id-buzz/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":10,"requests":257,"signals":290,"signals_obd2":3,"signals_verified":233,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Volkswagen-ID-Buzz","commit":"ae049937ad52ed889337fc625feca4b60821ac10","license":"CC-BY-SA-4.0"}]
+}

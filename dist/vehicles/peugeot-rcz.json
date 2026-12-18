@@ -1,0 +1,11 @@
+{
+"key":"peugeot-rcz",
+"make":"Peugeot",
+"model":"RCZ",
+"years":[2011],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2011":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0114","0115","011C","0121","0123","0147"]},"request_ids_by_year":{"2011":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/peugeot-rcz/peugeot-rcz-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/peugeot-rcz/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":2,"requests":275,"signals":286,"signals_obd2":0,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Peugeot-RCZ","commit":"8441223061b52122fa7260195e10a961dfd4997f","license":"CC-BY-SA-4.0"}]
+}

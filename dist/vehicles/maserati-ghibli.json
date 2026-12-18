@@ -1,0 +1,11 @@
+{
+"key":"maserati-ghibli",
+"make":"Maserati",
+"model":"Ghibli",
+"years":[2018],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2018":["0101","0103","0104","0105","0106","0107","0108","0109","010B","010C","010D","010E","010F","0111","0112","0113","0115","0119","011C","011F","0121","0123","012E","012F","0130","0131","0133","0134","013C","013D"]},"request_ids_by_year":{"2018":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/maserati-ghibli/maserati-ghibli-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/maserati-ghibli/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":2,"requests":4,"signals":7,"signals_obd2":0,"signals_verified":7,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Maserati-Ghibli","commit":"6f51290c2cf57e116449fa4f8f31c9f93cd5ba3e","license":"CC-BY-SA-4.0"}]
+}

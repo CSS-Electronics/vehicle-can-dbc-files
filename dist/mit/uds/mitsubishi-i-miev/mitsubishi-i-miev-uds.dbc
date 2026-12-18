@@ -1,0 +1,582 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1890 BMU_762: 274 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HVBAT_SOC_REAL m1 : 23|8@0+ (0.5,-5) [-5|122.5] "%" Vector__XXX
+ SG_ HVBAT_SOC_DISPLAY m1 : 31|8@0+ (0.5,-5) [-5|122.5] "%" Vector__XXX
+ SG_ HVBAT_CAPACITY_MAX m1 : 239|16@0+ (0.1,0) [0|6553.5] "Ah" Vector__XXX
+ SG_ HVBAT_CAPACITY_REM m1 : 255|16@0+ (0.1,0) [0|6553.5] "Ah" Vector__XXX
+ SG_ HVBAT_MAX_CHARGE_POWER m1 : 271|8@0+ (0.25,0) [0|63.75] "kW" Vector__XXX
+ SG_ HVBAT_MAX_OUTPUT_POWER m1 : 279|8@0+ (0.25,0) [0|63.75] "kW" Vector__XXX
+ SG_ HVBAT_CELL_V_01 m2 : 23|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_02 m2 : 39|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_03 m2 : 55|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_04 m2 : 71|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_05 m2 : 87|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_06 m2 : 103|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_07 m2 : 119|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_08 m2 : 135|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_09 m2 : 215|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_10 m2 : 231|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_11 m2 : 247|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_12 m2 : 263|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_13 m2 : 279|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_14 m2 : 295|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_15 m2 : 311|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_16 m2 : 327|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_17 m2 : 407|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_18 m2 : 423|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_19 m2 : 439|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_20 m2 : 455|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_21 m2 : 471|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_22 m2 : 487|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_23 m2 : 503|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_24 m2 : 519|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_25 m2 : 599|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_26 m2 : 615|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_27 m2 : 631|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_28 m2 : 647|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_29 m2 : 663|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_30 m2 : 679|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_31 m2 : 695|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_32 m2 : 711|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_33 m2 : 791|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_34 m2 : 807|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_35 m2 : 823|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_36 m2 : 839|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_37 m2 : 855|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_38 m2 : 871|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_39 m2 : 887|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_40 m2 : 903|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_41 m2 : 983|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_42 m2 : 999|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_43 m2 : 1015|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_44 m2 : 1031|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_45 m2 : 1175|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_46 m2 : 1191|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_47 m2 : 1207|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_48 m2 : 1223|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_49 m2 : 1239|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_50 m2 : 1255|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_51 m2 : 1271|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_52 m2 : 1287|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_53 m2 : 1367|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_54 m2 : 1383|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_55 m2 : 1399|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_56 m2 : 1415|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_57 m2 : 1431|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_58 m2 : 1447|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_59 m2 : 1463|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_60 m2 : 1479|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_61 m2 : 1559|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_62 m2 : 1575|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_63 m2 : 1591|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_64 m2 : 1607|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_65 m2 : 1623|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_66 m2 : 1639|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_67 m2 : 1655|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_68 m2 : 1671|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_69 m2 : 1751|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_70 m2 : 1767|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_71 m2 : 1783|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_72 m2 : 1799|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_73 m2 : 1815|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_74 m2 : 1831|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_75 m2 : 1847|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_76 m2 : 1863|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_77 m2 : 1943|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_78 m2 : 1959|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_79 m2 : 1975|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_80 m2 : 1991|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_81 m2 : 2007|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_82 m2 : 2023|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_83 m2 : 2039|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_84 m2 : 2055|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_85 m2 : 2135|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_86 m2 : 2151|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_87 m2 : 2167|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_88 m2 : 2183|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_T_01 m3 : 23|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_02 m3 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_03 m3 : 39|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_04 m3 : 47|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_05 m3 : 55|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_06 m3 : 63|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_07 m3 : 71|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_08 m3 : 79|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_09 m3 : 87|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_10 m3 : 95|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_11 m3 : 103|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_12 m3 : 111|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_13 m3 : 119|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_14 m3 : 127|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_15 m3 : 135|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_16 m3 : 143|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_17 m3 : 151|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_18 m3 : 159|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_19 m3 : 167|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_20 m3 : 175|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_21 m3 : 183|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_22 m3 : 191|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_23 m3 : 199|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_24 m3 : 207|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_25 m3 : 215|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_26 m3 : 223|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_27 m3 : 231|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_28 m3 : 239|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_29 m3 : 247|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_30 m3 : 255|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_31 m3 : 263|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_32 m3 : 271|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_33 m3 : 279|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_34 m3 : 311|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_35 m3 : 319|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_36 m3 : 327|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_37 m3 : 335|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_38 m3 : 343|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_39 m3 : 351|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_40 m3 : 359|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_41 m3 : 367|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_42 m3 : 375|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_43 m3 : 383|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_44 m3 : 391|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_45 m3 : 399|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_46 m3 : 407|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_47 m3 : 415|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_48 m3 : 423|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_49 m3 : 431|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_50 m3 : 439|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_51 m3 : 447|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_52 m3 : 455|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_53 m3 : 463|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_54 m3 : 471|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_55 m3 : 479|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_56 m3 : 487|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_57 m3 : 495|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_58 m3 : 503|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_59 m3 : 511|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_60 m3 : 519|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_61 m3 : 527|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_62 m3 : 535|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_63 m3 : 543|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_64 m3 : 551|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_65 m3 : 559|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_CELL_T_66 m3 : 567|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+
+BO_ 1906 HVAC_772: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CABIN_TEMP m19 : 39|8@0+ (0.25,-16) [-16|47.75] "degC" Vector__XXX
+ SG_ AMBIENT_TEMP m19 : 55|8@0+ (0.3,-29) [-29|47.5] "degC" Vector__XXX
+
+BO_ 1923 METER_783: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TRIP_A m206 : 16|24@1+ (0.1,0) [0|1677721.5] "km" Vector__XXX
+ SG_ TRIP_B m206 : 40|24@1+ (0.1,0) [0|1677721.5] "km" Vector__XXX
+
+
+CM_ "UDS DBC for Mitsubishi i-MiEV. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3 (MIT).";
+CM_ BO_ 1890 "UDS responses from BMU (request ID 761). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1890 HVBAT_SOC_REAL "HV battery real state of charge. Request 761 21 01.";
+CM_ SG_ 1890 HVBAT_SOC_DISPLAY "HV battery displayed state of charge. Request 761 21 01.";
+CM_ SG_ 1890 HVBAT_CAPACITY_MAX "HV battery maximum capacity (CAC). Request 761 21 01.";
+CM_ SG_ 1890 HVBAT_CAPACITY_REM "HV battery remaining capacity. Request 761 21 01.";
+CM_ SG_ 1890 HVBAT_MAX_CHARGE_POWER "Maximum charging power. Request 761 21 01.";
+CM_ SG_ 1890 HVBAT_MAX_OUTPUT_POWER "Maximum output power. Request 761 21 01.";
+CM_ SG_ 1890 HVBAT_CELL_V_01 "Cell 1 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_02 "Cell 2 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_03 "Cell 3 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_04 "Cell 4 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_05 "Cell 5 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_06 "Cell 6 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_07 "Cell 7 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_08 "Cell 8 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_09 "Cell 9 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_10 "Cell 10 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_11 "Cell 11 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_12 "Cell 12 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_13 "Cell 13 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_14 "Cell 14 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_15 "Cell 15 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_16 "Cell 16 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_17 "Cell 17 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_18 "Cell 18 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_19 "Cell 19 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_20 "Cell 20 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_21 "Cell 21 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_22 "Cell 22 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_23 "Cell 23 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_24 "Cell 24 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_25 "Cell 25 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_26 "Cell 26 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_27 "Cell 27 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_28 "Cell 28 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_29 "Cell 29 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_30 "Cell 30 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_31 "Cell 31 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_32 "Cell 32 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_33 "Cell 33 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_34 "Cell 34 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_35 "Cell 35 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_36 "Cell 36 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_37 "Cell 37 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_38 "Cell 38 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_39 "Cell 39 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_40 "Cell 40 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_41 "Cell 41 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_42 "Cell 42 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_43 "Cell 43 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_44 "Cell 44 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_45 "Cell 45 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_46 "Cell 46 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_47 "Cell 47 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_48 "Cell 48 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_49 "Cell 49 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_50 "Cell 50 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_51 "Cell 51 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_52 "Cell 52 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_53 "Cell 53 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_54 "Cell 54 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_55 "Cell 55 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_56 "Cell 56 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_57 "Cell 57 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_58 "Cell 58 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_59 "Cell 59 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_60 "Cell 60 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_61 "Cell 61 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_62 "Cell 62 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_63 "Cell 63 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_64 "Cell 64 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_65 "Cell 65 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_66 "Cell 66 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_67 "Cell 67 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_68 "Cell 68 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_69 "Cell 69 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_70 "Cell 70 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_71 "Cell 71 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_72 "Cell 72 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_73 "Cell 73 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_74 "Cell 74 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_75 "Cell 75 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_76 "Cell 76 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_77 "Cell 77 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_78 "Cell 78 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_79 "Cell 79 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_80 "Cell 80 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_81 "Cell 81 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_82 "Cell 82 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_83 "Cell 83 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_84 "Cell 84 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_85 "Cell 85 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_86 "Cell 86 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_87 "Cell 87 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_V_88 "Cell 88 voltage. Request 761 21 02.";
+CM_ SG_ 1890 HVBAT_CELL_T_01 "Cell temperature sensor 1. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_02 "Cell temperature sensor 2. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_03 "Cell temperature sensor 3. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_04 "Cell temperature sensor 4. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_05 "Cell temperature sensor 5. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_06 "Cell temperature sensor 6. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_07 "Cell temperature sensor 7. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_08 "Cell temperature sensor 8. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_09 "Cell temperature sensor 9. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_10 "Cell temperature sensor 10. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_11 "Cell temperature sensor 11. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_12 "Cell temperature sensor 12. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_13 "Cell temperature sensor 13. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_14 "Cell temperature sensor 14. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_15 "Cell temperature sensor 15. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_16 "Cell temperature sensor 16. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_17 "Cell temperature sensor 17. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_18 "Cell temperature sensor 18. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_19 "Cell temperature sensor 19. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_20 "Cell temperature sensor 20. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_21 "Cell temperature sensor 21. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_22 "Cell temperature sensor 22. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_23 "Cell temperature sensor 23. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_24 "Cell temperature sensor 24. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_25 "Cell temperature sensor 25. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_26 "Cell temperature sensor 26. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_27 "Cell temperature sensor 27. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_28 "Cell temperature sensor 28. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_29 "Cell temperature sensor 29. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_30 "Cell temperature sensor 30. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_31 "Cell temperature sensor 31. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_32 "Cell temperature sensor 32. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_33 "Cell temperature sensor 33. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_34 "Cell temperature sensor 34. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_35 "Cell temperature sensor 35. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_36 "Cell temperature sensor 36. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_37 "Cell temperature sensor 37. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_38 "Cell temperature sensor 38. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_39 "Cell temperature sensor 39. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_40 "Cell temperature sensor 40. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_41 "Cell temperature sensor 41. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_42 "Cell temperature sensor 42. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_43 "Cell temperature sensor 43. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_44 "Cell temperature sensor 44. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_45 "Cell temperature sensor 45. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_46 "Cell temperature sensor 46. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_47 "Cell temperature sensor 47. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_48 "Cell temperature sensor 48. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_49 "Cell temperature sensor 49. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_50 "Cell temperature sensor 50. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_51 "Cell temperature sensor 51. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_52 "Cell temperature sensor 52. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_53 "Cell temperature sensor 53. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_54 "Cell temperature sensor 54. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_55 "Cell temperature sensor 55. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_56 "Cell temperature sensor 56. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_57 "Cell temperature sensor 57. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_58 "Cell temperature sensor 58. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_59 "Cell temperature sensor 59. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_60 "Cell temperature sensor 60. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_61 "Cell temperature sensor 61. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_62 "Cell temperature sensor 62. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_63 "Cell temperature sensor 63. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_64 "Cell temperature sensor 64. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_65 "Cell temperature sensor 65. Request 761 21 03.";
+CM_ SG_ 1890 HVBAT_CELL_T_66 "Cell temperature sensor 66. Request 761 21 03.";
+CM_ BO_ 1906 "UDS responses from HVAC (request ID 771). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1906 CABIN_TEMP "Cabin temperature. Request 771 21 13.";
+CM_ SG_ 1906 AMBIENT_TEMP "Ambient temperature. Request 771 21 13.";
+CM_ BO_ 1923 "UDS responses from METER (request ID 782). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1923 TRIP_A "Trip meter A. Request 782 21 CE.";
+CM_ SG_ 1923 TRIP_B "Trip meter B. Request 782 21 CE.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3";
+BA_ "SignalIgnore" SG_ 1890 R21 1;
+BA_ "SignalIgnore" SG_ 1890 S 1;
+BA_ "VFrameFormat" BO_ 1890 0;
+BA_ "TransportProtocolType" BO_ 1890 "ISOTP";
+BA_ "SignalIgnore" SG_ 1906 R21 1;
+BA_ "SignalIgnore" SG_ 1906 S 1;
+BA_ "VFrameFormat" BO_ 1906 0;
+BA_ "TransportProtocolType" BO_ 1906 "ISOTP";
+BA_ "SignalIgnore" SG_ 1923 R21 1;
+BA_ "SignalIgnore" SG_ 1923 S 1;
+BA_ "VFrameFormat" BO_ 1923 0;
+BA_ "TransportProtocolType" BO_ 1923 "ISOTP";
+SG_MUL_VAL_ 1890 R21 S 97-97;
+SG_MUL_VAL_ 1890 HVBAT_SOC_REAL R21 1-1;
+SG_MUL_VAL_ 1890 HVBAT_SOC_DISPLAY R21 1-1;
+SG_MUL_VAL_ 1890 HVBAT_CAPACITY_MAX R21 1-1;
+SG_MUL_VAL_ 1890 HVBAT_CAPACITY_REM R21 1-1;
+SG_MUL_VAL_ 1890 HVBAT_MAX_CHARGE_POWER R21 1-1;
+SG_MUL_VAL_ 1890 HVBAT_MAX_OUTPUT_POWER R21 1-1;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_01 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_02 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_03 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_04 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_05 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_06 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_07 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_08 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_09 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_10 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_11 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_12 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_13 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_14 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_15 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_16 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_17 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_18 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_19 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_20 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_21 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_22 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_23 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_24 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_25 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_26 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_27 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_28 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_29 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_30 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_31 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_32 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_33 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_34 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_35 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_36 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_37 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_38 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_39 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_40 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_41 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_42 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_43 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_44 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_45 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_46 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_47 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_48 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_49 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_50 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_51 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_52 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_53 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_54 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_55 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_56 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_57 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_58 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_59 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_60 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_61 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_62 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_63 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_64 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_65 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_66 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_67 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_68 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_69 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_70 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_71 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_72 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_73 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_74 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_75 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_76 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_77 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_78 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_79 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_80 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_81 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_82 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_83 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_84 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_85 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_86 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_87 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_V_88 R21 2-2;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_01 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_02 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_03 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_04 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_05 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_06 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_07 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_08 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_09 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_10 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_11 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_12 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_13 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_14 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_15 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_16 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_17 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_18 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_19 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_20 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_21 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_22 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_23 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_24 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_25 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_26 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_27 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_28 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_29 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_30 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_31 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_32 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_33 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_34 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_35 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_36 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_37 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_38 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_39 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_40 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_41 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_42 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_43 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_44 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_45 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_46 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_47 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_48 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_49 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_50 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_51 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_52 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_53 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_54 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_55 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_56 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_57 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_58 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_59 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_60 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_61 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_62 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_63 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_64 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_65 R21 3-3;
+SG_MUL_VAL_ 1890 HVBAT_CELL_T_66 R21 3-3;
+SG_MUL_VAL_ 1906 R21 S 97-97;
+SG_MUL_VAL_ 1906 CABIN_TEMP R21 19-19;
+SG_MUL_VAL_ 1906 AMBIENT_TEMP R21 19-19;
+SG_MUL_VAL_ 1923 R21 S 97-97;
+SG_MUL_VAL_ 1923 TRIP_A R21 206-206;
+SG_MUL_VAL_ 1923 TRIP_B R21 206-206;

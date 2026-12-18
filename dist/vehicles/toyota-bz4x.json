@@ -1,0 +1,11 @@
+{
+"key":"toyota-bz4x",
+"make":"Toyota",
+"model":"bZ4X",
+"years":[2022,2023,2024,2025,2026],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2022":["0101","0104","0105","010C","010D","010F","0111","011C","011F","0121","0130","0131","0141","0142","0146","0149","014A","014D","014E","0151","015B","0165","019A","01A6","01D2"],"2023":["0101","0102","0104","0105","0106","0108","010A","010C","010D","010F","0111","011C","011F","0121","0130","0131","0141","0142","0146","0149","014A","014D","014E","0151","015B","0165","019A","01A6","01B3","01B4","01B5","01B6","01B7","01B8","01B9","01BA","01BB","01BC","01BD","01BE","01BF","01C1","01C2","01C3","01C4","01C5","01C6","01D2"],"2024":["0101","0104","0105","010C","010D","010F","0111","011C","011F","0121","0130","0131","0141","0142","0146","0149","014A","014D","014E","0151","015B","0165","019A","01A6","01D2"],"2025":["0101","011C","0142","0146","019A"]},"request_ids_by_year":{"2022":["7DF"],"2023":["7DF"],"2024":["7DF"],"2025":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/toyota-bz4x/toyota-bz4x-uds.dbc","years":null,"addressing":"normal"},{"file":"cc-by-sa-4.0/uds/toyota-bz4x/toyota-bz4x-uds-extaddr.dbc","years":null,"addressing":"extended"}],"requests_file":"cc-by-sa-4.0/uds/toyota-bz4x/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":6,"requests":98,"signals":159,"signals_obd2":0,"signals_verified":135,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[{"flag":"can-bus-security","years":"2023-2025","source":"opendbc docs/CARS.md","note":"bZ4x 2023-25: CAN bus security (e.g. SecOC message authentication)"}],
+"sources":[{"source":"obdb","ref":"OBDb/Toyota-bZ4X","commit":"b67d756bbf224ab0266f535bde284137eaf85645","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

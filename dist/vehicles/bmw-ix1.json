@@ -1,0 +1,11 @@
+{
+"key":"bmw-ix1",
+"make":"BMW",
+"model":"iX1",
+"years":[2026],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/bmw-ix1/bmw-ix1-uds-extaddr.dbc","years":null,"addressing":"extended"}],"requests_file":"cc-by-sa-4.0/uds/bmw-ix1/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":6,"requests":19,"signals":125,"signals_obd2":0,"signals_verified":124,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/BMW-iX1","commit":"f5bf72622859cb8092eb75672df0a542f5461aef","license":"CC-BY-SA-4.0"}]
+}

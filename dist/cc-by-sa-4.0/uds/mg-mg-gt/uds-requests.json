@@ -1,0 +1,23 @@
+{
+"schema":"vehicle-can-dbc-files/uds-requests/1",
+"vehicle":"mg-mg-gt",
+"make":"MG",
+"model":"MG GT",
+"dbc_files":[{"file":"mg-mg-gt-uds.dbc","years":null,"addressing":"normal"}],
+"license_tree":"cc-by-sa-4.0",
+"sources":[{"source":"obdb","ref":"OBDb/MG-MG-GT","commit":"0fc6c6bee21bf94c6341164f8208f7f3ffb9970a"}],
+"requests":[
+{"ecu":"ECU_718","tx_id":"710","rx_id":"718","service":"22","did":"B921","response_length":6,"suggested_period_s":1,"unverified_years":{"from":2024,"to":2022},"confirmed_years":[2023],"source":"obdb","signals":[{"name":"GWM_ODO","unit":"km","description":"Odometer","group":"Trips"}]},
+{"ecu":"ECU_718","tx_id":"710","rx_id":"718","service":"22","did":"D001","response_length":4,"suggested_period_s":4,"unverified_years":{"from":2024,"to":2022},"confirmed_years":[2023],"source":"obdb","signals":[{"name":"GWM_STATUS","description":"Vehicle gateway status","group":"ECU"}]},
+{"ecu":"UDS_Engine_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"B034","response_length":4,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"EO_T","unit":"degC","description":"Engine oil temperature","group":"Engine"}]},
+{"ecu":"UDS_Engine_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"B036","response_length":5,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"EOP","unit":"kPa","description":"Engine oil pressure","group":"Engine"}]},
+{"ecu":"UDS_Engine_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"B043","response_length":5,"suggested_period_s":1,"unverified_years":{"from":2023,"to":2021},"source":"obdb","signals":[{"name":"FUEL_TANK_LEVEL","unit":"L","description":"Fuel tank level","group":"Fuel"}]},
+{"ecu":"UDS_Engine_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"B140","response_length":4,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"KNOCK_SNS_V","unit":"V","description":"Knock sensor voltage","group":"Battery"}]},
+{"ecu":"UDS_Engine_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"B143","response_length":5,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"MISFIRES_C1","description":"Misfires, cylinder 1","group":"Engine"}]},
+{"ecu":"UDS_Engine_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"B144","response_length":5,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"MISFIRES_C2","description":"Misfires, cylinder 2","group":"Engine"}]},
+{"ecu":"UDS_Engine_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"B145","response_length":5,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"MISFIRES_C3","description":"Misfires, cylinder 3","group":"Engine"}]},
+{"ecu":"UDS_Engine_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"B146","response_length":5,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"MISFIRES_C4","description":"Misfires, cylinder 4","group":"Engine"}]},
+{"ecu":"UDS_Transmission_7E9","tx_id":"7E1","rx_id":"7E9","service":"22","did":"1940","response_length":4,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"ATF_T_ECU_10513229","unit":"degC","description":"Transmission fluid temperature, ECU 10513229","group":"Engine"}]},
+{"ecu":"UDS_Transmission_7E9","tx_id":"7E1","rx_id":"7E9","service":"22","did":"B423","response_length":4,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"ATF_T_ECU_10472701_11194479","unit":"degC","description":"Transmission fluid temperature, ECU 10472701 and 11194479","group":"Engine"}]}
+]
+}

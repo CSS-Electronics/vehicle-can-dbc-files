@@ -1,0 +1,120 @@
+# Hand-extracted from OVMS v3 vehicle module C++ code (poll tables + IncomingPollReply decoders).
+# start_byte = byte offset in the payload AFTER the response service + DID echo.
+# start_bit: 7 = MSB of the byte; big endian -> MSB of the value, little endian -> LSB of the value.
+# OVMS docs: likely also Peugeot e-Rifter, Opel Combo-e, Citroen e-Berlingo, Toyota ProAce City Electric.
+source: ovms
+repo: openvehicles/Open-Vehicle-Monitoring-System-3
+commit: 230e2de9956b74dfb92371a4ce6de0aeeabc70b2
+license: MIT
+vehicle: {key: fiat-e-doblo, make: Fiat, model: "e-Doblo", years: [2022, 2024]}
+requests:
+  - ecu: BMS
+    tx_id: 0x6B4
+    rx_id: 0x694
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xD815
+    source_ref: vehicle/OVMS.V3/components/vehicle_fiatedoblo/src/vehicle_fiatedoblo.cpp#L50
+    signals:
+      - {name: HVBAT_VOLTAGE, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0625, offset: 0, unit: "V", description: "HV battery voltage"}
+  - ecu: BMS
+    tx_id: 0x6B4
+    rx_id: 0x694
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xD816
+    source_ref: vehicle/OVMS.V3/components/vehicle_fiatedoblo/src/vehicle_fiatedoblo.cpp#L51
+    signals:
+      - {name: HVBAT_CURRENT, start_byte: 1, start_bit: 7, length: 24, byte_order: big_endian, signed: false, scale: 0.015625, offset: -1200, unit: "A", description: "HV battery current (raw / 64 - 1200)"}
+  - ecu: BMS
+    tx_id: 0x6B4
+    rx_id: 0x694
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xD86F
+    source_ref: vehicle/OVMS.V3/components/vehicle_fiatedoblo/src/vehicle_fiatedoblo.cpp#L52
+    signals:
+      - {name: HVBAT_CELL_V_MIN, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Lowest cell voltage"}
+  - ecu: BMS
+    tx_id: 0x6B4
+    rx_id: 0x694
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xD870
+    source_ref: vehicle/OVMS.V3/components/vehicle_fiatedoblo/src/vehicle_fiatedoblo.cpp#L53
+    signals:
+      - {name: HVBAT_CELL_V_MAX, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Highest cell voltage"}
+  - ecu: BMS
+    tx_id: 0x6B4
+    rx_id: 0x694
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xD865
+    source_ref: vehicle/OVMS.V3/components/vehicle_fiatedoblo/src/vehicle_fiatedoblo.cpp#L57
+    signals:
+      - {name: HVBAT_ENERGY, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.015625, offset: 0, unit: "kWh", description: "HV battery energy available"}
+  - ecu: BMS
+    tx_id: 0x6B4
+    rx_id: 0x694
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xD860
+    source_ref: vehicle/OVMS.V3/components/vehicle_fiatedoblo/src/vehicle_fiatedoblo.cpp#L58
+    signals:
+      - {name: HVBAT_SOH, start_byte: 0, start_bit: 7, length: 24, byte_order: big_endian, signed: false, scale: 0.0625, offset: -4096, unit: "%", description: "HV battery state of health ((raw - 65536) / 16)"}
+  - ecu: VCU
+    tx_id: 0x6A2
+    rx_id: 0x682
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xD434
+    source_ref: vehicle/OVMS.V3/components/vehicle_fiatedoblo/src/vehicle_fiatedoblo.cpp#L64
+    signals:
+      - {name: AMBIENT_TEMP, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: true, scale: 1, offset: 0, unit: "degC", description: "Ambient temperature"}
+  - ecu: VCU
+    tx_id: 0x6A2
+    rx_id: 0x682
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xD8EF
+    source_ref: vehicle/OVMS.V3/components/vehicle_fiatedoblo/src/vehicle_fiatedoblo.cpp#L65
+    signals:
+      - {name: HVBAT_TEMP, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: true, scale: 1, offset: 0, unit: "degC", description: "HV battery temperature"}
+  - ecu: VCU
+    tx_id: 0x6A2
+    rx_id: 0x682
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xD8CE
+    source_ref: vehicle/OVMS.V3/components/vehicle_fiatedoblo/src/vehicle_fiatedoblo.cpp#L67
+    signals:
+      - {name: DCDC_TEMP, start_byte: 1, start_bit: 7, length: 8, byte_order: big_endian, signed: true, scale: 1, offset: 0, unit: "degC", description: "DC-DC converter temperature"}
+  - ecu: VCU
+    tx_id: 0x6A2
+    rx_id: 0x682
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xD8E1
+    source_ref: vehicle/OVMS.V3/components/vehicle_fiatedoblo/src/vehicle_fiatedoblo.cpp#L68
+    signals:
+      - {name: CHARGER_TEMP, start_byte: 1, start_bit: 7, length: 8, byte_order: big_endian, signed: true, scale: 1, offset: 0, unit: "degC", description: "On-board charger temperature"}

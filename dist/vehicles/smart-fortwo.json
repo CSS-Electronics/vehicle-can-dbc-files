@@ -1,0 +1,11 @@
+{
+"key":"smart-fortwo",
+"make":"Smart",
+"model":"fortwo",
+"years":[2020],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/smart-fortwo/smart-fortwo-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/smart-fortwo/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":9,"requests":87,"signals":339,"signals_obd2":0,"signals_verified":4,"sources":["obdb","ovms"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/smart-fortwo","commit":"8c81dab69903b269f26e14a9030d5c8f09350a3b","license":"CC-BY-SA-4.0"},{"source":"ovms","ref":"openvehicles/Open-Vehicle-Monitoring-System-3#curated/ovms/smart-fortwo.yaml","commit":"230e2de9956b74dfb92371a4ce6de0aeeabc70b2","license":"MIT"}]
+}

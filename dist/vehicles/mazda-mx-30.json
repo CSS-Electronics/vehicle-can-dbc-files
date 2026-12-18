@@ -1,0 +1,11 @@
+{
+"key":"mazda-mx-30",
+"make":"Mazda",
+"model":"MX-30",
+"years":[2022],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mazda-mx-30/mazda-mx-30-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/mazda-mx-30/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":6,"requests":77,"signals":85,"signals_obd2":7,"signals_verified":45,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Mazda-MX-30","commit":"a9d8f3cf3c3db38689e3a40a19f177367655cccb","license":"CC-BY-SA-4.0"}]
+}

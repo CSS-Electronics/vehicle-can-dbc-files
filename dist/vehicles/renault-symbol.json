@@ -1,0 +1,11 @@
+{
+"key":"renault-symbol",
+"make":"Renault",
+"model":"Symbol",
+"years":[2020],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2020":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0114","0115","011C","0121","0130","0131","0141"]},"request_ids_by_year":{"2020":["7DF"]}},
+"uds":null,
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Renault-Symbol","commit":"a998cb19b7efcb87c25151686499eb3ce4291de2","license":"CC-BY-SA-4.0"}]
+}

@@ -1,0 +1,11 @@
+{
+"key":"hyundai-ioniq-6",
+"make":"Hyundai",
+"model":"IONIQ 6",
+"years":[2023,2024,2025,2026],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2023":["0101","0121","0130","0131","015B","019A"],"2024":["0101","0121","0130","0131","015B","019A"],"2025":["0101","0121","0130","0131","015B","019A"],"2026":["0101","0121","0130","0131","015B","019A"]},"request_ids_by_year":{"2023":["7DF"],"2024":["7DF"],"2025":["7DF"],"2026":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/hyundai-ioniq-6/hyundai-ioniq-6-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/hyundai-ioniq-6/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":12,"requests":42,"signals":412,"signals_obd2":0,"signals_verified":390,"sources":["obdb"],"validation":"PASS"},
+"can":[{"source":"opendbc","name":"hyundai_canfd_generated","bus":"pt","platforms":["HYUNDAI_IONIQ_6"],"years":[2023,2024],"variants":["with HDA II","without HDA II"],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/hyundai_canfd_generated.dbc","excluded":false,"modified":true,"fixes":["Sections put in the order of the DBC format (messages, comments, attributes, value tables)","SCC_CONTROL.ZEROS_10 dropped: Overlaps SCC_ObjSta (bits shared in the same frame)"],"messages":88,"signals":760}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Hyundai-IONIQ-6","commit":"af782d4c39fac765fba703fd18b56f94b3c43737","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

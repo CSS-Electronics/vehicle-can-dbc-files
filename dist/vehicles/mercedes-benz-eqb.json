@@ -1,0 +1,11 @@
+{
+"key":"mercedes-benz-eqb",
+"make":"Mercedes-Benz",
+"model":"EQB",
+"years":[2023,2024,2025],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mercedes-benz-eqb/mercedes-benz-eqb-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/mercedes-benz-eqb/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":4,"requests":37,"signals":55,"signals_obd2":0,"signals_verified":18,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Mercedes-Benz-EQB","commit":"1a0742d2b0115c197c6bbc45bc9a3eaf05b3bbcb","license":"CC-BY-SA-4.0"}]
+}

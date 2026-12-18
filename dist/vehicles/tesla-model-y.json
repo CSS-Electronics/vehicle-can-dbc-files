@@ -1,0 +1,11 @@
+{
+"key":"tesla-model-y",
+"make":"Tesla",
+"model":"Model Y",
+"years":[2020,2021,2022,2023,2024,2025],
+"obd2":null,
+"uds":null,
+"can":[{"source":"opendbc","name":"tesla_model3_party","bus":"party","platforms":["TESLA_MODEL_Y"],"years":[2020,2021,2022,2023,2024,2025],"variants":["with HW3","with HW4"],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/tesla_model3_party.dbc","excluded":false,"modified":true,"fixes":["3 signal name(s) > 32 chars shortened; full name in SystemSignalLongSymbol"],"messages":23,"signals":264}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Tesla-Model-Y","commit":"88db86a953ca9d48fae0ed64c9ce95ebd5e8eaa6","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

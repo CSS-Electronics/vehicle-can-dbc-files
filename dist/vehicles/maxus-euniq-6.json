@@ -1,0 +1,11 @@
+{
+"key":"maxus-euniq-6",
+"make":"Maxus",
+"model":"Euniq 6",
+"years":[],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"mit/uds/maxus-euniq-6/maxus-euniq-6-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"mit/uds/maxus-euniq-6/uds-requests.json","license_tree":"mit","ecus":2,"requests":7,"signals":7,"signals_obd2":0,"signals_verified":7,"sources":["ovms"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"ovms","ref":"openvehicles/Open-Vehicle-Monitoring-System-3#curated/ovms/maxus-euniq-6.yaml","commit":"230e2de9956b74dfb92371a4ce6de0aeeabc70b2","license":"MIT"}]
+}

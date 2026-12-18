@@ -1,0 +1,11 @@
+{
+"key":"dacia-spring",
+"make":"Dacia",
+"model":"Spring",
+"years":[2023,2024,2025,2026],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2025":["0101","0130","0141","0151","015B","019A","01B2"],"2026":["0151","019A","01B2"]},"request_ids_by_year":{"2025":["18DB33F1"],"2026":["18DB33F1"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/dacia-spring/dacia-spring-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/dacia-spring/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":7,"requests":217,"signals":220,"signals_obd2":0,"signals_verified":1,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Dacia-Spring","commit":"e1c67cfd7f504ff549feeac482bcaf0820e07d25","license":"CC-BY-SA-4.0"}]
+}

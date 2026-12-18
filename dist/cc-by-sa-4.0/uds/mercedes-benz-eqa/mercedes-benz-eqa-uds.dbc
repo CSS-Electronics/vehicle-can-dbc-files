@@ -1,0 +1,233 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1444 ECU_5A4: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ AUX_V_HD m513 : 47|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+
+BO_ 1506 ECU_5E2: 11 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HIGH_V_COMPONENTS_1 m300 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HIGH_V_SYSTEM_V_1_1 m303 : 31|16@0+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ POWER_MACHINE_1_ACT m512 : 31|16@0+ (0.1,-500) [-500|6053.5] "Nm" Vector__XXX
+ SG_ POWER_MACHINE_1_T m512 : 63|16@0+ (0.5,-40) [-40|32727.5] "degC" Vector__XXX
+ SG_ POWER_MACHINE_1_MAX m512 : 79|16@0+ (0.1,-500) [-500|6053.5] "Nm" Vector__XXX
+ SG_ KLEMME_30C_ST m515 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ PARKING_LOCK_ADPT_ST m769 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ PARKING_LOCK_ST m770 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ELEC_MACHINE_N129_1_0_4 m774 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ELEC_MACHINE_N129_1_REQ_0_4 m774 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2026 UDS_ECU_7EA: 23 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ FL_VSS m8193 : 31|16@0+ (0.01,0) [0|655.33] "km/h" Vector__XXX
+ SG_ FR_VSS m8193 : 47|16@0+ (0.01,0) [0|655.33] "km/h" Vector__XXX
+ SG_ RL_VSS m8193 : 63|16@0+ (0.01,0) [0|655.33] "km/h" Vector__XXX
+ SG_ RR_VSS m8193 : 79|16@0+ (0.01,0) [0|655.33] "km/h" Vector__XXX
+ SG_ LON_ACC m8194 : 31|16@0- (0.00159337157425,0) [-52.211599745|52.210006373] "g" Vector__XXX
+ SG_ LAT_ACC m8194 : 55|16@0- (0.00159337157425,0) [-52.211599745|52.210006373] "g" Vector__XXX
+ SG_ YAW_RATE m8194 : 79|16@0- (0.003497,0) [-114.589696|114.586199] "deg" Vector__XXX
+ SG_ STEER_ANGLE m8194 : 103|16@0- (0.1,0) [-3276.8|3276.7] "deg" Vector__XXX
+ SG_ MASTER_BREAK_CYLINDER_PRESSURE m8194 : 127|16@0- (0.0153,0) [-501.3504|501.3351] "bar" Vector__XXX
+ SG_ VACUUM_BREAK_PRESSURE m8194 : 175|16@0+ (0.001,0) [0|65.535] "bar" Vector__XXX
+
+BO_ 2029 UDS_ECU_7ED: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ AUX_V m8197 : 31|8@0+ (0.101568627451,0) [0|25.9] "V" Vector__XXX
+ SG_ KLEMME_87_FEEDBACK m8198 : 31|16@0+ (0.019531,0) [0|1279.964085] "V" Vector__XXX
+ SG_ POWER_ELEC_UNIT_T_5 m9509 : 31|16@0- (0.125,0) [-4096|4095.875] "degC" Vector__XXX
+ SG_ HV_COOLANT_T m9510 : 31|16@0- (0.125,0) [-4096|4095.875] "degC" Vector__XXX
+ SG_ KLEMME_15_STAT m12296 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ KLEMME_50_STAT m13573 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CLT_PMP_V_M13_5 m21764 : 31|8@0+ (0.125,0) [0|31.875] "V" Vector__XXX
+ SG_ CLT_PMP_V_M43_1 m21766 : 31|8@0+ (0.125,0) [0|31.875] "V" Vector__XXX
+ SG_ HIGH_V_PTC_HEATER_V_5 m21770 : 31|16@0+ (0.025,0) [0|1638.375] "V" Vector__XXX
+ SG_ HIGH_V_PTC_HEATER_ST_5 m21772 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RADIATOR_GRILL_M2_39_POS m21775 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ RADIATOR_GRILL_M2_39 m21776 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HV_SOC m24656 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ HV_A m24659 : 31|16@0- (0.1,0) [-3276.8|3276.7] "A" Vector__XXX
+ SG_ CNVRTR_REQ_V m24689 : 31|16@0+ (0.025,0) [0|1638.375] "V" Vector__XXX
+ SG_ DC_DC_MODULE_ST m24692 : 31|8@0+ (1,0) [0|255] "A" Vector__XXX
+ SG_ HV_V m24693 : 31|16@0+ (0.025,0) [0|1638.375] "V" Vector__XXX
+ SG_ HV_RANGE m25858 : 31|32@0+ (1,0) [0|4294967295] "km" Vector__XXX
+ SG_ REMAINING_OP_TIME m25859 : 31|16@0+ (1,-2048) [-2048|63487] "" Vector__XXX
+ SG_ SERVICE_DIST m25860 : 31|16@0+ (1,0) [0|65535] "km" Vector__XXX
+ SG_ KLEMME_87_STAT m53287 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ FAN_MOTOR_DUTY_M4_7 m54538 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+
+
+CM_ "UDS DBC for Mercedes-Benz EQA. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Mercedes-Benz-EQA (CC BY-SA 4.0).";
+CM_ BO_ 1444 "UDS responses from ECU (request ID 624). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1444 AUX_V_HD "12V system voltage, hd. Request 624 22 0201, unverified in source.";
+CM_ BO_ 1506 "UDS responses from ECU (request ID 662). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1506 HIGH_V_COMPONENTS_1 "High voltage components, N129/1 locked state. Request 662 22 012C, unverified in source.";
+CM_ SG_ 1506 HIGH_V_SYSTEM_V_1_1 "High voltage system voltage at power machine 1 unit, N129/1. Request 662 22 012F, unverified in source.";
+CM_ SG_ 1506 POWER_MACHINE_1_ACT "Power machine 1, actual torque. Request 662 22 0200, unverified in source.";
+CM_ SG_ 1506 POWER_MACHINE_1_T "Power machine 1 stator temperature. Request 662 22 0200, unverified in source.";
+CM_ SG_ 1506 POWER_MACHINE_1_MAX "Power machine 1, maximum available torque. Request 662 22 0200, unverified in source.";
+CM_ SG_ 1506 KLEMME_30C_ST "Terminal 30C state. Request 662 22 0203, unverified in source.";
+CM_ SG_ 1506 PARKING_LOCK_ADPT_ST "Parking lock adaptation state. Request 662 22 0301, unverified in source.";
+CM_ SG_ 1506 PARKING_LOCK_ST "Parking lock state. Request 662 22 0302, unverified in source.";
+CM_ SG_ 1506 ELEC_MACHINE_N129_1_0_4 "Electric machine, N129/1 power level, 0-4. Request 662 22 0306, unverified in source.";
+CM_ SG_ 1506 ELEC_MACHINE_N129_1_REQ_0_4 "Electric machine, N129/1 requested power level, 0-4. Request 662 22 0306, unverified in source.";
+CM_ BO_ 2026 "UDS responses from ECU (request ID 7E2). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2026 FL_VSS "Front left wheel speed. Request 7E2 22 2001.";
+CM_ SG_ 2026 FR_VSS "Front right wheel speed. Request 7E2 22 2001.";
+CM_ SG_ 2026 RL_VSS "Rear left wheel speed. Request 7E2 22 2001.";
+CM_ SG_ 2026 RR_VSS "Rear right wheel speed. Request 7E2 22 2001.";
+CM_ SG_ 2026 LON_ACC "Longitudinal acceleration. Request 7E2 22 2002.";
+CM_ SG_ 2026 LAT_ACC "Lateral acceleration. Request 7E2 22 2002.";
+CM_ SG_ 2026 YAW_RATE "Yaw rate. Request 7E2 22 2002.";
+CM_ SG_ 2026 STEER_ANGLE "Steering wheel angle. Request 7E2 22 2002.";
+CM_ SG_ 2026 MASTER_BREAK_CYLINDER_PRESSURE "Master break cylinder pressure. Request 7E2 22 2002.";
+CM_ SG_ 2026 VACUUM_BREAK_PRESSURE "Vacuum break pressure. Request 7E2 22 2002.";
+CM_ BO_ 2029 "UDS responses from ECU (request ID 7E5). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2029 AUX_V "Auxiliary battery voltage. Request 7E5 22 2005.";
+CM_ SG_ 2029 KLEMME_87_FEEDBACK "Terminal 87 feedback. Request 7E5 22 2006, unverified in source.";
+CM_ SG_ 2029 POWER_ELEC_UNIT_T_5 "Power electric unit temperature sensor, B11/5. Request 7E5 22 2525, unverified in source.";
+CM_ SG_ 2029 HV_COOLANT_T "HV battery coolant temperature. Request 7E5 22 2526.";
+CM_ SG_ 2029 KLEMME_15_STAT "Terminal 15 status. Request 7E5 22 3008, unverified in source.";
+CM_ SG_ 2029 KLEMME_50_STAT "Terminal 50 status. Request 7E5 22 3505, unverified in source.";
+CM_ SG_ 2029 CLT_PMP_V_M13_5 "Coolant pump voltage, M13/5. Request 7E5 22 5504, unverified in source.";
+CM_ SG_ 2029 CLT_PMP_V_M43_1 "Coolant pump voltage, M43/1. Request 7E5 22 5506, unverified in source.";
+CM_ SG_ 2029 HIGH_V_PTC_HEATER_V_5 "High voltage heater voltage, N33/5. Request 7E5 22 550A, unverified in source.";
+CM_ SG_ 2029 HIGH_V_PTC_HEATER_ST_5 "High voltage heater state, N33/5. Request 7E5 22 550C, unverified in source.";
+CM_ SG_ 2029 RADIATOR_GRILL_M2_39_POS "Radiator grill, M2/39 position. Request 7E5 22 550F, unverified in source.";
+CM_ SG_ 2029 RADIATOR_GRILL_M2_39 "Radiator grill, M2/39 status, closing. Request 7E5 22 5510, unverified in source.";
+CM_ SG_ 2029 HV_SOC "HV battery state of charge. Request 7E5 22 6050.";
+CM_ SG_ 2029 HV_A "HV battery amperage. Request 7E5 22 6053.";
+CM_ SG_ 2029 CNVRTR_REQ_V "DC converter requested voltage. Request 7E5 22 6071.";
+CM_ SG_ 2029 DC_DC_MODULE_ST "DC/DC module state, boost. Request 7E5 22 6074, unverified in source.";
+CM_ SG_ 2029 HV_V "HV battery voltage. Request 7E5 22 6075.";
+CM_ SG_ 2029 HV_RANGE "HV battery remaining distance. Request 7E5 22 6502.";
+CM_ SG_ 2029 REMAINING_OP_TIME "Remaining operating time. Request 7E5 22 6503, unverified in source.";
+CM_ SG_ 2029 SERVICE_DIST "Distance to next service. Request 7E5 22 6504.";
+CM_ SG_ 2029 KLEMME_87_STAT "Terminal 87 status. Request 7E5 22 D027, unverified in source.";
+CM_ SG_ 2029 FAN_MOTOR_DUTY_M4_7 "Fan motor duty, M4/7. Request 7E5 22 D50A, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Mercedes-Benz-EQA";
+BA_ "SignalIgnore" SG_ 1444 R 1;
+BA_ "SignalIgnore" SG_ 1444 S 1;
+BA_ "VFrameFormat" BO_ 1444 0;
+BA_ "TransportProtocolType" BO_ 1444 "ISOTP";
+BA_ "SignalIgnore" SG_ 1506 R 1;
+BA_ "SignalIgnore" SG_ 1506 S 1;
+BA_ "VFrameFormat" BO_ 1506 0;
+BA_ "TransportProtocolType" BO_ 1506 "ISOTP";
+BA_ "SignalIgnore" SG_ 2026 R 1;
+BA_ "SignalIgnore" SG_ 2026 S 1;
+BA_ "VFrameFormat" BO_ 2026 0;
+BA_ "TransportProtocolType" BO_ 2026 "ISOTP";
+BA_ "SignalIgnore" SG_ 2029 R 1;
+BA_ "SignalIgnore" SG_ 2029 S 1;
+BA_ "VFrameFormat" BO_ 2029 0;
+BA_ "TransportProtocolType" BO_ 2029 "ISOTP";
+VAL_ 2029 KLEMME_15_STAT 0 "Off" 1 "On" ;
+VAL_ 2029 KLEMME_50_STAT 0 "Off" 1 "On" ;
+VAL_ 2029 HIGH_V_PTC_HEATER_ST_5 0 "Off" 1 "On" ;
+VAL_ 2029 KLEMME_87_STAT 0 "Off" 1 "On" ;
+SG_MUL_VAL_ 1444 R S 98-98;
+SG_MUL_VAL_ 1444 AUX_V_HD R 513-513;
+SG_MUL_VAL_ 1506 R S 98-98;
+SG_MUL_VAL_ 1506 HIGH_V_COMPONENTS_1 R 300-300;
+SG_MUL_VAL_ 1506 HIGH_V_SYSTEM_V_1_1 R 303-303;
+SG_MUL_VAL_ 1506 POWER_MACHINE_1_ACT R 512-512;
+SG_MUL_VAL_ 1506 POWER_MACHINE_1_T R 512-512;
+SG_MUL_VAL_ 1506 POWER_MACHINE_1_MAX R 512-512;
+SG_MUL_VAL_ 1506 KLEMME_30C_ST R 515-515;
+SG_MUL_VAL_ 1506 PARKING_LOCK_ADPT_ST R 769-769;
+SG_MUL_VAL_ 1506 PARKING_LOCK_ST R 770-770;
+SG_MUL_VAL_ 1506 ELEC_MACHINE_N129_1_0_4 R 774-774;
+SG_MUL_VAL_ 1506 ELEC_MACHINE_N129_1_REQ_0_4 R 774-774;
+SG_MUL_VAL_ 2026 R S 98-98;
+SG_MUL_VAL_ 2026 FL_VSS R 8193-8193;
+SG_MUL_VAL_ 2026 FR_VSS R 8193-8193;
+SG_MUL_VAL_ 2026 RL_VSS R 8193-8193;
+SG_MUL_VAL_ 2026 RR_VSS R 8193-8193;
+SG_MUL_VAL_ 2026 LON_ACC R 8194-8194;
+SG_MUL_VAL_ 2026 LAT_ACC R 8194-8194;
+SG_MUL_VAL_ 2026 YAW_RATE R 8194-8194;
+SG_MUL_VAL_ 2026 STEER_ANGLE R 8194-8194;
+SG_MUL_VAL_ 2026 MASTER_BREAK_CYLINDER_PRESSURE R 8194-8194;
+SG_MUL_VAL_ 2026 VACUUM_BREAK_PRESSURE R 8194-8194;
+SG_MUL_VAL_ 2029 R S 98-98;
+SG_MUL_VAL_ 2029 AUX_V R 8197-8197;
+SG_MUL_VAL_ 2029 KLEMME_87_FEEDBACK R 8198-8198;
+SG_MUL_VAL_ 2029 POWER_ELEC_UNIT_T_5 R 9509-9509;
+SG_MUL_VAL_ 2029 HV_COOLANT_T R 9510-9510;
+SG_MUL_VAL_ 2029 KLEMME_15_STAT R 12296-12296;
+SG_MUL_VAL_ 2029 KLEMME_50_STAT R 13573-13573;
+SG_MUL_VAL_ 2029 CLT_PMP_V_M13_5 R 21764-21764;
+SG_MUL_VAL_ 2029 CLT_PMP_V_M43_1 R 21766-21766;
+SG_MUL_VAL_ 2029 HIGH_V_PTC_HEATER_V_5 R 21770-21770;
+SG_MUL_VAL_ 2029 HIGH_V_PTC_HEATER_ST_5 R 21772-21772;
+SG_MUL_VAL_ 2029 RADIATOR_GRILL_M2_39_POS R 21775-21775;
+SG_MUL_VAL_ 2029 RADIATOR_GRILL_M2_39 R 21776-21776;
+SG_MUL_VAL_ 2029 HV_SOC R 24656-24656;
+SG_MUL_VAL_ 2029 HV_A R 24659-24659;
+SG_MUL_VAL_ 2029 CNVRTR_REQ_V R 24689-24689;
+SG_MUL_VAL_ 2029 DC_DC_MODULE_ST R 24692-24692;
+SG_MUL_VAL_ 2029 HV_V R 24693-24693;
+SG_MUL_VAL_ 2029 HV_RANGE R 25858-25858;
+SG_MUL_VAL_ 2029 REMAINING_OP_TIME R 25859-25859;
+SG_MUL_VAL_ 2029 SERVICE_DIST R 25860-25860;
+SG_MUL_VAL_ 2029 KLEMME_87_STAT R 53287-53287;
+SG_MUL_VAL_ 2029 FAN_MOTOR_DUTY_M4_7 R 54538-54538;

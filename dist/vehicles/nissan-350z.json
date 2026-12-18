@@ -1,0 +1,11 @@
+{
+"key":"nissan-350z",
+"make":"Nissan",
+"model":"350Z",
+"years":[2005,2007],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/nissan-350z/nissan-350z-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/nissan-350z/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":4,"requests":24,"signals":33,"signals_obd2":0,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Nissan-350Z","commit":"5011e97139d5d74d773eeb897c41c50549c482a3","license":"CC-BY-SA-4.0"}]
+}

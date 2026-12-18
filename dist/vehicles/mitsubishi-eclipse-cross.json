@@ -1,0 +1,11 @@
+{
+"key":"mitsubishi-eclipse-cross",
+"make":"Mitsubishi",
+"model":"Eclipse Cross",
+"years":[2023,2024,2026],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2023":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","0110","0111","0113","0115","011C","011F","0121","0124","012E","012F","0130","0131","0132","0133","0141","0142","0143","0144","0145","0146"],"2024":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","0110","0111","0113","0115","011C","011F","0121","0124","012E","012F","0130","0131","0132","0133","0141","0142","0143","0144","0145","0146","0147","0149","014A"],"2026":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","0110","0111","0113","0115","011C","011F","0121","0124","012E","012F","0130","0131","0132","0133","0141","0142","0143","0144","0145","0146"]},"request_ids_by_year":{"2023":["7DF"],"2024":["7DF"],"2026":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mitsubishi-eclipse-cross/mitsubishi-eclipse-cross-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/mitsubishi-eclipse-cross/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":14,"requests":114,"signals":264,"signals_obd2":0,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Mitsubishi-Eclipse-Cross","commit":"8cb9b67e86b65d3cce50a1d74bc0d744ff54ef64","license":"CC-BY-SA-4.0"}]
+}

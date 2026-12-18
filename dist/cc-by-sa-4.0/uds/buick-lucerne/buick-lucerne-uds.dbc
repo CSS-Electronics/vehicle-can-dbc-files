@@ -1,0 +1,233 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 2024 UDS_Engine_7E8: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ VSS_7E0 m13 : 31|8@0+ (1,0) [0|254] "km/h" Vector__XXX
+ SG_ MAF_7E0 m16 : 31|16@0+ (0.01,0) [0|655.35] "g/s" Vector__XXX
+ SG_ FLI_7E0 m47 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ M_CTRL_MODULE_V m66 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ETHANOL_CONTENT_FUEL_7E0 m82 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ BRAKE_PEDAL_POS m4388 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IGN_1_V_7E0 m4417 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ CABIN_AC_HIGH_SIDE_V m4420 : 31|8@0+ (0.02,0) [0|5.1] "V" Vector__XXX
+ SG_ HEATED_OXYGEN_SENS_7E0 m4421 : 31|8@0+ (1,0) [0|255] "mV" Vector__XXX
+ SG_ EGR_V_7E0 m4427 : 31|8@0+ (0.0196078431373,0) [0|5] "V" Vector__XXX
+ SG_ EOT_CALC_7E0 m4436 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ EOP_2_7E0 m4444 : 31|8@0+ (0.6,-21.6) [-21.6|130.8] "psi" Vector__XXX
+ SG_ EGR_DUTY_7E0 m4465 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ RUNTM_7E0 m4513 : 31|16@0+ (1,0) [0|65535] "s" Vector__XXX
+ SG_ KNOCK_RETARD_7E0 m4518 : 31|8@0+ (0.22,0) [0|56.1] "deg" Vector__XXX
+ SG_ MIS_CNT_5 m4586 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_CNT_6 m4587 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_CNT_7 m4588 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_CNT_8 m4589 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_HIST_5 m4600 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_HIST_6 m4601 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_HIST_7 m4602 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_HIST_8 m4603 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TOTAL_MISFIRE_7E0 m4608 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_HIST_1 m4609 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_HIST_2 m4610 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_HIST_3 m4611 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_HIST_4 m4612 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_CNT_2 m4613 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_CNT_1 m4614 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_CNT_3 m4615 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_CNT_4 m4616 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ INJ_DUTY_BANK_1 m4803 : 31|16@0+ (0.015,0) [0|983.025] "ms" Vector__XXX
+ SG_ INJ_DUTY_BANK_2 m4804 : 31|16@0+ (0.015,0) [0|983.025] "ms" Vector__XXX
+ SG_ TOTAL_KNOCK_RETARD_7E0 m4825 : 31|8@0+ (0.45,0) [0|114.75] "deg" Vector__XXX
+ SG_ MIL_CAUSE m4959 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ COOLING_FAN_MOTOR m5039 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ EOP_7E0 m5232 : 31|8@0+ (4,0) [0|1020] "kPa" Vector__XXX
+ SG_ EOT_ALT m5438 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ AC_HIGH_SIDE_P_7E0 m5476 : 31|8@0+ (2.02,0) [0|515.1] "psi" Vector__XXX
+ SG_ ATF_T_VAR_1_7E0 m6464 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ MIL_STAT m8224 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ THROTTLE_POS_CALC m10256 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+
+BO_ 2026 UDS_Transmission_7EA: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ IGN_V_V2 m4417 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ ATF_T m6464 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TRANS_ISS m6465 : 31|16@0- (0.25,0) [-8192|8191.75] "rpm" Vector__XXX
+ SG_ OUTPUT_SHFT_SPD_V2 m6466 : 31|8@0+ (0.25,0) [0|63.75] "rpm" Vector__XXX
+ SG_ TC_SLIP_VSS m6545 : 31|16@0- (0.125,0) [-4096|4095.875] "rpm" Vector__XXX
+ SG_ CURRENT_GEAR_VAR_2 m6554 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ GEAR_RAT_V2 m6561 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CLU_SLIP_C3_RING m6612 : 31|16@0- (0.25,0) [-8192|8191.75] "rpm" Vector__XXX
+
+
+CM_ "UDS DBC for Buick Lucerne. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Buick-Lucerne (CC BY-SA 4.0).";
+CM_ BO_ 2024 "UDS responses from Engine (request ID 7E0). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2024 VSS_7E0 "Vehicle speed. Request 7E0 22 000D.";
+CM_ SG_ 2024 MAF_7E0 "Mass airflow sensor. Request 7E0 22 0010.";
+CM_ SG_ 2024 FLI_7E0 "Fuel remaining. Request 7E0 22 002F.";
+CM_ SG_ 2024 M_CTRL_MODULE_V "M control module voltage. Request 7E0 22 0042.";
+CM_ SG_ 2024 ETHANOL_CONTENT_FUEL_7E0 "Ethanol content of fuel. Request 7E0 22 0052.";
+CM_ SG_ 2024 BRAKE_PEDAL_POS "Brake pedal position circuit signal. Request 7E0 22 1124.";
+CM_ SG_ 2024 IGN_1_V_7E0 "Ignition 1 voltage. Request 7E0 22 1141.";
+CM_ SG_ 2024 CABIN_AC_HIGH_SIDE_V "Cabin A/C high side sensor voltage. Request 7E0 22 1144.";
+CM_ SG_ 2024 HEATED_OXYGEN_SENS_7E0 "Heated oxygen sensor. Request 7E0 22 1145.";
+CM_ SG_ 2024 EGR_V_7E0 "Exhaust gas recirculation voltage. Request 7E0 22 114B.";
+CM_ SG_ 2024 EOT_CALC_7E0 "Calculated engine oil temperature. Request 7E0 22 1154.";
+CM_ SG_ 2024 EOP_2_7E0 "Engine oil pressure 2. Reads 0 psi at the sensor's zero-pressure floor, raw 36; the 0.6 psi slope is not yet checked against a gauge. Request 7E0 22 115C.";
+CM_ SG_ 2024 EGR_DUTY_7E0 "Exhaust gas recirculation duty cycle. Request 7E0 22 1171.";
+CM_ SG_ 2024 RUNTM_7E0 "Time since engine start. Request 7E0 22 11A1.";
+CM_ SG_ 2024 KNOCK_RETARD_7E0 "Knock retard. Request 7E0 22 11A6.";
+CM_ SG_ 2024 MIS_CNT_5 "Misfire current, cylinder 5. Request 7E0 22 11EA.";
+CM_ SG_ 2024 MIS_CNT_6 "Misfire current, cylinder 6. Request 7E0 22 11EB.";
+CM_ SG_ 2024 MIS_CNT_7 "Misfire current, cylinder 7. Request 7E0 22 11EC.";
+CM_ SG_ 2024 MIS_CNT_8 "Misfire current, cylinder 8. Request 7E0 22 11ED.";
+CM_ SG_ 2024 MIS_HIST_5 "Misfire history, cylinder 5. Request 7E0 22 11F8.";
+CM_ SG_ 2024 MIS_HIST_6 "Misfire history, cylinder 6. Request 7E0 22 11F9.";
+CM_ SG_ 2024 MIS_HIST_7 "Misfire history, cylinder 7. Request 7E0 22 11FA.";
+CM_ SG_ 2024 MIS_HIST_8 "Misfire history, cylinder 8. Request 7E0 22 11FB.";
+CM_ SG_ 2024 TOTAL_MISFIRE_7E0 "Total misfire. Request 7E0 22 1200.";
+CM_ SG_ 2024 MIS_HIST_1 "Misfire history, cylinder 1. Request 7E0 22 1201.";
+CM_ SG_ 2024 MIS_HIST_2 "Misfire history, cylinder 2. Request 7E0 22 1202.";
+CM_ SG_ 2024 MIS_HIST_3 "Misfire history, cylinder 3. Request 7E0 22 1203.";
+CM_ SG_ 2024 MIS_HIST_4 "Misfire history, cylinder 4. Request 7E0 22 1204.";
+CM_ SG_ 2024 MIS_CNT_2 "Misfire current, cylinder 2. Request 7E0 22 1205.";
+CM_ SG_ 2024 MIS_CNT_1 "Misfire current, cylinder 1. Request 7E0 22 1206.";
+CM_ SG_ 2024 MIS_CNT_3 "Misfire current, cylinder 3. Request 7E0 22 1207.";
+CM_ SG_ 2024 MIS_CNT_4 "Misfire current, cylinder 4. Request 7E0 22 1208.";
+CM_ SG_ 2024 INJ_DUTY_BANK_1 "Injector duty cycle bank 1. Request 7E0 22 12C3.";
+CM_ SG_ 2024 INJ_DUTY_BANK_2 "Injector duty cycle bank 2. Request 7E0 22 12C4.";
+CM_ SG_ 2024 TOTAL_KNOCK_RETARD_7E0 "Total knock retard. Request 7E0 22 12D9.";
+CM_ SG_ 2024 MIL_CAUSE "MIL cause. Request 7E0 22 135F.";
+CM_ SG_ 2024 COOLING_FAN_MOTOR "Cooling fan motor command. Request 7E0 22 13AF.";
+CM_ SG_ 2024 EOP_7E0 "Engine oil pressure. Request 7E0 22 1470.";
+CM_ SG_ 2024 EOT_ALT "Engine oil temperature. Request 7E0 22 153E.";
+CM_ SG_ 2024 AC_HIGH_SIDE_P_7E0 "Air conditioning high side pressure. Request 7E0 22 1564.";
+CM_ SG_ 2024 ATF_T_VAR_1_7E0 "Transmission fluid temperature, variant 1. Request 7E0 22 1940.";
+CM_ SG_ 2024 MIL_STAT "MIL status. Request 7E0 22 2020.";
+CM_ SG_ 2024 THROTTLE_POS_CALC "Throttle position calculated. Request 7E0 22 2810.";
+CM_ BO_ 2026 "UDS responses from Transmission (request ID 7E2). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2026 IGN_V_V2 "Ignition voltage. Request 7E2 22 1141.";
+CM_ SG_ 2026 ATF_T "Transmission fluid temperature. Request 7E2 22 1940.";
+CM_ SG_ 2026 TRANS_ISS "Transmission input shaft speed, 2. Request 7E2 22 1941.";
+CM_ SG_ 2026 OUTPUT_SHFT_SPD_V2 "Output shaft speed. Request 7E2 22 1942.";
+CM_ SG_ 2026 TC_SLIP_VSS "Torque converter clutch slip speed. Request 7E2 22 1991.";
+CM_ SG_ 2026 CURRENT_GEAR_VAR_2 "Current gear, variant 2. Request 7E2 22 199A.";
+CM_ SG_ 2026 GEAR_RAT_V2 "Gear ratio. Request 7E2 22 19A1.";
+CM_ SG_ 2026 CLU_SLIP_C3_RING "Clutch slip, AT C3, ring. Request 7E2 22 19D4.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Buick-Lucerne";
+BA_ "SignalIgnore" SG_ 2024 R 1;
+BA_ "SignalIgnore" SG_ 2024 S 1;
+BA_ "VFrameFormat" BO_ 2024 0;
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+BA_ "SignalIgnore" SG_ 2026 R 1;
+BA_ "SignalIgnore" SG_ 2026 S 1;
+BA_ "VFrameFormat" BO_ 2026 0;
+BA_ "TransportProtocolType" BO_ 2026 "ISOTP";
+SG_MUL_VAL_ 2024 R S 98-98;
+SG_MUL_VAL_ 2024 VSS_7E0 R 13-13;
+SG_MUL_VAL_ 2024 MAF_7E0 R 16-16;
+SG_MUL_VAL_ 2024 FLI_7E0 R 47-47;
+SG_MUL_VAL_ 2024 M_CTRL_MODULE_V R 66-66;
+SG_MUL_VAL_ 2024 ETHANOL_CONTENT_FUEL_7E0 R 82-82;
+SG_MUL_VAL_ 2024 BRAKE_PEDAL_POS R 4388-4388;
+SG_MUL_VAL_ 2024 IGN_1_V_7E0 R 4417-4417;
+SG_MUL_VAL_ 2024 CABIN_AC_HIGH_SIDE_V R 4420-4420;
+SG_MUL_VAL_ 2024 HEATED_OXYGEN_SENS_7E0 R 4421-4421;
+SG_MUL_VAL_ 2024 EGR_V_7E0 R 4427-4427;
+SG_MUL_VAL_ 2024 EOT_CALC_7E0 R 4436-4436;
+SG_MUL_VAL_ 2024 EOP_2_7E0 R 4444-4444;
+SG_MUL_VAL_ 2024 EGR_DUTY_7E0 R 4465-4465;
+SG_MUL_VAL_ 2024 RUNTM_7E0 R 4513-4513;
+SG_MUL_VAL_ 2024 KNOCK_RETARD_7E0 R 4518-4518;
+SG_MUL_VAL_ 2024 MIS_CNT_5 R 4586-4586;
+SG_MUL_VAL_ 2024 MIS_CNT_6 R 4587-4587;
+SG_MUL_VAL_ 2024 MIS_CNT_7 R 4588-4588;
+SG_MUL_VAL_ 2024 MIS_CNT_8 R 4589-4589;
+SG_MUL_VAL_ 2024 MIS_HIST_5 R 4600-4600;
+SG_MUL_VAL_ 2024 MIS_HIST_6 R 4601-4601;
+SG_MUL_VAL_ 2024 MIS_HIST_7 R 4602-4602;
+SG_MUL_VAL_ 2024 MIS_HIST_8 R 4603-4603;
+SG_MUL_VAL_ 2024 TOTAL_MISFIRE_7E0 R 4608-4608;
+SG_MUL_VAL_ 2024 MIS_HIST_1 R 4609-4609;
+SG_MUL_VAL_ 2024 MIS_HIST_2 R 4610-4610;
+SG_MUL_VAL_ 2024 MIS_HIST_3 R 4611-4611;
+SG_MUL_VAL_ 2024 MIS_HIST_4 R 4612-4612;
+SG_MUL_VAL_ 2024 MIS_CNT_2 R 4613-4613;
+SG_MUL_VAL_ 2024 MIS_CNT_1 R 4614-4614;
+SG_MUL_VAL_ 2024 MIS_CNT_3 R 4615-4615;
+SG_MUL_VAL_ 2024 MIS_CNT_4 R 4616-4616;
+SG_MUL_VAL_ 2024 INJ_DUTY_BANK_1 R 4803-4803;
+SG_MUL_VAL_ 2024 INJ_DUTY_BANK_2 R 4804-4804;
+SG_MUL_VAL_ 2024 TOTAL_KNOCK_RETARD_7E0 R 4825-4825;
+SG_MUL_VAL_ 2024 MIL_CAUSE R 4959-4959;
+SG_MUL_VAL_ 2024 COOLING_FAN_MOTOR R 5039-5039;
+SG_MUL_VAL_ 2024 EOP_7E0 R 5232-5232;
+SG_MUL_VAL_ 2024 EOT_ALT R 5438-5438;
+SG_MUL_VAL_ 2024 AC_HIGH_SIDE_P_7E0 R 5476-5476;
+SG_MUL_VAL_ 2024 ATF_T_VAR_1_7E0 R 6464-6464;
+SG_MUL_VAL_ 2024 MIL_STAT R 8224-8224;
+SG_MUL_VAL_ 2024 THROTTLE_POS_CALC R 10256-10256;
+SG_MUL_VAL_ 2026 R S 98-98;
+SG_MUL_VAL_ 2026 IGN_V_V2 R 4417-4417;
+SG_MUL_VAL_ 2026 ATF_T R 6464-6464;
+SG_MUL_VAL_ 2026 TRANS_ISS R 6465-6465;
+SG_MUL_VAL_ 2026 OUTPUT_SHFT_SPD_V2 R 6466-6466;
+SG_MUL_VAL_ 2026 TC_SLIP_VSS R 6545-6545;
+SG_MUL_VAL_ 2026 CURRENT_GEAR_VAR_2 R 6554-6554;
+SG_MUL_VAL_ 2026 GEAR_RAT_V2 R 6561-6561;
+SG_MUL_VAL_ 2026 CLU_SLIP_C3_RING R 6612-6612;

@@ -1,0 +1,11 @@
+{
+"key":"hyundai-i40",
+"make":"Hyundai",
+"model":"i40",
+"years":[2016,2017],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2016":["0101","0104","0105","010B","010C","010D","010F","0110","0111","0113","011C","011F","0121","0123","0124","012C","012D","0130","0131","0133","013C","0141","0142","0145","0146","0149","014A","014C","014F","0150","0159","015C","015D","015E","0161","0162","0163","0165","0166","0167","0168","0169","016B","016C","016D","0170","0172","017F"],"2017":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","0123","012E","012F","0130","0131","0132","0133","0134","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","0151","0156"]},"request_ids_by_year":{"2016":["7DF"],"2017":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/hyundai-i40/hyundai-i40-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/hyundai-i40/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":7,"requests":77,"signals":384,"signals_obd2":0,"signals_verified":96,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Hyundai-i40","commit":"acb6f443c130d0cd8e6a1142df0564adf399b4b7","license":"CC-BY-SA-4.0"}]
+}

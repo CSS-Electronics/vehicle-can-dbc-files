@@ -1,0 +1,11 @@
+{
+"key":"skoda-fabia",
+"make":"Skoda",
+"model":"Fabia",
+"years":[2018,2022,2023,2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2018":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0114","0115","011C","011F","0121","0123","012E","012F","0130","0131","0133","013C","0141","0142","0143","0144","0145","0146","0147","0148","0149","014A","014C","014F","0150","0151","0156","0170"],"2023":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","012E","012F","0130","0131","0133","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","0151","0153","0156","015E","0162","0163","0165","0167","018E","019D","019E"],"2025":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","0151","0153","0155","0156","015C","015E","0162","0163","0165","0167","0168","016D","0170","018E","019D","019E","01A6"]},"request_ids_by_year":{"2018":["7DF"],"2023":["7DF"],"2025":["7DF"]}},
+"uds":null,
+"can":[{"source":"opendbc","name":"vw_mqb","bus":"pt","platforms":["SKODA_FABIA_MK4"],"years":[2022,2023],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/vw_mqb.dbc","excluded":false,"modified":true,"fixes":["17 comments removed: Refers to a message or signal that is not in the file"],"messages":113,"signals":1348}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Skoda-Fabia","commit":"e0dd989364db8642161173dbfacec6026071f1e4","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

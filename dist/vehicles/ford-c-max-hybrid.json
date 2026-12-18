@@ -1,0 +1,11 @@
+{
+"key":"ford-c-max-hybrid",
+"make":"Ford",
+"model":"C-Max Hybrid",
+"years":[2013,2017],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2013":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","012C","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","0153","0154","015B"],"2017":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","012C","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","0151","0153","0154","015B"]},"request_ids_by_year":{"2013":["7DF"],"2017":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/ford-c-max-hybrid/ford-c-max-hybrid-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/ford-c-max-hybrid/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":10,"requests":161,"signals":161,"signals_obd2":18,"signals_verified":141,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Ford-C-Max-Hybrid","commit":"03f2ade81139d2bf9646abac758ad3b931b9d2a5","license":"CC-BY-SA-4.0"}]
+}

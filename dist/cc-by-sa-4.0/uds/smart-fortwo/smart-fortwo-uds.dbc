@@ -1,0 +1,1179 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1155 ECU_483: 19 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ED_OBL_PLATE_T m547 : 39|8@0+ (1,-40) [-40|214] "degC" Vector__XXX
+ SG_ ED_OBL_T m547 : 55|8@0+ (1,-40) [-40|214] "degC" Vector__XXX
+ SG_ ED_OBL_SOCKET_T m547 : 71|8@0+ (1,-40) [-40|214] "degC" Vector__XXX
+ SG_ ED_OBL_MAINS_A m549 : 47|16@0+ (0.1,0) [0|204.6] "A" Vector__XXX
+ SG_ ED_OBL_CABLE_A m549 : 63|16@0+ (0.1,0) [0|6553.5] "A" Vector__XXX
+ SG_ ED_OBL_HV_A m549 : 143|16@0+ (0.1,0) [0|204.6] "A" Vector__XXX
+ SG_ ED_OBL_LV m550 : 47|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ ED_OBL_HV m550 : 71|16@0+ (0.1,0) [0|818.9] "V" Vector__XXX
+ SG_ ED_OBL_MAINS_V m550 : 87|16@0+ (0.1,0) [0|818.9] "V" Vector__XXX
+ SG_ ED_OBL_A_SET m554 : 55|8@0+ (1,0) [0|255] "A" Vector__XXX
+
+BO_ 1444 ECU_5A4: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ EQA_AUX_V_HD m513 : 47|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+
+BO_ 1891 ECU_763: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ SVC_LEVEL m392 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TRIP_START_DIST m416 : 31|16@0+ (1,0) [0|65535] "km" Vector__XXX
+ SG_ TRIP_START_TIME m418 : 31|24@0+ (1,0) [0|16777215] "s" Vector__XXX
+ SG_ SVC_DIST m515 : 31|16@0+ (1,0) [0|65535] "km" Vector__XXX
+ SG_ SVC_DAYS m516 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ AAT m8204 : 47|16@0+ (0.1,-40) [-40|6513.5] "degC" Vector__XXX
+ SG_ TRIP_TIME m8452 : 31|24@0+ (1,0) [0|16777215] "s" Vector__XXX
+
+BO_ 1893 ECU_765: 28 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ DRIVER_LOCKED m37 : 23|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TP_1 m116 : 87|16@0+ (0.75,0) [0|49151.25] "kPa" Vector__XXX
+ SG_ TP_2 m116 : 103|16@0+ (0.75,0) [0|49151.25] "kPa" Vector__XXX
+ SG_ TP_3 m116 : 119|16@0+ (0.75,0) [0|49151.25] "kPa" Vector__XXX
+ SG_ TP_4 m116 : 135|16@0+ (0.75,0) [0|49151.25] "kPa" Vector__XXX
+ SG_ TT_1 m116 : 151|8@0+ (1,-30) [-30|225] "degC" Vector__XXX
+ SG_ TT_2 m116 : 159|8@0+ (1,-30) [-30|225] "degC" Vector__XXX
+ SG_ TT_3 m116 : 167|8@0+ (1,-30) [-30|225] "degC" Vector__XXX
+ SG_ TT_4 m116 : 175|8@0+ (1,-30) [-30|225] "degC" Vector__XXX
+ SG_ TPMS_LOWBAT_4 m116 : 187|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TPMS_LOWBAT_3 m116 : 186|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TPMS_LOWBAT_2 m116 : 185|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TPMS_LOWBAT_1 m116 : 184|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TPMS_MISSING_4 m121 : 219|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TPMS_MISSING_3 m121 : 218|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TPMS_MISSING_2 m121 : 217|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TPMS_MISSING_1 m121 : 216|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1939 OBL_793: 19 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ OBL_PH1_CURRENT m8193 : 31|16@0+ (0.0625,-200) [-200|3895.9375] "A" Vector__XXX
+ SG_ MAINS_A_2 m20538 : 31|16@0+ (0.0625,-200) [-200|3895.9375] "A" Vector__XXX
+ SG_ MAINS_A_3 m20539 : 31|16@0+ (0.0625,-200) [-200|3895.9375] "A" Vector__XXX
+ SG_ MAINS_V_12 m20543 : 31|16@0+ (0.5,0) [0|32767.5] "V" Vector__XXX
+ SG_ MAINS_V_23 m20545 : 31|16@0+ (0.5,0) [0|32767.5] "V" Vector__XXX
+ SG_ MAINS_V_31 m20546 : 31|16@0+ (0.5,0) [0|32767.5] "V" Vector__XXX
+ SG_ MAINS_HZ m20553 : 31|16@0+ (0.0078125,10) [10|521.9921875] "Hz" Vector__XXX
+ SG_ MAINS_P m20554 : 31|16@0+ (0.001,-20) [-20|45.535] "kW" Vector__XXX
+ SG_ MAINS_GND_R m20578 : 31|16@0+ (0.001,-32.768) [-32.768|32.767] "" Vector__XXX
+ SG_ LEAK_DIAG m20580 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ LEAK_DC m20581 : 31|16@0+ (0.001,-32.768) [-32.768|32.767] "" Vector__XXX
+ SG_ LEAK_HF10 m20582 : 31|16@0+ (0.001,-32.768) [-32.768|32.767] "" Vector__XXX
+ SG_ LEAK_HF m20583 : 31|16@0+ (0.001,-32.768) [-32.768|32.767] "" Vector__XXX
+ SG_ LEAK_LF m20584 : 31|16@0+ (0.001,-32.768) [-32.768|32.767] "" Vector__XXX
+ SG_ MAINS_A_LIMIT m20592 : 31|16@0+ (0.001,-32.768) [-32.768|32.767] "" Vector__XXX
+ SG_ OBL_V m29443 : 31|16@0+ (0.1,0) [0|5990.3] "V" Vector__XXX
+ SG_ OBL_A1 m29443 : 79|16@0+ (0.1,0) [0|5990.3] "A" Vector__XXX
+ SG_ OBL_A2 m29443 : 95|16@0+ (0.1,0) [0|5990.3] "A" Vector__XXX
+ SG_ OBL_P1 m29443 : 127|16@0+ (0.0005,0) [0|29.9515] "kW" Vector__XXX
+ SG_ OBL_P2 m29443 : 143|16@0+ (0.0005,0) [0|29.9515] "kW" Vector__XXX
+
+BO_ 1979 ECU_7BB: 98 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HV_CONT_LEFT m2 : 23|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ HV_CONT_MAX m2 : 55|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ HV_T_MIN m4 : 23|16@0- (0.015625,0) [-512|511.984375] "degC" Vector__XXX
+ SG_ HV_T_MAX m4 : 39|16@0- (0.015625,0) [-512|511.984375] "degC" Vector__XXX
+ SG_ HV_T_AVG m4 : 55|16@0- (0.015625,0) [-512|511.984375] "degC" Vector__XXX
+ SG_ CELL_V_MIN m7 : 23|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V_MAX m7 : 39|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ HV_LINK_V m7 : 55|16@0+ (0.015625,0) [0|1023.984375] "V" Vector__XXX
+ SG_ HV_CELL_SUM_V m7 : 71|16@0+ (0.015625,0) [0|1023.984375] "V" Vector__XXX
+ SG_ HV_V m7 : 87|16@0+ (0.015625,0) [0|1023.984375] "V" Vector__XXX
+ SG_ HV_A m7 : 103|16@0- (-0.03125,0) [-1023.96875|1024] "A" Vector__XXX
+ SG_ HV_CONTACTOR m7 : 119|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HV_INTERLOCK_PLUG m7 : 127|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HV_INTERLOCK_SVC m7 : 135|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MOTOR_RPM m7 : 159|16@0+ (0.5,0) [0|32767.5] "rpm" Vector__XXX
+ SG_ EV_MODE m7 : 191|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ S_12V_V_BMS m7 : 199|8@0+ (0.125,0) [0|31.875] "V" Vector__XXX
+ SG_ LBC_FUSI_MODE m7 : 143|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ SAFETY_MODE_1 m7 : 175|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ OCV m8 : 23|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ SOC_REAL_MIN m8 : 39|16@0+ (0.0625,0) [0|4095.9375] "%" Vector__XXX
+ SG_ SOC_REAL_MAX m8 : 55|16@0+ (0.0625,0) [0|4095.9375] "%" Vector__XXX
+ SG_ SOC m8 : 71|16@0+ (0.0625,0) [0|4095.9375] "%" Vector__XXX
+ SG_ CAP_LOSS m8 : 87|16@0+ (0.0625,0) [0|4095.9375] "%" Vector__XXX
+ SG_ CAP_INIT m8 : 103|16@0+ (0.00277777777778,0) [0|182.041666667] "Ah" Vector__XXX
+ SG_ CAP_EST m8 : 119|16@0+ (0.00277777777778,0) [0|182.041666667] "Ah" Vector__XXX
+ SG_ OCV_STATE m8 : 135|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ SOC_RECAL m37 : 23|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ SOC_DISPLAY m37 : 31|16@0+ (0.0625,0) [0|4095.9375] "%" Vector__XXX
+ SG_ CELL_V1 m65 : 23|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V2 m65 : 39|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V3 m65 : 55|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V4 m65 : 71|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V5 m65 : 87|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V6 m65 : 103|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V7 m65 : 119|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V8 m65 : 135|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V9 m65 : 151|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V10 m65 : 167|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V11 m65 : 183|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V12 m65 : 199|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V13 m65 : 215|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V14 m65 : 231|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V15 m65 : 247|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V16 m65 : 263|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V17 m65 : 279|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V18 m65 : 295|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V19 m65 : 311|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V20 m65 : 327|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V21 m65 : 343|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V22 m65 : 359|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V23 m65 : 375|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V24 m65 : 391|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V25 m65 : 407|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V26 m65 : 423|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V27 m65 : 439|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V28 m65 : 455|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V29 m65 : 471|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V30 m65 : 487|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V31 m65 : 503|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V32 m65 : 519|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V33 m65 : 535|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V34 m65 : 551|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V35 m65 : 567|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V36 m65 : 583|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V37 m65 : 599|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V38 m65 : 615|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V39 m65 : 631|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V40 m65 : 647|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V41 m65 : 663|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V42 m65 : 679|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V43 m65 : 695|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V44 m65 : 711|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V45 m65 : 727|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V46 m65 : 743|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V47 m65 : 759|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V48 m65 : 775|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V49 m66 : 23|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V50 m66 : 39|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V51 m66 : 55|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V52 m66 : 71|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V53 m66 : 87|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V54 m66 : 103|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V55 m66 : 119|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V56 m66 : 135|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V57 m66 : 151|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V58 m66 : 167|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V59 m66 : 183|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V60 m66 : 199|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V61 m66 : 215|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V62 m66 : 231|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V63 m66 : 247|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V64 m66 : 263|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V65 m66 : 279|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V66 m66 : 295|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V67 m66 : 311|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V68 m66 : 327|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V69 m66 : 343|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V70 m66 : 359|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V71 m66 : 375|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V72 m66 : 391|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V73 m66 : 407|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V74 m66 : 423|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V75 m66 : 439|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V76 m66 : 455|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V77 m66 : 471|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V78 m66 : 487|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V79 m66 : 503|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V80 m66 : 519|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V81 m66 : 535|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V82 m66 : 551|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V83 m66 : 567|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V84 m66 : 583|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V85 m66 : 599|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V86 m66 : 615|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V87 m66 : 631|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V88 m66 : 647|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V89 m66 : 663|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V90 m66 : 679|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V91 m66 : 695|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V92 m66 : 711|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V93 m66 : 727|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V94 m66 : 743|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V95 m66 : 759|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V96 m66 : 775|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CAP_FULL m97 : 71|16@0- (0.00277777777778,0) [-91.022222222|91.019444444] "Ah" Vector__XXX
+ SG_ SOH m97 : 87|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ BMS_ODO m97 : 95|32@0+ (1,0) [0|4294967295] "km" Vector__XXX
+ SG_ BMS_PROD_YEAR m144 : 23|8@0+ (1,2000) [2000|2255] "" Vector__XXX
+ SG_ BMS_PROD_MONTH m144 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2028 UDS_EVC_7EC: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ LV_BATTERY_VOLTAGE m8197 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ DCDC_REQ m12322 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ DCDC_V_REQ m12323 : 31|8@0+ (0.05,12) [12|24.75] "V" Vector__XXX
+ SG_ DCDC_V m12324 : 31|8@0+ (0.1,4) [4|29.5] "V" Vector__XXX
+ SG_ DCDC_A m12325 : 31|8@0+ (0.1,0) [0|25.5] "A" Vector__XXX
+ SG_ HV_E m12812 : 31|16@0+ (0.005,0) [0|327.675] "kWh" Vector__XXX
+ SG_ USM_V m13057 : 31|8@0+ (0.06,6) [6|21.3] "V" Vector__XXX
+ SG_ PLUG m13213 : 27|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ RAW_7E4_3451 m13393 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ DCDC_P m13460 : 31|16@0+ (10,0) [0|655350] "W" Vector__XXX
+ SG_ DCDC_LOAD m13461 : 31|8@0+ (0.390625,0) [0|98.828125] "%" Vector__XXX
+ SG_ BLOWER m13515 : 31|8@0+ (2,0) [0|510] "%" Vector__XXX
+
+BO_ 2029 UDS_ECU_7ED: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ EQA_AUX_V m8197 : 31|8@0+ (0.101568627451,0) [0|25.9] "V" Vector__XXX
+ SG_ KLEMME_87_FEEDBACK m8198 : 31|16@0+ (0.019531,0) [0|1279.964085] "V" Vector__XXX
+ SG_ ED_VAC_P1 m8257 : 31|16@0- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ ED_VAC_P2 m8259 : 31|16@0- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ ED_COOLANT_T m8263 : 31|16@0+ (0.125,0) [0|8191.875] "degC" Vector__XXX
+ SG_ ED_PUMP_V m8968 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ ED_PUMP_A m8969 : 39|8@0+ (0.2,0) [0|51] "A" Vector__XXX
+ SG_ ED_PUMP_T m8970 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ EQA_HV_COOLANT_T m9510 : 31|16@0- (0.125,0) [-4096|4095.875] "degC" Vector__XXX
+ SG_ KLEMME_15_STAT m12296 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ EQA_HV_SOC m24656 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ EQA_HV_A m24659 : 31|16@0- (0.1,0) [-3276.8|3276.7] "A" Vector__XXX
+ SG_ EQA_CNVRTR_REQ_V m24689 : 31|16@0+ (0.025,0) [0|1638.375] "V" Vector__XXX
+ SG_ EQA_HV_V m24693 : 31|16@0+ (0.025,0) [0|1638.375] "V" Vector__XXX
+ SG_ ED_BAT_AGE m25352 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ ED_PUMP_HOURS m25353 : 31|16@0+ (1,0) [0|65535] "h" Vector__XXX
+ SG_ ED_FAN_HOURS m25354 : 31|16@0+ (1,0) [0|65535] "h" Vector__XXX
+ SG_ ED_HEATER_HOURS m25377 : 31|16@0+ (1,0) [0|65535] "h" Vector__XXX
+ SG_ EQA_HV_RANGE m25858 : 31|32@0+ (1,0) [0|4294967295] "km" Vector__XXX
+ SG_ EQA_SERVICE_DIST m25860 : 31|16@0+ (1,0) [0|65535] "km" Vector__XXX
+ SG_ KLEMME_87_STAT m53287 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ED_PUMP_DUTY m53298 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ ED_FAN_DUTY m53313 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ ED_HEATER_ON m54018 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2031 UDS_ECU_7EF: 189 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ED_HV_T m513 : 31|16@0- (0.015625,0) [-512|511.984375] "degC" Vector__XXX
+ SG_ ED_MOD_T1 m514 : 31|16@0- (0.015625,0) [-512|511.984375] "degC" Vector__XXX
+ SG_ ED_MOD_T2 m514 : 47|16@0- (0.015625,0) [-512|511.984375] "degC" Vector__XXX
+ SG_ ED_MOD_T3 m514 : 63|16@0- (0.015625,0) [-512|511.984375] "degC" Vector__XXX
+ SG_ ED_MOD_T4 m514 : 79|16@0- (0.015625,0) [-512|511.984375] "degC" Vector__XXX
+ SG_ ED_MOD_T5 m514 : 95|16@0- (0.015625,0) [-512|511.984375] "degC" Vector__XXX
+ SG_ ED_MOD_T6 m514 : 111|16@0- (0.015625,0) [-512|511.984375] "degC" Vector__XXX
+ SG_ ED_MOD_T7 m514 : 127|16@0- (0.015625,0) [-512|511.984375] "degC" Vector__XXX
+ SG_ ED_MOD_T8 m514 : 143|16@0- (0.015625,0) [-512|511.984375] "degC" Vector__XXX
+ SG_ ED_MOD_T9 m514 : 159|16@0- (0.015625,0) [-512|511.984375] "degC" Vector__XXX
+ SG_ ED_HV_A m515 : 31|16@0- (0.03125,0) [-1024|1023.96875] "A" Vector__XXX
+ SG_ ED_HV_V m516 : 95|16@0+ (0.015625,0) [0|1023.984375] "V" Vector__XXX
+ SG_ ED_ADC_V_MAX m519 : 31|16@0+ (1,1500) [1500|67035] "mV" Vector__XXX
+ SG_ ED_ADC_V_MIN m519 : 47|16@0+ (1,1500) [1500|67035] "mV" Vector__XXX
+ SG_ ED_ADC_V_AVG m519 : 63|16@0+ (1,0) [0|65535] "mV" Vector__XXX
+ SG_ ED_CELL_V1 m520 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V2 m520 : 47|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V3 m520 : 63|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V4 m520 : 79|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V5 m520 : 95|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V6 m520 : 111|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V7 m520 : 127|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V8 m520 : 143|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V9 m520 : 159|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V10 m520 : 175|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V11 m520 : 191|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V12 m520 : 207|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V13 m520 : 223|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V14 m520 : 239|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V15 m520 : 255|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V16 m520 : 271|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V17 m520 : 287|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V18 m520 : 303|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V19 m520 : 319|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V20 m520 : 335|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V21 m520 : 351|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V22 m520 : 367|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V23 m520 : 383|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V24 m520 : 399|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V25 m520 : 415|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V26 m520 : 431|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V27 m520 : 447|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V28 m520 : 463|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V29 m520 : 479|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V30 m520 : 495|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V31 m520 : 511|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V32 m520 : 527|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V33 m520 : 543|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V34 m520 : 559|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V35 m520 : 575|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V36 m520 : 591|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V37 m520 : 607|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V38 m520 : 623|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V39 m520 : 639|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V40 m520 : 655|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V41 m520 : 671|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V42 m520 : 687|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V43 m520 : 703|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V44 m520 : 719|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V45 m520 : 735|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V46 m520 : 751|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V47 m520 : 767|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V48 m520 : 783|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V49 m520 : 799|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V50 m520 : 815|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V51 m520 : 831|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V52 m520 : 847|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V53 m520 : 863|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V54 m520 : 879|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V55 m520 : 895|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V56 m520 : 911|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V57 m520 : 927|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V58 m520 : 943|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V59 m520 : 959|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V60 m520 : 975|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V61 m520 : 991|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V62 m520 : 1007|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V63 m520 : 1023|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V64 m520 : 1039|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V65 m520 : 1055|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V66 m520 : 1071|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V67 m520 : 1087|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V68 m520 : 1103|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V69 m520 : 1119|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V70 m520 : 1135|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V71 m520 : 1151|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V72 m520 : 1167|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V73 m520 : 1183|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V74 m520 : 1199|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V75 m520 : 1215|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V76 m520 : 1231|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V77 m520 : 1247|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V78 m520 : 1263|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V79 m520 : 1279|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V80 m520 : 1295|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V81 m520 : 1311|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V82 m520 : 1327|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V83 m520 : 1343|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V84 m520 : 1359|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V85 m520 : 1375|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V86 m520 : 1391|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V87 m520 : 1407|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V88 m520 : 1423|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V89 m520 : 1439|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V90 m520 : 1455|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V91 m520 : 1471|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V92 m520 : 1487|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_CELL_V93 m520 : 1503|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ ED_ISO m521 : 31|16@0+ (1,0) [0|65533] "kOhm" Vector__XXX
+ SG_ ED_DC_FAULT m521 : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ED_CONT_LEFT m779 : 39|24@0+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ ED_CONT_MAX m780 : 39|24@0+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ ED_HV_OFF_TIME m784 : 39|24@0+ (1,0) [0|16777215] "s" Vector__XXX
+ SG_ ED_SOH m784 : 111|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ED_CAP_AS_MAX m784 : 135|16@0+ (0.000277777777778,0) [0|18.204166667] "Ah" Vector__XXX
+ SG_ ED_CAP_AS_MIN m784 : 167|16@0+ (0.000277777777778,0) [0|18.204166667] "Ah" Vector__XXX
+ SG_ ED_CAP_AS_AVG m784 : 183|16@0+ (0.000277777777778,0) [0|18.204166667] "Ah" Vector__XXX
+ SG_ ED_CONTACTOR m53248 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+
+CM_ "UDS DBC for Smart fortwo. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/smart-fortwo (CC BY-SA 4.0), https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3 (MIT).";
+CM_ BO_ 1155 "UDS responses from ECU (request ID 61A). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1155 ED_OBL_PLATE_T "Charger cooling plate temperature. Request 61A 22 0223, unverified in source.";
+CM_ SG_ 1155 ED_OBL_T "Charger temperature. Request 61A 22 0223, unverified in source.";
+CM_ SG_ 1155 ED_OBL_SOCKET_T "Charging socket temperature. Request 61A 22 0223, unverified in source.";
+CM_ SG_ 1155 ED_OBL_MAINS_A "Charger mains current. Request 61A 22 0225, unverified in source.";
+CM_ SG_ 1155 ED_OBL_CABLE_A "Charging cable current code. Request 61A 22 0225, unverified in source.";
+CM_ SG_ 1155 ED_OBL_HV_A "Charger HV output current. Request 61A 22 0225, unverified in source.";
+CM_ SG_ 1155 ED_OBL_LV "Charger 12V output voltage. Request 61A 22 0226, unverified in source.";
+CM_ SG_ 1155 ED_OBL_HV "Charger HV output voltage. Request 61A 22 0226, unverified in source.";
+CM_ SG_ 1155 ED_OBL_MAINS_V "Charger mains voltage. Request 61A 22 0226, unverified in source.";
+CM_ SG_ 1155 ED_OBL_A_SET "Charger current set point. Request 61A 22 022A, unverified in source.";
+CM_ BO_ 1444 "UDS responses from ECU (request ID 624). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1444 EQA_AUX_V_HD "12V system voltage, hd. Request 624 22 0201, unverified in source.";
+CM_ BO_ 1891 "UDS responses from ECU (request ID 743). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1891 SVC_LEVEL "Service level. Request 743 22 0188, unverified in source.";
+CM_ SG_ 1891 TRIP_START_DIST "Distance at trip start. Request 743 22 01A0, unverified in source.";
+CM_ SG_ 1891 TRIP_START_TIME "Time at trip start. Request 743 22 01A2, unverified in source.";
+CM_ SG_ 1891 SVC_DIST "Distance to next service. Request 743 22 0203, unverified in source.";
+CM_ SG_ 1891 SVC_DAYS "Days to next service. Request 743 22 0204, unverified in source.";
+CM_ SG_ 1891 AAT "Outside temperature. Request 743 22 200C, unverified in source.";
+CM_ SG_ 1891 TRIP_TIME "Trip time. Request 743 22 2104, unverified in source.";
+CM_ BO_ 1893 "UDS responses from ECU (request ID 745). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1893 DRIVER_LOCKED "Driver door locked. Request 745 21 25, unverified in source.";
+CM_ SG_ 1893 TP_1 "Tire sensor 1 pressure. Request 745 21 74, unverified in source.";
+CM_ SG_ 1893 TP_2 "Tire sensor 2 pressure. Request 745 21 74, unverified in source.";
+CM_ SG_ 1893 TP_3 "Tire sensor 3 pressure. Request 745 21 74, unverified in source.";
+CM_ SG_ 1893 TP_4 "Tire sensor 4 pressure. Request 745 21 74, unverified in source.";
+CM_ SG_ 1893 TT_1 "Tire sensor 1 temperature. Request 745 21 74, unverified in source.";
+CM_ SG_ 1893 TT_2 "Tire sensor 2 temperature. Request 745 21 74, unverified in source.";
+CM_ SG_ 1893 TT_3 "Tire sensor 3 temperature. Request 745 21 74, unverified in source.";
+CM_ SG_ 1893 TT_4 "Tire sensor 4 temperature. Request 745 21 74, unverified in source.";
+CM_ SG_ 1893 TPMS_LOWBAT_4 "Tire sensor 4 battery low. Request 745 21 74, unverified in source.";
+CM_ SG_ 1893 TPMS_LOWBAT_3 "Tire sensor 3 battery low. Request 745 21 74, unverified in source.";
+CM_ SG_ 1893 TPMS_LOWBAT_2 "Tire sensor 2 battery low. Request 745 21 74, unverified in source.";
+CM_ SG_ 1893 TPMS_LOWBAT_1 "Tire sensor 1 battery low. Request 745 21 74, unverified in source.";
+CM_ SG_ 1893 TPMS_MISSING_4 "Tire sensor 4 missing. Request 745 21 79, unverified in source.";
+CM_ SG_ 1893 TPMS_MISSING_3 "Tire sensor 3 missing. Request 745 21 79, unverified in source.";
+CM_ SG_ 1893 TPMS_MISSING_2 "Tire sensor 2 missing. Request 745 21 79, unverified in source.";
+CM_ SG_ 1893 TPMS_MISSING_1 "Tire sensor 1 missing. Request 745 21 79, unverified in source.";
+CM_ BO_ 1939 "UDS responses from OBL (request ID 792). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1939 OBL_PH1_CURRENT "Mains phase 1 RMS current (22 kW charger). Request 792 22 2001.";
+CM_ SG_ 1939 MAINS_A_2 "Mains current, phase 2. Request 792 22 503A, unverified in source.";
+CM_ SG_ 1939 MAINS_A_3 "Mains current, phase 3. Request 792 22 503B, unverified in source.";
+CM_ SG_ 1939 MAINS_V_12 "Mains voltage, phases 1-2. Request 792 22 503F, unverified in source.";
+CM_ SG_ 1939 MAINS_V_23 "Mains voltage, phases 2-3. Request 792 22 5041, unverified in source.";
+CM_ SG_ 1939 MAINS_V_31 "Mains voltage, phases 3-1. Request 792 22 5042, unverified in source.";
+CM_ SG_ 1939 MAINS_HZ "Mains frequency. Request 792 22 5049, unverified in source.";
+CM_ SG_ 1939 MAINS_P "Mains active power. Request 792 22 504A, unverified in source.";
+CM_ SG_ 1939 MAINS_GND_R "Mains ground resistance. Request 792 22 5062, unverified in source.";
+CM_ SG_ 1939 LEAK_DIAG "Leakage diagnostic code. Request 792 22 5064, unverified in source.";
+CM_ SG_ 1939 LEAK_DC "Leakage DC current. Request 792 22 5065, unverified in source.";
+CM_ SG_ 1939 LEAK_HF10 "Leakage current, 10 kilohertz. Request 792 22 5066, unverified in source.";
+CM_ SG_ 1939 LEAK_HF "Leakage high-frequency current. Request 792 22 5067, unverified in source.";
+CM_ SG_ 1939 LEAK_LF "Leakage low-frequency current. Request 792 22 5068, unverified in source.";
+CM_ SG_ 1939 MAINS_A_LIMIT "Mains current limit. Request 792 22 5070, unverified in source.";
+CM_ SG_ 1939 OBL_V "Charger mains voltage. Request 792 22 7303, unverified in source.";
+CM_ SG_ 1939 OBL_A1 "Charger mains current, phase 1. Request 792 22 7303, unverified in source.";
+CM_ SG_ 1939 OBL_A2 "Charger mains current, phase 2. Request 792 22 7303, unverified in source.";
+CM_ SG_ 1939 OBL_P1 "Charger power 1. Request 792 22 7303, unverified in source.";
+CM_ SG_ 1939 OBL_P2 "Charger power 2. Request 792 22 7303, unverified in source.";
+CM_ BO_ 1979 "UDS responses from ECU (request ID 79B). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1979 HV_CONT_LEFT "HV contactor cycles remaining. Request 79B 21 02, unverified in source.";
+CM_ SG_ 1979 HV_CONT_MAX "HV contactor cycles, maximum. Request 79B 21 02, unverified in source.";
+CM_ SG_ 1979 HV_T_MIN "HV battery temperature, minimum. Request 79B 21 04, unverified in source.";
+CM_ SG_ 1979 HV_T_MAX "HV battery temperature, maximum. Request 79B 21 04, unverified in source.";
+CM_ SG_ 1979 HV_T_AVG "HV battery temperature, average. Request 79B 21 04, unverified in source.";
+CM_ SG_ 1979 CELL_V_MIN "Lowest cell voltage. Request 79B 21 07, unverified in source.";
+CM_ SG_ 1979 CELL_V_MAX "Highest cell voltage. Request 79B 21 07, unverified in source.";
+CM_ SG_ 1979 HV_LINK_V "HV link voltage. Request 79B 21 07, unverified in source.";
+CM_ SG_ 1979 HV_CELL_SUM_V "Sum of cell voltages. Request 79B 21 07, unverified in source.";
+CM_ SG_ 1979 HV_V "HV battery voltage. Request 79B 21 07, unverified in source.";
+CM_ SG_ 1979 HV_A "HV battery current. Request 79B 21 07, unverified in source.";
+CM_ SG_ 1979 HV_CONTACTOR "HV contactor state. Request 79B 21 07, unverified in source.";
+CM_ SG_ 1979 HV_INTERLOCK_PLUG "HV plug interlock closed. Request 79B 21 07, unverified in source.";
+CM_ SG_ 1979 HV_INTERLOCK_SVC "Service interlock closed. Request 79B 21 07, unverified in source.";
+CM_ SG_ 1979 MOTOR_RPM "Motor speed. Request 79B 21 07, unverified in source.";
+CM_ SG_ 1979 EV_MODE "Battery operating mode. Request 79B 21 07, unverified in source.";
+CM_ SG_ 1979 S_12V_V_BMS "12V supply voltage, battery controller. Request 79B 21 07, unverified in source.";
+CM_ SG_ 1979 LBC_FUSI_MODE "LBC FuSi mode. Request 79B 21 07, unverified in source.";
+CM_ SG_ 1979 SAFETY_MODE_1 "Safety mode 1 flag. Request 79B 21 07, unverified in source.";
+CM_ SG_ 1979 OCV "HV battery open-circuit voltage. Request 79B 21 08, unverified in source.";
+CM_ SG_ 1979 SOC_REAL_MIN "Real state of charge, minimum. Request 79B 21 08, unverified in source.";
+CM_ SG_ 1979 SOC_REAL_MAX "Real state of charge, maximum. Request 79B 21 08, unverified in source.";
+CM_ SG_ 1979 SOC "State of charge. Request 79B 21 08, unverified in source.";
+CM_ SG_ 1979 CAP_LOSS "Capacity loss. Request 79B 21 08, unverified in source.";
+CM_ SG_ 1979 CAP_INIT "Initial capacity. Request 79B 21 08, unverified in source.";
+CM_ SG_ 1979 CAP_EST "Estimated capacity. Request 79B 21 08, unverified in source.";
+CM_ SG_ 1979 OCV_STATE "Open-circuit voltage state. Request 79B 21 08, unverified in source.";
+CM_ SG_ 1979 SOC_RECAL "State of charge recalibration state. Request 79B 21 25, unverified in source.";
+CM_ SG_ 1979 SOC_DISPLAY "State of charge, displayed. Request 79B 21 25, unverified in source.";
+CM_ SG_ 1979 CELL_V1 "Cell 1 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V2 "Cell 2 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V3 "Cell 3 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V4 "Cell 4 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V5 "Cell 5 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V6 "Cell 6 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V7 "Cell 7 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V8 "Cell 8 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V9 "Cell 9 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V10 "Cell 10 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V11 "Cell 11 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V12 "Cell 12 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V13 "Cell 13 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V14 "Cell 14 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V15 "Cell 15 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V16 "Cell 16 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V17 "Cell 17 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V18 "Cell 18 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V19 "Cell 19 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V20 "Cell 20 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V21 "Cell 21 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V22 "Cell 22 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V23 "Cell 23 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V24 "Cell 24 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V25 "Cell 25 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V26 "Cell 26 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V27 "Cell 27 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V28 "Cell 28 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V29 "Cell 29 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V30 "Cell 30 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V31 "Cell 31 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V32 "Cell 32 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V33 "Cell 33 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V34 "Cell 34 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V35 "Cell 35 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V36 "Cell 36 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V37 "Cell 37 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V38 "Cell 38 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V39 "Cell 39 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V40 "Cell 40 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V41 "Cell 41 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V42 "Cell 42 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V43 "Cell 43 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V44 "Cell 44 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V45 "Cell 45 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V46 "Cell 46 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V47 "Cell 47 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V48 "Cell 48 voltage. Request 79B 21 41, unverified in source.";
+CM_ SG_ 1979 CELL_V49 "Cell 49 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V50 "Cell 50 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V51 "Cell 51 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V52 "Cell 52 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V53 "Cell 53 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V54 "Cell 54 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V55 "Cell 55 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V56 "Cell 56 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V57 "Cell 57 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V58 "Cell 58 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V59 "Cell 59 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V60 "Cell 60 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V61 "Cell 61 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V62 "Cell 62 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V63 "Cell 63 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V64 "Cell 64 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V65 "Cell 65 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V66 "Cell 66 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V67 "Cell 67 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V68 "Cell 68 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V69 "Cell 69 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V70 "Cell 70 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V71 "Cell 71 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V72 "Cell 72 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V73 "Cell 73 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V74 "Cell 74 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V75 "Cell 75 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V76 "Cell 76 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V77 "Cell 77 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V78 "Cell 78 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V79 "Cell 79 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V80 "Cell 80 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V81 "Cell 81 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V82 "Cell 82 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V83 "Cell 83 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V84 "Cell 84 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V85 "Cell 85 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V86 "Cell 86 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V87 "Cell 87 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V88 "Cell 88 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V89 "Cell 89 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V90 "Cell 90 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V91 "Cell 91 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V92 "Cell 92 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V93 "Cell 93 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V94 "Cell 94 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V95 "Cell 95 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CELL_V96 "Cell 96 voltage. Request 79B 21 42, unverified in source.";
+CM_ SG_ 1979 CAP_FULL "Usable capacity, full. Request 79B 21 61, unverified in source.";
+CM_ SG_ 1979 SOH "State of health. Request 79B 21 61, unverified in source.";
+CM_ SG_ 1979 BMS_ODO "Distance, battery controller. Request 79B 21 61, unverified in source.";
+CM_ SG_ 1979 BMS_PROD_YEAR "BMS production year. Request 79B 21 90.";
+CM_ SG_ 1979 BMS_PROD_MONTH "BMS production month. Request 79B 21 90.";
+CM_ BO_ 2028 "UDS responses from EVC (request ID 7E4). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2028 LV_BATTERY_VOLTAGE "14 V battery voltage. Request 7E4 22 2005.";
+CM_ SG_ 2028 DCDC_REQ "DC/DC activation request. Request 7E4 22 3022, unverified in source.";
+CM_ SG_ 2028 DCDC_V_REQ "DC/DC voltage request. Request 7E4 22 3023, unverified in source.";
+CM_ SG_ 2028 DCDC_V "DC/DC output voltage. Request 7E4 22 3024, unverified in source.";
+CM_ SG_ 2028 DCDC_A "DC/DC output current. Request 7E4 22 3025, unverified in source.";
+CM_ SG_ 2028 HV_E "HV battery available energy. Request 7E4 22 320C, unverified in source.";
+CM_ SG_ 2028 USM_V "Power distribution 12V voltage. Request 7E4 22 3301, unverified in source.";
+CM_ SG_ 2028 PLUG "Charging plug detected. Request 7E4 22 339D, unverified in source.";
+CM_ SG_ 2028 RAW_7E4_3451 "Raw first byte of 7E4 22 3451. Captured to learn this reply's layout. Candidate: driving range. Request 7E4 22 3451, unverified in source.";
+CM_ SG_ 2028 DCDC_P "DC/DC output power. Request 7E4 22 3494, unverified in source.";
+CM_ SG_ 2028 DCDC_LOAD "DC/DC load. Request 7E4 22 3495, unverified in source.";
+CM_ SG_ 2028 BLOWER "Cabin blower command. Request 7E4 22 34CB, unverified in source.";
+CM_ BO_ 2029 "UDS responses from ECU (request ID 7E5). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2029 EQA_AUX_V "Auxiliary battery voltage. Request 7E5 22 2005, unverified in source.";
+CM_ SG_ 2029 KLEMME_87_FEEDBACK "Terminal 87 feedback. Request 7E5 22 2006, unverified in source.";
+CM_ SG_ 2029 ED_VAC_P1 "Vacuum pump pressure 1. Request 7E5 22 2041, unverified in source.";
+CM_ SG_ 2029 ED_VAC_P2 "Vacuum pump pressure 2. Request 7E5 22 2043, unverified in source.";
+CM_ SG_ 2029 ED_COOLANT_T "Coolant temperature. Request 7E5 22 2047, unverified in source.";
+CM_ SG_ 2029 ED_PUMP_V "Coolant pump voltage. Request 7E5 22 2308, unverified in source.";
+CM_ SG_ 2029 ED_PUMP_A "Coolant pump current. Request 7E5 22 2309, unverified in source.";
+CM_ SG_ 2029 ED_PUMP_T "Coolant pump temperature. Request 7E5 22 230A, unverified in source.";
+CM_ SG_ 2029 EQA_HV_COOLANT_T "HV battery coolant temperature. Request 7E5 22 2526, unverified in source.";
+CM_ SG_ 2029 KLEMME_15_STAT "Terminal 15 status. Request 7E5 22 3008, unverified in source.";
+CM_ SG_ 2029 EQA_HV_SOC "HV battery state of charge. Request 7E5 22 6050, unverified in source.";
+CM_ SG_ 2029 EQA_HV_A "HV battery amperage. Request 7E5 22 6053, unverified in source.";
+CM_ SG_ 2029 EQA_CNVRTR_REQ_V "DC converter requested voltage. Request 7E5 22 6071, unverified in source.";
+CM_ SG_ 2029 EQA_HV_V "HV battery voltage. Request 7E5 22 6075, unverified in source.";
+CM_ SG_ 2029 ED_BAT_AGE "Battery age condition. Request 7E5 22 6308, unverified in source.";
+CM_ SG_ 2029 ED_PUMP_HOURS "Coolant pump operating time. Request 7E5 22 6309, unverified in source.";
+CM_ SG_ 2029 ED_FAN_HOURS "Cooling fan operating time. Request 7E5 22 630A, unverified in source.";
+CM_ SG_ 2029 ED_HEATER_HOURS "Battery heater operating time. Request 7E5 22 6321, unverified in source.";
+CM_ SG_ 2029 EQA_HV_RANGE "HV battery remaining distance. Request 7E5 22 6502, unverified in source.";
+CM_ SG_ 2029 EQA_SERVICE_DIST "Distance to next service. Request 7E5 22 6504, unverified in source.";
+CM_ SG_ 2029 KLEMME_87_STAT "Terminal 87 status. Request 7E5 22 D027, unverified in source.";
+CM_ SG_ 2029 ED_PUMP_DUTY "Coolant pump speed. Request 7E5 22 D032, unverified in source.";
+CM_ SG_ 2029 ED_FAN_DUTY "Cooling fan speed. Request 7E5 22 D041, unverified in source.";
+CM_ SG_ 2029 ED_HEATER_ON "Battery heater on. Request 7E5 22 D302, unverified in source.";
+CM_ BO_ 2031 "UDS responses from ECU (request ID 7E7). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2031 ED_HV_T "HV battery temperature. Request 7E7 22 0201, unverified in source.";
+CM_ SG_ 2031 ED_MOD_T1 "Battery module 1 temperature. Request 7E7 22 0202, unverified in source.";
+CM_ SG_ 2031 ED_MOD_T2 "Battery module 2 temperature. Request 7E7 22 0202, unverified in source.";
+CM_ SG_ 2031 ED_MOD_T3 "Battery module 3 temperature. Request 7E7 22 0202, unverified in source.";
+CM_ SG_ 2031 ED_MOD_T4 "Battery module 4 temperature. Request 7E7 22 0202, unverified in source.";
+CM_ SG_ 2031 ED_MOD_T5 "Battery module 5 temperature. Request 7E7 22 0202, unverified in source.";
+CM_ SG_ 2031 ED_MOD_T6 "Battery module 6 temperature. Request 7E7 22 0202, unverified in source.";
+CM_ SG_ 2031 ED_MOD_T7 "Battery module 7 temperature. Request 7E7 22 0202, unverified in source.";
+CM_ SG_ 2031 ED_MOD_T8 "Battery module 8 temperature. Request 7E7 22 0202, unverified in source.";
+CM_ SG_ 2031 ED_MOD_T9 "Battery module 9 temperature. Request 7E7 22 0202, unverified in source.";
+CM_ SG_ 2031 ED_HV_A "HV battery current. Request 7E7 22 0203, unverified in source.";
+CM_ SG_ 2031 ED_HV_V "HV battery voltage. Request 7E7 22 0204, unverified in source.";
+CM_ SG_ 2031 ED_ADC_V_MAX "Cell voltage reference, maximum. Request 7E7 22 0207, unverified in source.";
+CM_ SG_ 2031 ED_ADC_V_MIN "Cell voltage reference, minimum. Request 7E7 22 0207, unverified in source.";
+CM_ SG_ 2031 ED_ADC_V_AVG "Cell voltage reference, average. Request 7E7 22 0207, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V1 "Cell 1 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V2 "Cell 2 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V3 "Cell 3 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V4 "Cell 4 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V5 "Cell 5 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V6 "Cell 6 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V7 "Cell 7 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V8 "Cell 8 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V9 "Cell 9 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V10 "Cell 10 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V11 "Cell 11 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V12 "Cell 12 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V13 "Cell 13 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V14 "Cell 14 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V15 "Cell 15 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V16 "Cell 16 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V17 "Cell 17 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V18 "Cell 18 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V19 "Cell 19 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V20 "Cell 20 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V21 "Cell 21 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V22 "Cell 22 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V23 "Cell 23 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V24 "Cell 24 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V25 "Cell 25 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V26 "Cell 26 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V27 "Cell 27 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V28 "Cell 28 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V29 "Cell 29 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V30 "Cell 30 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V31 "Cell 31 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V32 "Cell 32 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V33 "Cell 33 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V34 "Cell 34 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V35 "Cell 35 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V36 "Cell 36 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V37 "Cell 37 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V38 "Cell 38 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V39 "Cell 39 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V40 "Cell 40 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V41 "Cell 41 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V42 "Cell 42 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V43 "Cell 43 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V44 "Cell 44 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V45 "Cell 45 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V46 "Cell 46 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V47 "Cell 47 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V48 "Cell 48 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V49 "Cell 49 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V50 "Cell 50 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V51 "Cell 51 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V52 "Cell 52 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V53 "Cell 53 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V54 "Cell 54 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V55 "Cell 55 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V56 "Cell 56 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V57 "Cell 57 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V58 "Cell 58 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V59 "Cell 59 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V60 "Cell 60 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V61 "Cell 61 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V62 "Cell 62 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V63 "Cell 63 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V64 "Cell 64 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V65 "Cell 65 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V66 "Cell 66 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V67 "Cell 67 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V68 "Cell 68 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V69 "Cell 69 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V70 "Cell 70 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V71 "Cell 71 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V72 "Cell 72 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V73 "Cell 73 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V74 "Cell 74 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V75 "Cell 75 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V76 "Cell 76 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V77 "Cell 77 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V78 "Cell 78 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V79 "Cell 79 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V80 "Cell 80 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V81 "Cell 81 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V82 "Cell 82 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V83 "Cell 83 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V84 "Cell 84 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V85 "Cell 85 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V86 "Cell 86 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V87 "Cell 87 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V88 "Cell 88 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V89 "Cell 89 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V90 "Cell 90 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V91 "Cell 91 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V92 "Cell 92 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_CELL_V93 "Cell 93 voltage. Request 7E7 22 0208, unverified in source.";
+CM_ SG_ 2031 ED_ISO "HV isolation resistance. Request 7E7 22 0209, unverified in source.";
+CM_ SG_ 2031 ED_DC_FAULT "HV DC fault code. Request 7E7 22 0209, unverified in source.";
+CM_ SG_ 2031 ED_CONT_LEFT "HV contactor cycles remaining. Request 7E7 22 030B, unverified in source.";
+CM_ SG_ 2031 ED_CONT_MAX "HV contactor cycles, maximum. Request 7E7 22 030C, unverified in source.";
+CM_ SG_ 2031 ED_HV_OFF_TIME "Time with HV off. Request 7E7 22 0310, unverified in source.";
+CM_ SG_ 2031 ED_SOH "State of health, raw. Request 7E7 22 0310, unverified in source.";
+CM_ SG_ 2031 ED_CAP_AS_MAX "Cell capacity, maximum. Request 7E7 22 0310, unverified in source.";
+CM_ SG_ 2031 ED_CAP_AS_MIN "Cell capacity, minimum. Request 7E7 22 0310, unverified in source.";
+CM_ SG_ 2031 ED_CAP_AS_AVG "Cell capacity, average. Request 7E7 22 0310, unverified in source.";
+CM_ SG_ 2031 ED_CONTACTOR "HV contactor state. Request 7E7 22 D000, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/smart-fortwo, https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3";
+BA_ "SignalIgnore" SG_ 1155 R 1;
+BA_ "SignalIgnore" SG_ 1155 S 1;
+BA_ "VFrameFormat" BO_ 1155 0;
+BA_ "TransportProtocolType" BO_ 1155 "ISOTP";
+BA_ "SignalIgnore" SG_ 1444 R 1;
+BA_ "SignalIgnore" SG_ 1444 S 1;
+BA_ "VFrameFormat" BO_ 1444 0;
+BA_ "TransportProtocolType" BO_ 1444 "ISOTP";
+BA_ "SignalIgnore" SG_ 1891 R 1;
+BA_ "SignalIgnore" SG_ 1891 S 1;
+BA_ "VFrameFormat" BO_ 1891 0;
+BA_ "TransportProtocolType" BO_ 1891 "ISOTP";
+BA_ "SignalIgnore" SG_ 1893 R21 1;
+BA_ "SignalIgnore" SG_ 1893 S 1;
+BA_ "VFrameFormat" BO_ 1893 0;
+BA_ "TransportProtocolType" BO_ 1893 "ISOTP";
+BA_ "SignalIgnore" SG_ 1939 R 1;
+BA_ "SignalIgnore" SG_ 1939 S 1;
+BA_ "VFrameFormat" BO_ 1939 0;
+BA_ "TransportProtocolType" BO_ 1939 "ISOTP";
+BA_ "SignalIgnore" SG_ 1979 R21 1;
+BA_ "SignalIgnore" SG_ 1979 S 1;
+BA_ "VFrameFormat" BO_ 1979 0;
+BA_ "TransportProtocolType" BO_ 1979 "ISOTP";
+BA_ "SignalIgnore" SG_ 2028 R 1;
+BA_ "SignalIgnore" SG_ 2028 S 1;
+BA_ "VFrameFormat" BO_ 2028 0;
+BA_ "TransportProtocolType" BO_ 2028 "ISOTP";
+BA_ "SignalIgnore" SG_ 2029 R 1;
+BA_ "SignalIgnore" SG_ 2029 S 1;
+BA_ "VFrameFormat" BO_ 2029 0;
+BA_ "TransportProtocolType" BO_ 2029 "ISOTP";
+BA_ "SignalIgnore" SG_ 2031 R 1;
+BA_ "SignalIgnore" SG_ 2031 S 1;
+BA_ "VFrameFormat" BO_ 2031 0;
+BA_ "TransportProtocolType" BO_ 2031 "ISOTP";
+VAL_ 1893 TPMS_LOWBAT_4 0 "Yes" 1 "No" ;
+VAL_ 1893 TPMS_LOWBAT_3 0 "Yes" 1 "No" ;
+VAL_ 1893 TPMS_LOWBAT_2 0 "Yes" 1 "No" ;
+VAL_ 1893 TPMS_LOWBAT_1 0 "Yes" 1 "No" ;
+VAL_ 1893 TPMS_MISSING_4 0 "Yes" 1 "No" ;
+VAL_ 1893 TPMS_MISSING_3 0 "Yes" 1 "No" ;
+VAL_ 1893 TPMS_MISSING_2 0 "Yes" 1 "No" ;
+VAL_ 1893 TPMS_MISSING_1 0 "Yes" 1 "No" ;
+VAL_ 1979 LBC_FUSI_MODE 0 "No Error" 4 "HVBatLevel1 Fail" 6 "HVBatLevel2 Fail" ;
+VAL_ 1979 SAFETY_MODE_1 1 "No Safety Mode" 2 "Safety Mode 1 Re" 3 "Unavailable" ;
+VAL_ 2029 KLEMME_15_STAT 0 "Off" 1 "On" ;
+VAL_ 2029 KLEMME_87_STAT 0 "Off" 1 "On" ;
+SG_MUL_VAL_ 1155 R S 98-98;
+SG_MUL_VAL_ 1155 ED_OBL_PLATE_T R 547-547;
+SG_MUL_VAL_ 1155 ED_OBL_T R 547-547;
+SG_MUL_VAL_ 1155 ED_OBL_SOCKET_T R 547-547;
+SG_MUL_VAL_ 1155 ED_OBL_MAINS_A R 549-549;
+SG_MUL_VAL_ 1155 ED_OBL_CABLE_A R 549-549;
+SG_MUL_VAL_ 1155 ED_OBL_HV_A R 549-549;
+SG_MUL_VAL_ 1155 ED_OBL_LV R 550-550;
+SG_MUL_VAL_ 1155 ED_OBL_HV R 550-550;
+SG_MUL_VAL_ 1155 ED_OBL_MAINS_V R 550-550;
+SG_MUL_VAL_ 1155 ED_OBL_A_SET R 554-554;
+SG_MUL_VAL_ 1444 R S 98-98;
+SG_MUL_VAL_ 1444 EQA_AUX_V_HD R 513-513;
+SG_MUL_VAL_ 1891 R S 98-98;
+SG_MUL_VAL_ 1891 SVC_LEVEL R 392-392;
+SG_MUL_VAL_ 1891 TRIP_START_DIST R 416-416;
+SG_MUL_VAL_ 1891 TRIP_START_TIME R 418-418;
+SG_MUL_VAL_ 1891 SVC_DIST R 515-515;
+SG_MUL_VAL_ 1891 SVC_DAYS R 516-516;
+SG_MUL_VAL_ 1891 AAT R 8204-8204;
+SG_MUL_VAL_ 1891 TRIP_TIME R 8452-8452;
+SG_MUL_VAL_ 1893 R21 S 97-97;
+SG_MUL_VAL_ 1893 DRIVER_LOCKED R21 37-37;
+SG_MUL_VAL_ 1893 TP_1 R21 116-116;
+SG_MUL_VAL_ 1893 TP_2 R21 116-116;
+SG_MUL_VAL_ 1893 TP_3 R21 116-116;
+SG_MUL_VAL_ 1893 TP_4 R21 116-116;
+SG_MUL_VAL_ 1893 TT_1 R21 116-116;
+SG_MUL_VAL_ 1893 TT_2 R21 116-116;
+SG_MUL_VAL_ 1893 TT_3 R21 116-116;
+SG_MUL_VAL_ 1893 TT_4 R21 116-116;
+SG_MUL_VAL_ 1893 TPMS_LOWBAT_4 R21 116-116;
+SG_MUL_VAL_ 1893 TPMS_LOWBAT_3 R21 116-116;
+SG_MUL_VAL_ 1893 TPMS_LOWBAT_2 R21 116-116;
+SG_MUL_VAL_ 1893 TPMS_LOWBAT_1 R21 116-116;
+SG_MUL_VAL_ 1893 TPMS_MISSING_4 R21 121-121;
+SG_MUL_VAL_ 1893 TPMS_MISSING_3 R21 121-121;
+SG_MUL_VAL_ 1893 TPMS_MISSING_2 R21 121-121;
+SG_MUL_VAL_ 1893 TPMS_MISSING_1 R21 121-121;
+SG_MUL_VAL_ 1939 R S 98-98;
+SG_MUL_VAL_ 1939 OBL_PH1_CURRENT R 8193-8193;
+SG_MUL_VAL_ 1939 MAINS_A_2 R 20538-20538;
+SG_MUL_VAL_ 1939 MAINS_A_3 R 20539-20539;
+SG_MUL_VAL_ 1939 MAINS_V_12 R 20543-20543;
+SG_MUL_VAL_ 1939 MAINS_V_23 R 20545-20545;
+SG_MUL_VAL_ 1939 MAINS_V_31 R 20546-20546;
+SG_MUL_VAL_ 1939 MAINS_HZ R 20553-20553;
+SG_MUL_VAL_ 1939 MAINS_P R 20554-20554;
+SG_MUL_VAL_ 1939 MAINS_GND_R R 20578-20578;
+SG_MUL_VAL_ 1939 LEAK_DIAG R 20580-20580;
+SG_MUL_VAL_ 1939 LEAK_DC R 20581-20581;
+SG_MUL_VAL_ 1939 LEAK_HF10 R 20582-20582;
+SG_MUL_VAL_ 1939 LEAK_HF R 20583-20583;
+SG_MUL_VAL_ 1939 LEAK_LF R 20584-20584;
+SG_MUL_VAL_ 1939 MAINS_A_LIMIT R 20592-20592;
+SG_MUL_VAL_ 1939 OBL_V R 29443-29443;
+SG_MUL_VAL_ 1939 OBL_A1 R 29443-29443;
+SG_MUL_VAL_ 1939 OBL_A2 R 29443-29443;
+SG_MUL_VAL_ 1939 OBL_P1 R 29443-29443;
+SG_MUL_VAL_ 1939 OBL_P2 R 29443-29443;
+SG_MUL_VAL_ 1979 R21 S 97-97;
+SG_MUL_VAL_ 1979 HV_CONT_LEFT R21 2-2;
+SG_MUL_VAL_ 1979 HV_CONT_MAX R21 2-2;
+SG_MUL_VAL_ 1979 HV_T_MIN R21 4-4;
+SG_MUL_VAL_ 1979 HV_T_MAX R21 4-4;
+SG_MUL_VAL_ 1979 HV_T_AVG R21 4-4;
+SG_MUL_VAL_ 1979 CELL_V_MIN R21 7-7;
+SG_MUL_VAL_ 1979 CELL_V_MAX R21 7-7;
+SG_MUL_VAL_ 1979 HV_LINK_V R21 7-7;
+SG_MUL_VAL_ 1979 HV_CELL_SUM_V R21 7-7;
+SG_MUL_VAL_ 1979 HV_V R21 7-7;
+SG_MUL_VAL_ 1979 HV_A R21 7-7;
+SG_MUL_VAL_ 1979 HV_CONTACTOR R21 7-7;
+SG_MUL_VAL_ 1979 HV_INTERLOCK_PLUG R21 7-7;
+SG_MUL_VAL_ 1979 HV_INTERLOCK_SVC R21 7-7;
+SG_MUL_VAL_ 1979 MOTOR_RPM R21 7-7;
+SG_MUL_VAL_ 1979 EV_MODE R21 7-7;
+SG_MUL_VAL_ 1979 S_12V_V_BMS R21 7-7;
+SG_MUL_VAL_ 1979 LBC_FUSI_MODE R21 7-7;
+SG_MUL_VAL_ 1979 SAFETY_MODE_1 R21 7-7;
+SG_MUL_VAL_ 1979 OCV R21 8-8;
+SG_MUL_VAL_ 1979 SOC_REAL_MIN R21 8-8;
+SG_MUL_VAL_ 1979 SOC_REAL_MAX R21 8-8;
+SG_MUL_VAL_ 1979 SOC R21 8-8;
+SG_MUL_VAL_ 1979 CAP_LOSS R21 8-8;
+SG_MUL_VAL_ 1979 CAP_INIT R21 8-8;
+SG_MUL_VAL_ 1979 CAP_EST R21 8-8;
+SG_MUL_VAL_ 1979 OCV_STATE R21 8-8;
+SG_MUL_VAL_ 1979 SOC_RECAL R21 37-37;
+SG_MUL_VAL_ 1979 SOC_DISPLAY R21 37-37;
+SG_MUL_VAL_ 1979 CELL_V1 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V2 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V3 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V4 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V5 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V6 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V7 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V8 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V9 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V10 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V11 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V12 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V13 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V14 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V15 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V16 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V17 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V18 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V19 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V20 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V21 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V22 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V23 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V24 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V25 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V26 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V27 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V28 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V29 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V30 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V31 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V32 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V33 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V34 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V35 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V36 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V37 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V38 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V39 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V40 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V41 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V42 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V43 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V44 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V45 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V46 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V47 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V48 R21 65-65;
+SG_MUL_VAL_ 1979 CELL_V49 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V50 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V51 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V52 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V53 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V54 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V55 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V56 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V57 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V58 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V59 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V60 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V61 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V62 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V63 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V64 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V65 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V66 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V67 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V68 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V69 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V70 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V71 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V72 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V73 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V74 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V75 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V76 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V77 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V78 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V79 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V80 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V81 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V82 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V83 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V84 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V85 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V86 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V87 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V88 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V89 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V90 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V91 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V92 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V93 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V94 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V95 R21 66-66;
+SG_MUL_VAL_ 1979 CELL_V96 R21 66-66;
+SG_MUL_VAL_ 1979 CAP_FULL R21 97-97;
+SG_MUL_VAL_ 1979 SOH R21 97-97;
+SG_MUL_VAL_ 1979 BMS_ODO R21 97-97;
+SG_MUL_VAL_ 1979 BMS_PROD_YEAR R21 144-144;
+SG_MUL_VAL_ 1979 BMS_PROD_MONTH R21 144-144;
+SG_MUL_VAL_ 2028 R S 98-98;
+SG_MUL_VAL_ 2028 LV_BATTERY_VOLTAGE R 8197-8197;
+SG_MUL_VAL_ 2028 DCDC_REQ R 12322-12322;
+SG_MUL_VAL_ 2028 DCDC_V_REQ R 12323-12323;
+SG_MUL_VAL_ 2028 DCDC_V R 12324-12324;
+SG_MUL_VAL_ 2028 DCDC_A R 12325-12325;
+SG_MUL_VAL_ 2028 HV_E R 12812-12812;
+SG_MUL_VAL_ 2028 USM_V R 13057-13057;
+SG_MUL_VAL_ 2028 PLUG R 13213-13213;
+SG_MUL_VAL_ 2028 RAW_7E4_3451 R 13393-13393;
+SG_MUL_VAL_ 2028 DCDC_P R 13460-13460;
+SG_MUL_VAL_ 2028 DCDC_LOAD R 13461-13461;
+SG_MUL_VAL_ 2028 BLOWER R 13515-13515;
+SG_MUL_VAL_ 2029 R S 98-98;
+SG_MUL_VAL_ 2029 EQA_AUX_V R 8197-8197;
+SG_MUL_VAL_ 2029 KLEMME_87_FEEDBACK R 8198-8198;
+SG_MUL_VAL_ 2029 ED_VAC_P1 R 8257-8257;
+SG_MUL_VAL_ 2029 ED_VAC_P2 R 8259-8259;
+SG_MUL_VAL_ 2029 ED_COOLANT_T R 8263-8263;
+SG_MUL_VAL_ 2029 ED_PUMP_V R 8968-8968;
+SG_MUL_VAL_ 2029 ED_PUMP_A R 8969-8969;
+SG_MUL_VAL_ 2029 ED_PUMP_T R 8970-8970;
+SG_MUL_VAL_ 2029 EQA_HV_COOLANT_T R 9510-9510;
+SG_MUL_VAL_ 2029 KLEMME_15_STAT R 12296-12296;
+SG_MUL_VAL_ 2029 EQA_HV_SOC R 24656-24656;
+SG_MUL_VAL_ 2029 EQA_HV_A R 24659-24659;
+SG_MUL_VAL_ 2029 EQA_CNVRTR_REQ_V R 24689-24689;
+SG_MUL_VAL_ 2029 EQA_HV_V R 24693-24693;
+SG_MUL_VAL_ 2029 ED_BAT_AGE R 25352-25352;
+SG_MUL_VAL_ 2029 ED_PUMP_HOURS R 25353-25353;
+SG_MUL_VAL_ 2029 ED_FAN_HOURS R 25354-25354;
+SG_MUL_VAL_ 2029 ED_HEATER_HOURS R 25377-25377;
+SG_MUL_VAL_ 2029 EQA_HV_RANGE R 25858-25858;
+SG_MUL_VAL_ 2029 EQA_SERVICE_DIST R 25860-25860;
+SG_MUL_VAL_ 2029 KLEMME_87_STAT R 53287-53287;
+SG_MUL_VAL_ 2029 ED_PUMP_DUTY R 53298-53298;
+SG_MUL_VAL_ 2029 ED_FAN_DUTY R 53313-53313;
+SG_MUL_VAL_ 2029 ED_HEATER_ON R 54018-54018;
+SG_MUL_VAL_ 2031 R S 98-98;
+SG_MUL_VAL_ 2031 ED_HV_T R 513-513;
+SG_MUL_VAL_ 2031 ED_MOD_T1 R 514-514;
+SG_MUL_VAL_ 2031 ED_MOD_T2 R 514-514;
+SG_MUL_VAL_ 2031 ED_MOD_T3 R 514-514;
+SG_MUL_VAL_ 2031 ED_MOD_T4 R 514-514;
+SG_MUL_VAL_ 2031 ED_MOD_T5 R 514-514;
+SG_MUL_VAL_ 2031 ED_MOD_T6 R 514-514;
+SG_MUL_VAL_ 2031 ED_MOD_T7 R 514-514;
+SG_MUL_VAL_ 2031 ED_MOD_T8 R 514-514;
+SG_MUL_VAL_ 2031 ED_MOD_T9 R 514-514;
+SG_MUL_VAL_ 2031 ED_HV_A R 515-515;
+SG_MUL_VAL_ 2031 ED_HV_V R 516-516;
+SG_MUL_VAL_ 2031 ED_ADC_V_MAX R 519-519;
+SG_MUL_VAL_ 2031 ED_ADC_V_MIN R 519-519;
+SG_MUL_VAL_ 2031 ED_ADC_V_AVG R 519-519;
+SG_MUL_VAL_ 2031 ED_CELL_V1 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V2 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V3 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V4 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V5 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V6 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V7 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V8 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V9 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V10 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V11 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V12 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V13 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V14 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V15 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V16 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V17 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V18 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V19 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V20 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V21 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V22 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V23 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V24 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V25 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V26 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V27 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V28 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V29 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V30 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V31 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V32 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V33 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V34 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V35 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V36 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V37 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V38 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V39 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V40 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V41 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V42 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V43 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V44 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V45 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V46 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V47 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V48 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V49 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V50 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V51 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V52 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V53 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V54 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V55 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V56 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V57 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V58 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V59 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V60 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V61 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V62 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V63 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V64 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V65 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V66 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V67 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V68 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V69 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V70 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V71 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V72 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V73 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V74 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V75 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V76 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V77 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V78 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V79 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V80 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V81 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V82 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V83 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V84 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V85 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V86 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V87 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V88 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V89 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V90 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V91 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V92 R 520-520;
+SG_MUL_VAL_ 2031 ED_CELL_V93 R 520-520;
+SG_MUL_VAL_ 2031 ED_ISO R 521-521;
+SG_MUL_VAL_ 2031 ED_DC_FAULT R 521-521;
+SG_MUL_VAL_ 2031 ED_CONT_LEFT R 779-779;
+SG_MUL_VAL_ 2031 ED_CONT_MAX R 780-780;
+SG_MUL_VAL_ 2031 ED_HV_OFF_TIME R 784-784;
+SG_MUL_VAL_ 2031 ED_SOH R 784-784;
+SG_MUL_VAL_ 2031 ED_CAP_AS_MAX R 784-784;
+SG_MUL_VAL_ 2031 ED_CAP_AS_MIN R 784-784;
+SG_MUL_VAL_ 2031 ED_CAP_AS_AVG R 784-784;
+SG_MUL_VAL_ 2031 ED_CONTACTOR R 53248-53248;

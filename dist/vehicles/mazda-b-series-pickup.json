@@ -1,0 +1,11 @@
+{
+"key":"mazda-b-series-pickup",
+"make":"Mazda",
+"model":"B Series Pickup",
+"years":[2017],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2017":["0101","0104","0105","010B","010C","010D","010F","0110","0111","011C","011F","0121","0123","012C","012D","012F","0131","0133","013C","013E","0141","0142","0146","0149","014A","014C","015C","015D"]},"request_ids_by_year":{"2017":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mazda-b-series-pickup/mazda-b-series-pickup-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/mazda-b-series-pickup/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":6,"requests":133,"signals":134,"signals_obd2":12,"signals_verified":47,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Mazda-B-Series-Pickup","commit":"199eb1fb9e8934a4547f0a23e4a3a629a68e855b","license":"CC-BY-SA-4.0"}]
+}

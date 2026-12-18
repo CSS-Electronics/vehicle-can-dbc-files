@@ -1,0 +1,11 @@
+{
+"key":"dodge-dakota",
+"make":"Dodge",
+"model":"Dakota",
+"years":[2006,2012],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2006":["0101","0103","0104","0105","0106","0107","0108","0109","010B","010C","010D","010E","010F","0111","0113","0114","0115","0118","0119","011C","011F","0121","012C","012D","012E","012F","0130","0131","0133","013C","013D","0141"],"2012":["0101","0103","0104","0105","0106","0107","0108","0109","010B","010C","010D","010E","010F","0111","0113","0114","0115","011C","011F","0121","012C","012D","012E","012F","0130","0131","0133","013C","013D","0141"]},"request_ids_by_year":{"2006":["7DF"],"2012":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/dodge-dakota/dodge-dakota-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/dodge-dakota/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":2,"requests":114,"signals":146,"signals_obd2":0,"signals_verified":1,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Dodge-Dakota","commit":"8dfbd60b241400d0461ab7bc5025e05c974ca4e7","license":"CC-BY-SA-4.0"}]
+}

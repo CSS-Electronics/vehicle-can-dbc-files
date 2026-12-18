@@ -1,0 +1,11 @@
+{
+"key":"peugeot-408",
+"make":"Peugeot",
+"model":"408",
+"years":[2014],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/peugeot-408/peugeot-408-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/peugeot-408/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":2,"requests":275,"signals":286,"signals_obd2":0,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Peugeot-408","commit":"1a79e79878aa107c8c9aad8d5078ae72e670cc99","license":"CC-BY-SA-4.0"}]
+}

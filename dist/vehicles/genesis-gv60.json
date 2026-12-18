@@ -1,0 +1,11 @@
+{
+"key":"genesis-gv60",
+"make":"Genesis",
+"model":"GV60",
+"years":[2022,2023,2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2023":["0101","0102","0104","0106","010A","010F","0121","0130","0131","015B","019A"],"2025":["0101","0121","0130","0131","015B","019A"]},"request_ids_by_year":{"2023":["7DF"],"2025":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/genesis-gv60/genesis-gv60-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/genesis-gv60/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":13,"requests":56,"signals":466,"signals_obd2":0,"signals_verified":407,"sources":["obdb"],"validation":"PASS"},
+"can":[{"source":"opendbc","name":"hyundai_canfd_generated","bus":"pt","platforms":["GENESIS_GV60_EV_1ST_GEN"],"years":[2022,2023],"variants":["Advanced Trim","Performance Trim"],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/hyundai_canfd_generated.dbc","excluded":false,"modified":true,"fixes":["Sections put in the order of the DBC format (messages, comments, attributes, value tables)","SCC_CONTROL.ZEROS_10 dropped: Overlaps SCC_ObjSta (bits shared in the same frame)"],"messages":88,"signals":760}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Genesis-GV60","commit":"05afd2eefc981c6b72a74bc71cc1d3b864935759","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

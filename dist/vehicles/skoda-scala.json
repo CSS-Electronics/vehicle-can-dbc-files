@@ -1,0 +1,11 @@
+{
+"key":"skoda-scala",
+"make":"Skoda",
+"model":"Scala",
+"years":[2019,2020,2021,2022,2023],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2019":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","0123","0124","012E","012F","0130","0131","0133","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","014F","0165","0167","0169"],"2020":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146"]},"request_ids_by_year":{"2019":["7DF"],"2020":["7DF"]}},
+"uds":null,
+"can":[{"source":"opendbc","name":"vw_mqb","bus":"pt","platforms":["SKODA_KAMIQ_MK1"],"years":[2020,2021,2022,2023],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/vw_mqb.dbc","excluded":false,"modified":true,"fixes":["17 comments removed: Refers to a message or signal that is not in the file"],"messages":113,"signals":1348}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Skoda-Scala","commit":"16cae6f106aab02db895ebc297401f35651c52f8","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

@@ -1,0 +1,11 @@
+{
+"key":"fiat-e-doblo",
+"make":"Fiat",
+"model":"e-Doblo",
+"years":[2022,2023,2024],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"mit/uds/fiat-e-doblo/fiat-e-doblo-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"mit/uds/fiat-e-doblo/uds-requests.json","license_tree":"mit","ecus":2,"requests":10,"signals":10,"signals_obd2":0,"signals_verified":10,"sources":["ovms"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"ovms","ref":"openvehicles/Open-Vehicle-Monitoring-System-3#curated/ovms/fiat-e-doblo.yaml","commit":"230e2de9956b74dfb92371a4ce6de0aeeabc70b2","license":"MIT"}]
+}

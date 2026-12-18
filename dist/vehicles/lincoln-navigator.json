@@ -1,0 +1,11 @@
+{
+"key":"lincoln-navigator",
+"make":"Lincoln",
+"model":"Navigator",
+"years":[2004,2021,2022],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2021":["0101","0103","0104","0105","0106","0107","0108","0109","010B","010C","010D","010E","010F","0111","0113","0115","0119","011C","011F","0121","0123","012E","012F","0130","0131","0133","0134","0138","013C","013D","0141"],"2022":["0101","0103","0104","0105","0106","0107","0108","0109","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","0123","012E","012F","0130","0131","0133","013C","013D","0141","0142","0143"]},"request_ids_by_year":{"2021":["7DF"],"2022":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/lincoln-navigator/lincoln-navigator-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/lincoln-navigator/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":9,"requests":287,"signals":282,"signals_obd2":22,"signals_verified":112,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Lincoln-Navigator","commit":"7b0227f052f485a9f520f47815fb82cba321e437","license":"CC-BY-SA-4.0"}]
+}

@@ -1,0 +1,11 @@
+{
+"key":"seat-mii-electric",
+"make":"Seat",
+"model":"Mii Electric",
+"years":[2020],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2020":["0101","0104","0105","010C","010D","011C","0121","0130","0131","0133","0141","0142","0143","0146","0149","014A","014F","0150","0151","015B"]},"request_ids_by_year":{"2020":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/seat-mii-electric/seat-mii-electric-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/seat-mii-electric/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":7,"requests":242,"signals":235,"signals_obd2":13,"signals_verified":16,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Seat-Mii-Electric","commit":"cc2cf71d8437c4391fbf15596a89bcf89e812f4e","license":"CC-BY-SA-4.0"}]
+}

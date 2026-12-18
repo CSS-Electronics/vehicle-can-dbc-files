@@ -1,0 +1,11 @@
+{
+"key":"hyundai-ioniq-plug-in-hybrid",
+"make":"Hyundai",
+"model":"IONIQ Plug-in Hybrid",
+"years":[2018,2019,2020,2021,2022],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2018":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","012C","012D","012E","012F","0130","0131","0133","0134","013C","013E","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","014D","014E","0151","0153","0154","0155","0156","0159","015B"],"2019":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","012C","012D","012E","012F","0130","0131","0133","0134","013C","013E","0141","0142","0143","0144","0146","015B","019A"],"2021":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","012C","012D","012E","012F","0130","0131","0133","0134","013C","013E","0141","0142"]},"request_ids_by_year":{"2018":["7DF"],"2019":["7DF"],"2021":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/hyundai-ioniq-plug-in-hybrid/hyundai-ioniq-plug-in-hybrid-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/hyundai-ioniq-plug-in-hybrid/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":12,"requests":42,"signals":238,"signals_obd2":0,"signals_verified":238,"sources":["obdb"],"validation":"PASS"},
+"can":[{"source":"opendbc","name":"hyundai_can_generated","bus":"pt","platforms":["HYUNDAI_IONIQ_PHEV","HYUNDAI_IONIQ_PHEV_2019"],"years":[2019,2020,2021,2022],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/hyundai_can_generated.dbc","excluded":false,"modified":true,"fixes":["CM_ <id> \"...\" without object type -> CM_ BO_ <id>","Sections put in the order of the DBC format (messages, comments, attributes, value tables)"],"messages":146,"signals":1325}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Hyundai-IONIQ-PlugIn-Hybrid","commit":"cef8aed367c5579c2c1646479df3f80d2d28d0f1","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

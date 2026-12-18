@@ -1,0 +1,11 @@
+{
+"key":"mercedes-benz-b-class",
+"make":"Mercedes-Benz",
+"model":"B Class",
+"years":[2011,2013,2017],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2011":["0101","0104","0105","010B","010C","010D","010F","0110","0113","011C","011F","0121","0123","0124","012F","0130","0131","0133","013C","0142","0146","0149","014A","014C","014D","015C","0166","0167","0168","016C"],"2013":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","0123","012E","0130","0131","0133","013C","0141","0142","0143","0144","0145","0146","0147","0149"],"2017":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","0123","012E","012F","0130","0131","0133","013C","0141","0142","0143","0144","0145","0146"]},"request_ids_by_year":{"2011":["7DF"],"2013":["7DF"],"2017":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mercedes-benz-b-class/mercedes-benz-b-class-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/mercedes-benz-b-class/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":2,"requests":12,"signals":16,"signals_obd2":0,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Mercedes-Benz-B-Class","commit":"537b5d0359f008a27649f0ef15e9092a2afbe930","license":"CC-BY-SA-4.0"}]
+}

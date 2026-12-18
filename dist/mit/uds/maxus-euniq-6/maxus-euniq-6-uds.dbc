@@ -1,0 +1,101 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1920 TPMS_780: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TIRE_PRESSURE_FL m45328 : 31|16@0+ (3.122,-29.26) [-29.26|204571.01] "kPa" Vector__XXX
+ SG_ TIRE_PRESSURE_FR m45329 : 31|16@0+ (3.122,-29.26) [-29.26|204571.01] "kPa" Vector__XXX
+ SG_ TIRE_PRESSURE_RR m45330 : 31|16@0+ (3.122,-29.26) [-29.26|204571.01] "kPa" Vector__XXX
+ SG_ TIRE_PRESSURE_RL m45331 : 31|16@0+ (3.122,-29.26) [-29.26|204571.01] "kPa" Vector__XXX
+
+BO_ 1992 BMS_7C8: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_VOLTAGE m57348 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ HVBAT_CURRENT m57360 : 31|16@0+ (0.1,-500) [-500|6053.5] "A" Vector__XXX
+ SG_ HVBAT_SOC m57364 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+
+
+CM_ "UDS DBC for Maxus Euniq 6. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3 (MIT).";
+CM_ BO_ 1920 "UDS responses from TPMS (request ID 700). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1920 TIRE_PRESSURE_FL "Tire pressure FL. Request 700 22 B110.";
+CM_ SG_ 1920 TIRE_PRESSURE_FR "Tire pressure FR. Request 700 22 B111.";
+CM_ SG_ 1920 TIRE_PRESSURE_RR "Tire pressure RR. Request 700 22 B112.";
+CM_ SG_ 1920 TIRE_PRESSURE_RL "Tire pressure RL. Request 700 22 B113.";
+CM_ BO_ 1992 "UDS responses from BMS (request ID 748). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1992 HVBAT_VOLTAGE "HV battery voltage. Request 748 22 E004.";
+CM_ SG_ 1992 HVBAT_CURRENT "HV battery current ((raw - 5000) / 10). Request 748 22 E010.";
+CM_ SG_ 1992 HVBAT_SOC "HV battery state of charge. Request 748 22 E014.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3";
+BA_ "SignalIgnore" SG_ 1920 R 1;
+BA_ "SignalIgnore" SG_ 1920 S 1;
+BA_ "VFrameFormat" BO_ 1920 0;
+BA_ "TransportProtocolType" BO_ 1920 "ISOTP";
+BA_ "SignalIgnore" SG_ 1992 R 1;
+BA_ "SignalIgnore" SG_ 1992 S 1;
+BA_ "VFrameFormat" BO_ 1992 0;
+BA_ "TransportProtocolType" BO_ 1992 "ISOTP";
+SG_MUL_VAL_ 1920 R S 98-98;
+SG_MUL_VAL_ 1920 TIRE_PRESSURE_FL R 45328-45328;
+SG_MUL_VAL_ 1920 TIRE_PRESSURE_FR R 45329-45329;
+SG_MUL_VAL_ 1920 TIRE_PRESSURE_RR R 45330-45330;
+SG_MUL_VAL_ 1920 TIRE_PRESSURE_RL R 45331-45331;
+SG_MUL_VAL_ 1992 R S 98-98;
+SG_MUL_VAL_ 1992 HVBAT_VOLTAGE R 57348-57348;
+SG_MUL_VAL_ 1992 HVBAT_CURRENT R 57360-57360;
+SG_MUL_VAL_ 1992 HVBAT_SOC R 57364-57364;

@@ -1,0 +1,11 @@
+{
+"key":"peugeot-5008",
+"make":"Peugeot",
+"model":"5008",
+"years":[2018,2019],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2018":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0114","0115","011C","011F","0121","0123","012E","0130","0131","0133","013C","0142","0144","0147","0149","014A","014C"],"2019":["0101","0104","0105","010B","010C","010D","010F","0110","0111","0113","011C","011F","0121","0123","012C","012D","0130","0131","0133","013C","0142","0146","0149","014A","014C","014D","014E","014F","0150","0151"]},"request_ids_by_year":{"2018":["7DF"],"2019":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/peugeot-5008/peugeot-5008-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/peugeot-5008/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":5,"requests":360,"signals":493,"signals_obd2":0,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Peugeot-5008","commit":"4741de99ab1ed94f1521a2522ff82d0787d27ced","license":"CC-BY-SA-4.0"}]
+}

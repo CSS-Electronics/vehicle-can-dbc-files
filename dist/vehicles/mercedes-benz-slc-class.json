@@ -1,0 +1,11 @@
+{
+"key":"mercedes-benz-slc-class",
+"make":"Mercedes-Benz",
+"model":"SLC Class",
+"years":[2019],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2019":["0101","0103","0104","0105","0106","0107","0108","0109","010B","010C","010D","010E","010F","0111","0113","0115","0119","011C","011F","0121","0123","012E","012F","0130","0131","0132","0133","0134","0138","013C","013D","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","0151","0156","0158"]},"request_ids_by_year":{"2019":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mercedes-benz-slc-class/mercedes-benz-slc-class-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/mercedes-benz-slc-class/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":2,"requests":12,"signals":16,"signals_obd2":0,"signals_verified":5,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Mercedes-Benz-SLC-Class","commit":"b7538abcb858724d946b73ff683c947535d8079f","license":"CC-BY-SA-4.0"}]
+}

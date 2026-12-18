@@ -1,0 +1,176 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1880 ECU_758: 13 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TIRE_P_1_SET_2 m21 : 23|8@0+ (0.01725,-0.5) [-0.5|3.89875] "bar" Vector__XXX
+ SG_ TIRE_P_2_SET_2 m21 : 31|8@0+ (0.01725,-0.5) [-0.5|3.89875] "bar" Vector__XXX
+ SG_ TIRE_P_3_SET_2 m21 : 39|8@0+ (0.01725,-0.5) [-0.5|3.89875] "bar" Vector__XXX
+ SG_ TIRE_P_4_SET_2 m21 : 47|8@0+ (0.01725,-0.5) [-0.5|3.89875] "bar" Vector__XXX
+ SG_ TIRE_P_5_SET_2 m21 : 55|8@0+ (0.01725,-0.5) [-0.5|3.89875] "bar" Vector__XXX
+ SG_ TT_FL m22 : 23|8@0+ (1,-40) [-39|214] "degC" Vector__XXX
+ SG_ TT_FR m22 : 31|8@0+ (1,-40) [-39|214] "degC" Vector__XXX
+ SG_ TT_RL m22 : 39|8@0+ (1,-40) [-39|214] "degC" Vector__XXX
+ SG_ TT_RR m22 : 47|8@0+ (1,-40) [-39|214] "degC" Vector__XXX
+ SG_ TT_SPARE m22 : 55|8@0+ (1,-40) [-39|214] "degC" Vector__XXX
+ SG_ TP_FL_V1 m48 : 23|8@0+ (0.0172413793103,-0.5) [0.017241379|3.879310345] "bar" Vector__XXX
+ SG_ TP_FR_V1 m48 : 31|8@0+ (0.0172413793103,-0.5) [0.017241379|3.879310345] "bar" Vector__XXX
+ SG_ TP_RL_V1 m48 : 39|8@0+ (0.0172413793103,-0.5) [0.017241379|3.879310345] "bar" Vector__XXX
+ SG_ TP_RR_V1 m48 : 47|8@0+ (0.0172413793103,-0.5) [0.017241379|3.879310345] "bar" Vector__XXX
+ SG_ TP_SPARE_V1 m48 : 55|8@0+ (0.0172413793103,-0.5) [0.017241379|3.879310345] "bar" Vector__XXX
+ SG_ TT_FL_V2 m4100 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TT_FR_V2 m4100 : 39|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TT_RL_V2 m4100 : 47|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TT_RR_V2 m4100 : 55|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TT_SPARE_V2 m4100 : 63|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TP_FL_V2 m4101 : 39|8@0+ (0.0172413793103,-0.5) [0.017241379|3.896551724] "bar" Vector__XXX
+ SG_ TP_FR_V2 m4101 : 55|8@0+ (0.0172413793103,-0.5) [0.017241379|3.896551724] "bar" Vector__XXX
+ SG_ TP_RL_V2 m4101 : 71|8@0+ (0.0172413793103,-0.5) [0.017241379|3.896551724] "bar" Vector__XXX
+ SG_ TP_RR_V2 m4101 : 87|8@0+ (0.0172413793103,-0.5) [0.017241379|3.896551724] "bar" Vector__XXX
+ SG_ TP_SPARE_V2 m4101 : 103|8@0+ (0.0172413793103,-0.5) [0.017241379|3.896551724] "bar" Vector__XXX
+ SG_ TID_1 m8225 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TID_2 m8225 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TID_3 m8225 : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TID_4 m8225 : 55|8@0+ (1,0) [0|255] "" Vector__XXX
+
+
+CM_ "UDS DBC for Lexus ES. ISO-TP EXTENDED addressing (address byte in every CAN frame): decode with e.g. python-can + can-isotp; not supported by CSS MF4 decoders / webCAN yet. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Lexus-ES (CC BY-SA 4.0).";
+CM_ BO_ 1880 "Responses from ECU (request ID 750). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 2A, responses: 2A). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X750, rxid=0X758, target_address=0X2A, source_address=0X2A).";
+CM_ SG_ 1880 TIRE_P_1_SET_2 "Tire pressure 1, set 2. Request 750 21 15, unverified in source.";
+CM_ SG_ 1880 TIRE_P_2_SET_2 "Tire pressure 2, set 2. Request 750 21 15, unverified in source.";
+CM_ SG_ 1880 TIRE_P_3_SET_2 "Tire pressure 3, set 2. Request 750 21 15, unverified in source.";
+CM_ SG_ 1880 TIRE_P_4_SET_2 "Tire pressure 4, set 2. Request 750 21 15, unverified in source.";
+CM_ SG_ 1880 TIRE_P_5_SET_2 "Tire pressure 5, set 2. Request 750 21 15, unverified in source.";
+CM_ SG_ 1880 TT_FL "Front left tire temperature. Request 750 21 16, unverified in source.";
+CM_ SG_ 1880 TT_FR "Front right tire temperature. Request 750 21 16, unverified in source.";
+CM_ SG_ 1880 TT_RL "Rear left tire temperature. Request 750 21 16, unverified in source.";
+CM_ SG_ 1880 TT_RR "Rear right tire temperature. Request 750 21 16, unverified in source.";
+CM_ SG_ 1880 TT_SPARE "Spare tire temperature. Request 750 21 16, unverified in source.";
+CM_ SG_ 1880 TP_FL_V1 "Front left tire pressure. Request 750 21 30.";
+CM_ SG_ 1880 TP_FR_V1 "Front right tire pressure. Request 750 21 30.";
+CM_ SG_ 1880 TP_RL_V1 "Rear left tire pressure. Request 750 21 30.";
+CM_ SG_ 1880 TP_RR_V1 "Rear right tire pressure. Request 750 21 30.";
+CM_ SG_ 1880 TP_SPARE_V1 "Spare tire pressure. Request 750 21 30.";
+CM_ SG_ 1880 TT_FL_V2 "Front left tire temperature. Request 750 22 1004, unverified in source.";
+CM_ SG_ 1880 TT_FR_V2 "Front right tire temperature. Request 750 22 1004, unverified in source.";
+CM_ SG_ 1880 TT_RL_V2 "Rear left tire temperature. Request 750 22 1004, unverified in source.";
+CM_ SG_ 1880 TT_RR_V2 "Rear right tire temperature. Request 750 22 1004, unverified in source.";
+CM_ SG_ 1880 TT_SPARE_V2 "Spare tire temperature. Request 750 22 1004, unverified in source.";
+CM_ SG_ 1880 TP_FL_V2 "Front left tire pressure. Request 750 22 1005, unverified in source.";
+CM_ SG_ 1880 TP_FR_V2 "Front right tire pressure. Request 750 22 1005, unverified in source.";
+CM_ SG_ 1880 TP_RL_V2 "Rear left tire pressure. Request 750 22 1005, unverified in source.";
+CM_ SG_ 1880 TP_RR_V2 "Rear right tire pressure. Request 750 22 1005, unverified in source.";
+CM_ SG_ 1880 TP_SPARE_V2 "Spare tire pressure. Request 750 22 1005, unverified in source.";
+CM_ SG_ 1880 TID_1 "Tire 1 position. Request 750 22 2021, unverified in source.";
+CM_ SG_ 1880 TID_2 "Tire 2 position. Request 750 22 2021, unverified in source.";
+CM_ SG_ 1880 TID_3 "Tire 3 position. Request 750 22 2021, unverified in source.";
+CM_ SG_ 1880 TID_4 "Tire 4 position. Request 750 22 2021, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_ BO_  "IsoTpAddressing" ENUM  "Normal","Extended";
+BA_DEF_ BO_  "IsoTpTxId" INT 0 536870911;
+BA_DEF_ BO_  "IsoTpTxAddress" INT 0 255;
+BA_DEF_ BO_  "IsoTpRxAddress" INT 0 255;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_DEF_DEF_  "IsoTpAddressing" "Normal";
+BA_DEF_DEF_  "IsoTpTxId" 0;
+BA_DEF_DEF_  "IsoTpTxAddress" 0;
+BA_DEF_DEF_  "IsoTpRxAddress" 0;
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Lexus-ES";
+BA_ "SignalIgnore" SG_ 1880 R 1;
+BA_ "SignalIgnore" SG_ 1880 R21 1;
+BA_ "IsoTpAddressing" BO_ 1880 1;
+BA_ "IsoTpTxId" BO_ 1880 1872;
+BA_ "IsoTpTxAddress" BO_ 1880 42;
+BA_ "IsoTpRxAddress" BO_ 1880 42;
+BA_ "SignalIgnore" SG_ 1880 S 1;
+BA_ "VFrameFormat" BO_ 1880 0;
+BA_ "TransportProtocolType" BO_ 1880 "ISOTP";
+VAL_ 1880 TID_1 1 "FL" 2 "FR" 3 "RL" 4 "RR" ;
+VAL_ 1880 TID_2 1 "FL" 2 "FR" 3 "RL" 4 "RR" ;
+VAL_ 1880 TID_3 1 "FL" 2 "FR" 3 "RL" 4 "RR" ;
+VAL_ 1880 TID_4 1 "FL" 2 "FR" 3 "RL" 4 "RR" ;
+SG_MUL_VAL_ 1880 R S 98-98;
+SG_MUL_VAL_ 1880 R21 S 97-97;
+SG_MUL_VAL_ 1880 TIRE_P_1_SET_2 R21 21-21;
+SG_MUL_VAL_ 1880 TIRE_P_2_SET_2 R21 21-21;
+SG_MUL_VAL_ 1880 TIRE_P_3_SET_2 R21 21-21;
+SG_MUL_VAL_ 1880 TIRE_P_4_SET_2 R21 21-21;
+SG_MUL_VAL_ 1880 TIRE_P_5_SET_2 R21 21-21;
+SG_MUL_VAL_ 1880 TT_FL R21 22-22;
+SG_MUL_VAL_ 1880 TT_FR R21 22-22;
+SG_MUL_VAL_ 1880 TT_RL R21 22-22;
+SG_MUL_VAL_ 1880 TT_RR R21 22-22;
+SG_MUL_VAL_ 1880 TT_SPARE R21 22-22;
+SG_MUL_VAL_ 1880 TP_FL_V1 R21 48-48;
+SG_MUL_VAL_ 1880 TP_FR_V1 R21 48-48;
+SG_MUL_VAL_ 1880 TP_RL_V1 R21 48-48;
+SG_MUL_VAL_ 1880 TP_RR_V1 R21 48-48;
+SG_MUL_VAL_ 1880 TP_SPARE_V1 R21 48-48;
+SG_MUL_VAL_ 1880 TT_FL_V2 R 4100-4100;
+SG_MUL_VAL_ 1880 TT_FR_V2 R 4100-4100;
+SG_MUL_VAL_ 1880 TT_RL_V2 R 4100-4100;
+SG_MUL_VAL_ 1880 TT_RR_V2 R 4100-4100;
+SG_MUL_VAL_ 1880 TT_SPARE_V2 R 4100-4100;
+SG_MUL_VAL_ 1880 TP_FL_V2 R 4101-4101;
+SG_MUL_VAL_ 1880 TP_FR_V2 R 4101-4101;
+SG_MUL_VAL_ 1880 TP_RL_V2 R 4101-4101;
+SG_MUL_VAL_ 1880 TP_RR_V2 R 4101-4101;
+SG_MUL_VAL_ 1880 TP_SPARE_V2 R 4101-4101;
+SG_MUL_VAL_ 1880 TID_1 R 8225-8225;
+SG_MUL_VAL_ 1880 TID_2 R 8225-8225;
+SG_MUL_VAL_ 1880 TID_3 R 8225-8225;
+SG_MUL_VAL_ 1880 TID_4 R 8225-8225;

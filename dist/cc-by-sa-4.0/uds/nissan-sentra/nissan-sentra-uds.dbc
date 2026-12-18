@@ -1,0 +1,196 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1888 ECU_760: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ APP m4373 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ BRAKE_MC_P m4617 : 31|16@0- (1,0) [-32768|32767] "" Vector__XXX
+
+BO_ 1891 ECU_763: 12 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ODO_METER m1 : 79|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ ODO m3585 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ TP_FR m3621 : 31|8@0+ (1.7236894,0) [1.7236894|439.540797] "kPa" Vector__XXX
+ SG_ TP_FL m3622 : 31|8@0+ (1.7236894,0) [1.7236894|439.540797] "kPa" Vector__XXX
+ SG_ TP_RR m3623 : 31|8@0+ (1.7236894,0) [1.7236894|439.540797] "kPa" Vector__XXX
+ SG_ TP_RL m3624 : 31|8@0+ (1.7236894,0) [1.7236894|439.540797] "kPa" Vector__XXX
+
+BO_ 1892 ECU_764: 25 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HVAC_AAT m16 : 23|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ HVAC_CABIN_T m16 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ HVAC_EVAP_T m16 : 39|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ HVAC_SUNLOAD m16 : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HVAC_AC_ON m16 : 103|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HVAC_FAN_ON m16 : 111|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HVAC_BLOWER_V m16 : 110|7@0+ (1,0) [0|127] "V" Vector__XXX
+ SG_ AC_COMP_RPM m16 : 191|16@0+ (1,0) [0|65535] "rpm" Vector__XXX
+ SG_ AC_STATUS m16391 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ AAT m16392 : 31|8@0+ (1,-40) [-40|214] "degC" Vector__XXX
+ SG_ ECT m62567 : 31|8@0+ (1,-40) [-40|213] "degC" Vector__XXX
+
+BO_ 1946 ECU_79A: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ RANGE_DISP m4437 : 31|16@0+ (0.1,0) [0|6553.5] "km" Vector__XXX
+
+BO_ 2024 UDS_Engine_7E8: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ FUEL_REMAINING m4486 : 31|8@0+ (1,0) [0|255] "L" Vector__XXX
+ SG_ VVT_OIL_T m4710 : 31|16@0+ (0.0234375,-273) [-273|1262.9765625] "degC" Vector__XXX
+ SG_ AC_COMP m4871 : 30|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ IDLE_CTRL_MODE m4871 : 25|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ COOLING_FAN_LOW m4883 : 26|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ COOLING_FAN_HIGH m4883 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+
+
+CM_ "UDS DBC for Nissan Sentra. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Nissan-Sentra (CC BY-SA 4.0).";
+CM_ BO_ 1888 "UDS responses from ECU (request ID 740). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1888 APP "Accelerator pedal position. Request 740 22 1115.";
+CM_ SG_ 1888 BRAKE_MC_P "Brake master cylinder pressure count. Request 740 22 1209.";
+CM_ BO_ 1891 "UDS responses from ECU (request ID 743). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1891 ODO_METER "Odometer. Request 743 21 01.";
+CM_ SG_ 1891 ODO "Odometer. Request 743 22 0E01, model years 2020+.";
+CM_ SG_ 1891 TP_FR "Front right tire pressure. Request 743 22 0E25, model years 2020+.";
+CM_ SG_ 1891 TP_FL "Front left tire pressure. Request 743 22 0E26, model years 2020+.";
+CM_ SG_ 1891 TP_RR "Rear right tire pressure. Request 743 22 0E27, model years 2020+.";
+CM_ SG_ 1891 TP_RL "Rear left tire pressure. Request 743 22 0E28, model years 2020+.";
+CM_ BO_ 1892 "UDS responses from ECU (request ID 744). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1892 HVAC_AAT "Ambient air temperature, climate module. Request 744 21 10, unverified in source.";
+CM_ SG_ 1892 HVAC_CABIN_T "Cabin temperature. Request 744 21 10, unverified in source.";
+CM_ SG_ 1892 HVAC_EVAP_T "Evaporator temperature. Request 744 21 10, unverified in source.";
+CM_ SG_ 1892 HVAC_SUNLOAD "Sun load. Request 744 21 10, unverified in source.";
+CM_ SG_ 1892 HVAC_AC_ON "Air conditioning on. Request 744 21 10, unverified in source.";
+CM_ SG_ 1892 HVAC_FAN_ON "Blower on. Request 744 21 10, unverified in source.";
+CM_ SG_ 1892 HVAC_BLOWER_V "Blower voltage. Request 744 21 10, unverified in source.";
+CM_ SG_ 1892 AC_COMP_RPM "Air conditioning compressor speed. Request 744 21 10, unverified in source.";
+CM_ SG_ 1892 AC_STATUS "Air conditioning status. Request 744 22 4007, model years <=2012 or >=2020.";
+CM_ SG_ 1892 AAT "Ambient air temperature. Request 744 22 4008, model years <=2012 or >=2020.";
+CM_ SG_ 1892 ECT "Engine coolant temperature. Request 744 22 F467, model years <=2012 or >=2020.";
+CM_ BO_ 1946 "UDS responses from ECU (request ID 797). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1946 RANGE_DISP "Range shown on the display. Request 797 22 1155, unverified in source.";
+CM_ BO_ 2024 "UDS responses from Engine (request ID 7E0). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2024 FUEL_REMAINING "Remaining fuel. Request 7E0 22 1186, model years <=2012.";
+CM_ SG_ 2024 VVT_OIL_T "Variable valve timing oil temperature. Request 7E0 22 1266, model years <=2012.";
+CM_ SG_ 2024 AC_COMP "Air conditioning compressor. Request 7E0 22 1307.";
+CM_ SG_ 2024 IDLE_CTRL_MODE "Idle control mode. Request 7E0 22 1307.";
+CM_ SG_ 2024 COOLING_FAN_LOW "Cooling fan low. Request 7E0 22 1313.";
+CM_ SG_ 2024 COOLING_FAN_HIGH "Cooling fan high. Request 7E0 22 1313.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Nissan-Sentra";
+BA_ "SignalIgnore" SG_ 1888 R 1;
+BA_ "SignalIgnore" SG_ 1888 S 1;
+BA_ "VFrameFormat" BO_ 1888 0;
+BA_ "TransportProtocolType" BO_ 1888 "ISOTP";
+BA_ "SignalIgnore" SG_ 1891 R 1;
+BA_ "SignalIgnore" SG_ 1891 R21 1;
+BA_ "SignalIgnore" SG_ 1891 S 1;
+BA_ "VFrameFormat" BO_ 1891 0;
+BA_ "TransportProtocolType" BO_ 1891 "ISOTP";
+BA_ "SignalIgnore" SG_ 1892 R 1;
+BA_ "SignalIgnore" SG_ 1892 R21 1;
+BA_ "SignalIgnore" SG_ 1892 S 1;
+BA_ "VFrameFormat" BO_ 1892 0;
+BA_ "TransportProtocolType" BO_ 1892 "ISOTP";
+BA_ "SignalIgnore" SG_ 1946 R 1;
+BA_ "SignalIgnore" SG_ 1946 S 1;
+BA_ "VFrameFormat" BO_ 1946 0;
+BA_ "TransportProtocolType" BO_ 1946 "ISOTP";
+BA_ "SignalIgnore" SG_ 2024 R 1;
+BA_ "SignalIgnore" SG_ 2024 S 1;
+BA_ "VFrameFormat" BO_ 2024 0;
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+VAL_ 1892 HVAC_AC_ON 0 "Off" 1 "On" ;
+VAL_ 1892 HVAC_FAN_ON 0 "Off" 1 "On" ;
+SG_MUL_VAL_ 1888 R S 98-98;
+SG_MUL_VAL_ 1888 APP R 4373-4373;
+SG_MUL_VAL_ 1888 BRAKE_MC_P R 4617-4617;
+SG_MUL_VAL_ 1891 R S 98-98;
+SG_MUL_VAL_ 1891 R21 S 97-97;
+SG_MUL_VAL_ 1891 ODO_METER R21 1-1;
+SG_MUL_VAL_ 1891 ODO R 3585-3585;
+SG_MUL_VAL_ 1891 TP_FR R 3621-3621;
+SG_MUL_VAL_ 1891 TP_FL R 3622-3622;
+SG_MUL_VAL_ 1891 TP_RR R 3623-3623;
+SG_MUL_VAL_ 1891 TP_RL R 3624-3624;
+SG_MUL_VAL_ 1892 R S 98-98;
+SG_MUL_VAL_ 1892 R21 S 97-97;
+SG_MUL_VAL_ 1892 HVAC_AAT R21 16-16;
+SG_MUL_VAL_ 1892 HVAC_CABIN_T R21 16-16;
+SG_MUL_VAL_ 1892 HVAC_EVAP_T R21 16-16;
+SG_MUL_VAL_ 1892 HVAC_SUNLOAD R21 16-16;
+SG_MUL_VAL_ 1892 HVAC_AC_ON R21 16-16;
+SG_MUL_VAL_ 1892 HVAC_FAN_ON R21 16-16;
+SG_MUL_VAL_ 1892 HVAC_BLOWER_V R21 16-16;
+SG_MUL_VAL_ 1892 AC_COMP_RPM R21 16-16;
+SG_MUL_VAL_ 1892 AC_STATUS R 16391-16391;
+SG_MUL_VAL_ 1892 AAT R 16392-16392;
+SG_MUL_VAL_ 1892 ECT R 62567-62567;
+SG_MUL_VAL_ 1946 R S 98-98;
+SG_MUL_VAL_ 1946 RANGE_DISP R 4437-4437;
+SG_MUL_VAL_ 2024 R S 98-98;
+SG_MUL_VAL_ 2024 FUEL_REMAINING R 4486-4486;
+SG_MUL_VAL_ 2024 VVT_OIL_T R 4710-4710;
+SG_MUL_VAL_ 2024 AC_COMP R 4871-4871;
+SG_MUL_VAL_ 2024 IDLE_CTRL_MODE R 4871-4871;
+SG_MUL_VAL_ 2024 COOLING_FAN_LOW R 4883-4883;
+SG_MUL_VAL_ 2024 COOLING_FAN_HIGH R 4883-4883;

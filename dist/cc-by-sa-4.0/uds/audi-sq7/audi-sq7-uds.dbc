@@ -1,0 +1,378 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1816 ECU_718: 11 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ SSB_SENSOR_T m10762 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ SSB_TOTAL_CHARGE m10849 : 31|32@0+ (0.1,0) [0|429496729.5] "Ah" Vector__XXX
+ SG_ SSB_TOTAL_DISCHARGE m10849 : 63|32@0+ (0.1,0) [0|429496729.5] "Ah" Vector__XXX
+
+BO_ 1820 ECU_71C: 35 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TRIP_USE_SHORT m1328 : 257|18@0- (0.001,0) [-131.072|131.071] "kWh/100mi" Vector__XXX
+ SG_ DTE m8852 : 31|16@0+ (1,0) [0|65535] "km" Vector__XXX
+ SG_ RANGE_DSP m8928 : 31|16@0+ (1,0) [0|65535] "km" Vector__XXX
+
+BO_ 1870 ECU_74E: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ AIR_POLUTION m9965 : 31|8@0- (0.1,0) [-12.8|12.7] "" Vector__XXX
+
+BO_ 1914 ECU_77A: 17 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ SSB_VT m10752 : 31|8@0+ (0.1,10.6) [10.6|36.1] "V" Vector__XXX
+ SG_ SSB_V m10759 : 31|16@0+ (0.001,4) [4|69.535] "V" Vector__XXX
+ SG_ SSB_C m10761 : 31|32@0- (0.001,0) [-2147483.648|2147483.647] "A" Vector__XXX
+ SG_ SSB_T m10763 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ SSB_R m10766 : 31|8@0+ (0.2,0) [0|51] "mOhm" Vector__XXX
+ SG_ SSB_AH m10767 : 31|8@0+ (1,0) [0|255] "Ah" Vector__XXX
+ SG_ SSB_V_REST m10768 : 31|8@0+ (0.1,9) [9|34.5] "V" Vector__XXX
+ SG_ RANGE_V2 m10934 : 31|16@0+ (1,0) [0|65535] "mi" Vector__XXX
+ SG_ AVG_CSMP_CAT0 m10935 : 31|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ AVG_CSMP_CAT1 m10935 : 47|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ AVG_CSMP_CAT2 m10935 : 63|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ AVG_CSMP_CAT3 m10935 : 79|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ AVG_CSMP_CAT4 m10935 : 95|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ AVG_CSMP_CAT5 m10935 : 111|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ AVG_CSMP_CAT6 m10935 : 127|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+
+BO_ 1917 ECU_77D: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ STEER_ANGLE m11049 : 31|16@0- (0.001,0) [-32.768|32.767] "rad" Vector__XXX
+
+BO_ 1918 ECU_77E: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ AAT m4116 : 31|8@0+ (0.5,-50) [-50|77] "degC" Vector__XXX
+
+BO_ 2001 ECU_7D1: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ GPS_SATS_VISIBLE m9265 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ GPS_SATS_TRACKED m9265 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2024 UDS_ECU_7E8: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ECU_TEMP m653 : 31|16@0- (0.1,0) [-3276.8|3276.7] "degC" Vector__XXX
+ SG_ AC_COMP_T m4098 : 31|16@0- (0.1,0) [-3276.8|3276.7] "Nm" Vector__XXX
+ SG_ AAT_V2 m4100 : 31|16@0- (0.0078125,0) [-256|255.9921875] "degC" Vector__XXX
+ SG_ ODO_V3 m4320 : 31|32@0+ (1,0) [0|4294967295] "km" Vector__XXX
+ SG_ EM_RPM_1 m4433 : 31|16@0- (0.5,0) [-16384|16383.5] "rpm" Vector__XXX
+ SG_ EM_RPM_2 m4434 : 31|16@0- (0.5,0) [-16384|16383.5] "rpm" Vector__XXX
+ SG_ EM_TORQ_1 m4435 : 31|16@0- (0.03125,0) [-1024|1023.96875] "Nm" Vector__XXX
+ SG_ EM_TORQ_2 m4436 : 31|16@0- (0.03125,0) [-1024|1023.96875] "Nm" Vector__XXX
+ SG_ EM_TORQ_3 m4437 : 31|16@0- (0.03125,0) [-1024|1023.96875] "Nm" Vector__XXX
+ SG_ MAX_DCHA_CUR_2 m4440 : 31|16@0- (0.1,0) [-3276.8|3276.7] "A" Vector__XXX
+ SG_ MAX_CHA_CUR_2 m4441 : 31|16@0- (0.1,0) [-3276.8|3276.7] "A" Vector__XXX
+ SG_ VSS_DIR m4443 : 31|16@0- (0.015625,0) [-512|511.984375] "km/h" Vector__XXX
+ SG_ ODO_HD m4448 : 31|32@0+ (0.001,0) [0|4294967.295] "km" Vector__XXX
+ SG_ OIL_LEVEL m4538 : 31|16@0+ (0.0004,0) [0|26.214] "centimeters" Vector__XXX
+ SG_ OIL_CRIT m4539 : 31|16@0+ (0.0004,0) [0|26.214] "centimeters" Vector__XXX
+ SG_ EOT_ECM m4541 : 31|16@0+ (0.1,-273.1) [-59.9|149.9] "degC" Vector__XXX
+ SG_ EOT_V2 m4542 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BRAKE_BST_P m8197 : 31|16@0+ (0.001,0) [0|65.535] "bar" Vector__XXX
+ SG_ APP_POS1 m8289 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ APP_POS2 m8290 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ S22F4PID0D_VehicleSpeed m62477 : 31|8@0+ (1,0) [0|254] "km/h" Vector__XXX
+ SG_ S22F4PID1F_TimeSinceEngStart m62495 : 31|16@0+ (1,0) [0|65535] "seconds" Vector__XXX
+ SG_ S22F4PID21_DistanceMILOn m62497 : 31|16@0+ (1,0) [0|65535] "km" Vector__XXX
+ SG_ S22F4PID30_WaUpsSinceCodeClear m62512 : 31|8@0+ (1,0) [0|255] "count" Vector__XXX
+ SG_ S22F4PID31_DistSinceCodeClear m62513 : 31|16@0+ (1,0) [0|65535] "km" Vector__XXX
+ SG_ S22F4PID42_ControlModuleVolt m62530 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+
+BO_ 2025 UDS_ECU_7E9: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DRIVE_TIME m770 : 31|16@0+ (0.25,0) [0|16383.75] "h" Vector__XXX
+ SG_ DRIVE_TIME_ECO m771 : 31|8@0+ (0.4,0) [0|102] "%" Vector__XXX
+ SG_ DRIVE_TIME_SPORT m772 : 31|8@0+ (0.4,0) [0|102] "%" Vector__XXX
+ SG_ DRIVE_TIME_MANUAL m773 : 31|8@0+ (0.4,0) [0|102] "%" Vector__XXX
+ SG_ BRAKE_LIGHT_ON_VALID m2053 : 27|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BRAKE_PRESSED_VALID m2053 : 26|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BRAKE_PRESSED m2053 : 25|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BRAKE_LIGHT_ON m2053 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TIRE_FR_SPD_V3 m4097 : 31|16@0+ (0.1,0) [0|6553.5] "km/h" Vector__XXX
+ SG_ TIRE_FL_SPD_V3 m4098 : 31|16@0+ (0.1,0) [0|6553.5] "km/h" Vector__XXX
+ SG_ TIRE_RR_SPD_V3 m4099 : 31|16@0+ (0.1,0) [0|6553.5] "km/h" Vector__XXX
+ SG_ TIRE_RL_SPD_V3 m4100 : 31|16@0+ (0.1,0) [0|6553.5] "km/h" Vector__XXX
+ SG_ ATF_T m8452 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ GEAR m8463 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TIRE_FL_SPD_V2 m11035 : 31|16@0+ (0.1,0) [0|6553.5] "km/h" Vector__XXX
+ SG_ TIRE_FR_SPD_V2 m11036 : 31|16@0+ (0.1,0) [0|6553.5] "km/h" Vector__XXX
+ SG_ TIRE_RL_SPD_V2 m11037 : 31|16@0+ (0.1,0) [0|6553.5] "km/h" Vector__XXX
+ SG_ TIRE_RR_SPD_V2 m11038 : 31|16@0+ (0.1,0) [0|6553.5] "km/h" Vector__XXX
+
+BO_ 2029 UDS_ECU_7ED: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ LAUNCH m20992 : 31|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+
+
+CM_ "UDS DBC for Audi SQ7. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Audi-SQ7 (CC BY-SA 4.0).";
+CM_ BO_ 1816 "UDS responses from ECU (request ID 710). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1816 SSB_SENSOR_T "Start/stop battery sensor temperature. Request 710 22 2A0A.";
+CM_ SG_ 1816 SSB_TOTAL_CHARGE "Start/stop battery total charge. Request 710 22 2A61, unverified in source.";
+CM_ SG_ 1816 SSB_TOTAL_DISCHARGE "Start/stop battery total discharge. Request 710 22 2A61, unverified in source.";
+CM_ BO_ 1820 "UDS responses from ECU (request ID 714). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1820 TRIP_USE_SHORT "Trip consumption (short). Request 714 22 0530, unverified in source.";
+CM_ SG_ 1820 DTE "Distance to empty. Request 714 22 2294, unverified in source.";
+CM_ SG_ 1820 RANGE_DSP "Range remaining (displayed). Request 714 22 22E0, unverified in source.";
+CM_ BO_ 1870 "UDS responses from ECU (request ID 746). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1870 AIR_POLUTION "Air pollution level. 0 means clean air. Request 746 22 26ED, unverified in source.";
+CM_ BO_ 1914 "UDS responses from ECU (request ID 710). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1914 SSB_VT "Start/stop battery target voltage. Request 710 22 2A00.";
+CM_ SG_ 1914 SSB_V "Start/stop battery voltage. Request 710 22 2A07.";
+CM_ SG_ 1914 SSB_C "Start/stop battery current. Request 710 22 2A09.";
+CM_ SG_ 1914 SSB_T "Start/stop battery sensor temperature. Request 710 22 2A0B.";
+CM_ SG_ 1914 SSB_R "Start/stop battery resistance. Request 710 22 2A0E.";
+CM_ SG_ 1914 SSB_AH "Start/stop battery charge. Request 710 22 2A0F.";
+CM_ SG_ 1914 SSB_V_REST "Start/stop battery voltage (at rest). Request 710 22 2A10.";
+CM_ SG_ 1914 RANGE_V2 "Range remaining. Request 710 22 2AB6.";
+CM_ SG_ 1914 AVG_CSMP_CAT0 "Average consumption (category 0). Request 710 22 2AB7.";
+CM_ SG_ 1914 AVG_CSMP_CAT1 "Average consumption (category 1). Request 710 22 2AB7.";
+CM_ SG_ 1914 AVG_CSMP_CAT2 "Average consumption (category 2). Request 710 22 2AB7.";
+CM_ SG_ 1914 AVG_CSMP_CAT3 "Average consumption (category 3). Request 710 22 2AB7.";
+CM_ SG_ 1914 AVG_CSMP_CAT4 "Average consumption (category 4). Request 710 22 2AB7.";
+CM_ SG_ 1914 AVG_CSMP_CAT5 "Average consumption (category 5). Request 710 22 2AB7.";
+CM_ SG_ 1914 AVG_CSMP_CAT6 "Average consumption (category 6). Request 710 22 2AB7.";
+CM_ BO_ 1917 "UDS responses from ECU (request ID 713). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1917 STEER_ANGLE "Steering wheel angle. Positive is rotated to the left, negative is rotated to the right. Request 713 22 2B29.";
+CM_ BO_ 1918 "UDS responses from ECU (request ID 714). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1918 AAT "Ambient air temperature. Request 714 22 1014.";
+CM_ BO_ 2001 "UDS responses from ECU (request ID 767). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 2001 GPS_SATS_VISIBLE "Satellites, visible. Request 767 22 2431.";
+CM_ SG_ 2001 GPS_SATS_TRACKED "Satellites, tracked. Request 767 22 2431.";
+CM_ BO_ 2024 "UDS responses from ECU (request ID 7E0). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2024 ECU_TEMP "Ecu temperature. Request 7E0 22 028D.";
+CM_ SG_ 2024 AC_COMP_T "A/c compressor torque, requested. Request 7E0 22 1002.";
+CM_ SG_ 2024 AAT_V2 "Ambient temperature. Request 7E0 22 1004.";
+CM_ SG_ 2024 ODO_V3 "Odometer. Request 7E0 22 10E0.";
+CM_ SG_ 2024 EM_RPM_1 "Electric motor 1 rpm. Request 7E0 22 1151.";
+CM_ SG_ 2024 EM_RPM_2 "Electric motor 2 rpm. Request 7E0 22 1152.";
+CM_ SG_ 2024 EM_TORQ_1 "Elector motor 1 torque. Request 7E0 22 1153.";
+CM_ SG_ 2024 EM_TORQ_2 "Elector motor 2 torque. Request 7E0 22 1154.";
+CM_ SG_ 2024 EM_TORQ_3 "Elector motor 3 torque. Request 7E0 22 1155.";
+CM_ SG_ 2024 MAX_DCHA_CUR_2 "Maximum discharge current. Request 7E0 22 1158, unverified in source.";
+CM_ SG_ 2024 MAX_CHA_CUR_2 "Maximum charge current. Request 7E0 22 1159.";
+CM_ SG_ 2024 VSS_DIR "Vehicle speed (directional). Request 7E0 22 115B, unverified in source.";
+CM_ SG_ 2024 ODO_HD "Odometer (high resolution). Request 7E0 22 1160.";
+CM_ SG_ 2024 OIL_LEVEL "Oil level. Request 7E0 22 11BA.";
+CM_ SG_ 2024 OIL_CRIT "Oil level (critical). Request 7E0 22 11BB, unverified in source.";
+CM_ SG_ 2024 EOT_ECM "Engine oil temperature. Request 7E0 22 11BD.";
+CM_ SG_ 2024 EOT_V2 "Engine oil temperature. Scaling is unknown, needs further validation. Request 7E0 22 11BE.";
+CM_ SG_ 2024 BRAKE_BST_P "Brake booster pressure. Request 7E0 22 2005, unverified in source.";
+CM_ SG_ 2024 APP_POS1 "Accelerator pedal position sensor 1. Request 7E0 22 2061, unverified in source.";
+CM_ SG_ 2024 APP_POS2 "Accelerator pedal position sensor 2. Request 7E0 22 2062, unverified in source.";
+CM_ SG_ 2024 S22F4PID0D_VehicleSpeed "Vehicle speed. Current vehicle speed. Standard OBD2 PID 0D over UDS, source name VSS. Request 7E0 22 F40D.";
+CM_ SG_ 2024 S22F4PID1F_TimeSinceEngStart "Time since engine start. How long it's been since the engine started. Standard OBD2 PID 1F over UDS, source name RUNTM. Request 7E0 22 F41F.";
+CM_ SG_ 2024 S22F4PID21_DistanceMILOn "Distance traveled while mil was activated. Standard OBD2 PID 21 over UDS, source name MIL_DIST. Request 7E0 22 F421.";
+CM_ SG_ 2024 S22F4PID30_WaUpsSinceCodeClear "Number of warm-ups since dtcs cleared. Standard OBD2 PID 30 over UDS, source name WARM_UPS. Request 7E0 22 F430.";
+CM_ SG_ 2024 S22F4PID31_DistSinceCodeClear "Distance traveled since dtcs cleared. Standard OBD2 PID 31 over UDS, source name CLR_DIST. Request 7E0 22 F431.";
+CM_ SG_ 2024 S22F4PID42_ControlModuleVolt "Control module voltage. Standard OBD2 PID 42 over UDS, source name VPWR. Request 7E0 22 F442.";
+CM_ BO_ 2025 "UDS responses from ECU (request ID 7E1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2025 DRIVE_TIME "Total drive time. Request 7E1 22 0302.";
+CM_ SG_ 2025 DRIVE_TIME_ECO "Driving time (eco). Value may be wrong, needs more validation. Proportion of time spent driving in eco mode. Request 7E1 22 0303.";
+CM_ SG_ 2025 DRIVE_TIME_SPORT "Driving time (sport). Value may be wrong, needs more validation. Proportion of time spent driving in sport mode. Request 7E1 22 0304.";
+CM_ SG_ 2025 DRIVE_TIME_MANUAL "Driving time (manual). Value may be wrong, needs more validation. Proportion of time spent driving in manual mode. Request 7E1 22 0305.";
+CM_ SG_ 2025 BRAKE_LIGHT_ON_VALID "Brake light reading valid?. Request 7E1 22 0805.";
+CM_ SG_ 2025 BRAKE_PRESSED_VALID "Brake pressure reading valid?. Request 7E1 22 0805.";
+CM_ SG_ 2025 BRAKE_PRESSED "Brake. Request 7E1 22 0805.";
+CM_ SG_ 2025 BRAKE_LIGHT_ON "Brake light. Request 7E1 22 0805.";
+CM_ SG_ 2025 TIRE_FR_SPD_V3 "Front right wheel speed. Request 7E1 22 1001, unverified in source.";
+CM_ SG_ 2025 TIRE_FL_SPD_V3 "Front left wheel speed. Request 7E1 22 1002, unverified in source.";
+CM_ SG_ 2025 TIRE_RR_SPD_V3 "Rear right wheel speed. Request 7E1 22 1003, unverified in source.";
+CM_ SG_ 2025 TIRE_RL_SPD_V3 "Rear left wheel speed. Request 7E1 22 1004, unverified in source.";
+CM_ SG_ 2025 ATF_T "Automatic transmission fluid temperature. Request 7E1 22 2104.";
+CM_ SG_ 2025 GEAR "Current gear. The automatic transmission gear. Request 7E1 22 210F.";
+CM_ SG_ 2025 TIRE_FL_SPD_V2 "Front left wheel speed. Request 7E1 22 2B1B.";
+CM_ SG_ 2025 TIRE_FR_SPD_V2 "Front right wheel speed. Request 7E1 22 2B1C.";
+CM_ SG_ 2025 TIRE_RL_SPD_V2 "Rear left wheel speed. Request 7E1 22 2B1D.";
+CM_ SG_ 2025 TIRE_RR_SPD_V2 "Rear right wheel speed. Request 7E1 22 2B1E.";
+CM_ BO_ 2029 "UDS responses from ECU (request ID 7E5). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2029 LAUNCH "Launch control count. How many times you've initiated launch control on the car. Request 7E5 22 5200, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Audi-SQ7";
+BA_ "SignalIgnore" SG_ 1816 R 1;
+BA_ "SignalIgnore" SG_ 1816 S 1;
+BA_ "VFrameFormat" BO_ 1816 0;
+BA_ "TransportProtocolType" BO_ 1816 "ISOTP";
+BA_ "SignalIgnore" SG_ 1820 R 1;
+BA_ "SignalIgnore" SG_ 1820 S 1;
+BA_ "VFrameFormat" BO_ 1820 0;
+BA_ "TransportProtocolType" BO_ 1820 "ISOTP";
+BA_ "SignalIgnore" SG_ 1870 R 1;
+BA_ "SignalIgnore" SG_ 1870 S 1;
+BA_ "VFrameFormat" BO_ 1870 0;
+BA_ "TransportProtocolType" BO_ 1870 "ISOTP";
+BA_ "SignalIgnore" SG_ 1914 R 1;
+BA_ "SignalIgnore" SG_ 1914 S 1;
+BA_ "VFrameFormat" BO_ 1914 0;
+BA_ "TransportProtocolType" BO_ 1914 "ISOTP";
+BA_ "SignalIgnore" SG_ 1917 R 1;
+BA_ "SignalIgnore" SG_ 1917 S 1;
+BA_ "VFrameFormat" BO_ 1917 0;
+BA_ "TransportProtocolType" BO_ 1917 "ISOTP";
+BA_ "SignalIgnore" SG_ 1918 R 1;
+BA_ "SignalIgnore" SG_ 1918 S 1;
+BA_ "VFrameFormat" BO_ 1918 0;
+BA_ "TransportProtocolType" BO_ 1918 "ISOTP";
+BA_ "SignalIgnore" SG_ 2001 R 1;
+BA_ "SignalIgnore" SG_ 2001 S 1;
+BA_ "VFrameFormat" BO_ 2001 0;
+BA_ "TransportProtocolType" BO_ 2001 "ISOTP";
+BA_ "SignalIgnore" SG_ 2024 R 1;
+BA_ "SignalIgnore" SG_ 2024 S 1;
+BA_ "VFrameFormat" BO_ 2024 0;
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+BA_ "SignalIgnore" SG_ 2025 R 1;
+BA_ "SignalIgnore" SG_ 2025 S 1;
+BA_ "VFrameFormat" BO_ 2025 0;
+BA_ "TransportProtocolType" BO_ 2025 "ISOTP";
+BA_ "SignalIgnore" SG_ 2029 R 1;
+BA_ "SignalIgnore" SG_ 2029 S 1;
+BA_ "VFrameFormat" BO_ 2029 0;
+BA_ "TransportProtocolType" BO_ 2029 "ISOTP";
+VAL_ 2025 BRAKE_LIGHT_ON_VALID 0 "No" 1 "Yes" ;
+VAL_ 2025 BRAKE_PRESSED_VALID 0 "No" 1 "Yes" ;
+VAL_ 2025 BRAKE_PRESSED 0 "Off" 1 "On" ;
+VAL_ 2025 BRAKE_LIGHT_ON 0 "Off" 1 "On" ;
+VAL_ 2025 GEAR 1 "REVERSE" 3 "1" 4 "2" 5 "3" 6 "4" 7 "5" 8 "6" 9 "7" 10 "8" ;
+SG_MUL_VAL_ 1816 R S 98-98;
+SG_MUL_VAL_ 1816 SSB_SENSOR_T R 10762-10762;
+SG_MUL_VAL_ 1816 SSB_TOTAL_CHARGE R 10849-10849;
+SG_MUL_VAL_ 1816 SSB_TOTAL_DISCHARGE R 10849-10849;
+SG_MUL_VAL_ 1820 R S 98-98;
+SG_MUL_VAL_ 1820 TRIP_USE_SHORT R 1328-1328;
+SG_MUL_VAL_ 1820 DTE R 8852-8852;
+SG_MUL_VAL_ 1820 RANGE_DSP R 8928-8928;
+SG_MUL_VAL_ 1870 R S 98-98;
+SG_MUL_VAL_ 1870 AIR_POLUTION R 9965-9965;
+SG_MUL_VAL_ 1914 R S 98-98;
+SG_MUL_VAL_ 1914 SSB_VT R 10752-10752;
+SG_MUL_VAL_ 1914 SSB_V R 10759-10759;
+SG_MUL_VAL_ 1914 SSB_C R 10761-10761;
+SG_MUL_VAL_ 1914 SSB_T R 10763-10763;
+SG_MUL_VAL_ 1914 SSB_R R 10766-10766;
+SG_MUL_VAL_ 1914 SSB_AH R 10767-10767;
+SG_MUL_VAL_ 1914 SSB_V_REST R 10768-10768;
+SG_MUL_VAL_ 1914 RANGE_V2 R 10934-10934;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT0 R 10935-10935;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT1 R 10935-10935;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT2 R 10935-10935;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT3 R 10935-10935;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT4 R 10935-10935;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT5 R 10935-10935;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT6 R 10935-10935;
+SG_MUL_VAL_ 1917 R S 98-98;
+SG_MUL_VAL_ 1917 STEER_ANGLE R 11049-11049;
+SG_MUL_VAL_ 1918 R S 98-98;
+SG_MUL_VAL_ 1918 AAT R 4116-4116;
+SG_MUL_VAL_ 2001 R S 98-98;
+SG_MUL_VAL_ 2001 GPS_SATS_VISIBLE R 9265-9265;
+SG_MUL_VAL_ 2001 GPS_SATS_TRACKED R 9265-9265;
+SG_MUL_VAL_ 2024 R S 98-98;
+SG_MUL_VAL_ 2024 ECU_TEMP R 653-653;
+SG_MUL_VAL_ 2024 AC_COMP_T R 4098-4098;
+SG_MUL_VAL_ 2024 AAT_V2 R 4100-4100;
+SG_MUL_VAL_ 2024 ODO_V3 R 4320-4320;
+SG_MUL_VAL_ 2024 EM_RPM_1 R 4433-4433;
+SG_MUL_VAL_ 2024 EM_RPM_2 R 4434-4434;
+SG_MUL_VAL_ 2024 EM_TORQ_1 R 4435-4435;
+SG_MUL_VAL_ 2024 EM_TORQ_2 R 4436-4436;
+SG_MUL_VAL_ 2024 EM_TORQ_3 R 4437-4437;
+SG_MUL_VAL_ 2024 MAX_DCHA_CUR_2 R 4440-4440;
+SG_MUL_VAL_ 2024 MAX_CHA_CUR_2 R 4441-4441;
+SG_MUL_VAL_ 2024 VSS_DIR R 4443-4443;
+SG_MUL_VAL_ 2024 ODO_HD R 4448-4448;
+SG_MUL_VAL_ 2024 OIL_LEVEL R 4538-4538;
+SG_MUL_VAL_ 2024 OIL_CRIT R 4539-4539;
+SG_MUL_VAL_ 2024 EOT_ECM R 4541-4541;
+SG_MUL_VAL_ 2024 EOT_V2 R 4542-4542;
+SG_MUL_VAL_ 2024 BRAKE_BST_P R 8197-8197;
+SG_MUL_VAL_ 2024 APP_POS1 R 8289-8289;
+SG_MUL_VAL_ 2024 APP_POS2 R 8290-8290;
+SG_MUL_VAL_ 2024 S22F4PID0D_VehicleSpeed R 62477-62477;
+SG_MUL_VAL_ 2024 S22F4PID1F_TimeSinceEngStart R 62495-62495;
+SG_MUL_VAL_ 2024 S22F4PID21_DistanceMILOn R 62497-62497;
+SG_MUL_VAL_ 2024 S22F4PID30_WaUpsSinceCodeClear R 62512-62512;
+SG_MUL_VAL_ 2024 S22F4PID31_DistSinceCodeClear R 62513-62513;
+SG_MUL_VAL_ 2024 S22F4PID42_ControlModuleVolt R 62530-62530;
+SG_MUL_VAL_ 2025 R S 98-98;
+SG_MUL_VAL_ 2025 DRIVE_TIME R 770-770;
+SG_MUL_VAL_ 2025 DRIVE_TIME_ECO R 771-771;
+SG_MUL_VAL_ 2025 DRIVE_TIME_SPORT R 772-772;
+SG_MUL_VAL_ 2025 DRIVE_TIME_MANUAL R 773-773;
+SG_MUL_VAL_ 2025 BRAKE_LIGHT_ON_VALID R 2053-2053;
+SG_MUL_VAL_ 2025 BRAKE_PRESSED_VALID R 2053-2053;
+SG_MUL_VAL_ 2025 BRAKE_PRESSED R 2053-2053;
+SG_MUL_VAL_ 2025 BRAKE_LIGHT_ON R 2053-2053;
+SG_MUL_VAL_ 2025 TIRE_FR_SPD_V3 R 4097-4097;
+SG_MUL_VAL_ 2025 TIRE_FL_SPD_V3 R 4098-4098;
+SG_MUL_VAL_ 2025 TIRE_RR_SPD_V3 R 4099-4099;
+SG_MUL_VAL_ 2025 TIRE_RL_SPD_V3 R 4100-4100;
+SG_MUL_VAL_ 2025 ATF_T R 8452-8452;
+SG_MUL_VAL_ 2025 GEAR R 8463-8463;
+SG_MUL_VAL_ 2025 TIRE_FL_SPD_V2 R 11035-11035;
+SG_MUL_VAL_ 2025 TIRE_FR_SPD_V2 R 11036-11036;
+SG_MUL_VAL_ 2025 TIRE_RL_SPD_V2 R 11037-11037;
+SG_MUL_VAL_ 2025 TIRE_RR_SPD_V2 R 11038-11038;
+SG_MUL_VAL_ 2029 R S 98-98;
+SG_MUL_VAL_ 2029 LAUNCH R 20992-20992;

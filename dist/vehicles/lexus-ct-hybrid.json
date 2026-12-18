@@ -1,0 +1,11 @@
+{
+"key":"lexus-ct-hybrid",
+"make":"Lexus",
+"model":"CT Hybrid",
+"years":[2017,2018],
+"obd2":null,
+"uds":null,
+"can":[{"source":"opendbc","name":"toyota_adas","bus":"adas","platforms":["LEXUS_CTH"],"years":[2017,2018],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/toyota_adas.dbc","excluded":false,"modified":false,"fixes":[],"messages":33,"signals":179},{"source":"opendbc","name":"toyota_new_mc_pt_generated","bus":"pt","platforms":["LEXUS_CTH"],"years":[2017,2018],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/toyota_new_mc_pt_generated.dbc","excluded":false,"modified":true,"fixes":["'BO_ <id> <name> :' -> '<name>:' (webCAN's parser rejects the space)","Sections put in the order of the DBC format (messages, comments, attributes, value tables)","PCS_HUD.SET_ME_X10 dropped: Overlaps PCS_TEMP (bits shared in the same frame)","PCS_HUD.PCS_SENSITIVITY dropped: Overlaps FRD_ADJ (bits shared in the same frame)"],"messages":58,"signals":351}],
+"flags":[],
+"sources":[{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

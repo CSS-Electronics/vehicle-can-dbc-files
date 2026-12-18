@@ -1,0 +1,709 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1543 ECU_607: 159 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_V_2 m58698 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ HVBAT_V_3 m58699 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_MIN m58707 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_MAX m58707 : 47|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_01 m58708 : 31|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_02 m58708 : 47|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_03 m58708 : 63|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_04 m58708 : 79|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_05 m58708 : 95|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_06 m58708 : 111|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_07 m58708 : 127|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_08 m58708 : 143|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_09 m58708 : 159|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_10 m58708 : 175|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_11 m58708 : 191|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_12 m58708 : 207|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_13 m58708 : 223|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_14 m58708 : 239|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_15 m58708 : 255|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_16 m58708 : 271|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_17 m58708 : 287|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_18 m58708 : 303|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_19 m58708 : 319|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_20 m58708 : 335|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_21 m58708 : 351|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_22 m58708 : 367|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_23 m58708 : 383|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_24 m58708 : 399|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_25 m58708 : 415|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_26 m58708 : 431|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_27 m58708 : 447|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_28 m58708 : 463|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_29 m58708 : 479|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_30 m58708 : 495|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_31 m58708 : 511|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_32 m58708 : 527|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_33 m58708 : 543|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_34 m58708 : 559|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_35 m58708 : 575|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_36 m58708 : 591|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_37 m58708 : 607|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_38 m58708 : 623|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_39 m58708 : 639|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_40 m58708 : 655|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_41 m58708 : 671|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_42 m58708 : 687|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_43 m58708 : 703|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_44 m58708 : 719|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_45 m58708 : 735|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_46 m58708 : 751|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_47 m58708 : 767|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_48 m58708 : 783|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_49 m58708 : 799|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_50 m58708 : 815|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_51 m58708 : 831|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_52 m58708 : 847|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_53 m58708 : 863|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_54 m58708 : 879|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_55 m58708 : 895|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_56 m58708 : 911|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_57 m58708 : 927|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_58 m58708 : 943|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_59 m58708 : 959|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_60 m58708 : 975|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_61 m58708 : 991|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_62 m58708 : 1007|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_63 m58708 : 1023|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_64 m58708 : 1039|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_65 m58708 : 1055|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_66 m58708 : 1071|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_67 m58708 : 1087|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_68 m58708 : 1103|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_69 m58708 : 1119|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_70 m58708 : 1135|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_71 m58708 : 1151|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_72 m58708 : 1167|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_73 m58708 : 1183|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_74 m58708 : 1199|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_75 m58708 : 1215|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_76 m58708 : 1231|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_77 m58708 : 1247|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_78 m58708 : 1263|16@0+ (0.001,0) [0|32.766] "V" Vector__XXX
+
+BO_ 1554 ECU_612: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ET_8 m17152 : 31|8@0+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+ SG_ EOT_DME m17416 : 31|16@0+ (0.1,0) [0|6553.5] "degC" Vector__XXX
+ SG_ S_4436 m17462 : 31|16@0+ (0.1,0) [0.1|6553.5] "kPa" Vector__XXX
+ SG_ S_4650 m18000 : 31|8@0+ (0.75,-48) [-46.5|143.25] "degC" Vector__XXX
+ SG_ RPM m18439 : 31|16@0- (0.5,0) [-16384|16383.5] "rpm" Vector__XXX
+ SG_ PEDAL_POS m18443 : 31|16@0- (0.01220703125,0) [-400|399.987792969] "%" Vector__XXX
+ SG_ COOLANT_FILT m18977 : 31|16@0- (0.1,-273.15) [-3549.95|3003.55] "degC" Vector__XXX
+ SG_ VSS2 m19121 : 31|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ MISFIRE_CNT_1 m19235 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRE_CNT_4B24 m19236 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRE_CNT_4B25 m19237 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRE_CNT_4B30 m19248 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRE_CNT_4B31 m19249 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRE_CNT_4B32 m19250 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ LAMBDA_PROBE m22080 : 31|16@0+ (0.000244140625,0) [0|15.999755859] "" Vector__XXX
+ SG_ ECT_DME m22533 : 31|16@0+ (0.1,-273.15) [-273.15|6280.35] "degC" Vector__XXX
+ SG_ LAMBDA_SETPOINT m22550 : 31|16@0+ (0.000244140625,0) [0|15.999755859] "" Vector__XXX
+ SG_ OIL_TEMP_V2 m22562 : 31|8@0+ (1,-60) [-60|195] "degC" Vector__XXX
+ SG_ FUEL_TANK2 m22587 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IBS_VOLTAGE m22611 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ BATTERY_V m22634 : 31|16@0- (0.02,0) [-655.36|655.34] "V" Vector__XXX
+ SG_ EOP m22639 : 31|16@0+ (0.001,0) [0|65.535] "bar" Vector__XXX
+ SG_ COOLANT_OUTLET m22672 : 31|8@0+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+ SG_ EGT_BEHIND_CAT m22678 : 31|16@0- (0.1,-273.15) [-3549.95|3003.55] "degC" Vector__XXX
+ SG_ MISFIRE_CNT_TOTAL m22747 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ IAT_PRE_THROTTLE m22996 : 31|16@0- (0.0234375,-273) [-1041|494.9765625] "degC" Vector__XXX
+
+BO_ 1560 ECU_618: 15 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ATF_TEMP m55826 : 31|16@0+ (1,-48) [-48|65486] "degC" Vector__XXX
+ SG_ KICKDOWN m55839 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TQ_CNVRT_LOCKUP m55842 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ODO_LOWRES m55843 : 31|32@0+ (8,0) [0|34359738360] "km" Vector__XXX
+ SG_ EOT m55845 : 31|16@0+ (1,-48) [-48|65486] "degC" Vector__XXX
+ SG_ BRAKE_SWITCH m55848 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TQ_CNVRT_RPM m55850 : 31|16@0- (1,0) [-32768|32767] "rpm" Vector__XXX
+ SG_ TRANS_SHAFT_RPM m55850 : 47|16@0- (1,0) [-32768|32767] "rpm" Vector__XXX
+ SG_ GEAR_SHIFT m55854 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ GEAR m55854 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TIME_D m55863 : 31|32@0+ (1,0) [0|4294967294] "" Vector__XXX
+ SG_ TIME_S m55863 : 63|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ TIME_M m55863 : 95|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+
+BO_ 1561 ECU_619: 9 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ AXLE_FRONT_ACTUAL_TORQUE m56114 : 31|16@0- (0.25,0) [-8192|8191.75] "Nm" Vector__XXX
+ SG_ AXLE_FRONT_SETPOINT_TORQUE m56114 : 63|16@0- (0.25,0) [-8192|8191.75] "Nm" Vector__XXX
+
+BO_ 1577 ECU_629: 11 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ FL_SPD m56292 : 31|16@0- (0.01,0) [-327.68|327.67] "km/h" Vector__XXX
+ SG_ FR_SPD m56292 : 47|16@0- (0.01,0) [-327.68|327.67] "km/h" Vector__XXX
+ SG_ RL_SPD m56292 : 63|16@0- (0.01,0) [-327.68|327.67] "km/h" Vector__XXX
+ SG_ RR_SPD m56292 : 79|16@0- (0.01,0) [-327.68|327.67] "km/h" Vector__XXX
+
+BO_ 1584 ECU_630: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ B_MODE m56151 : 63|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1594 ECU_63A: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ GEAR_SHIFT_3A m58800 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1600 ECU_640: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ODO_2 m5888 : 31|32@0+ (1,0) [0|4294967295] "km" Vector__XXX
+
+BO_ 1622 ECU_656: 11 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DOOR_DRIVER m56541 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ DOOR_PASSENGER m56541 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ DOOR_DRIVER_REAR m56541 : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ DOOR_PASSENGER_REAR m56541 : 55|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HOOD m56541 : 63|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TRUNK m56541 : 71|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ REAR_WINDOW m56541 : 79|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CENTRAL_LOCK m56541 : 87|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1632 ECU_660: 11 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ VSS m53511 : 31|16@0+ (0.1,0) [0|6553.5] "km/h" Vector__XXX
+ SG_ ODO m53517 : 31|32@0+ (1,0) [0|4294967295] "km" Vector__XXX
+ SG_ ODO_ALT m53517 : 63|32@0+ (1,0) [0|4294967295] "km" Vector__XXX
+ SG_ AAT m53522 : 31|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+
+BO_ 1635 ECU_663: 15 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ NBT_WHL_SPD_1 m53296 : 31|16@0- (1,0) [-32768|32767] "km/h" Vector__XXX
+ SG_ NBT_WHL_SPD_2 m53296 : 47|16@0- (1,0) [-32768|32767] "km/h" Vector__XXX
+ SG_ NBT_WHL_SPD_3 m53296 : 63|16@0- (1,0) [-32768|32767] "km/h" Vector__XXX
+ SG_ NBT_WHL_SPD_4 m53296 : 79|16@0- (1,0) [-32768|32767] "km/h" Vector__XXX
+ SG_ GPS_SPD m53296 : 95|16@0- (1.852,0) [-60686.336|60684.484] "km/h" Vector__XXX
+ SG_ D030_RAW_6 m53296 : 111|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ GEAR_V2 m53297 : 31|8@0+ (1,0) [0|253] "" Vector__XXX
+ SG_ VSS_63 m53511 : 31|16@0+ (0.1,0) [0|6553.5] "km/h" Vector__XXX
+ SG_ AAT_63 m53522 : 31|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+
+BO_ 1656 ECU_678: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CABIN_T m55388 : 31|8@0- (1,0) [-128|127] "degC" Vector__XXX
+ SG_ HVAC_OFF m55596 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HVAC_AUC m55600 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HVAC_RECIRC m55601 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IHX_AAT m55659 : 31|16@0- (0.5,-40) [-16424|16343.5] "degC" Vector__XXX
+
+
+CM_ "UDS DBC for BMW X3. ISO-TP EXTENDED addressing (address byte in every CAN frame): decode with e.g. python-can + can-isotp; not supported by CSS MF4 decoders / webCAN yet. Model years <=2010. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/BMW-X3 (CC BY-SA 4.0).";
+CM_ BO_ 1543 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 07, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X607, target_address=0X07, source_address=0XF1).";
+CM_ SG_ 1543 HVBAT_V_2 "HV voltage, second reading. Request 6F1 22 E54A, unverified in source.";
+CM_ SG_ 1543 HVBAT_V_3 "HV voltage, third reading. Request 6F1 22 E54B, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_MIN "HV battery cell voltage, min. Request 6F1 22 E553, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_MAX "HV battery cell voltage, max. Request 6F1 22 E553, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_01 "HV battery cell 1 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_02 "HV battery cell 2 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_03 "HV battery cell 3 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_04 "HV battery cell 4 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_05 "HV battery cell 5 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_06 "HV battery cell 6 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_07 "HV battery cell 7 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_08 "HV battery cell 8 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_09 "HV battery cell 9 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_10 "HV battery cell 10 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_11 "HV battery cell 11 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_12 "HV battery cell 12 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_13 "HV battery cell 13 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_14 "HV battery cell 14 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_15 "HV battery cell 15 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_16 "HV battery cell 16 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_17 "HV battery cell 17 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_18 "HV battery cell 18 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_19 "HV battery cell 19 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_20 "HV battery cell 20 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_21 "HV battery cell 21 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_22 "HV battery cell 22 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_23 "HV battery cell 23 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_24 "HV battery cell 24 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_25 "HV battery cell 25 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_26 "HV battery cell 26 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_27 "HV battery cell 27 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_28 "HV battery cell 28 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_29 "HV battery cell 29 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_30 "HV battery cell 30 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_31 "HV battery cell 31 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_32 "HV battery cell 32 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_33 "HV battery cell 33 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_34 "HV battery cell 34 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_35 "HV battery cell 35 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_36 "HV battery cell 36 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_37 "HV battery cell 37 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_38 "HV battery cell 38 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_39 "HV battery cell 39 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_40 "HV battery cell 40 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_41 "HV battery cell 41 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_42 "HV battery cell 42 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_43 "HV battery cell 43 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_44 "HV battery cell 44 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_45 "HV battery cell 45 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_46 "HV battery cell 46 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_47 "HV battery cell 47 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_48 "HV battery cell 48 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_49 "HV battery cell 49 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_50 "HV battery cell 50 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_51 "HV battery cell 51 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_52 "HV battery cell 52 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_53 "HV battery cell 53 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_54 "HV battery cell 54 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_55 "HV battery cell 55 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_56 "HV battery cell 56 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_57 "HV battery cell 57 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_58 "HV battery cell 58 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_59 "HV battery cell 59 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_60 "HV battery cell 60 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_61 "HV battery cell 61 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_62 "HV battery cell 62 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_63 "HV battery cell 63 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_64 "HV battery cell 64 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_65 "HV battery cell 65 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_66 "HV battery cell 66 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_67 "HV battery cell 67 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_68 "HV battery cell 68 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_69 "HV battery cell 69 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_70 "HV battery cell 70 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_71 "HV battery cell 71 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_72 "HV battery cell 72 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_73 "HV battery cell 73 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_74 "HV battery cell 74 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_75 "HV battery cell 75 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_76 "HV battery cell 76 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_77 "HV battery cell 77 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ SG_ 1543 HVBAT_CELL_V_78 "HV battery cell 78 voltage. Request 6F1 22 E554, unverified in source.";
+CM_ BO_ 1554 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 12, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X612, target_address=0X12, source_address=0XF1).";
+CM_ SG_ 1554 ET_8 "Engine temperature. Request 6F1 22 4300, model years <=2016.";
+CM_ SG_ 1554 EOT_DME "Engine oil temperature. Request 6F1 22 4408, model years <=2018.";
+CM_ SG_ 1554 S_4436 "Absolute oil pressure. Request 6F1 22 4436.";
+CM_ SG_ 1554 S_4650 "Transmission temperature. Request 6F1 22 4650.";
+CM_ SG_ 1554 RPM "Engine speed. Request 6F1 22 4807.";
+CM_ SG_ 1554 PEDAL_POS "Accelerator pedal position. Request 6F1 22 480B.";
+CM_ SG_ 1554 COOLANT_FILT "Coolant temperature, filtered. Request 6F1 22 4A21.";
+CM_ SG_ 1554 VSS2 "Vehicle speed. High resolution vehicle speed. Request 6F1 22 4AB1, model years 2007+.";
+CM_ SG_ 1554 MISFIRE_CNT_1 "Misfire count, cylinder 1. Request 6F1 22 4B23.";
+CM_ SG_ 1554 MISFIRE_CNT_4B24 "Misfire counter 2. Request 6F1 22 4B24.";
+CM_ SG_ 1554 MISFIRE_CNT_4B25 "Misfire counter 3. Request 6F1 22 4B25.";
+CM_ SG_ 1554 MISFIRE_CNT_4B30 "Misfire counter 4. Request 6F1 22 4B30.";
+CM_ SG_ 1554 MISFIRE_CNT_4B31 "Misfire counter 5. Request 6F1 22 4B31.";
+CM_ SG_ 1554 MISFIRE_CNT_4B32 "Misfire counter 6. Request 6F1 22 4B32.";
+CM_ SG_ 1554 LAMBDA_PROBE "Actual lambda from probe. Request 6F1 22 5640.";
+CM_ SG_ 1554 ECT_DME "Engine coolant temperature. Request 6F1 22 5805.";
+CM_ SG_ 1554 LAMBDA_SETPOINT "Lambda target. Request 6F1 22 5816.";
+CM_ SG_ 1554 OIL_TEMP_V2 "Engine oil temperature, variant 2. Request 6F1 22 5822.";
+CM_ SG_ 1554 FUEL_TANK2 "Fuel tank level #2. Request 6F1 22 583B.";
+CM_ SG_ 1554 IBS_VOLTAGE "Battery voltage (battery sensor). Request 6F1 22 5853, unverified in source.";
+CM_ SG_ 1554 BATTERY_V "Battery voltage. Request 6F1 22 586A.";
+CM_ SG_ 1554 EOP "Engine oil pressure. Request 6F1 22 586F, model years 2007+.";
+CM_ SG_ 1554 COOLANT_OUTLET "Engine radiator outlet coolant temperature. Request 6F1 22 5890.";
+CM_ SG_ 1554 EGT_BEHIND_CAT "Exhaust gas temperature behind main catalyst. Request 6F1 22 5896.";
+CM_ SG_ 1554 MISFIRE_CNT_TOTAL "Emission-relevant misfires, all cylinders. Request 6F1 22 58DB.";
+CM_ SG_ 1554 IAT_PRE_THROTTLE "Intake air temperature before throttle valve. Request 6F1 22 59D4.";
+CM_ BO_ 1560 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 18, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X618, target_address=0X18, source_address=0XF1).";
+CM_ SG_ 1560 ATF_TEMP "Automatic transmission fluid temperature. Request 6F1 22 DA12, model years <=2017 or >=2024.";
+CM_ SG_ 1560 KICKDOWN "Kickdown. Request 6F1 22 DA1F.";
+CM_ SG_ 1560 TQ_CNVRT_LOCKUP "Torque converter lockup. Request 6F1 22 DA22.";
+CM_ SG_ 1560 ODO_LOWRES "Odometer, low resolution. Request 6F1 22 DA23.";
+CM_ SG_ 1560 EOT "Engine oil temperature. Request 6F1 22 DA25.";
+CM_ SG_ 1560 BRAKE_SWITCH "Brake switch. Request 6F1 22 DA28, model years 2007+.";
+CM_ SG_ 1560 TQ_CNVRT_RPM "Torque converter speed. Request 6F1 22 DA2A.";
+CM_ SG_ 1560 TRANS_SHAFT_RPM "Transmission output shaft speed. Request 6F1 22 DA2A.";
+CM_ SG_ 1560 GEAR_SHIFT "Shift gear. Request 6F1 22 DA2E.";
+CM_ SG_ 1560 GEAR "Drive mode. Request 6F1 22 DA2E.";
+CM_ SG_ 1560 TIME_D "Time in drive. Request 6F1 22 DA37, model years <=2017 or >=2024.";
+CM_ SG_ 1560 TIME_S "Time in sport. Request 6F1 22 DA37, model years <=2017 or >=2024.";
+CM_ SG_ 1560 TIME_M "Time in manual. Request 6F1 22 DA37, model years <=2017 or >=2024.";
+CM_ BO_ 1561 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 19, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X619, target_address=0X19, source_address=0XF1).";
+CM_ SG_ 1561 AXLE_FRONT_ACTUAL_TORQUE "Front axle, actual torque. Request 6F1 22 DB32, model years <=2010 or >=2017.";
+CM_ SG_ 1561 AXLE_FRONT_SETPOINT_TORQUE "Front axle, setpoint torque. Request 6F1 22 DB32, model years <=2010 or >=2017.";
+CM_ BO_ 1577 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 29, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X629, target_address=0X29, source_address=0XF1).";
+CM_ SG_ 1577 FL_SPD "Front left wheel speed. Request 6F1 22 DBE4.";
+CM_ SG_ 1577 FR_SPD "Front right wheel speed. Request 6F1 22 DBE4.";
+CM_ SG_ 1577 RL_SPD "Rear left wheel speed. Request 6F1 22 DBE4.";
+CM_ SG_ 1577 RR_SPD "Rear right wheel speed. Request 6F1 22 DBE4.";
+CM_ BO_ 1584 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 30, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X630, target_address=0X30, source_address=0XF1).";
+CM_ SG_ 1584 B_MODE "B mode, strong regeneration. Byte 4 is FF in B and 00 otherwise. The ECU does not answer while DC charging. Layout and readings from the iX1. Request 6F1 22 DB57.";
+CM_ BO_ 1594 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 3A, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X63A, target_address=0X3A, source_address=0XF1).";
+CM_ SG_ 1594 GEAR_SHIFT_3A "Shift gear. Gear selector position. D reads the same in B mode, see DB57. The ECU does not answer while DC charging. Layout and readings from the iX1. Request 6F1 22 E5B0, unverified in source.";
+CM_ BO_ 1600 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 40, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X640, target_address=0X40, source_address=0XF1).";
+CM_ SG_ 1600 ODO_2 "Odometer variant. Request 6F1 22 1700, model years 2007+.";
+CM_ BO_ 1622 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 56, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X656, target_address=0X56, source_address=0XF1).";
+CM_ SG_ 1622 DOOR_DRIVER "Driver door open. Request 6F1 22 DCDD, model years <=2010 or >=2017.";
+CM_ SG_ 1622 DOOR_PASSENGER "Passenger door open. Request 6F1 22 DCDD, model years <=2010 or >=2017.";
+CM_ SG_ 1622 DOOR_DRIVER_REAR "Rear driver door open. Request 6F1 22 DCDD, model years <=2010 or >=2017.";
+CM_ SG_ 1622 DOOR_PASSENGER_REAR "Rear passenger door open. Request 6F1 22 DCDD, model years <=2010 or >=2017.";
+CM_ SG_ 1622 HOOD "Hood open. Request 6F1 22 DCDD, model years <=2010 or >=2017.";
+CM_ SG_ 1622 TRUNK "Trunk open. Request 6F1 22 DCDD, model years <=2010 or >=2017.";
+CM_ SG_ 1622 REAR_WINDOW "Rear window open. Request 6F1 22 DCDD, model years <=2010 or >=2017.";
+CM_ SG_ 1622 CENTRAL_LOCK "Locked. Overall lock state of the vehicle. Request 6F1 22 DCDD, model years <=2010 or >=2017.";
+CM_ BO_ 1632 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 60, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X660, target_address=0X60, source_address=0XF1).";
+CM_ SG_ 1632 VSS "Vehicle speed. Speedometer vehicle speed. Request 6F1 22 D107.";
+CM_ SG_ 1632 ODO "Odometer. Request 6F1 22 D10D.";
+CM_ SG_ 1632 ODO_ALT "Odometer, alternative. Request 6F1 22 D10D.";
+CM_ SG_ 1632 AAT "Ambient air temperature. Request 6F1 22 D112.";
+CM_ BO_ 1635 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 63, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X663, target_address=0X63, source_address=0XF1).";
+CM_ SG_ 1635 NBT_WHL_SPD_1 "Wheel sensor speed 1. Request 6F1 22 D030, model years <=2017 or >=2024.";
+CM_ SG_ 1635 NBT_WHL_SPD_2 "Wheel sensor speed 2. Request 6F1 22 D030, model years <=2017 or >=2024.";
+CM_ SG_ 1635 NBT_WHL_SPD_3 "Wheel sensor speed 3. Request 6F1 22 D030, model years <=2017 or >=2024.";
+CM_ SG_ 1635 NBT_WHL_SPD_4 "Wheel sensor speed 4. Request 6F1 22 D030, model years <=2017 or >=2024.";
+CM_ SG_ 1635 GPS_SPD "Speed, knots word. Whole knots, converted to km/h; tracks wheel sensor speed 1 to 4 on 2016 and 2017 replies. Request 6F1 22 D030, model years <=2017 or >=2024.";
+CM_ SG_ 1635 D030_RAW_6 "Sixth word, raw. Reads about half the knots word on 2016 and 2017; reads 21 to 6411 on 2012 with every wheel speed 0. Request 6F1 22 D030, model years <=2017 or >=2024.";
+CM_ SG_ 1635 GEAR_V2 "Current gear. Request 6F1 22 D031, model years <=2017 or >=2024.";
+CM_ SG_ 1635 VSS_63 "Vehicle speed. Speedometer vehicle speed Layout and readings from the iX1. Request 6F1 22 D107.";
+CM_ SG_ 1635 AAT_63 "Ambient air temperature. Request 6F1 22 D112.";
+CM_ BO_ 1656 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 78, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X678, target_address=0X78, source_address=0XF1).";
+CM_ SG_ 1656 CABIN_T "Cabin temperature. Request 6F1 22 D85C, model years <=2017 or >=2024.";
+CM_ SG_ 1656 HVAC_OFF "Climate control off. Request 6F1 22 D92C, model years <=2017 or >=2024.";
+CM_ SG_ 1656 HVAC_AUC "Automatic air recirculation. Request 6F1 22 D930, model years <=2017 or >=2024.";
+CM_ SG_ 1656 HVAC_RECIRC "Recirculation. Request 6F1 22 D931, model years <=2017 or >=2024.";
+CM_ SG_ 1656 IHX_AAT "Outside temperature, climate control. Request 6F1 22 D96B, model years <=2017 or >=2024.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_ BO_  "IsoTpAddressing" ENUM  "Normal","Extended";
+BA_DEF_ BO_  "IsoTpTxId" INT 0 536870911;
+BA_DEF_ BO_  "IsoTpTxAddress" INT 0 255;
+BA_DEF_ BO_  "IsoTpRxAddress" INT 0 255;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_DEF_DEF_  "IsoTpAddressing" "Normal";
+BA_DEF_DEF_  "IsoTpTxId" 0;
+BA_DEF_DEF_  "IsoTpTxAddress" 0;
+BA_DEF_DEF_  "IsoTpRxAddress" 0;
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/BMW-X3";
+BA_ "SignalIgnore" SG_ 1543 R 1;
+BA_ "IsoTpAddressing" BO_ 1543 1;
+BA_ "IsoTpTxId" BO_ 1543 1777;
+BA_ "IsoTpTxAddress" BO_ 1543 7;
+BA_ "IsoTpRxAddress" BO_ 1543 241;
+BA_ "SignalIgnore" SG_ 1543 S 1;
+BA_ "VFrameFormat" BO_ 1543 0;
+BA_ "TransportProtocolType" BO_ 1543 "ISOTP";
+BA_ "SignalIgnore" SG_ 1554 R 1;
+BA_ "IsoTpAddressing" BO_ 1554 1;
+BA_ "IsoTpTxId" BO_ 1554 1777;
+BA_ "IsoTpTxAddress" BO_ 1554 18;
+BA_ "IsoTpRxAddress" BO_ 1554 241;
+BA_ "SignalIgnore" SG_ 1554 S 1;
+BA_ "VFrameFormat" BO_ 1554 0;
+BA_ "TransportProtocolType" BO_ 1554 "ISOTP";
+BA_ "SignalIgnore" SG_ 1560 R 1;
+BA_ "IsoTpAddressing" BO_ 1560 1;
+BA_ "IsoTpTxId" BO_ 1560 1777;
+BA_ "IsoTpTxAddress" BO_ 1560 24;
+BA_ "IsoTpRxAddress" BO_ 1560 241;
+BA_ "SignalIgnore" SG_ 1560 S 1;
+BA_ "VFrameFormat" BO_ 1560 0;
+BA_ "TransportProtocolType" BO_ 1560 "ISOTP";
+BA_ "SignalIgnore" SG_ 1561 R 1;
+BA_ "IsoTpAddressing" BO_ 1561 1;
+BA_ "IsoTpTxId" BO_ 1561 1777;
+BA_ "IsoTpTxAddress" BO_ 1561 25;
+BA_ "IsoTpRxAddress" BO_ 1561 241;
+BA_ "SignalIgnore" SG_ 1561 S 1;
+BA_ "VFrameFormat" BO_ 1561 0;
+BA_ "TransportProtocolType" BO_ 1561 "ISOTP";
+BA_ "SignalIgnore" SG_ 1577 R 1;
+BA_ "IsoTpAddressing" BO_ 1577 1;
+BA_ "IsoTpTxId" BO_ 1577 1777;
+BA_ "IsoTpTxAddress" BO_ 1577 41;
+BA_ "IsoTpRxAddress" BO_ 1577 241;
+BA_ "SignalIgnore" SG_ 1577 S 1;
+BA_ "VFrameFormat" BO_ 1577 0;
+BA_ "TransportProtocolType" BO_ 1577 "ISOTP";
+BA_ "SignalIgnore" SG_ 1584 R 1;
+BA_ "IsoTpAddressing" BO_ 1584 1;
+BA_ "IsoTpTxId" BO_ 1584 1777;
+BA_ "IsoTpTxAddress" BO_ 1584 48;
+BA_ "IsoTpRxAddress" BO_ 1584 241;
+BA_ "SignalIgnore" SG_ 1584 S 1;
+BA_ "VFrameFormat" BO_ 1584 0;
+BA_ "TransportProtocolType" BO_ 1584 "ISOTP";
+BA_ "SignalIgnore" SG_ 1594 R 1;
+BA_ "IsoTpAddressing" BO_ 1594 1;
+BA_ "IsoTpTxId" BO_ 1594 1777;
+BA_ "IsoTpTxAddress" BO_ 1594 58;
+BA_ "IsoTpRxAddress" BO_ 1594 241;
+BA_ "SignalIgnore" SG_ 1594 S 1;
+BA_ "VFrameFormat" BO_ 1594 0;
+BA_ "TransportProtocolType" BO_ 1594 "ISOTP";
+BA_ "SignalIgnore" SG_ 1600 R 1;
+BA_ "IsoTpAddressing" BO_ 1600 1;
+BA_ "IsoTpTxId" BO_ 1600 1777;
+BA_ "IsoTpTxAddress" BO_ 1600 64;
+BA_ "IsoTpRxAddress" BO_ 1600 241;
+BA_ "SignalIgnore" SG_ 1600 S 1;
+BA_ "VFrameFormat" BO_ 1600 0;
+BA_ "TransportProtocolType" BO_ 1600 "ISOTP";
+BA_ "SignalIgnore" SG_ 1622 R 1;
+BA_ "IsoTpAddressing" BO_ 1622 1;
+BA_ "IsoTpTxId" BO_ 1622 1777;
+BA_ "IsoTpTxAddress" BO_ 1622 86;
+BA_ "IsoTpRxAddress" BO_ 1622 241;
+BA_ "SignalIgnore" SG_ 1622 S 1;
+BA_ "VFrameFormat" BO_ 1622 0;
+BA_ "TransportProtocolType" BO_ 1622 "ISOTP";
+BA_ "SignalIgnore" SG_ 1632 R 1;
+BA_ "IsoTpAddressing" BO_ 1632 1;
+BA_ "IsoTpTxId" BO_ 1632 1777;
+BA_ "IsoTpTxAddress" BO_ 1632 96;
+BA_ "IsoTpRxAddress" BO_ 1632 241;
+BA_ "SignalIgnore" SG_ 1632 S 1;
+BA_ "VFrameFormat" BO_ 1632 0;
+BA_ "TransportProtocolType" BO_ 1632 "ISOTP";
+BA_ "SignalIgnore" SG_ 1635 R 1;
+BA_ "IsoTpAddressing" BO_ 1635 1;
+BA_ "IsoTpTxId" BO_ 1635 1777;
+BA_ "IsoTpTxAddress" BO_ 1635 99;
+BA_ "IsoTpRxAddress" BO_ 1635 241;
+BA_ "SignalIgnore" SG_ 1635 S 1;
+BA_ "VFrameFormat" BO_ 1635 0;
+BA_ "TransportProtocolType" BO_ 1635 "ISOTP";
+BA_ "SignalIgnore" SG_ 1656 R 1;
+BA_ "IsoTpAddressing" BO_ 1656 1;
+BA_ "IsoTpTxId" BO_ 1656 1777;
+BA_ "IsoTpTxAddress" BO_ 1656 120;
+BA_ "IsoTpRxAddress" BO_ 1656 241;
+BA_ "SignalIgnore" SG_ 1656 S 1;
+BA_ "VFrameFormat" BO_ 1656 0;
+BA_ "TransportProtocolType" BO_ 1656 "ISOTP";
+VAL_ 1560 TQ_CNVRT_LOCKUP 0 "OPEN" 1 "CONTROL_LOW" 2 "CONTROL_HIGH" 3 "CLOSED_LOW" 4 "CLOSED_HIGH" 8 "TRANSITION_OPEN" ;
+VAL_ 1560 GEAR_SHIFT 0 "PARK" 1 "REVERSE" 2 "NEUTRAL" 3 "DRIVE" 4 "DRIVE 4" 5 "DRIVE 5" 6 "DRIVE 6" 7 "DRIVE 7" 8 "DRIVE 8" 9 "DRIVE 9" 16 "DRIVE 16" ;
+VAL_ 1560 GEAR 3 "DRIVE" 5 "SPORT" ;
+VAL_ 1584 B_MODE 0 "Off" 1 "On" ;
+VAL_ 1594 GEAR_SHIFT_3A 5 "DRIVE" 6 "NEUTRAL" 7 "REVERSE" 8 "PARK" ;
+SG_MUL_VAL_ 1543 R S 98-98;
+SG_MUL_VAL_ 1543 HVBAT_V_2 R 58698-58698;
+SG_MUL_VAL_ 1543 HVBAT_V_3 R 58699-58699;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_MIN R 58707-58707;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_MAX R 58707-58707;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_01 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_02 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_03 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_04 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_05 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_06 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_07 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_08 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_09 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_10 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_11 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_12 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_13 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_14 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_15 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_16 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_17 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_18 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_19 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_20 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_21 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_22 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_23 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_24 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_25 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_26 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_27 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_28 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_29 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_30 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_31 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_32 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_33 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_34 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_35 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_36 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_37 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_38 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_39 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_40 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_41 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_42 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_43 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_44 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_45 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_46 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_47 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_48 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_49 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_50 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_51 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_52 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_53 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_54 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_55 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_56 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_57 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_58 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_59 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_60 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_61 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_62 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_63 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_64 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_65 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_66 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_67 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_68 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_69 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_70 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_71 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_72 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_73 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_74 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_75 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_76 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_77 R 58708-58708;
+SG_MUL_VAL_ 1543 HVBAT_CELL_V_78 R 58708-58708;
+SG_MUL_VAL_ 1554 R S 98-98;
+SG_MUL_VAL_ 1554 ET_8 R 17152-17152;
+SG_MUL_VAL_ 1554 EOT_DME R 17416-17416;
+SG_MUL_VAL_ 1554 S_4436 R 17462-17462;
+SG_MUL_VAL_ 1554 S_4650 R 18000-18000;
+SG_MUL_VAL_ 1554 RPM R 18439-18439;
+SG_MUL_VAL_ 1554 PEDAL_POS R 18443-18443;
+SG_MUL_VAL_ 1554 COOLANT_FILT R 18977-18977;
+SG_MUL_VAL_ 1554 VSS2 R 19121-19121;
+SG_MUL_VAL_ 1554 MISFIRE_CNT_1 R 19235-19235;
+SG_MUL_VAL_ 1554 MISFIRE_CNT_4B24 R 19236-19236;
+SG_MUL_VAL_ 1554 MISFIRE_CNT_4B25 R 19237-19237;
+SG_MUL_VAL_ 1554 MISFIRE_CNT_4B30 R 19248-19248;
+SG_MUL_VAL_ 1554 MISFIRE_CNT_4B31 R 19249-19249;
+SG_MUL_VAL_ 1554 MISFIRE_CNT_4B32 R 19250-19250;
+SG_MUL_VAL_ 1554 LAMBDA_PROBE R 22080-22080;
+SG_MUL_VAL_ 1554 ECT_DME R 22533-22533;
+SG_MUL_VAL_ 1554 LAMBDA_SETPOINT R 22550-22550;
+SG_MUL_VAL_ 1554 OIL_TEMP_V2 R 22562-22562;
+SG_MUL_VAL_ 1554 FUEL_TANK2 R 22587-22587;
+SG_MUL_VAL_ 1554 IBS_VOLTAGE R 22611-22611;
+SG_MUL_VAL_ 1554 BATTERY_V R 22634-22634;
+SG_MUL_VAL_ 1554 EOP R 22639-22639;
+SG_MUL_VAL_ 1554 COOLANT_OUTLET R 22672-22672;
+SG_MUL_VAL_ 1554 EGT_BEHIND_CAT R 22678-22678;
+SG_MUL_VAL_ 1554 MISFIRE_CNT_TOTAL R 22747-22747;
+SG_MUL_VAL_ 1554 IAT_PRE_THROTTLE R 22996-22996;
+SG_MUL_VAL_ 1560 R S 98-98;
+SG_MUL_VAL_ 1560 ATF_TEMP R 55826-55826;
+SG_MUL_VAL_ 1560 KICKDOWN R 55839-55839;
+SG_MUL_VAL_ 1560 TQ_CNVRT_LOCKUP R 55842-55842;
+SG_MUL_VAL_ 1560 ODO_LOWRES R 55843-55843;
+SG_MUL_VAL_ 1560 EOT R 55845-55845;
+SG_MUL_VAL_ 1560 BRAKE_SWITCH R 55848-55848;
+SG_MUL_VAL_ 1560 TQ_CNVRT_RPM R 55850-55850;
+SG_MUL_VAL_ 1560 TRANS_SHAFT_RPM R 55850-55850;
+SG_MUL_VAL_ 1560 GEAR_SHIFT R 55854-55854;
+SG_MUL_VAL_ 1560 GEAR R 55854-55854;
+SG_MUL_VAL_ 1560 TIME_D R 55863-55863;
+SG_MUL_VAL_ 1560 TIME_S R 55863-55863;
+SG_MUL_VAL_ 1560 TIME_M R 55863-55863;
+SG_MUL_VAL_ 1561 R S 98-98;
+SG_MUL_VAL_ 1561 AXLE_FRONT_ACTUAL_TORQUE R 56114-56114;
+SG_MUL_VAL_ 1561 AXLE_FRONT_SETPOINT_TORQUE R 56114-56114;
+SG_MUL_VAL_ 1577 R S 98-98;
+SG_MUL_VAL_ 1577 FL_SPD R 56292-56292;
+SG_MUL_VAL_ 1577 FR_SPD R 56292-56292;
+SG_MUL_VAL_ 1577 RL_SPD R 56292-56292;
+SG_MUL_VAL_ 1577 RR_SPD R 56292-56292;
+SG_MUL_VAL_ 1584 R S 98-98;
+SG_MUL_VAL_ 1584 B_MODE R 56151-56151;
+SG_MUL_VAL_ 1594 R S 98-98;
+SG_MUL_VAL_ 1594 GEAR_SHIFT_3A R 58800-58800;
+SG_MUL_VAL_ 1600 R S 98-98;
+SG_MUL_VAL_ 1600 ODO_2 R 5888-5888;
+SG_MUL_VAL_ 1622 R S 98-98;
+SG_MUL_VAL_ 1622 DOOR_DRIVER R 56541-56541;
+SG_MUL_VAL_ 1622 DOOR_PASSENGER R 56541-56541;
+SG_MUL_VAL_ 1622 DOOR_DRIVER_REAR R 56541-56541;
+SG_MUL_VAL_ 1622 DOOR_PASSENGER_REAR R 56541-56541;
+SG_MUL_VAL_ 1622 HOOD R 56541-56541;
+SG_MUL_VAL_ 1622 TRUNK R 56541-56541;
+SG_MUL_VAL_ 1622 REAR_WINDOW R 56541-56541;
+SG_MUL_VAL_ 1622 CENTRAL_LOCK R 56541-56541;
+SG_MUL_VAL_ 1632 R S 98-98;
+SG_MUL_VAL_ 1632 VSS R 53511-53511;
+SG_MUL_VAL_ 1632 ODO R 53517-53517;
+SG_MUL_VAL_ 1632 ODO_ALT R 53517-53517;
+SG_MUL_VAL_ 1632 AAT R 53522-53522;
+SG_MUL_VAL_ 1635 R S 98-98;
+SG_MUL_VAL_ 1635 NBT_WHL_SPD_1 R 53296-53296;
+SG_MUL_VAL_ 1635 NBT_WHL_SPD_2 R 53296-53296;
+SG_MUL_VAL_ 1635 NBT_WHL_SPD_3 R 53296-53296;
+SG_MUL_VAL_ 1635 NBT_WHL_SPD_4 R 53296-53296;
+SG_MUL_VAL_ 1635 GPS_SPD R 53296-53296;
+SG_MUL_VAL_ 1635 D030_RAW_6 R 53296-53296;
+SG_MUL_VAL_ 1635 GEAR_V2 R 53297-53297;
+SG_MUL_VAL_ 1635 VSS_63 R 53511-53511;
+SG_MUL_VAL_ 1635 AAT_63 R 53522-53522;
+SG_MUL_VAL_ 1656 R S 98-98;
+SG_MUL_VAL_ 1656 CABIN_T R 55388-55388;
+SG_MUL_VAL_ 1656 HVAC_OFF R 55596-55596;
+SG_MUL_VAL_ 1656 HVAC_AUC R 55600-55600;
+SG_MUL_VAL_ 1656 HVAC_RECIRC R 55601-55601;
+SG_MUL_VAL_ 1656 IHX_AAT R 55659-55659;

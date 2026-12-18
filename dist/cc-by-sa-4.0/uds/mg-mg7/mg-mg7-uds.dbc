@@ -1,0 +1,194 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 2024 UDS_ECU_7E8: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ECM_B001_RAW_7E0_B001 m45057 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ECM_B003_RAW_7E0_B003 m45059 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ECM_B009_RAW_7E0_B009 m45065 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ECM_B010_RAW_7E0_B010 m45072 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ECM_B011_RAW_7E0_B011 m45073 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ECM_B019_RAW_7E0_B019 m45081 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ECM_B021_RAW m45089 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ECM_B029_RAW_7E0_B029 m45097 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ EO_T m45108 : 31|8@0+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+ SG_ EOP m45110 : 31|16@0+ (0.0229,0) [0|1500.7515] "kPa" Vector__XXX
+ SG_ ECM_B041_RAW m45121 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ECM_B042_RAW m45122 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ECM_B045_RAW_7E0_B045 m45125 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ECM_B046_RAW m45126 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ECM_B061_RAW_7E0_B061 m45153 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ECM_B0B3_RAW m45235 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ECM_B110_RAW_7E0_B110 m45328 : 31|16@0- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ ECM_B111_RAW_7E0_B111 m45329 : 31|16@0- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ ECM_B115_RAW m45333 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ KNOCK_SNS_V m45376 : 31|8@0+ (0.0196078431373,0) [0|5] "V" Vector__XXX
+ SG_ MISFIRES_C1 m45379 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRES_C2 m45380 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRES_C3 m45381 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRES_C4 m45382 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+
+BO_ 2025 UDS_ECU_7E9: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ATF_T_ECU_10513229 m6464 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ TCM_B001_RAW m45057 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TCM_B003_RAW m45059 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TCM_B009_RAW m45065 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TCM_B00F_RAW m45071 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TCM_B011_RAW m45073 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TCM_B019_RAW m45081 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TCM_B021_RAW m45089 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TCM_B042_RAW m45122 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TCM_B043_RAW m45123 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TCM_B048_RAW m45128 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TCM_B056_RAW m45142 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TCM_B05C_RAW m45148 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ATF_T_ECU_10472701_11194479 m46115 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+
+
+CM_ "UDS DBC for MG MG7. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/MG-MG7 (CC BY-SA 4.0).";
+CM_ BO_ 2024 "UDS responses from ECU (request ID 7DF, 7E0). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2024 ECM_B001_RAW_7E0_B001 "Engine module B001 raw value. Request 7E0 22 B001.";
+CM_ SG_ 2024 ECM_B003_RAW_7E0_B003 "Engine module B003 raw value. Request 7E0 22 B003.";
+CM_ SG_ 2024 ECM_B009_RAW_7E0_B009 "Engine module B009 raw value. Request 7E0 22 B009.";
+CM_ SG_ 2024 ECM_B010_RAW_7E0_B010 "Engine module B010 raw value. Request 7E0 22 B010.";
+CM_ SG_ 2024 ECM_B011_RAW_7E0_B011 "Engine module B011 raw value. Request 7E0 22 B011.";
+CM_ SG_ 2024 ECM_B019_RAW_7E0_B019 "Engine module B019 raw value. Request 7E0 22 B019.";
+CM_ SG_ 2024 ECM_B021_RAW "Engine read B021, raw. Request 7E0 22 B021, unverified in source.";
+CM_ SG_ 2024 ECM_B029_RAW_7E0_B029 "Engine module B029 raw value. Request 7E0 22 B029.";
+CM_ SG_ 2024 EO_T "Engine oil temperature. Request 7DF 22 B034, unverified in source.";
+CM_ SG_ 2024 EOP "Engine oil pressure. Request 7DF 22 B036, unverified in source.";
+CM_ SG_ 2024 ECM_B041_RAW "Engine module B041 raw value. Request 7E0 22 B041.";
+CM_ SG_ 2024 ECM_B042_RAW "Engine module B042 raw value. Request 7E0 22 B042.";
+CM_ SG_ 2024 ECM_B045_RAW_7E0_B045 "Engine module B045 raw value. Request 7E0 22 B045.";
+CM_ SG_ 2024 ECM_B046_RAW "Engine module B046 raw value. Request 7E0 22 B046.";
+CM_ SG_ 2024 ECM_B061_RAW_7E0_B061 "Engine module B061 raw value. Request 7E0 22 B061.";
+CM_ SG_ 2024 ECM_B0B3_RAW "Engine read B0B3, raw. Request 7E0 22 B0B3.";
+CM_ SG_ 2024 ECM_B110_RAW_7E0_B110 "Engine module B110 raw value. Request 7E0 22 B110.";
+CM_ SG_ 2024 ECM_B111_RAW_7E0_B111 "Engine module B111 raw value. Request 7E0 22 B111.";
+CM_ SG_ 2024 ECM_B115_RAW "Engine read B115, raw. Request 7E0 22 B115, unverified in source.";
+CM_ SG_ 2024 KNOCK_SNS_V "Knock sensor voltage. Request 7DF 22 B140, unverified in source.";
+CM_ SG_ 2024 MISFIRES_C1 "Misfires, cylinder 1. Request 7DF 22 B143, unverified in source.";
+CM_ SG_ 2024 MISFIRES_C2 "Misfires, cylinder 2. Request 7DF 22 B144, unverified in source.";
+CM_ SG_ 2024 MISFIRES_C3 "Misfires, cylinder 3. Request 7DF 22 B145, unverified in source.";
+CM_ SG_ 2024 MISFIRES_C4 "Misfires, cylinder 4. Request 7DF 22 B146, unverified in source.";
+CM_ BO_ 2025 "UDS responses from ECU (request ID 7E1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2025 ATF_T_ECU_10513229 "Transmission fluid temperature, ECU 10513229. Request 7E1 22 1940, unverified in source.";
+CM_ SG_ 2025 TCM_B001_RAW "Transmission module B001 raw value. Request 7E1 22 B001.";
+CM_ SG_ 2025 TCM_B003_RAW "Transmission module B003 raw value. Request 7E1 22 B003.";
+CM_ SG_ 2025 TCM_B009_RAW "Transmission module B009 raw value. Request 7E1 22 B009.";
+CM_ SG_ 2025 TCM_B00F_RAW "Transmission module B00F raw value. Request 7E1 22 B00F.";
+CM_ SG_ 2025 TCM_B011_RAW "Transmission module B011 raw value. Request 7E1 22 B011.";
+CM_ SG_ 2025 TCM_B019_RAW "Transmission module B019 raw value. Request 7E1 22 B019.";
+CM_ SG_ 2025 TCM_B021_RAW "Transmission read B021, raw. Request 7E1 22 B021, unverified in source.";
+CM_ SG_ 2025 TCM_B042_RAW "Transmission module B042 raw value. Request 7E1 22 B042.";
+CM_ SG_ 2025 TCM_B043_RAW "Transmission module B043 raw value. Request 7E1 22 B043.";
+CM_ SG_ 2025 TCM_B048_RAW "Transmission module B048 raw value. Request 7E1 22 B048.";
+CM_ SG_ 2025 TCM_B056_RAW "Transmission module B056 raw value. Request 7E1 22 B056.";
+CM_ SG_ 2025 TCM_B05C_RAW "Transmission read B05C, raw. Request 7E1 22 B05C.";
+CM_ SG_ 2025 ATF_T_ECU_10472701_11194479 "Transmission fluid temperature, ECU 10472701 and 11194479. Request 7E1 22 B423, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/MG-MG7";
+BA_ "SignalIgnore" SG_ 2024 R 1;
+BA_ "SignalIgnore" SG_ 2024 S 1;
+BA_ "VFrameFormat" BO_ 2024 0;
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+BA_ "SignalIgnore" SG_ 2025 R 1;
+BA_ "SignalIgnore" SG_ 2025 S 1;
+BA_ "VFrameFormat" BO_ 2025 0;
+BA_ "TransportProtocolType" BO_ 2025 "ISOTP";
+SG_MUL_VAL_ 2024 R S 98-98;
+SG_MUL_VAL_ 2024 ECM_B001_RAW_7E0_B001 R 45057-45057;
+SG_MUL_VAL_ 2024 ECM_B003_RAW_7E0_B003 R 45059-45059;
+SG_MUL_VAL_ 2024 ECM_B009_RAW_7E0_B009 R 45065-45065;
+SG_MUL_VAL_ 2024 ECM_B010_RAW_7E0_B010 R 45072-45072;
+SG_MUL_VAL_ 2024 ECM_B011_RAW_7E0_B011 R 45073-45073;
+SG_MUL_VAL_ 2024 ECM_B019_RAW_7E0_B019 R 45081-45081;
+SG_MUL_VAL_ 2024 ECM_B021_RAW R 45089-45089;
+SG_MUL_VAL_ 2024 ECM_B029_RAW_7E0_B029 R 45097-45097;
+SG_MUL_VAL_ 2024 EO_T R 45108-45108;
+SG_MUL_VAL_ 2024 EOP R 45110-45110;
+SG_MUL_VAL_ 2024 ECM_B041_RAW R 45121-45121;
+SG_MUL_VAL_ 2024 ECM_B042_RAW R 45122-45122;
+SG_MUL_VAL_ 2024 ECM_B045_RAW_7E0_B045 R 45125-45125;
+SG_MUL_VAL_ 2024 ECM_B046_RAW R 45126-45126;
+SG_MUL_VAL_ 2024 ECM_B061_RAW_7E0_B061 R 45153-45153;
+SG_MUL_VAL_ 2024 ECM_B0B3_RAW R 45235-45235;
+SG_MUL_VAL_ 2024 ECM_B110_RAW_7E0_B110 R 45328-45328;
+SG_MUL_VAL_ 2024 ECM_B111_RAW_7E0_B111 R 45329-45329;
+SG_MUL_VAL_ 2024 ECM_B115_RAW R 45333-45333;
+SG_MUL_VAL_ 2024 KNOCK_SNS_V R 45376-45376;
+SG_MUL_VAL_ 2024 MISFIRES_C1 R 45379-45379;
+SG_MUL_VAL_ 2024 MISFIRES_C2 R 45380-45380;
+SG_MUL_VAL_ 2024 MISFIRES_C3 R 45381-45381;
+SG_MUL_VAL_ 2024 MISFIRES_C4 R 45382-45382;
+SG_MUL_VAL_ 2025 R S 98-98;
+SG_MUL_VAL_ 2025 ATF_T_ECU_10513229 R 6464-6464;
+SG_MUL_VAL_ 2025 TCM_B001_RAW R 45057-45057;
+SG_MUL_VAL_ 2025 TCM_B003_RAW R 45059-45059;
+SG_MUL_VAL_ 2025 TCM_B009_RAW R 45065-45065;
+SG_MUL_VAL_ 2025 TCM_B00F_RAW R 45071-45071;
+SG_MUL_VAL_ 2025 TCM_B011_RAW R 45073-45073;
+SG_MUL_VAL_ 2025 TCM_B019_RAW R 45081-45081;
+SG_MUL_VAL_ 2025 TCM_B021_RAW R 45089-45089;
+SG_MUL_VAL_ 2025 TCM_B042_RAW R 45122-45122;
+SG_MUL_VAL_ 2025 TCM_B043_RAW R 45123-45123;
+SG_MUL_VAL_ 2025 TCM_B048_RAW R 45128-45128;
+SG_MUL_VAL_ 2025 TCM_B056_RAW R 45142-45142;
+SG_MUL_VAL_ 2025 TCM_B05C_RAW R 45148-45148;
+SG_MUL_VAL_ 2025 ATF_T_ECU_10472701_11194479 R 46115-46115;

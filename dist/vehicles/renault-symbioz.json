@@ -1,0 +1,11 @@
+{
+"key":"renault-symbioz",
+"make":"Renault",
+"model":"Symbioz",
+"years":[2025],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/renault-symbioz/renault-symbioz-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/renault-symbioz/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":13,"requests":966,"signals":1486,"signals_obd2":8,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Renault-Symbioz","commit":"81d775cd27cf4bb54e029aa8cf271b1b093b8a7c","license":"CC-BY-SA-4.0"}]
+}

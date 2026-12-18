@@ -1,0 +1,11 @@
+{
+"key":"fiat-bravo",
+"make":"Fiat",
+"model":"Bravo",
+"years":[2010,2013],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2013":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0114","0115","011C","0121"]},"request_ids_by_year":{"2013":[]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/fiat-bravo/fiat-bravo-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/fiat-bravo/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":1,"requests":31,"signals":31,"signals_obd2":0,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/FIAT-Bravo","commit":"cefb82917835f741cd98083439ae5d0939e5ef0a","license":"CC-BY-SA-4.0"}]
+}

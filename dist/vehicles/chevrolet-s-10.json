@@ -1,0 +1,11 @@
+{
+"key":"chevrolet-s-10",
+"make":"Chevrolet",
+"model":"S-10",
+"years":[2018],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2018":["0101","0102","0104","0105","010B","010C","010D","010F","0110","011C","011F","0121","0123","012C","012D","012F","0130","0131","0133","0141","0142","0146","0149","014A","014F","0168","017F"]},"request_ids_by_year":{"2018":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/chevrolet-s-10/chevrolet-s-10-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/chevrolet-s-10/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":5,"requests":107,"signals":107,"signals_obd2":0,"signals_verified":62,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Chevrolet-S-10","commit":"f13c15f071e7dee5f1f2215918b2c3b33f8f2889","license":"CC-BY-SA-4.0"}]
+}

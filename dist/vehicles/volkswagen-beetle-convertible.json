@@ -1,0 +1,11 @@
+{
+"key":"volkswagen-beetle-convertible",
+"make":"Volkswagen",
+"model":"Beetle Convertible",
+"years":[2014,2015],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2014":["0101","0104","0105","010B","010C","010D","010F","0110","0111","0113","011C","011F","0121","0123","0124","012C","012D","0130","0131","0133","0141","0142","0143","0145","0146","0149","014A","014C","014F"]},"request_ids_by_year":{"2014":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/volkswagen-beetle-convertible/volkswagen-beetle-convertible-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/volkswagen-beetle-convertible/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":3,"requests":1059,"signals":1078,"signals_obd2":17,"signals_verified":89,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Volkswagen-Beetle-Convertible","commit":"de817b9b87f6a8a27bbdd34d3dd30b68b7591940","license":"CC-BY-SA-4.0"}]
+}

@@ -1,0 +1,205 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1909 ECU_775: 9 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TP_FR m6304 : 71|8@0+ (0.025,0) [0|6.35] "bar" Vector__XXX
+ SG_ TP_FL m6305 : 71|8@0+ (0.025,0) [0|6.35] "bar" Vector__XXX
+ SG_ TP_RL m6306 : 71|8@0+ (0.025,0) [0|6.35] "bar" Vector__XXX
+ SG_ TP_RR m6307 : 71|8@0+ (0.025,0) [0|6.35] "bar" Vector__XXX
+
+BO_ 1914 ECU_77A: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ SSB_V m10759 : 31|16@0+ (0.001,4) [4|69.535] "V" Vector__XXX
+ SG_ SSB_SENSOR_T m10762 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ SSB_T m10763 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ SSB_SOC m10764 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ SSB_R m10766 : 31|8@0+ (0.2,0) [0|51] "mOhm" Vector__XXX
+ SG_ SSB_AH m10767 : 31|8@0+ (1,0) [0|255] "Ah" Vector__XXX
+ SG_ SSB_V_REST m10768 : 31|8@0+ (0.1,9) [9|34.5] "V" Vector__XXX
+
+BO_ 1919 ECU_77F: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CRASH_CNT_DRVR m9044 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRASH_CNT_PSNGR m9045 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRASH_CNT_REAR m9046 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRASH_CNT_ROLL m9047 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1968 ECU_7B0: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ WNDSHLD_TEMP m10180 : 31|8@0+ (0.576,-38.8) [-38.8|108.08] "degC" Vector__XXX
+
+BO_ 2024 UDS_Engine_7E8: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ OIL_LEVEL m4538 : 31|16@0+ (0.0004,0) [0|26.214] "centimeters" Vector__XXX
+ SG_ EOT_ECM m4541 : 31|16@0+ (0.1,-273.1) [-59.9|149.9] "degC" Vector__XXX
+ SG_ EOT m4542 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+
+BO_ 2025 UDS_Transmission_7E9: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DRIVE_TIME m770 : 31|16@0+ (0.25,0) [0|16383.75] "h" Vector__XXX
+ SG_ DRIVE_TIME_ECO m771 : 31|8@0+ (0.4,0) [0|102] "%" Vector__XXX
+ SG_ DRIVE_TIME_SPORT m772 : 31|8@0+ (0.4,0) [0|102] "%" Vector__XXX
+ SG_ DRIVE_TIME_MANUAL m773 : 31|8@0+ (0.4,0) [0|102] "%" Vector__XXX
+ SG_ GEAR_SHFT m8463 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TIRE_FL_SPD m11035 : 31|16@0+ (0.1,0) [0|6553.5] "km/h" Vector__XXX
+ SG_ TIRE_FR_SPD m11036 : 31|16@0+ (0.1,0) [0|6553.5] "km/h" Vector__XXX
+ SG_ TIRE_RL_SPD m11037 : 31|16@0+ (0.1,0) [0|6553.5] "km/h" Vector__XXX
+ SG_ TIRE_RR_SPD m11038 : 31|16@0+ (0.1,0) [0|6553.5] "km/h" Vector__XXX
+
+
+CM_ "UDS DBC for Porsche Cayenne. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Porsche-Cayenne (CC BY-SA 4.0).";
+CM_ BO_ 1909 "UDS responses from ECU (request ID 70B). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1909 TP_FR "Front right tire pressure. Request 70B 22 18A0.";
+CM_ SG_ 1909 TP_FL "Front left tire pressure. Request 70B 22 18A1.";
+CM_ SG_ 1909 TP_RL "Rear left tire pressure. Request 70B 22 18A2.";
+CM_ SG_ 1909 TP_RR "Rear right tire pressure. Request 70B 22 18A3.";
+CM_ BO_ 1914 "UDS responses from ECU (request ID 710). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1914 SSB_V "Start/stop battery voltage. Request 710 22 2A07, model years <=2010 or >=2019.";
+CM_ SG_ 1914 SSB_SENSOR_T "Start/stop battery sensor temperature. Request 710 22 2A0A, model years <=2010 or >=2019.";
+CM_ SG_ 1914 SSB_T "Start/stop battery sensor temperature. Request 710 22 2A0B, model years <=2010 or >=2019.";
+CM_ SG_ 1914 SSB_SOC "Start/stop battery state of charge. Request 710 22 2A0C, model years <=2010 or >=2019.";
+CM_ SG_ 1914 SSB_R "Start/stop battery resistance. Request 710 22 2A0E, model years <=2010 or >=2019.";
+CM_ SG_ 1914 SSB_AH "Start/stop battery charge. Request 710 22 2A0F, model years <=2010 or >=2019.";
+CM_ SG_ 1914 SSB_V_REST "Start/stop battery voltage (at rest). Request 710 22 2A10, model years <=2010 or >=2019.";
+CM_ BO_ 1919 "UDS responses from ECU (request ID 715). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1919 CRASH_CNT_DRVR "Crashes, driver side. Request 715 22 2354.";
+CM_ SG_ 1919 CRASH_CNT_PSNGR "Crashes, passenger side. Request 715 22 2355.";
+CM_ SG_ 1919 CRASH_CNT_REAR "Crashes, rear. Request 715 22 2356.";
+CM_ SG_ 1919 CRASH_CNT_ROLL "Crashes, rollover. Request 715 22 2357.";
+CM_ BO_ 1968 "UDS responses from ECU (request ID 746). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1968 WNDSHLD_TEMP "Windshield temperature. Request 746 22 27C4, model years <=2010 or >=2019.";
+CM_ BO_ 2024 "UDS responses from Engine (request ID 7E0). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2024 OIL_LEVEL "Oil level. Request 7E0 22 11BA.";
+CM_ SG_ 2024 EOT_ECM "Engine oil temperature. Request 7E0 22 11BD.";
+CM_ SG_ 2024 EOT "Engine oil temperature. Scaling is unknown, needs further validation. Request 7E0 22 11BE.";
+CM_ BO_ 2025 "UDS responses from Transmission (request ID 7E1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2025 DRIVE_TIME "Total drive time. Request 7E1 22 0302, model years <=2010 or >=2019.";
+CM_ SG_ 2025 DRIVE_TIME_ECO "Driving time (eco). Value may be wrong, needs more validation. Proportion of time spent driving in eco mode. Request 7E1 22 0303, model years <=2010 or >=2019.";
+CM_ SG_ 2025 DRIVE_TIME_SPORT "Driving time (sport). Value may be wrong, needs more validation. Proportion of time spent driving in sport mode. Request 7E1 22 0304, model years <=2010 or >=2019.";
+CM_ SG_ 2025 DRIVE_TIME_MANUAL "Driving time (manual). Value may be wrong, needs more validation. Proportion of time spent driving in manual mode. Request 7E1 22 0305, model years <=2010 or >=2019.";
+CM_ SG_ 2025 GEAR_SHFT "Shift gear. Request 7E1 22 210F.";
+CM_ SG_ 2025 TIRE_FL_SPD "Front left wheel speed. Request 7E1 22 2B1B, model years <=2010 or >=2019.";
+CM_ SG_ 2025 TIRE_FR_SPD "Front right wheel speed. Request 7E1 22 2B1C, model years <=2010 or >=2019.";
+CM_ SG_ 2025 TIRE_RL_SPD "Rear left wheel speed. Request 7E1 22 2B1D, model years <=2010 or >=2019.";
+CM_ SG_ 2025 TIRE_RR_SPD "Rear right wheel speed. Request 7E1 22 2B1E, model years <=2010 or >=2019.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Porsche-Cayenne";
+BA_ "SignalIgnore" SG_ 1909 R 1;
+BA_ "SignalIgnore" SG_ 1909 S 1;
+BA_ "VFrameFormat" BO_ 1909 0;
+BA_ "TransportProtocolType" BO_ 1909 "ISOTP";
+BA_ "SignalIgnore" SG_ 1914 R 1;
+BA_ "SignalIgnore" SG_ 1914 S 1;
+BA_ "VFrameFormat" BO_ 1914 0;
+BA_ "TransportProtocolType" BO_ 1914 "ISOTP";
+BA_ "SignalIgnore" SG_ 1919 R 1;
+BA_ "SignalIgnore" SG_ 1919 S 1;
+BA_ "VFrameFormat" BO_ 1919 0;
+BA_ "TransportProtocolType" BO_ 1919 "ISOTP";
+BA_ "SignalIgnore" SG_ 1968 R 1;
+BA_ "SignalIgnore" SG_ 1968 S 1;
+BA_ "VFrameFormat" BO_ 1968 0;
+BA_ "TransportProtocolType" BO_ 1968 "ISOTP";
+BA_ "SignalIgnore" SG_ 2024 R 1;
+BA_ "SignalIgnore" SG_ 2024 S 1;
+BA_ "VFrameFormat" BO_ 2024 0;
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+BA_ "SignalIgnore" SG_ 2025 R 1;
+BA_ "SignalIgnore" SG_ 2025 S 1;
+BA_ "VFrameFormat" BO_ 2025 0;
+BA_ "TransportProtocolType" BO_ 2025 "ISOTP";
+VAL_ 2025 GEAR_SHFT 1 "REVERSE" 2 "PARK" 3 "DRIVE" ;
+SG_MUL_VAL_ 1909 R S 98-98;
+SG_MUL_VAL_ 1909 TP_FR R 6304-6304;
+SG_MUL_VAL_ 1909 TP_FL R 6305-6305;
+SG_MUL_VAL_ 1909 TP_RL R 6306-6306;
+SG_MUL_VAL_ 1909 TP_RR R 6307-6307;
+SG_MUL_VAL_ 1914 R S 98-98;
+SG_MUL_VAL_ 1914 SSB_V R 10759-10759;
+SG_MUL_VAL_ 1914 SSB_SENSOR_T R 10762-10762;
+SG_MUL_VAL_ 1914 SSB_T R 10763-10763;
+SG_MUL_VAL_ 1914 SSB_SOC R 10764-10764;
+SG_MUL_VAL_ 1914 SSB_R R 10766-10766;
+SG_MUL_VAL_ 1914 SSB_AH R 10767-10767;
+SG_MUL_VAL_ 1914 SSB_V_REST R 10768-10768;
+SG_MUL_VAL_ 1919 R S 98-98;
+SG_MUL_VAL_ 1919 CRASH_CNT_DRVR R 9044-9044;
+SG_MUL_VAL_ 1919 CRASH_CNT_PSNGR R 9045-9045;
+SG_MUL_VAL_ 1919 CRASH_CNT_REAR R 9046-9046;
+SG_MUL_VAL_ 1919 CRASH_CNT_ROLL R 9047-9047;
+SG_MUL_VAL_ 1968 R S 98-98;
+SG_MUL_VAL_ 1968 WNDSHLD_TEMP R 10180-10180;
+SG_MUL_VAL_ 2024 R S 98-98;
+SG_MUL_VAL_ 2024 OIL_LEVEL R 4538-4538;
+SG_MUL_VAL_ 2024 EOT_ECM R 4541-4541;
+SG_MUL_VAL_ 2024 EOT R 4542-4542;
+SG_MUL_VAL_ 2025 R S 98-98;
+SG_MUL_VAL_ 2025 DRIVE_TIME R 770-770;
+SG_MUL_VAL_ 2025 DRIVE_TIME_ECO R 771-771;
+SG_MUL_VAL_ 2025 DRIVE_TIME_SPORT R 772-772;
+SG_MUL_VAL_ 2025 DRIVE_TIME_MANUAL R 773-773;
+SG_MUL_VAL_ 2025 GEAR_SHFT R 8463-8463;
+SG_MUL_VAL_ 2025 TIRE_FL_SPD R 11035-11035;
+SG_MUL_VAL_ 2025 TIRE_FR_SPD R 11036-11036;
+SG_MUL_VAL_ 2025 TIRE_RL_SPD R 11037-11037;
+SG_MUL_VAL_ 2025 TIRE_RR_SPD R 11038-11038;

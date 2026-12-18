@@ -1,0 +1,11 @@
+{
+"key":"omoda-omoda-5-ev",
+"make":"Omoda",
+"model":"Omoda 5 EV",
+"years":[2024,2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2024":["0101","0104","0105","010C","010D","0121","0131","0141","0142","0149"],"2025":["0101","0104","0105","010C","010D","0121","0131","0141","0142","0149"]},"request_ids_by_year":{"2024":["7DF"],"2025":["7DF"]}},
+"uds":null,
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Omoda-Omoda-5-EV","commit":"bd6442be933a9cdc4ea0c06406a6e3872e76b601","license":"CC-BY-SA-4.0"}]
+}

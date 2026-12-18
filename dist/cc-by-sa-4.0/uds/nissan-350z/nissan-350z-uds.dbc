@@ -1,0 +1,203 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1888 ECU_760: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ APP m4373 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ ABS_STEER_ANG m4616 : 31|16@0- (0.1,0) [-3276.8|3276.7] "deg" Vector__XXX
+ SG_ BRAKE_MC_P m4617 : 31|16@0- (1,0) [-32768|32767] "" Vector__XXX
+
+BO_ 1891 ECU_763: 12 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ODO_METER m1 : 79|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+
+BO_ 2024 UDS_ECU_7E8: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ IGN_TIM_ADVANCE m4362 : 31|8@0+ (-1,110) [-145|110] "deg" Vector__XXX
+ SG_ EVAP_PURGE_DUTY m4368 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ FUEL_T m4369 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ VARIABLE_VLV_TIM_OIL_T m4383 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ F_RAT_ADJ_B1 m4387 : 31|8@0+ (1,-100) [-100|155] "%" Vector__XXX
+ SG_ AF_ADJ_B2 m4388 : 31|8@0+ (1,-100) [-100|155] "%" Vector__XXX
+ SG_ CAM_ADV_ANG_B1 m4405 : 31|8@0+ (0.5,-64) [-64|63.5] "deg" Vector__XXX
+ SG_ CAM_ADV_B2 m4407 : 31|8@0+ (0.5,-64) [-64|63.5] "deg" Vector__XXX
+ SG_ CAM_VLV_DUTY_B1 m4408 : 31|8@0+ (0.390625,0) [0|99.609375] "%" Vector__XXX
+ SG_ CAM_DUTY_B2 m4409 : 31|8@0+ (0.390625,0) [0|99.609375] "%" Vector__XXX
+ SG_ CURRENT_RPM m4609 : 31|16@0+ (12.5,0) [0|819187.5] "rpm" Vector__XXX
+ SG_ MAF_VOLTS_B1 m4612 : 31|16@0+ (0.005,0) [0|327.675] "V" Vector__XXX
+ SG_ MAF_V_B2 m4613 : 31|16@0+ (0.005,0) [0|327.675] "V" Vector__XXX
+ SG_ FUEL_BASE_WIDTH m4616 : 31|16@0+ (0.00048828125,0) [0|31.999511719] "ms" Vector__XXX
+ SG_ MAF m4617 : 31|16@0+ (0.01,0) [0|655.35] "g/s" Vector__XXX
+ SG_ BRAKE_SWITCH m4869 : 26|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ AC_COMP m4871 : 30|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ IDLE_CTRL_MODE m4871 : 25|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ COOLING_FAN_LOW m4883 : 26|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ COOLING_FAN_HIGH m4883 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 2025 UDS_ECU_7E9: 28 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ OUTPUT_SPD m1 : 63|16@0+ (1,0) [0|65535] "rpm" Vector__XXX
+ SG_ TURBINE_SPD m1 : 79|16@0+ (1,0) [0|65535] "rpm" Vector__XXX
+ SG_ TQ_CONV_SLIP m1 : 143|16@0- (1,0) [-32768|32767] "rpm" Vector__XXX
+ SG_ ATF_T_VAR_1 m1 : 175|8@0+ (1.8,-67) [-67|392] "degF" Vector__XXX
+ SG_ ATF_T_VAR_2 m1 : 183|8@0+ (1.8,-67) [-67|392] "degF" Vector__XXX
+ SG_ TRANS_B m16 : 23|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TRANS_WORK_HOURS m16 : 55|16@0+ (0.166666666667,0) [0|10922.5] "h" Vector__XXX
+ SG_ TRANS m16 : 87|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TRANS_WORK_HOURS_WARM_ENG m16 : 215|16@0+ (0.166666666667,0) [0|10922.5] "h" Vector__XXX
+
+
+CM_ "UDS DBC for Nissan 350Z. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Nissan-350Z (CC BY-SA 4.0).";
+CM_ BO_ 1888 "UDS responses from ECU (request ID 740). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1888 APP "Accelerator pedal position. Request 740 22 1115, unverified in source.";
+CM_ SG_ 1888 ABS_STEER_ANG "Anti-lock brake steering angle. Request 740 22 1208, unverified in source.";
+CM_ SG_ 1888 BRAKE_MC_P "Brake master cylinder pressure count. Request 740 22 1209, unverified in source.";
+CM_ BO_ 1891 "UDS responses from ECU (request ID 743). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1891 ODO_METER "Odometer, meter group 1. Request 743 21 01, unverified in source.";
+CM_ BO_ 2024 "UDS responses from ECU (request ID 7E0). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2024 IGN_TIM_ADVANCE "Ignition timing advance. Request 7E0 22 110A, unverified in source.";
+CM_ SG_ 2024 EVAP_PURGE_DUTY "EVAP purge duty. Request 7E0 22 1110, unverified in source.";
+CM_ SG_ 2024 FUEL_T "Fuel temperature. Request 7E0 22 1111, unverified in source.";
+CM_ SG_ 2024 VARIABLE_VLV_TIM_OIL_T "Variable valve timing oil temperature. Request 7E0 22 111F, unverified in source.";
+CM_ SG_ 2024 F_RAT_ADJ_B1 "A/F ratio adj, B1. Request 7E0 22 1123, unverified in source.";
+CM_ SG_ 2024 AF_ADJ_B2 "Air/fuel ratio adjustment, bank 2. Request 7E0 22 1124, unverified in source.";
+CM_ SG_ 2024 CAM_ADV_ANG_B1 "Camshaft adv angle, B1. Request 7E0 22 1135, unverified in source.";
+CM_ SG_ 2024 CAM_ADV_B2 "Intake camshaft advance, bank 2. Request 7E0 22 1137, unverified in source.";
+CM_ SG_ 2024 CAM_VLV_DUTY_B1 "Camshaft valve duty, B1. Request 7E0 22 1138, unverified in source.";
+CM_ SG_ 2024 CAM_DUTY_B2 "Intake valve timing solenoid duty, bank 2. Request 7E0 22 1139, unverified in source.";
+CM_ SG_ 2024 CURRENT_RPM "Current engine speed. Request 7E0 22 1201, unverified in source.";
+CM_ SG_ 2024 MAF_VOLTS_B1 "Mass air flow volts, B1. Request 7E0 22 1204, unverified in source.";
+CM_ SG_ 2024 MAF_V_B2 "Mass air flow sensor voltage, bank 2. Request 7E0 22 1205, unverified in source.";
+CM_ SG_ 2024 FUEL_BASE_WIDTH "Fuel base pulse width. Request 7E0 22 1208, unverified in source.";
+CM_ SG_ 2024 MAF "Mass air flow. Request 7E0 22 1209, unverified in source.";
+CM_ SG_ 2024 BRAKE_SWITCH "Brake switch. Request 7E0 22 1305, unverified in source.";
+CM_ SG_ 2024 AC_COMP "Air conditioning compressor. Request 7E0 22 1307, unverified in source.";
+CM_ SG_ 2024 IDLE_CTRL_MODE "Idle control mode. Request 7E0 22 1307, unverified in source.";
+CM_ SG_ 2024 COOLING_FAN_LOW "Cooling fan low. Request 7E0 22 1313, unverified in source.";
+CM_ SG_ 2024 COOLING_FAN_HIGH "Cooling fan high. Request 7E0 22 1313, unverified in source.";
+CM_ BO_ 2025 "UDS responses from ECU (request ID 7E1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2025 OUTPUT_SPD "Output speed. Request 7E1 21 01, unverified in source.";
+CM_ SG_ 2025 TURBINE_SPD "Turbine speed. Request 7E1 21 01, unverified in source.";
+CM_ SG_ 2025 TQ_CONV_SLIP "Torque converter slip. Request 7E1 21 01, unverified in source.";
+CM_ SG_ 2025 ATF_T_VAR_1 "Transmission fluid temperature, variant 1. Request 7E1 21 01, unverified in source.";
+CM_ SG_ 2025 ATF_T_VAR_2 "Transmission fluid temperature, variant 2. Request 7E1 21 01, unverified in source.";
+CM_ SG_ 2025 TRANS_B "Transmission-B. Request 7E1 21 10, unverified in source.";
+CM_ SG_ 2025 TRANS_WORK_HOURS "Transmission work hours. Request 7E1 21 10, unverified in source.";
+CM_ SG_ 2025 TRANS "Transmission-A. Request 7E1 21 10, unverified in source.";
+CM_ SG_ 2025 TRANS_WORK_HOURS_WARM_ENG "Transmission work hours warm engine. Request 7E1 21 10, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Nissan-350Z";
+BA_ "SignalIgnore" SG_ 1888 R 1;
+BA_ "SignalIgnore" SG_ 1888 S 1;
+BA_ "VFrameFormat" BO_ 1888 0;
+BA_ "TransportProtocolType" BO_ 1888 "ISOTP";
+BA_ "SignalIgnore" SG_ 1891 R21 1;
+BA_ "SignalIgnore" SG_ 1891 S 1;
+BA_ "VFrameFormat" BO_ 1891 0;
+BA_ "TransportProtocolType" BO_ 1891 "ISOTP";
+BA_ "SignalIgnore" SG_ 2024 R 1;
+BA_ "SignalIgnore" SG_ 2024 S 1;
+BA_ "VFrameFormat" BO_ 2024 0;
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+BA_ "SignalIgnore" SG_ 2025 R21 1;
+BA_ "SignalIgnore" SG_ 2025 S 1;
+BA_ "VFrameFormat" BO_ 2025 0;
+BA_ "TransportProtocolType" BO_ 2025 "ISOTP";
+VAL_ 2024 AC_COMP 0 "Off" 1 "On" ;
+VAL_ 2024 IDLE_CTRL_MODE 0 "Off" 1 "On" ;
+VAL_ 2024 COOLING_FAN_LOW 0 "Off" 1 "On" ;
+VAL_ 2024 COOLING_FAN_HIGH 0 "Off" 1 "On" ;
+SG_MUL_VAL_ 1888 R S 98-98;
+SG_MUL_VAL_ 1888 APP R 4373-4373;
+SG_MUL_VAL_ 1888 ABS_STEER_ANG R 4616-4616;
+SG_MUL_VAL_ 1888 BRAKE_MC_P R 4617-4617;
+SG_MUL_VAL_ 1891 R21 S 97-97;
+SG_MUL_VAL_ 1891 ODO_METER R21 1-1;
+SG_MUL_VAL_ 2024 R S 98-98;
+SG_MUL_VAL_ 2024 IGN_TIM_ADVANCE R 4362-4362;
+SG_MUL_VAL_ 2024 EVAP_PURGE_DUTY R 4368-4368;
+SG_MUL_VAL_ 2024 FUEL_T R 4369-4369;
+SG_MUL_VAL_ 2024 VARIABLE_VLV_TIM_OIL_T R 4383-4383;
+SG_MUL_VAL_ 2024 F_RAT_ADJ_B1 R 4387-4387;
+SG_MUL_VAL_ 2024 AF_ADJ_B2 R 4388-4388;
+SG_MUL_VAL_ 2024 CAM_ADV_ANG_B1 R 4405-4405;
+SG_MUL_VAL_ 2024 CAM_ADV_B2 R 4407-4407;
+SG_MUL_VAL_ 2024 CAM_VLV_DUTY_B1 R 4408-4408;
+SG_MUL_VAL_ 2024 CAM_DUTY_B2 R 4409-4409;
+SG_MUL_VAL_ 2024 CURRENT_RPM R 4609-4609;
+SG_MUL_VAL_ 2024 MAF_VOLTS_B1 R 4612-4612;
+SG_MUL_VAL_ 2024 MAF_V_B2 R 4613-4613;
+SG_MUL_VAL_ 2024 FUEL_BASE_WIDTH R 4616-4616;
+SG_MUL_VAL_ 2024 MAF R 4617-4617;
+SG_MUL_VAL_ 2024 BRAKE_SWITCH R 4869-4869;
+SG_MUL_VAL_ 2024 AC_COMP R 4871-4871;
+SG_MUL_VAL_ 2024 IDLE_CTRL_MODE R 4871-4871;
+SG_MUL_VAL_ 2024 COOLING_FAN_LOW R 4883-4883;
+SG_MUL_VAL_ 2024 COOLING_FAN_HIGH R 4883-4883;
+SG_MUL_VAL_ 2025 R21 S 97-97;
+SG_MUL_VAL_ 2025 OUTPUT_SPD R21 1-1;
+SG_MUL_VAL_ 2025 TURBINE_SPD R21 1-1;
+SG_MUL_VAL_ 2025 TQ_CONV_SLIP R21 1-1;
+SG_MUL_VAL_ 2025 ATF_T_VAR_1 R21 1-1;
+SG_MUL_VAL_ 2025 ATF_T_VAR_2 R21 1-1;
+SG_MUL_VAL_ 2025 TRANS_B R21 16-16;
+SG_MUL_VAL_ 2025 TRANS_WORK_HOURS R21 16-16;
+SG_MUL_VAL_ 2025 TRANS R21 16-16;
+SG_MUL_VAL_ 2025 TRANS_WORK_HOURS_WARM_ENG R21 16-16;

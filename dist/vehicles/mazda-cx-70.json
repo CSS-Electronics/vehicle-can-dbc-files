@@ -1,0 +1,11 @@
+{
+"key":"mazda-cx-70",
+"make":"Mazda",
+"model":"CX-70",
+"years":[2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2025":["0101","0102","0103","0104","0105","0106","0107","010A","010B","010C","010D","010E","010F","0110","0111","0113","0114","0115","011C","011F","0121","0123","012C","012E","012F","0130","0131","0132","0133","0134","013C","0141","0142","0143","0144","0149","015B","01A6"]},"request_ids_by_year":{"2025":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mazda-cx-70/mazda-cx-70-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/mazda-cx-70/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":6,"requests":99,"signals":89,"signals_obd2":26,"signals_verified":58,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Mazda-CX-70","commit":"af23d58094d3fda2599a4820b7f28a1f9b8db9ec","license":"CC-BY-SA-4.0"}]
+}

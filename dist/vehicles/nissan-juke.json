@@ -1,0 +1,11 @@
+{
+"key":"nissan-juke",
+"make":"Nissan",
+"model":"Juke",
+"years":[2012,2016,2018],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2012":["0101","0103","0104","0105","0106","0107","010C","010D","010E","0110","0111","0113","0115","011C","011F","0121","0124","012E","012F","0130","0131","0132","0133","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","014D","014E","0151","015B","0168","016D","019A"]},"request_ids_by_year":{"2012":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/nissan-juke/nissan-juke-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/nissan-juke/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":10,"requests":179,"signals":287,"signals_obd2":0,"signals_verified":108,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Nissan-Juke","commit":"4ec4ccab8515a094eedb58ec40345b1b746d7049","license":"CC-BY-SA-4.0"}]
+}

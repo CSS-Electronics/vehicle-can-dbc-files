@@ -1,0 +1,495 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 2564485377 UDS_ECU_18DAF101: 212 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CEL_V_A1 m8232 : 247|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A2 m8232 : 263|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A3 m8232 : 279|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A4 m8232 : 295|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A5 m8232 : 311|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A6 m8232 : 327|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A7 m8232 : 343|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A8 m8232 : 359|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A9 m8232 : 375|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A10 m8232 : 391|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A11 m8232 : 407|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A12 m8232 : 423|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A13 m8232 : 439|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A14 m8232 : 455|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A15 m8232 : 471|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A16 m8232 : 487|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A17 m8232 : 503|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A18 m8232 : 519|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A19 m8232 : 535|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A20 m8232 : 551|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A21 m8232 : 567|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A22 m8232 : 583|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A23 m8232 : 599|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A24 m8232 : 615|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A25 m8232 : 631|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A26 m8232 : 647|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A27 m8232 : 663|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A28 m8232 : 679|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A29 m8232 : 695|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A30 m8232 : 711|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A31 m8232 : 727|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A32 m8232 : 743|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A33 m8232 : 759|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A34 m8232 : 775|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A35 m8232 : 791|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A36 m8232 : 807|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A37 m8232 : 823|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A38 m8232 : 839|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A39 m8232 : 855|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A40 m8232 : 871|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A41 m8232 : 887|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A42 m8232 : 903|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A43 m8232 : 919|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A44 m8232 : 935|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A45 m8232 : 951|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A46 m8232 : 967|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A47 m8232 : 983|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A48 m8232 : 999|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A49 m8232 : 1015|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A50 m8232 : 1031|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A51 m8232 : 1047|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A52 m8232 : 1063|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A53 m8232 : 1079|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A54 m8232 : 1095|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A55 m8232 : 1111|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A56 m8232 : 1127|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A57 m8232 : 1143|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A58 m8232 : 1159|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A59 m8232 : 1175|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A60 m8232 : 1191|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A61 m8232 : 1207|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A62 m8232 : 1223|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A63 m8232 : 1239|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A64 m8232 : 1255|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A65 m8232 : 1271|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A66 m8232 : 1287|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A67 m8232 : 1303|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A68 m8232 : 1319|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A69 m8232 : 1335|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A70 m8232 : 1351|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A71 m8232 : 1367|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A72 m8232 : 1383|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A73 m8232 : 1399|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A74 m8232 : 1415|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A75 m8232 : 1431|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A76 m8232 : 1447|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A77 m8232 : 1463|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A78 m8232 : 1479|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A79 m8232 : 1495|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A80 m8232 : 1511|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A81 m8232 : 1527|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A82 m8232 : 1543|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A83 m8232 : 1559|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ CEL_V_A84 m8232 : 1575|16@0+ (0.2,0) [0|13107] "mV" Vector__XXX
+ SG_ SOC m8234 : 431|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ HVB_C_TOTAL m8234 : 487|16@0- (0.02,0) [-655.36|655.34] "A" Vector__XXX
+ SG_ HVB_V m8234 : 519|16@0+ (0.05,0) [0|3276.75] "V" Vector__XXX
+ SG_ CELL_MAX_SOC m8234 : 615|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ CELL_MIN_SOC m8234 : 631|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ AAT_CAB m8234 : 863|8@0- (1,0) [-128|127] "degC" Vector__XXX
+ SG_ AAT_OUT m8234 : 871|8@0- (1,0) [-128|127] "degC" Vector__XXX
+ SG_ HVB_CAP m8234 : 1367|16@0+ (0.01,0) [0|655.35] "Ah" Vector__XXX
+ SG_ HVB_MOD_1A_T m8236 : 503|16@0- (0.1,0) [-3276.8|3276.7] "degC" Vector__XXX
+ SG_ HVB_MOD_3A_T m8236 : 535|16@0- (0.1,0) [-3276.8|3276.7] "degC" Vector__XXX
+ SG_ ECT_1 m8236 : 1639|16@0- (0.1,0) [-3276.8|3276.7] "degC" Vector__XXX
+ SG_ ECT_2 m8236 : 1655|16@0- (0.1,0) [-3276.8|3276.7] "degC" Vector__XXX
+ SG_ ECT_3 m8236 : 1671|16@0- (0.1,0) [-3276.8|3276.7] "degC" Vector__XXX
+ SG_ ECT_4 m8236 : 1687|16@0- (0.1,0) [-3276.8|3276.7] "degC" Vector__XXX
+
+BO_ 2564485392 UDS_ECU_18DAF110: 51 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ GENERATOR m9744 : 215|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ AC_CLUTCH m9744 : 281|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ FUEL_AIR_RATIO m9745 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ AIRGAS_RATIO m9745 : 95|16@0+ (0.000448615243763,0) [0|29.4] "" Vector__XXX
+ SG_ VTEC_PSW m9746 : 193|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VTEC_SOL m9746 : 192|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ODO m9824 : 375|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ RUNTM m9824 : 399|16@0+ (1,0) [0|65535] "s" Vector__XXX
+ SG_ FUELAIR_CAR m9825 : 95|16@0+ (0.000448615243763,0) [0|29.4] "" Vector__XXX
+ SG_ KNOCK_CONTROL m9826 : 111|8@0+ (0.0078431372549,0) [0|2] "" Vector__XXX
+ SG_ VTC_DUTY m9826 : 255|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ MIS_1 m9827 : 303|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_2 m9827 : 319|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_3 m9827 : 335|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_4 m9827 : 351|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DRIVE_TM m9829 : 95|16@0+ (1,0) [0|65535] "s" Vector__XXX
+ SG_ BAT_SNS_V m9857 : 79|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ FUEL_P m9870 : 79|16@0+ (10,0) [0|655350] "kPa" Vector__XXX
+ SG_ DI_FUEL_P m9870 : 95|16@0+ (10,0) [0|655350] "kPa" Vector__XXX
+
+BO_ 2564485416 UDS_ECU_18DAF128: 19 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BRK_SW m16388 : 144|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BRK_P m16389 : 87|16@0+ (1,-25) [-25|65510] "bar" Vector__XXX
+
+BO_ 2564485418 UDS_ECU_18DAF12A: 36 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BRK_PED_STK m16897 : 119|16@0+ (0.1,0) [0|6553.5] "mm" Vector__XXX
+ SG_ BRK_FLD_P m16897 : 199|16@0+ (0.01,0) [0|655.35] "" Vector__XXX
+ SG_ MSTR_CYL_STK m16897 : 263|16@0- (0.1,0) [-3276.8|3276.7] "mm" Vector__XXX
+ SG_ SLV_CYL_STK m16897 : 279|16@0+ (0.1,0) [0|6553.5] "mm" Vector__XXX
+
+BO_ 2564485472 UDS_ECU_18DAF160: 21 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ODO_V3 m28706 : 79|24@0+ (1,0) [0|16777215] "mi" Vector__XXX
+ SG_ AAT m28712 : 155|12@0- (1,0) [-2048|140] "degF" Vector__XXX
+ SG_ FLV m28713 : 127|16@0+ (0.01,0) [0|655.35] "L" Vector__XXX
+ SG_ RANGE m28714 : 127|16@0+ (1,0) [0|65535] "km" Vector__XXX
+
+
+CM_ "UDS DBC for Honda Prelude. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Honda-Prelude (CC BY-SA 4.0).";
+CM_ BO_ 2564485377 "UDS responses from ECU (request ID 18DA01F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485377 CEL_V_A1 "Individual cell voltage A1. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A2 "Individual cell voltage A2. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A3 "Individual cell voltage A3. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A4 "Individual cell voltage A4. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A5 "Individual cell voltage A5. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A6 "Individual cell voltage A6. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A7 "Individual cell voltage A7. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A8 "Individual cell voltage A8. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A9 "Individual cell voltage A9. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A10 "Individual cell voltage A10. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A11 "Individual cell voltage A11. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A12 "Individual cell voltage A12. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A13 "Individual cell voltage A13. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A14 "Individual cell voltage A14. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A15 "Individual cell voltage A15. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A16 "Individual cell voltage A16. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A17 "Individual cell voltage A17. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A18 "Individual cell voltage A18. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A19 "Individual cell voltage A19. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A20 "Individual cell voltage A20. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A21 "Individual cell voltage A21. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A22 "Individual cell voltage A22. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A23 "Individual cell voltage A23. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A24 "Individual cell voltage A24. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A25 "Individual cell voltage A25. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A26 "Individual cell voltage A26. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A27 "Individual cell voltage A27. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A28 "Individual cell voltage A28. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A29 "Individual cell voltage A29. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A30 "Individual cell voltage A30. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A31 "Individual cell voltage A31. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A32 "Individual cell voltage A32. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A33 "Individual cell voltage A33. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A34 "Individual cell voltage A34. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A35 "Individual cell voltage A35. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A36 "Individual cell voltage A36. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A37 "Individual cell voltage A37. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A38 "Individual cell voltage A38. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A39 "Individual cell voltage A39. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A40 "Individual cell voltage A40. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A41 "Individual cell voltage A41. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A42 "Individual cell voltage A42. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A43 "Individual cell voltage A43. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A44 "Individual cell voltage A44. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A45 "Individual cell voltage A45. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A46 "Individual cell voltage A46. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A47 "Individual cell voltage A47. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A48 "Individual cell voltage A48. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A49 "Individual cell voltage A49. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A50 "Individual cell voltage A50. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A51 "Individual cell voltage A51. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A52 "Individual cell voltage A52. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A53 "Individual cell voltage A53. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A54 "Individual cell voltage A54. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A55 "Individual cell voltage A55. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A56 "Individual cell voltage A56. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A57 "Individual cell voltage A57. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A58 "Individual cell voltage A58. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A59 "Individual cell voltage A59. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A60 "Individual cell voltage A60. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A61 "Individual cell voltage A61. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A62 "Individual cell voltage A62. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A63 "Individual cell voltage A63. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A64 "Individual cell voltage A64. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A65 "Individual cell voltage A65. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A66 "Individual cell voltage A66. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A67 "Individual cell voltage A67. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A68 "Individual cell voltage A68. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A69 "Individual cell voltage A69. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A70 "Individual cell voltage A70. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A71 "Individual cell voltage A71. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A72 "Individual cell voltage A72. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A73 "Individual cell voltage A73. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A74 "Individual cell voltage A74. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A75 "Individual cell voltage A75. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A76 "Individual cell voltage A76. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A77 "Individual cell voltage A77. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A78 "Individual cell voltage A78. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A79 "Individual cell voltage A79. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A80 "Individual cell voltage A80. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A81 "Individual cell voltage A81. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A82 "Individual cell voltage A82. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A83 "Individual cell voltage A83. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 CEL_V_A84 "Individual cell voltage A84. Request 18DA01F1 22 2028, model years 2025+.";
+CM_ SG_ 2564485377 SOC "State of charge. Request 18DA01F1 22 202A, model years 2025+.";
+CM_ SG_ 2564485377 HVB_C_TOTAL "High voltage battery total current. Request 18DA01F1 22 202A, model years 2025+.";
+CM_ SG_ 2564485377 HVB_V "High voltage battery voltage. Request 18DA01F1 22 202A, model years 2025+.";
+CM_ SG_ 2564485377 CELL_MAX_SOC "High voltage battery cells, max state of charge. Request 18DA01F1 22 202A, model years 2025+.";
+CM_ SG_ 2564485377 CELL_MIN_SOC "High voltage battery cells, max state of charge. Request 18DA01F1 22 202A, model years 2025+.";
+CM_ SG_ 2564485377 AAT_CAB "Ambient air temperature, cabin. Request 18DA01F1 22 202A, model years 2025+.";
+CM_ SG_ 2564485377 AAT_OUT "Ambient air temperature, outside. Request 18DA01F1 22 202A, model years 2025+.";
+CM_ SG_ 2564485377 HVB_CAP "High voltage battery total capacity. Request 18DA01F1 22 202A, model years 2025+.";
+CM_ SG_ 2564485377 HVB_MOD_1A_T "High voltage battery module 1A temperature. Request 18DA01F1 22 202C, model years 2025+.";
+CM_ SG_ 2564485377 HVB_MOD_3A_T "High voltage battery module 3A temperature. Request 18DA01F1 22 202C, model years 2025+.";
+CM_ SG_ 2564485377 ECT_1 "Engine coolant temperature sensor 1. Request 18DA01F1 22 202C, model years 2025+.";
+CM_ SG_ 2564485377 ECT_2 "Engine coolant temperature sensor 2. Request 18DA01F1 22 202C, model years 2025+.";
+CM_ SG_ 2564485377 ECT_3 "Engine coolant temperature sensor 3. Request 18DA01F1 22 202C, model years 2025+.";
+CM_ SG_ 2564485377 ECT_4 "Engine coolant temperature sensor 4. Request 18DA01F1 22 202C, model years 2025+.";
+CM_ BO_ 2564485392 "UDS responses from ECU (request ID 18DA10F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485392 GENERATOR "Generator. Request 18DA10F1 22 2610, model years 2025+.";
+CM_ SG_ 2564485392 AC_CLUTCH "A/C clutch. Request 18DA10F1 22 2610, model years 2025+.";
+CM_ SG_ 2564485392 FUEL_AIR_RATIO "Fuel/air commanded equivalence ratio. Request 18DA10F1 22 2611, model years 2025+.";
+CM_ SG_ 2564485392 AIRGAS_RATIO "Air/gas ratio. Request 18DA10F1 22 2611, model years 2025+.";
+CM_ SG_ 2564485392 VTEC_PSW "VTEC pressure switch. Request 18DA10F1 22 2612, model years 2025+.";
+CM_ SG_ 2564485392 VTEC_SOL "VTEC solenoid valve. Request 18DA10F1 22 2612, model years 2025+.";
+CM_ SG_ 2564485392 ODO "Odometer. Request 18DA10F1 22 2660, model years 2025+.";
+CM_ SG_ 2564485392 RUNTM "Time since engine start. How long it's been since the engine started. Request 18DA10F1 22 2660, model years 2025+.";
+CM_ SG_ 2564485392 FUELAIR_CAR "Fuel/air commanded equivalence ratio. Request 18DA10F1 22 2661, model years 2025+.";
+CM_ SG_ 2564485392 KNOCK_CONTROL "Knock control. ECU's determination of fuel quality. Request 18DA10F1 22 2662, model years 2025+.";
+CM_ SG_ 2564485392 VTC_DUTY "Variable timing control duty. How long the valve is energized versus how long it's not energized, expressed as a percentage. The higher the duty percentage, the more the cam timing is advanced toward its maximum potential. Request 18DA10F1 22 2662, model years 2025+.";
+CM_ SG_ 2564485392 MIS_1 "Misfire count #1. Request 18DA10F1 22 2663, model years 2025+.";
+CM_ SG_ 2564485392 MIS_2 "Misfire count #2. Request 18DA10F1 22 2663, model years 2025+.";
+CM_ SG_ 2564485392 MIS_3 "Misfire count #3. Request 18DA10F1 22 2663, model years 2025+.";
+CM_ SG_ 2564485392 MIS_4 "Misfire count #4. Request 18DA10F1 22 2663, model years 2025+.";
+CM_ SG_ 2564485392 DRIVE_TM "Drive time since engine start. Placed by position and range, not confirmed against a standard reading. It counts up one per second from engine start and returns to 0 when the engine restarts. Layout and readings from the Civic. Request 18DA10F1 22 2665, unverified in source.";
+CM_ SG_ 2564485392 BAT_SNS_V "Battery voltage at the battery sensor. Placed by position and range, not confirmed against a standard reading. Reads 14.4-14.6 V while charging, about 0.1 V below the engine computer's module voltage. Layout and readings from the Civic. Request 18DA10F1 22 2681, unverified in source.";
+CM_ SG_ 2564485392 FUEL_P "Fuel pressure from the fuel pressure sensor. Placed by position and range, not confirmed against a standard reading. Units of 10 kPa: on a 2020, 3.4-3.8 MPa at idle and up to 10.7 MPa under load; byte 12 follows it as a sensor voltage that reaches 0.5 V at zero pressure. Layout and readings from the Civic. Request 18DA10F1 22 268E, unverified in source.";
+CM_ SG_ 2564485392 DI_FUEL_P "Direct injection fuel pressure. Placed by position and range, not confirmed against a standard reading. Tracks the fuel pressure sensor reading at bytes 6-7 within a few percent. Layout and readings from the Civic. Request 18DA10F1 22 268E, unverified in source.";
+CM_ BO_ 2564485416 "UDS responses from ECU (request ID 18DA28F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485416 BRK_SW "Brake switch. Request 18DA28F1 22 4004, model years 2025+.";
+CM_ SG_ 2564485416 BRK_P "Brake pressure. Request 18DA28F1 22 4005, model years 2025+.";
+CM_ BO_ 2564485418 "UDS responses from ECU (request ID 18DA2AF1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485418 BRK_PED_STK "Brake pedal stroke. Request 18DA2AF1 22 4201, model years 2025+.";
+CM_ SG_ 2564485418 BRK_FLD_P "Brake fluid pressure. Request 18DA2AF1 22 4201, model years 2025+.";
+CM_ SG_ 2564485418 MSTR_CYL_STK "Master cylinder stroke. Request 18DA2AF1 22 4201, model years 2025+.";
+CM_ SG_ 2564485418 SLV_CYL_STK "Slave cylinder stroke. Request 18DA2AF1 22 4201, model years 2025+.";
+CM_ BO_ 2564485472 "UDS responses from ECU (request ID 18DA60F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485472 ODO_V3 "Odometer, variation 3. Request 18DA60F1 22 7022, model years 2025+.";
+CM_ SG_ 2564485472 AAT "Outside air temperature. Request 18DA60F1 22 7028, model years 2025+.";
+CM_ SG_ 2564485472 FLV "Fuel level. Request 18DA60F1 22 7029, model years 2025+.";
+CM_ SG_ 2564485472 RANGE "Estimated range. Placed by position and range, not confirmed against a standard PID. Tracks the fuel level read at DA60 22 7029 in proportion in timed 2019 replies (472, 470 and 469 km beside 50.6 to 50.3 L; 463 and 460 km beside 49.6 and 49.3 L), and reads 610-625 km on the 2023. Kilometers by magnitude. Layout and readings from the Pilot. Request 18DA60F1 22 702A, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Honda-Prelude";
+BA_ "SignalIgnore" SG_ 2564485377 R 1;
+BA_ "SignalIgnore" SG_ 2564485377 S 1;
+BA_ "VFrameFormat" BO_ 2564485377 1;
+BA_ "TransportProtocolType" BO_ 2564485377 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485392 R 1;
+BA_ "SignalIgnore" SG_ 2564485392 S 1;
+BA_ "VFrameFormat" BO_ 2564485392 1;
+BA_ "TransportProtocolType" BO_ 2564485392 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485416 R 1;
+BA_ "SignalIgnore" SG_ 2564485416 S 1;
+BA_ "VFrameFormat" BO_ 2564485416 1;
+BA_ "TransportProtocolType" BO_ 2564485416 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485418 R 1;
+BA_ "SignalIgnore" SG_ 2564485418 S 1;
+BA_ "VFrameFormat" BO_ 2564485418 1;
+BA_ "TransportProtocolType" BO_ 2564485418 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485472 R 1;
+BA_ "SignalIgnore" SG_ 2564485472 S 1;
+BA_ "VFrameFormat" BO_ 2564485472 1;
+BA_ "TransportProtocolType" BO_ 2564485472 "ISOTP";
+VAL_ 2564485392 AC_CLUTCH 0 "Off" 1 "On" ;
+VAL_ 2564485392 VTEC_PSW 0 "Off" 1 "On" ;
+VAL_ 2564485392 VTEC_SOL 0 "Off" 1 "On" ;
+VAL_ 2564485416 BRK_SW 0 "Off" 1 "On" ;
+SG_MUL_VAL_ 2564485377 R S 98-98;
+SG_MUL_VAL_ 2564485377 CEL_V_A1 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A2 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A3 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A4 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A5 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A6 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A7 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A8 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A9 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A10 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A11 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A12 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A13 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A14 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A15 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A16 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A17 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A18 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A19 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A20 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A21 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A22 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A23 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A24 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A25 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A26 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A27 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A28 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A29 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A30 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A31 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A32 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A33 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A34 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A35 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A36 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A37 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A38 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A39 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A40 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A41 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A42 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A43 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A44 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A45 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A46 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A47 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A48 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A49 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A50 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A51 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A52 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A53 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A54 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A55 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A56 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A57 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A58 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A59 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A60 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A61 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A62 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A63 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A64 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A65 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A66 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A67 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A68 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A69 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A70 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A71 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A72 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A73 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A74 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A75 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A76 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A77 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A78 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A79 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A80 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A81 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A82 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A83 R 8232-8232;
+SG_MUL_VAL_ 2564485377 CEL_V_A84 R 8232-8232;
+SG_MUL_VAL_ 2564485377 SOC R 8234-8234;
+SG_MUL_VAL_ 2564485377 HVB_C_TOTAL R 8234-8234;
+SG_MUL_VAL_ 2564485377 HVB_V R 8234-8234;
+SG_MUL_VAL_ 2564485377 CELL_MAX_SOC R 8234-8234;
+SG_MUL_VAL_ 2564485377 CELL_MIN_SOC R 8234-8234;
+SG_MUL_VAL_ 2564485377 AAT_CAB R 8234-8234;
+SG_MUL_VAL_ 2564485377 AAT_OUT R 8234-8234;
+SG_MUL_VAL_ 2564485377 HVB_CAP R 8234-8234;
+SG_MUL_VAL_ 2564485377 HVB_MOD_1A_T R 8236-8236;
+SG_MUL_VAL_ 2564485377 HVB_MOD_3A_T R 8236-8236;
+SG_MUL_VAL_ 2564485377 ECT_1 R 8236-8236;
+SG_MUL_VAL_ 2564485377 ECT_2 R 8236-8236;
+SG_MUL_VAL_ 2564485377 ECT_3 R 8236-8236;
+SG_MUL_VAL_ 2564485377 ECT_4 R 8236-8236;
+SG_MUL_VAL_ 2564485392 R S 98-98;
+SG_MUL_VAL_ 2564485392 GENERATOR R 9744-9744;
+SG_MUL_VAL_ 2564485392 AC_CLUTCH R 9744-9744;
+SG_MUL_VAL_ 2564485392 FUEL_AIR_RATIO R 9745-9745;
+SG_MUL_VAL_ 2564485392 AIRGAS_RATIO R 9745-9745;
+SG_MUL_VAL_ 2564485392 VTEC_PSW R 9746-9746;
+SG_MUL_VAL_ 2564485392 VTEC_SOL R 9746-9746;
+SG_MUL_VAL_ 2564485392 ODO R 9824-9824;
+SG_MUL_VAL_ 2564485392 RUNTM R 9824-9824;
+SG_MUL_VAL_ 2564485392 FUELAIR_CAR R 9825-9825;
+SG_MUL_VAL_ 2564485392 KNOCK_CONTROL R 9826-9826;
+SG_MUL_VAL_ 2564485392 VTC_DUTY R 9826-9826;
+SG_MUL_VAL_ 2564485392 MIS_1 R 9827-9827;
+SG_MUL_VAL_ 2564485392 MIS_2 R 9827-9827;
+SG_MUL_VAL_ 2564485392 MIS_3 R 9827-9827;
+SG_MUL_VAL_ 2564485392 MIS_4 R 9827-9827;
+SG_MUL_VAL_ 2564485392 DRIVE_TM R 9829-9829;
+SG_MUL_VAL_ 2564485392 BAT_SNS_V R 9857-9857;
+SG_MUL_VAL_ 2564485392 FUEL_P R 9870-9870;
+SG_MUL_VAL_ 2564485392 DI_FUEL_P R 9870-9870;
+SG_MUL_VAL_ 2564485416 R S 98-98;
+SG_MUL_VAL_ 2564485416 BRK_SW R 16388-16388;
+SG_MUL_VAL_ 2564485416 BRK_P R 16389-16389;
+SG_MUL_VAL_ 2564485418 R S 98-98;
+SG_MUL_VAL_ 2564485418 BRK_PED_STK R 16897-16897;
+SG_MUL_VAL_ 2564485418 BRK_FLD_P R 16897-16897;
+SG_MUL_VAL_ 2564485418 MSTR_CYL_STK R 16897-16897;
+SG_MUL_VAL_ 2564485418 SLV_CYL_STK R 16897-16897;
+SG_MUL_VAL_ 2564485472 R S 98-98;
+SG_MUL_VAL_ 2564485472 ODO_V3 R 28706-28706;
+SG_MUL_VAL_ 2564485472 AAT R 28712-28712;
+SG_MUL_VAL_ 2564485472 FLV R 28713-28713;
+SG_MUL_VAL_ 2564485472 RANGE R 28714-28714;

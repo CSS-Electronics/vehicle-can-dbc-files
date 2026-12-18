@@ -1,0 +1,11 @@
+{
+"key":"volvo-s40",
+"make":"Volvo",
+"model":"S40",
+"years":[2008,2011],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2008":["0101","0103","0104","0105","0106","0107","010A","010B","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146","0147","0148","0149","014A","014C","0155","0156"],"2011":["0101","0103","0104","0105","0106","0107","010A","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","012E","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C"]},"request_ids_by_year":{"2008":["18DB33F1"],"2011":["18DB33F1"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/volvo-s40/volvo-s40-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/volvo-s40/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":2,"requests":4,"signals":3,"signals_obd2":1,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Volvo-S40","commit":"860d9343679ebc2676a25595d09a2de340078ced","license":"CC-BY-SA-4.0"}]
+}

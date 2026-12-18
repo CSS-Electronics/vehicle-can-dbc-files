@@ -1,0 +1,21 @@
+{
+"schema":"vehicle-can-dbc-files/uds-requests/1",
+"vehicle":"nissan-pulsar",
+"make":"Nissan",
+"model":"Pulsar",
+"dbc_files":[{"file":"nissan-pulsar-uds.dbc","years":null,"addressing":"normal"}],
+"license_tree":"cc-by-sa-4.0",
+"sources":[{"source":"obdb","ref":"OBDb/Nissan-Pulsar","commit":"375ebca34bfa89ceeb15fb9858143d9bf5caf0e0"}],
+"requests":[
+{"ecu":"ECU_760","tx_id":"740","rx_id":"760","service":"22","did":"1115","response_length":4,"suggested_period_s":0.25,"unverified":true,"source":"obdb","signals":[{"name":"APP","unit":"%","description":"Accelerator pedal position","group":"Control"}]},
+{"ecu":"ECU_760","tx_id":"740","rx_id":"760","service":"22","did":"1209","response_length":5,"suggested_period_s":0.25,"unverified":true,"source":"obdb","signals":[{"name":"BRAKE_MC_P","description":"Brake master cylinder pressure count","group":"Control"}]},
+{"ecu":"ECU_764","tx_id":"744","rx_id":"764","service":"21","did":"10","fc_required":true,"response_length":25,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"HVAC_AAT","unit":"degC","description":"Ambient air temperature, climate module","group":"Climate"},{"name":"HVAC_CABIN_T","unit":"degC","description":"Cabin temperature","group":"Climate"},{"name":"HVAC_EVAP_T","unit":"degC","description":"Evaporator temperature","group":"Climate"},{"name":"HVAC_SUNLOAD","description":"Sun load","group":"Climate"},{"name":"HVAC_AC_ON","description":"Air conditioning on","group":"Climate"},{"name":"HVAC_FAN_ON","description":"Blower on","group":"Climate"},{"name":"HVAC_BLOWER_V","unit":"V","description":"Blower voltage","group":"Climate"},{"name":"AC_COMP_RPM","unit":"rpm","description":"Air conditioning compressor speed","group":"Climate"}]},
+{"ecu":"ECU_764","tx_id":"744","rx_id":"764","service":"22","did":"4007","response_length":4,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"AC_STATUS","description":"Air conditioning status","group":"Climate"}]},
+{"ecu":"ECU_764","tx_id":"744","rx_id":"764","service":"22","did":"4008","response_length":4,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"AAT","unit":"degC","description":"Ambient air temperature","group":"Climate"}]},
+{"ecu":"ECU_764","tx_id":"744","rx_id":"764","service":"22","did":"F467","response_length":4,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"ECT","unit":"degC","description":"Engine coolant temperature","group":"Climate"}]},
+{"ecu":"UDS_ECU_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"1186","response_length":4,"suggested_period_s":30,"unverified":true,"source":"obdb","signals":[{"name":"FUEL_REMAINING","unit":"L","description":"Remaining fuel","group":"Fuel"}]},
+{"ecu":"UDS_ECU_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"1266","response_length":5,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"VVT_OIL_T","unit":"degC","description":"Variable valve timing oil temperature","group":"Engine"}]},
+{"ecu":"UDS_ECU_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"1307","response_length":4,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"AC_COMP","description":"Air conditioning compressor","group":"Engine"},{"name":"IDLE_CTRL_MODE","description":"Idle control mode","group":"Engine"}]},
+{"ecu":"UDS_ECU_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"1313","response_length":4,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"COOLING_FAN_LOW","description":"Cooling fan low","group":"Engine"},{"name":"COOLING_FAN_HIGH","description":"Cooling fan high","group":"Engine"}]}
+]
+}

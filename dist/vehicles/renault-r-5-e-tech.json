@@ -1,0 +1,11 @@
+{
+"key":"renault-r-5-e-tech",
+"make":"Renault",
+"model":"R-5 E-Tech",
+"years":[2024,2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2024":["0101","010D","011C","011F","0121","0130","0131","0141","0142","0149","0151","015B","019A","01B2"],"2025":["0101","010D","011C","011F","0121","0130","0131","0141","0142","0149","0151","015B","019A","01B2","01BE"]},"request_ids_by_year":{"2024":["18DB33F1"],"2025":["18DB33F1"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/renault-r-5-e-tech/renault-r-5-e-tech-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/renault-r-5-e-tech/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":4,"requests":174,"signals":411,"signals_obd2":0,"signals_verified":383,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Renault-R-5-E-Tech","commit":"f6465e5172eaa4d3c3fa3b516591c915479b9acd","license":"CC-BY-SA-4.0"}]
+}

@@ -1,0 +1,11 @@
+{
+"key":"bmw-m3-cs",
+"make":"BMW",
+"model":"M3 CS",
+"years":[2018,2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2018":["0101","0103","0104","0105","0106","0107","0108","0109","010B","010C","010D","010E","010F","0110","0111","0113","0115","0119","011C","011F","0121","0123","012E","012F","0130","0131","0133","0134","013C","013D","0142"]},"request_ids_by_year":{"2018":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/bmw-m3-cs/bmw-m3-cs-uds-extaddr-up-to-2018.dbc","years":"<=2018","addressing":"extended"},{"file":"cc-by-sa-4.0/uds/bmw-m3-cs/bmw-m3-cs-uds-extaddr-2019-on.dbc","years":"2019+","addressing":"extended"}],"requests_file":"cc-by-sa-4.0/uds/bmw-m3-cs/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":12,"requests":100,"signals":243,"signals_obd2":0,"signals_verified":28,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/BMW-M3-CS","commit":"dec2ef1cd0da5c50a77e162333035ed2763392d1","license":"CC-BY-SA-4.0"}]
+}

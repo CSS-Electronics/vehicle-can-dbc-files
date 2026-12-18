@@ -1,0 +1,11 @@
+{
+"key":"peugeot-207",
+"make":"Peugeot",
+"model":"207",
+"years":[2009,2010],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2009":["0101","0103","0104","0105","0106","0107","010C","010D","010E","010F","0111","0113","0115","011C","0121","0147"],"2010":["0101","0104","0105","010B","010C","010D","010F","0110","0112","011C","0121","0123"]},"request_ids_by_year":{"2009":["7DF"],"2010":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/peugeot-207/peugeot-207-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/peugeot-207/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":4,"requests":295,"signals":301,"signals_obd2":0,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Peugeot-207","commit":"f4a816b1f57fdb7f161db9604976ea542c14cedb","license":"CC-BY-SA-4.0"}]
+}

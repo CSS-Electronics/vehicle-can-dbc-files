@@ -1,0 +1,950 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1800 ECU_708: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ EOP m4212 : 31|16@0+ (0.078125,0) [0|5119.921875] "kPa" Vector__XXX
+ SG_ MIS_ALL m4261 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_1 m4263 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_2 m4263 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_3 m4263 : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_4 m4263 : 55|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ LFPS m4301 : 31|16@0+ (0.1,-3276.75) [-3276.75|3276.75] "kPa" Vector__XXX
+ SG_ EOT_V2 m8028 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+
+BO_ 1832 ECU_728: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CX50_FLV m25009 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+
+BO_ 1835 ECU_72B: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CX50_HVBAT_VOLTAGE m18445 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ CX50_12V_VOLTAGE m55566 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ CX50_HV_EV_BATT_SOC m55572 : 31|16@0+ (0.1,0) [0|6553.5] "%" Vector__XXX
+ SG_ CX50_IG_ON_TIMER m56545 : 31|16@0+ (0.0166666666667,0) [0|1092.25] "min" Vector__XXX
+ SG_ CX50_12V_SOC m56546 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ CX50_ODO m56577 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ CX50_AAT m56581 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ S22F4PID0C_EngineRPM m62476 : 31|16@0+ (0.25,0) [0|16383.75] "rpm" Vector__XXX
+ SG_ S22F4PID0D_VehicleSpeed m62477 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ S22F4PID1F_TimeSinceEngStart m62495 : 31|16@0+ (1,0) [0|65535] "seconds" Vector__XXX
+
+BO_ 1837 ECU_72D: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CX50_MOTOR_TRQ_REQ m56715 : 31|16@0- (0.125,0) [-4096|4095.875] "Nm" Vector__XXX
+ SG_ CX50_COOL_TEMP m56716 : 31|16@0- (1,0) [-32768|32767] "degF" Vector__XXX
+ SG_ CX50_CAPACITOR_V m56751 : 31|16@0- (0.125,0) [-4096|4095.875] "V" Vector__XXX
+ SG_ CX50_MOTOR_AAT m56753 : 31|16@0- (0.125,0) [-4096|4095.875] "degC" Vector__XXX
+ SG_ CX50_IGBT_TEMP m56755 : 31|16@0- (0.125,0) [-4096|4095.875] "degC" Vector__XXX
+ SG_ CX50_MOTOR_RPM m56771 : 31|16@0- (1,0) [-32768|32767] "rpm" Vector__XXX
+ SG_ CX50_MOTOR_IAT m56815 : 31|16@0- (0.125,0) [-4096|4095.875] "degC" Vector__XXX
+ SG_ CX50_MOTOR_TRQ_EST m56820 : 31|16@0+ (0.2,-350) [-350|12757] "Nm" Vector__XXX
+
+BO_ 1838 ECU_72E: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CX50_TP_FL m55586 : 31|8@0+ (0.2,0) [0|50.6] "psi" Vector__XXX
+ SG_ CX50_TP_FR m55587 : 31|8@0+ (0.2,0) [0|50.6] "psi" Vector__XXX
+ SG_ CX50_TP_RL m55588 : 31|8@0+ (0.2,0) [0|50.6] "psi" Vector__XXX
+ SG_ CX50_TP_RR m55589 : 31|8@0+ (0.2,0) [0|50.6] "psi" Vector__XXX
+ SG_ CX50_TT_FL m55590 : 31|8@0+ (1,-50) [-50|203] "degC" Vector__XXX
+ SG_ CX50_TT_FR m55591 : 31|8@0+ (1,-50) [-50|203] "degC" Vector__XXX
+ SG_ CX50_TT_RL m55592 : 31|8@0+ (1,-50) [-50|203] "degC" Vector__XXX
+ SG_ CX50_TT_RR m55593 : 31|8@0+ (1,-50) [-50|203] "degC" Vector__XXX
+ SG_ BRAKE_SWITCH m55813 : 31|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1871 ECU_74F: 195 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ODO m259 : 39|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ HVBAT_C01_V m6190 : 31|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C02_V m6190 : 47|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C03_V m6190 : 63|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C04_V m6190 : 79|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C05_V m6190 : 95|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C06_V m6190 : 111|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C07_V m6190 : 127|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C08_V m6190 : 143|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C09_V m6190 : 159|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C10_V m6190 : 175|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C11_V m6190 : 191|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C12_V m6190 : 207|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C13_V m6190 : 223|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C14_V m6190 : 239|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C15_V m6190 : 255|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C16_V m6190 : 271|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C17_V m6190 : 287|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C18_V m6190 : 303|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C19_V m6190 : 319|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C20_V m6190 : 335|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C21_V m6190 : 351|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C22_V m6190 : 367|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C23_V m6190 : 383|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C24_V m6190 : 399|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C25_V m6190 : 415|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C26_V m6190 : 431|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C27_V m6190 : 447|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C28_V m6190 : 463|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C29_V m6190 : 479|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C30_V m6190 : 495|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C31_V m6190 : 511|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C32_V m6190 : 527|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C33_V m6190 : 543|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C34_V m6190 : 559|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C35_V m6190 : 575|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C36_V m6190 : 591|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C37_V m6190 : 607|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C38_V m6190 : 623|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C39_V m6190 : 639|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C40_V m6190 : 655|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C41_V m6190 : 671|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C42_V m6190 : 687|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C43_V m6190 : 703|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C44_V m6190 : 719|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C45_V m6190 : 735|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C46_V m6190 : 751|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C47_V m6190 : 767|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C48_V m6190 : 783|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C49_V m6190 : 799|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C50_V m6190 : 815|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C51_V m6190 : 831|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C52_V m6190 : 847|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C53_V m6190 : 863|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C54_V m6190 : 879|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C55_V m6190 : 895|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C56_V m6190 : 911|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C57_V m6190 : 927|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C58_V m6190 : 943|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C59_V m6190 : 959|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C60_V m6190 : 975|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C61_V m6190 : 991|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C62_V m6190 : 1007|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C63_V m6190 : 1023|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C64_V m6190 : 1039|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C65_V m6190 : 1055|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C66_V m6190 : 1071|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C67_V m6190 : 1087|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C68_V m6190 : 1103|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C69_V m6190 : 1119|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C70_V m6190 : 1135|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C71_V m6190 : 1151|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C72_V m6190 : 1167|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C73_V m6190 : 1183|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C74_V m6190 : 1199|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C75_V m6190 : 1215|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C76_V m6190 : 1231|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C77_V m6190 : 1247|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C78_V m6190 : 1263|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C79_V m6190 : 1279|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C80_V m6190 : 1295|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C81_V m6190 : 1311|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C82_V m6190 : 1327|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C83_V m6190 : 1343|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C84_V m6190 : 1359|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C85_V m6190 : 1375|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C86_V m6190 : 1391|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C87_V m6190 : 1407|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C88_V m6190 : 1423|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C89_V m6190 : 1439|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C90_V m6190 : 1455|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C91_V m6190 : 1471|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C92_V m6190 : 1487|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C93_V m6190 : 1503|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C94_V m6190 : 1519|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C95_V m6190 : 1535|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_C96_V m6190 : 1551|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+
+BO_ 1976 ECU_7B8: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TIRE_FR_SPD m3 : 23|8@0+ (1.28,0) [0|326.4] "km/h" Vector__XXX
+ SG_ TIRE_FL_SPD m3 : 31|8@0+ (1.28,0) [0|326.4] "km/h" Vector__XXX
+ SG_ TIRE_RR_SPD m3 : 39|8@0+ (1.28,0) [0|326.4] "km/h" Vector__XXX
+ SG_ TIRE_RL_SPD m3 : 47|8@0+ (1.28,0) [0|326.4] "km/h" Vector__XXX
+ SG_ VSS_V1 m33 : 23|8@0+ (1.28,0) [0|326.4] "km/h" Vector__XXX
+ SG_ LAT_G m71 : 23|8@0- (0.02,0) [-2.56|2.54] "g" Vector__XXX
+ SG_ LNG_G m71 : 31|8@0- (0.02,0) [-2.56|2.54] "g" Vector__XXX
+ SG_ YAW_RATE m71 : 39|8@0+ (1,-128) [-128|127] "deg" Vector__XXX
+ SG_ STEER_ANGLE m71 : 47|16@0+ (0.1,-3276.8) [-3276.8|3276.7] "deg" Vector__XXX
+ SG_ MASTER_CYL_TEMP m4102 : 31|8@0+ (1,-80) [-80|175] "degC" Vector__XXX
+
+BO_ 1979 ECU_7BB: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ STEERING_ANGLE m4100 : 31|16@0- (1.5,0) [-49152|49150.5] "deg" Vector__XXX
+
+BO_ 1992 ECU_7C8: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ FLI_VOL m41 : 23|8@0+ (0.5,0) [0|127.5] "L" Vector__XXX
+ SG_ BATTERY_VOLTAGE m4129 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ FLV m4130 : 31|16@0+ (0.01,0) [0.01|654.99] "L" Vector__XXX
+
+BO_ 2010 ECU_7DA: 11 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ PARKING_BRAKE m98 : 23|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ODO_V2 m259 : 39|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ TRANSAXLE_OIL_T m4160 : 47|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ HVBAT_SOC_MAX m4204 : 39|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ HVBAT_SOC_MIN m4204 : 47|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ FR_WHEEL_VSS m4213 : 31|16@0+ (0.01,-327.68) [-327.68|327.67] "km/h" Vector__XXX
+ SG_ FL_WHEEL_VSS m4213 : 47|16@0+ (0.01,-327.68) [-327.68|327.67] "km/h" Vector__XXX
+ SG_ RR_WHEEL_VSS m4213 : 63|16@0+ (0.01,-327.68) [-327.68|327.67] "km/h" Vector__XXX
+ SG_ RL_WHEEL_VSS m4213 : 79|16@0+ (0.01,-327.68) [-327.68|327.67] "km/h" Vector__XXX
+ SG_ RPM m4257 : 31|16@0+ (1,-32768) [-32768|32767] "rpm" Vector__XXX
+ SG_ TQ m4257 : 79|16@0+ (0.125,-4096) [-4096|4095.875] "Nm" Vector__XXX
+ SG_ RM_TQ_REQ m4258 : 31|16@0+ (1,-32768) [-32768|32767] "Nm" Vector__XXX
+ SG_ RM_TQ m4258 : 79|16@0+ (0.125,-4096) [-4096|4095.875] "Nm" Vector__XXX
+ SG_ RM_INVRT_COOL_T m4262 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ M_INVRT_MAX_T m4262 : 47|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ INVRT_COOLANT_T m4274 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ S_12V_V m5614 : 31|8@0+ (0.31448,0.0125) [0.0125|80.2049] "V" Vector__XXX
+ SG_ S_12V_C m5623 : 31|16@0+ (0.0038147,-125) [-125|124.9963645] "A" Vector__XXX
+ SG_ S_12V_T m5624 : 31|16@0+ (0.1,-40) [-40|6513.5] "degC" Vector__XXX
+ SG_ HVBAT_CHRG_V m5641 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ HVBAT_MAX_T m6185 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_MIN_T m6186 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ COOL_T m7941 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ VSS_V2 m7949 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ AAT m8006 : 31|8@0+ (1,-40) [-39|215] "degC" Vector__XXX
+ SG_ ACC_PEDAL_POS_1 m8009 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ ACC_PEDAL_POS_2 m8010 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ SOC m8027 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ HVBAT_V m8090 : 47|16@0+ (0.015625,0) [0|1023.984375] "V" Vector__XXX
+ SG_ HVBAT_C m8090 : 63|16@0- (0.1,0) [-3276.8|3276.7] "A" Vector__XXX
+
+BO_ 2024 UDS_Engine_7E8: 26 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CC_S m33 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ PREV_TRIP_DST m81 : 63|16@0+ (0.01,0) [0|655.35] "km" Vector__XXX
+ SG_ VVTOT m81 : 79|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ EOT_V1 m81 : 95|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ ATF_PAN_T m130 : 23|16@0+ (0.00390625,-40) [-40|215.99609375] "degC" Vector__XXX
+ SG_ ATF_TQC_T m130 : 39|16@0+ (0.00390625,-40) [-40|215.99609375] "degC" Vector__XXX
+ SG_ CX50_DTC_CNTD m514 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CX50_MAP m769 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CMD_GEN_V m772 : 31|16@0+ (0.000488,0) [0|31.98108] "V" Vector__XXX
+ SG_ CX50_FP_LD m775 : 31|16@0+ (0.0030517578125,0) [0|199.996948242] "%" Vector__XXX
+ SG_ GEN_CTRL m888 : 31|16@0+ (0.003052,0) [0|200.01282] "%" Vector__XXX
+ SG_ COOLING_FAN_DUTY m953 : 31|16@0+ (0.00305180437934,0) [0|200] "%" Vector__XXX
+ SG_ CX50_EOP m1045 : 31|16@0- (1,0) [-32768|32767] "kPa" Vector__XXX
+ SG_ GLOW_PLUG_CMD_STAT m1046 : 31|8@0+ (1,-4) [-4|251] "" Vector__XXX
+ SG_ LOW_OIL_P_SWITCH m1046 : 41|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CX50_FUEL_T m1314 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CATDMG_MIS_1 m1339 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CATDMG_MIS_2 m1339 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CATDMG_MIS_3 m1339 : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CATDMG_MIS_4 m1339 : 55|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EMISSION_FAILURE_MIS_1 m1339 : 95|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EMISSION_FAILURE_MIS_2 m1339 : 103|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EMISSION_FAILURE_MIS_3 m1339 : 111|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EMISSION_FAILURE_MIS_4 m1339 : 119|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CATDMG_MIS_TOT m1339 : 191|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ EMISSION_FAILURE_MIS m1339 : 207|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CX50_APP1_V m2324 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ CX50_APP2_V m2325 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ CX50_TP1_V m2327 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ CX50_TP2_V m2328 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ CX50_ETC_DSD_DEG m2330 : 31|16@0+ (0.001953125,0) [0|127.998046875] "deg" Vector__XXX
+ SG_ CX50_ETC_ACT_DEG m2364 : 31|16@0+ (0.001953125,0) [0|127.998046875] "deg" Vector__XXX
+ SG_ CX50_EOT m4880 : 31|16@0+ (0.01,-40) [-40|615.35] "degC" Vector__XXX
+ SG_ CX50_GEN_FC m5864 : 31|16@0+ (0.00305180437934,0) [0|200] "%" Vector__XXX
+ SG_ CX50_GEN_V m5865 : 31|16@0+ (0.125,0) [0|8191.875] "V" Vector__XXX
+ SG_ BRAKE_BOOSTER_P m8232 : 31|16@0- (0.01,0) [-327.68|327.67] "kPa" Vector__XXX
+ SG_ BRAKE_FLUID_P m10250 : 31|16@0+ (0.78125,0) [0|51199.21875] "kPa" Vector__XXX
+ SG_ BAT_ESTIMATED_ST_CHG m16424 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ BAT_FLUID_T m16425 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ BAT_ACCUMULATED_AMP m55688 : 31|16@0+ (0.005,-100) [-100|227.675] "Ah" Vector__XXX
+ SG_ OIL_P_SOLENOID_VLV m55809 : 25|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BAT_INTERNAL_RES m55965 : 31|16@0+ (1e-05,0) [0|0.65535] "Ohm" Vector__XXX
+ SG_ MIS_AVG_1 m55990 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_AVG_2 m55990 : 47|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_AVG_3 m55990 : 63|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_AVG_4 m55990 : 79|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_AVG_5 m55990 : 95|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_AVG_6 m55990 : 111|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_AVG_7 m55990 : 127|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_AVG_8 m55990 : 143|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ S22F4PID05_CYL_HEAD_T_7E0_2 m62469 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ S22F4PID0E_TimingAdvance m62478 : 31|8@0+ (0.5,-64) [-64|63.5] "deg before TDC" Vector__XXX
+ SG_ S22F4PID11_ThrottlePosition m62481 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F4PID23_FUEL_P m62499 : 31|16@0+ (100,0) [0|6553500] "" Vector__XXX
+ SG_ S22F4PID33_AbsBaroPres m62515 : 31|8@0+ (1,0) [0|255] "kPa" Vector__XXX
+ SG_ S22F4PID34_AIR_FUEL_RAT m62516 : 31|16@0+ (0.000446787,0) [0|29.280186045] "" Vector__XXX
+ SG_ S22F4PID42_ControlModuleVolt m62530 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ S22F4PID49_AccelPedalPosD m62537 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F4PID4A_AccelPedalPosE m62538 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F4PID5E_EngineFuelRate m62558 : 31|16@0+ (0.05,0) [0|3276.75] "L/h" Vector__XXX
+ SG_ S22F4PID69_EGR_VLV_POS_DES m62569 : 39|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F4PID69_EGR_VLV_POS m62569 : 47|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F4PID69_EGR_ERROR m62569 : 55|8@0+ (0.78125,-100) [-100|99.21875] "%" Vector__XXX
+ SG_ S22F4PID69_EGR_B_VLV_POS_DES m62569 : 63|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F4PID69_EGR_B_VLV_POS m62569 : 71|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F4PID69_EGR_B_ERROR m62569 : 79|8@0+ (0.78125,-100) [-100|99.21875] "%" Vector__XXX
+
+BO_ 2025 UDS_Transmission_7E9: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ GEAR_7E1 m7698 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ACT_GEAR_RAT m7702 : 31|16@0+ (0.000244140625,0) [0|15.999755859] "" Vector__XXX
+ SG_ SLAVE_T m7707 : 31|16@0+ (1,0) [0|65535] "rpm" Vector__XXX
+ SG_ CX50_TRANS_T_V2 m7708 : 31|16@0- (0.0625,0) [-2048|2047.9375] "degC" Vector__XXX
+ SG_ TQ_CONV_LOCK_UP m7716 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TQ_DES m7879 : 31|16@0- (0.02,0) [-655.36|655.34] "Nm" Vector__XXX
+ SG_ TQ_ACT m7908 : 31|16@0- (0.02,0) [-655.36|655.34] "Nm" Vector__XXX
+ SG_ TRANS_ODO m56577 : 31|24@0+ (1,0) [1|16777215] "km" Vector__XXX
+
+
+CM_ "UDS DBC for Mazda CX-50. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Mazda-CX-50 (CC BY-SA 4.0).";
+CM_ BO_ 1800 "UDS responses from ECU (request ID 700). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1800 EOP "Engine oil pressure. Request 700 22 1074, model years 2025+, unverified in source.";
+CM_ SG_ 1800 MIS_ALL "Misfire count, all. Request 700 22 10A5, model years 2025+, unverified in source.";
+CM_ SG_ 1800 MIS_1 "Misfire count, cylinder 1. Request 700 22 10A7, model years 2025+, unverified in source.";
+CM_ SG_ 1800 MIS_2 "Misfire count, cylinder 2. Request 700 22 10A7, model years 2025+, unverified in source.";
+CM_ SG_ 1800 MIS_3 "Misfire count, cylinder 3. Request 700 22 10A7, model years 2025+, unverified in source.";
+CM_ SG_ 1800 MIS_4 "Misfire count, cylinder 4. Request 700 22 10A7, model years 2025+, unverified in source.";
+CM_ SG_ 1800 LFPS "Low fuel pressure sensor. Request 700 22 10CD, model years 2025+, unverified in source.";
+CM_ SG_ 1800 EOT_V2 "Engine oil temperature. Request 700 22 1F5C, model years 2025+, unverified in source.";
+CM_ BO_ 1832 "UDS responses from ECU (request ID 720). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1832 CX50_FLV "Fuel level. Request 720 22 61B1.";
+CM_ BO_ 1835 "UDS responses from ECU (request ID 723). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1835 CX50_HVBAT_VOLTAGE "Battery pack voltage. Request 723 22 480D, model years 2025+, unverified in source.";
+CM_ SG_ 1835 CX50_12V_VOLTAGE "12V battery voltage. Request 723 22 D90E, unverified in source.";
+CM_ SG_ 1835 CX50_HV_EV_BATT_SOC "High voltage battery state of charge. Request 723 22 D914, model years 2025+, unverified in source.";
+CM_ SG_ 1835 CX50_IG_ON_TIMER "Engine runtime. Request 723 22 DCE1, unverified in source.";
+CM_ SG_ 1835 CX50_12V_SOC "12V battery state of charge. Request 723 22 DCE2, unverified in source.";
+CM_ SG_ 1835 CX50_ODO "Total distance. Request 723 22 DD01, unverified in source.";
+CM_ SG_ 1835 CX50_AAT "Ambient air temperature. Request 723 22 DD05, unverified in source.";
+CM_ SG_ 1835 S22F4PID0C_EngineRPM "Engine RPM. Standard OBD2 PID 0C over UDS, source name CX50_ENGINE_RPM. Request 723 22 F40C, unverified in source.";
+CM_ SG_ 1835 S22F4PID0D_VehicleSpeed "Vehicle speed. Standard OBD2 PID 0D over UDS, source name CX50_VEHICLE_SPEED. Request 723 22 F40D, unverified in source.";
+CM_ SG_ 1835 S22F4PID1F_TimeSinceEngStart "Engine run time. Standard OBD2 PID 1F over UDS, source name CX50_ENGINE_RUN_TIME. Request 723 22 F41F, unverified in source.";
+CM_ BO_ 1837 "UDS responses from ECU (request ID 725). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1837 CX50_MOTOR_TRQ_REQ "Motor torque, requested. Request 725 22 DD8B, unverified in source.";
+CM_ SG_ 1837 CX50_COOL_TEMP "Coolant temperature. Request 725 22 DD8C, unverified in source.";
+CM_ SG_ 1837 CX50_CAPACITOR_V "Capacitor voltage. Request 725 22 DDAF, unverified in source.";
+CM_ SG_ 1837 CX50_MOTOR_AAT "Motor ambient air temperature. Request 725 22 DDB1, unverified in source.";
+CM_ SG_ 1837 CX50_IGBT_TEMP "Insulated gate bipolar transistor temperature. Request 725 22 DDB3, unverified in source.";
+CM_ SG_ 1837 CX50_MOTOR_RPM "Motor RPM. Request 725 22 DDC3, unverified in source.";
+CM_ SG_ 1837 CX50_MOTOR_IAT "Motor internal temperature. Request 725 22 DDEF, unverified in source.";
+CM_ SG_ 1837 CX50_MOTOR_TRQ_EST "Motor torque, estimated. Request 725 22 DDF4, unverified in source.";
+CM_ BO_ 1838 "UDS responses from ECU (request ID 726). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1838 CX50_TP_FL "Front left pressure. Request 726 22 D922.";
+CM_ SG_ 1838 CX50_TP_FR "Front right pressure. Request 726 22 D923.";
+CM_ SG_ 1838 CX50_TP_RL "Rear left pressure. Request 726 22 D924.";
+CM_ SG_ 1838 CX50_TP_RR "Rear right pressure. Request 726 22 D925.";
+CM_ SG_ 1838 CX50_TT_FL "Front left temperature. Request 726 22 D926.";
+CM_ SG_ 1838 CX50_TT_FR "Front right temperature. Request 726 22 D927.";
+CM_ SG_ 1838 CX50_TT_RL "Rear left temperature. Request 726 22 D928.";
+CM_ SG_ 1838 CX50_TT_RR "Rear right temperature. Request 726 22 D929.";
+CM_ SG_ 1838 BRAKE_SWITCH "Brake switch. Request 726 22 DA05.";
+CM_ BO_ 1871 "UDS responses from ECU (request ID 747). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1871 ODO "Odometer. Request 747 22 0103, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C01_V "HV battery cell #01 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C02_V "HV battery cell #02 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C03_V "HV battery cell #03 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C04_V "HV battery cell #04 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C05_V "HV battery cell #05 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C06_V "HV battery cell #06 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C07_V "HV battery cell #07 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C08_V "HV battery cell #08 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C09_V "HV battery cell #09 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C10_V "HV battery cell #10 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C11_V "HV battery cell #11 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C12_V "HV battery cell #12 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C13_V "HV battery cell #13 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C14_V "HV battery cell #14 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C15_V "HV battery cell #15 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C16_V "HV battery cell #16 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C17_V "HV battery cell #17 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C18_V "HV battery cell #18 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C19_V "HV battery cell #19 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C20_V "HV battery cell #20 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C21_V "HV battery cell #21 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C22_V "HV battery cell #22 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C23_V "HV battery cell #23 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C24_V "HV battery cell #24 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C25_V "HV battery cell #25 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C26_V "HV battery cell #26 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C27_V "HV battery cell #27 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C28_V "HV battery cell #28 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C29_V "HV battery cell #29 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C30_V "HV battery cell #30 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C31_V "HV battery cell #31 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C32_V "HV battery cell #32 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C33_V "HV battery cell #33 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C34_V "HV battery cell #34 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C35_V "HV battery cell #35 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C36_V "HV battery cell #36 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C37_V "HV battery cell #37 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C38_V "HV battery cell #38 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C39_V "HV battery cell #39 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C40_V "HV battery cell #40 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C41_V "HV battery cell #41 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C42_V "HV battery cell #42 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C43_V "HV battery cell #43 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C44_V "HV battery cell #44 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C45_V "HV battery cell #45 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C46_V "HV battery cell #46 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C47_V "HV battery cell #47 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C48_V "HV battery cell #48 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C49_V "HV battery cell #49 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C50_V "HV battery cell #50 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C51_V "HV battery cell #51 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C52_V "HV battery cell #52 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C53_V "HV battery cell #53 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C54_V "HV battery cell #54 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C55_V "HV battery cell #55 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C56_V "HV battery cell #56 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C57_V "HV battery cell #57 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C58_V "HV battery cell #58 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C59_V "HV battery cell #59 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C60_V "HV battery cell #60 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C61_V "HV battery cell #61 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C62_V "HV battery cell #62 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C63_V "HV battery cell #63 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C64_V "HV battery cell #64 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C65_V "HV battery cell #65 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C66_V "HV battery cell #66 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C67_V "HV battery cell #67 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C68_V "HV battery cell #68 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C69_V "HV battery cell #69 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C70_V "HV battery cell #70 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C71_V "HV battery cell #71 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C72_V "HV battery cell #72 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C73_V "HV battery cell #73 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C74_V "HV battery cell #74 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C75_V "HV battery cell #75 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C76_V "HV battery cell #76 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C77_V "HV battery cell #77 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C78_V "HV battery cell #78 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C79_V "HV battery cell #79 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C80_V "HV battery cell #80 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C81_V "HV battery cell #81 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C82_V "HV battery cell #82 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C83_V "HV battery cell #83 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C84_V "HV battery cell #84 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C85_V "HV battery cell #85 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C86_V "HV battery cell #86 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C87_V "HV battery cell #87 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C88_V "HV battery cell #88 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C89_V "HV battery cell #89 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C90_V "HV battery cell #90 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C91_V "HV battery cell #91 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C92_V "HV battery cell #92 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C93_V "HV battery cell #93 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C94_V "HV battery cell #94 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C95_V "HV battery cell #95 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ SG_ 1871 HVBAT_C96_V "HV battery cell #96 voltage. Request 747 22 182E, model years 2025+, unverified in source.";
+CM_ BO_ 1976 "UDS responses from ECU (request ID 7B0). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1976 TIRE_FR_SPD "Front right wheel speed. Request 7B0 21 03, unverified in source.";
+CM_ SG_ 1976 TIRE_FL_SPD "Front left wheel speed. Request 7B0 21 03, unverified in source.";
+CM_ SG_ 1976 TIRE_RR_SPD "Rear right wheel speed. Request 7B0 21 03, unverified in source.";
+CM_ SG_ 1976 TIRE_RL_SPD "Rear left wheel speed. Request 7B0 21 03, unverified in source.";
+CM_ SG_ 1976 VSS_V1 "Vehicle speed. Current vehicle speed. Request 7B0 21 21, model years <=2021, unverified in source.";
+CM_ SG_ 1976 LAT_G "Lateral g. Request 7B0 21 47, model years <=2019, unverified in source.";
+CM_ SG_ 1976 LNG_G "Longitudinal g. Request 7B0 21 47, model years <=2019, unverified in source.";
+CM_ SG_ 1976 YAW_RATE "Yaw rate value (degrees/se. Request 7B0 21 47, model years <=2019, unverified in source.";
+CM_ SG_ 1976 STEER_ANGLE "Steering wheel angle. Request 7B0 21 47, model years <=2019, unverified in source.";
+CM_ SG_ 1976 MASTER_CYL_TEMP "Master cylinder sensor temperature. Request 7B0 22 1006, model years 2025+, unverified in source.";
+CM_ BO_ 1979 "UDS responses from ECU (request ID 7B3). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1979 STEERING_ANGLE "Steering angle. Request 7B3 22 1004, model years 2025+.";
+CM_ BO_ 1992 "UDS responses from ECU (request ID 7C0). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1992 FLI_VOL "Fuel level, volume. Request 7C0 21 29, model years <=2019, unverified in source.";
+CM_ SG_ 1992 BATTERY_VOLTAGE "Battery voltage. Request 7C0 22 1021, model years 2025+, unverified in source.";
+CM_ SG_ 1992 FLV "Fuel remaining. Request 7C0 22 1022, model years 2025+, unverified in source.";
+CM_ BO_ 2010 "UDS responses from ECU (request ID 7D0, 7D2). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 2010 PARKING_BRAKE "Parking brake. Request 7D0 21 62, model years 2025+, unverified in source.";
+CM_ SG_ 2010 ODO_V2 "Odometer. Request 7D2 22 0103.";
+CM_ SG_ 2010 TRANSAXLE_OIL_T "Transaxle oil temperature. Request 7D2 22 1040, model years 2025+.";
+CM_ SG_ 2010 HVBAT_SOC_MAX "HV battery charge, max. Request 7D2 22 106C, model years 2025+.";
+CM_ SG_ 2010 HVBAT_SOC_MIN "HV battery charge, min. Request 7D2 22 106C, model years 2025+.";
+CM_ SG_ 2010 FR_WHEEL_VSS "Front right wheel speed. Request 7D2 22 1075, model years 2025+.";
+CM_ SG_ 2010 FL_WHEEL_VSS "Front left wheel speed. Request 7D2 22 1075, model years 2025+.";
+CM_ SG_ 2010 RR_WHEEL_VSS "Rear right wheel speed. Request 7D2 22 1075, model years 2025+.";
+CM_ SG_ 2010 RL_WHEEL_VSS "Rear left wheel speed. Request 7D2 22 1075, model years 2025+.";
+CM_ SG_ 2010 RPM "Motor RPM. Request 7D2 22 10A1, model years 2025+.";
+CM_ SG_ 2010 TQ "Motor torque. Request 7D2 22 10A1, model years 2025+.";
+CM_ SG_ 2010 RM_TQ_REQ "Rear motor torque, requested. Request 7D2 22 10A2, model years 2025+.";
+CM_ SG_ 2010 RM_TQ "Rear motor torque. Request 7D2 22 10A2, model years 2025+.";
+CM_ SG_ 2010 RM_INVRT_COOL_T "Rear motor inverter, coolant temperature. Request 7D2 22 10A6, model years 2025+.";
+CM_ SG_ 2010 M_INVRT_MAX_T "Motor inverter, maximum temperature. Request 7D2 22 10A6, model years 2025+.";
+CM_ SG_ 2010 INVRT_COOLANT_T "Inverter coolant temperature. Request 7D2 22 10B2, model years 2025+.";
+CM_ SG_ 2010 S_12V_V "12V battery voltage. Request 7D2 22 15EE, model years 2025+.";
+CM_ SG_ 2010 S_12V_C "12V battery current. Request 7D2 22 15F7, model years 2025+, unverified in source.";
+CM_ SG_ 2010 S_12V_T "12V battery temperature. Request 7D2 22 15F8, model years 2025+, unverified in source.";
+CM_ SG_ 2010 HVBAT_CHRG_V "HV battery charge voltage. Request 7D2 22 1609, model years 2025+, unverified in source.";
+CM_ SG_ 2010 HVBAT_MAX_T "HV battery maximum temperature. Request 7D2 22 1829, model years 2025+, unverified in source.";
+CM_ SG_ 2010 HVBAT_MIN_T "HV battery minimum temperature. Request 7D2 22 182A, model years 2025+, unverified in source.";
+CM_ SG_ 2010 COOL_T "Coolant temperature. Request 7D2 22 1F05, model years 2025+.";
+CM_ SG_ 2010 VSS_V2 "Vehicle speed. Request 7D2 22 1F0D, model years 2025+.";
+CM_ SG_ 2010 AAT "Ambient temperature. Request 7D2 22 1F46, model years 2025+.";
+CM_ SG_ 2010 ACC_PEDAL_POS_1 "Accelerator pedal, position 1. Request 7D2 22 1F49, model years 2025+.";
+CM_ SG_ 2010 ACC_PEDAL_POS_2 "Accelerator pedal, position 2. Request 7D2 22 1F4A, model years 2025+.";
+CM_ SG_ 2010 SOC "State of charge. Request 7D2 22 1F5B, model years 2025+.";
+CM_ SG_ 2010 HVBAT_V "HV battery voltage. Request 7D2 22 1F9A, model years 2025+.";
+CM_ SG_ 2010 HVBAT_C "HV battery current. Request 7D2 22 1F9A, model years 2025+.";
+CM_ BO_ 2024 "UDS responses from Engine (request ID 7E0). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2024 CC_S "Cruise control speed. Request 7E0 21 21, unverified in source.";
+CM_ SG_ 2024 PREV_TRIP_DST "Previous trip distance. Request 7E0 21 51, unverified in source.";
+CM_ SG_ 2024 VVTOT "Variable valve timing oil temperature. Request 7E0 21 51, unverified in source.";
+CM_ SG_ 2024 EOT_V1 "Engine oil temperature. Request 7E0 21 51, unverified in source.";
+CM_ SG_ 2024 ATF_PAN_T "Transmission temperature, pan. Request 7E0 21 82, model years 2025+, unverified in source.";
+CM_ SG_ 2024 ATF_TQC_T "Transmission temperature, torque converter. Request 7E0 21 82, model years 2025+, unverified in source.";
+CM_ SG_ 2024 CX50_DTC_CNTD "Number of DTCs, on demand. Request 7E0 22 0202.";
+CM_ SG_ 2024 CX50_MAP "Manifold absolute pressure voltage. A properly functioning sensor should read around 1 to 1.5 volts at idle. Request 7E0 22 0301.";
+CM_ SG_ 2024 CMD_GEN_V "Commanded generator voltage. Request 7E0 22 0304.";
+CM_ SG_ 2024 CX50_FP_LD "Fuel pump load. Request 7E0 22 0307.";
+CM_ SG_ 2024 GEN_CTRL "Generator control. Request 7E0 22 0378.";
+CM_ SG_ 2024 COOLING_FAN_DUTY "Cooling fan duty cycle. Request 7E0 22 03B9.";
+CM_ SG_ 2024 CX50_EOP "Engine oil pressure. Request 7E0 22 0415.";
+CM_ SG_ 2024 GLOW_PLUG_CMD_STAT "Glow plug, commanded status. Request 7E0 22 0416.";
+CM_ SG_ 2024 LOW_OIL_P_SWITCH "Low oil pressure switch. Request 7E0 22 0416.";
+CM_ SG_ 2024 CX50_FUEL_T "Fuel temperature. Request 7E0 22 0522.";
+CM_ SG_ 2024 CATDMG_MIS_1 "Catalyst damaging misfires, cylinder 1. Request 7E0 22 053B.";
+CM_ SG_ 2024 CATDMG_MIS_2 "Catalyst damaging misfires, cylinder 2. Request 7E0 22 053B.";
+CM_ SG_ 2024 CATDMG_MIS_3 "Catalyst damaging misfires, cylinder 3. Request 7E0 22 053B.";
+CM_ SG_ 2024 CATDMG_MIS_4 "Catalyst damaging misfires, cylinder 4. Request 7E0 22 053B.";
+CM_ SG_ 2024 EMISSION_FAILURE_MIS_1 "Emission failure misfires, cylinder 1. Request 7E0 22 053B.";
+CM_ SG_ 2024 EMISSION_FAILURE_MIS_2 "Emission failure misfires, cylinder 2. Request 7E0 22 053B.";
+CM_ SG_ 2024 EMISSION_FAILURE_MIS_3 "Emission failure misfires, cylinder 3. Request 7E0 22 053B.";
+CM_ SG_ 2024 EMISSION_FAILURE_MIS_4 "Emission failure misfires, cylinder 4. Request 7E0 22 053B.";
+CM_ SG_ 2024 CATDMG_MIS_TOT "Catalyst damaging misfires total during this trip. Request 7E0 22 053B.";
+CM_ SG_ 2024 EMISSION_FAILURE_MIS "Emission failure misfires total during this trip. Request 7E0 22 053B.";
+CM_ SG_ 2024 CX50_APP1_V "APP sensor 1 voltage. Request 7E0 22 0914.";
+CM_ SG_ 2024 CX50_APP2_V "APP sensor 2 voltage. Request 7E0 22 0915.";
+CM_ SG_ 2024 CX50_TP1_V "Throttle position 1 voltage. Request 7E0 22 0917.";
+CM_ SG_ 2024 CX50_TP2_V "Throttle position 2 voltage. Request 7E0 22 0918.";
+CM_ SG_ 2024 CX50_ETC_DSD_DEG "Throttle control desired. Request 7E0 22 091A.";
+CM_ SG_ 2024 CX50_ETC_ACT_DEG "Throttle position actual. Request 7E0 22 093C.";
+CM_ SG_ 2024 CX50_EOT "Engine oil temperature. Request 7E0 22 1310.";
+CM_ SG_ 2024 CX50_GEN_FC "Generator field coil control duty. Request 7E0 22 16E8.";
+CM_ SG_ 2024 CX50_GEN_V "Generator output voltage. Request 7E0 22 16E9.";
+CM_ SG_ 2024 BRAKE_BOOSTER_P "Brake booster pressure. Request 7E0 22 2028, unverified in source.";
+CM_ SG_ 2024 BRAKE_FLUID_P "Brake fluid pressure. Request 7E0 22 280A.";
+CM_ SG_ 2024 BAT_ESTIMATED_ST_CHG "Battery estimated state of charge. Request 7E0 22 4028.";
+CM_ SG_ 2024 BAT_FLUID_T "Battery fluid temperature. Request 7E0 22 4029.";
+CM_ SG_ 2024 BAT_ACCUMULATED_AMP "Battery accumulated amp hours. Request 7E0 22 D988.";
+CM_ SG_ 2024 OIL_P_SOLENOID_VLV "Oil pressure solenoid valve, open. Request 7E0 22 DA01.";
+CM_ SG_ 2024 BAT_INTERNAL_RES "Battery internal resistance. Request 7E0 22 DA9D.";
+CM_ SG_ 2024 MIS_AVG_1 "Cylinder 1 misfire average. Request 7E0 22 DAB6.";
+CM_ SG_ 2024 MIS_AVG_2 "Cylinder 2 misfire average. Request 7E0 22 DAB6.";
+CM_ SG_ 2024 MIS_AVG_3 "Cylinder 3 misfire average. Request 7E0 22 DAB6.";
+CM_ SG_ 2024 MIS_AVG_4 "Cylinder 4 misfire average. Request 7E0 22 DAB6.";
+CM_ SG_ 2024 MIS_AVG_5 "Cylinder 5 misfire average. Request 7E0 22 DAB6.";
+CM_ SG_ 2024 MIS_AVG_6 "Cylinder 6 misfire average. Request 7E0 22 DAB6.";
+CM_ SG_ 2024 MIS_AVG_7 "Cylinder 7 misfire average. Request 7E0 22 DAB6.";
+CM_ SG_ 2024 MIS_AVG_8 "Cylinder 8 misfire average. Request 7E0 22 DAB6.";
+CM_ SG_ 2024 S22F4PID05_CYL_HEAD_T_7E0_2 "Cylinder head temperature. Standard OBD2 PID 05 over UDS, source name CYL_HEAD_T_7E0_2. Request 7E0 22 F405.";
+CM_ SG_ 2024 S22F4PID0E_TimingAdvance "Ignition angle before top dead center. Standard OBD2 PID 0E over UDS, source name IGN_ANG_BTDC. Request 7E0 22 F40E.";
+CM_ SG_ 2024 S22F4PID11_ThrottlePosition "Intake shutter valve position. Standard OBD2 PID 11 over UDS, source name INT_SHUTTER_VLV_POS. Request 7E0 22 F411.";
+CM_ SG_ 2024 S22F4PID23_FUEL_P "Fuel pressure. Standard OBD2 PID 23 over UDS, source name FUEL_P. Request 7E0 22 F423.";
+CM_ SG_ 2024 S22F4PID33_AbsBaroPres "Barometric pressure. Standard OBD2 PID 33 over UDS, source name BAROMETRIC_P. Request 7E0 22 F433.";
+CM_ SG_ 2024 S22F4PID34_AIR_FUEL_RAT "Air/fuel ratio. Standard OBD2 PID 34 over UDS, source name AIR_FUEL_RAT. Request 7E0 22 F434.";
+CM_ SG_ 2024 S22F4PID42_ControlModuleVolt "Battery voltage. Standard OBD2 PID 42 over UDS, source name BAT_V_7E0. Request 7E0 22 F442.";
+CM_ SG_ 2024 S22F4PID49_AccelPedalPosD "Accelerator pedal position. Standard OBD2 PID 49 over UDS, source name M3_APP_ECM. Request 7E0 22 F449.";
+CM_ SG_ 2024 S22F4PID4A_AccelPedalPosE "M3 APP, CAN. Standard OBD2 PID 4A over UDS, source name M3_APP_CAN. Request 7E0 22 F44A.";
+CM_ SG_ 2024 S22F4PID5E_EngineFuelRate "Engine fuel rate. Standard OBD2 PID 5E over UDS, source name ENG_FUEL_RATE. Request 7E0 22 F45E.";
+CM_ SG_ 2024 S22F4PID69_EGR_VLV_POS_DES "Exhaust gas recirculation A valve position, desired. Standard OBD2 PID 69 over UDS, source name EGR_VLV_POS_DES. Request 7E0 22 F469, unverified in source.";
+CM_ SG_ 2024 S22F4PID69_EGR_VLV_POS "Exhaust gas recirculation A valve position. Standard OBD2 PID 69 over UDS, source name EGR_VLV_POS. Request 7E0 22 F469, unverified in source.";
+CM_ SG_ 2024 S22F4PID69_EGR_ERROR "Exhaust gas recirculation A error. Standard OBD2 PID 69 over UDS, source name EGR_ERROR. Request 7E0 22 F469, unverified in source.";
+CM_ SG_ 2024 S22F4PID69_EGR_B_VLV_POS_DES "Exhaust gas recirculation B valve position, desired. Standard OBD2 PID 69 over UDS, source name EGR_B_VLV_POS_DES. Request 7E0 22 F469, unverified in source.";
+CM_ SG_ 2024 S22F4PID69_EGR_B_VLV_POS "Exhaust gas recirculation B valve position. Standard OBD2 PID 69 over UDS, source name EGR_B_VLV_POS. Request 7E0 22 F469, unverified in source.";
+CM_ SG_ 2024 S22F4PID69_EGR_B_ERROR "Exhaust gas recirculation B error. Standard OBD2 PID 69 over UDS, source name EGR_B_ERROR. Request 7E0 22 F469, unverified in source.";
+CM_ BO_ 2025 "UDS responses from Transmission (request ID 7E1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2025 GEAR_7E1 "Gear. Request 7E1 22 1E12.";
+CM_ SG_ 2025 ACT_GEAR_RAT "AT, actual gear ratio. Request 7E1 22 1E16.";
+CM_ SG_ 2025 SLAVE_T "Slave A/T. Request 7E1 22 1E1B.";
+CM_ SG_ 2025 CX50_TRANS_T_V2 "Transmission temperature v2. Request 7E1 22 1E1C.";
+CM_ SG_ 2025 TQ_CONV_LOCK_UP "Torque converter lock-up. Request 7E1 22 1E24.";
+CM_ SG_ 2025 TQ_DES "Torque, desired. Request 7E1 22 1EC7.";
+CM_ SG_ 2025 TQ_ACT "Torque, actual. Request 7E1 22 1EE4.";
+CM_ SG_ 2025 TRANS_ODO "Transmission odometer. Request 7E1 22 DD01.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Mazda-CX-50";
+BA_ "SignalIgnore" SG_ 1800 R 1;
+BA_ "SignalIgnore" SG_ 1800 S 1;
+BA_ "VFrameFormat" BO_ 1800 0;
+BA_ "TransportProtocolType" BO_ 1800 "ISOTP";
+BA_ "SignalIgnore" SG_ 1832 R 1;
+BA_ "SignalIgnore" SG_ 1832 S 1;
+BA_ "VFrameFormat" BO_ 1832 0;
+BA_ "TransportProtocolType" BO_ 1832 "ISOTP";
+BA_ "SignalIgnore" SG_ 1835 R 1;
+BA_ "SignalIgnore" SG_ 1835 S 1;
+BA_ "VFrameFormat" BO_ 1835 0;
+BA_ "TransportProtocolType" BO_ 1835 "ISOTP";
+BA_ "SignalIgnore" SG_ 1837 R 1;
+BA_ "SignalIgnore" SG_ 1837 S 1;
+BA_ "VFrameFormat" BO_ 1837 0;
+BA_ "TransportProtocolType" BO_ 1837 "ISOTP";
+BA_ "SignalIgnore" SG_ 1838 R 1;
+BA_ "SignalIgnore" SG_ 1838 S 1;
+BA_ "VFrameFormat" BO_ 1838 0;
+BA_ "TransportProtocolType" BO_ 1838 "ISOTP";
+BA_ "SignalIgnore" SG_ 1871 R 1;
+BA_ "SignalIgnore" SG_ 1871 S 1;
+BA_ "VFrameFormat" BO_ 1871 0;
+BA_ "TransportProtocolType" BO_ 1871 "ISOTP";
+BA_ "SignalIgnore" SG_ 1976 R 1;
+BA_ "SignalIgnore" SG_ 1976 R21 1;
+BA_ "SignalIgnore" SG_ 1976 S 1;
+BA_ "VFrameFormat" BO_ 1976 0;
+BA_ "TransportProtocolType" BO_ 1976 "ISOTP";
+BA_ "SignalIgnore" SG_ 1979 R 1;
+BA_ "SignalIgnore" SG_ 1979 S 1;
+BA_ "VFrameFormat" BO_ 1979 0;
+BA_ "TransportProtocolType" BO_ 1979 "ISOTP";
+BA_ "SignalIgnore" SG_ 1992 R 1;
+BA_ "SignalIgnore" SG_ 1992 R21 1;
+BA_ "SignalIgnore" SG_ 1992 S 1;
+BA_ "VFrameFormat" BO_ 1992 0;
+BA_ "TransportProtocolType" BO_ 1992 "ISOTP";
+BA_ "SignalIgnore" SG_ 2010 R 1;
+BA_ "SignalIgnore" SG_ 2010 R21 1;
+BA_ "SignalIgnore" SG_ 2010 S 1;
+BA_ "VFrameFormat" BO_ 2010 0;
+BA_ "TransportProtocolType" BO_ 2010 "ISOTP";
+BA_ "SignalIgnore" SG_ 2024 R 1;
+BA_ "SignalIgnore" SG_ 2024 R21 1;
+BA_ "SignalIgnore" SG_ 2024 S 1;
+BA_ "VFrameFormat" BO_ 2024 0;
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+BA_ "SignalIgnore" SG_ 2025 R 1;
+BA_ "SignalIgnore" SG_ 2025 S 1;
+BA_ "VFrameFormat" BO_ 2025 0;
+BA_ "TransportProtocolType" BO_ 2025 "ISOTP";
+VAL_ 1838 BRAKE_SWITCH 0 "Off" 1 "On" ;
+VAL_ 2010 PARKING_BRAKE 0 "Off" 2 "On" ;
+VAL_ 2024 LOW_OIL_P_SWITCH 0 "Off" 1 "On" ;
+VAL_ 2024 OIL_P_SOLENOID_VLV 0 "Off" 1 "On" ;
+VAL_ 2025 GEAR_7E1 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" 10 "10" 50 "NEUTRAL" 60 "REVERSE" 70 "PARK" ;
+SG_MUL_VAL_ 1800 R S 98-98;
+SG_MUL_VAL_ 1800 EOP R 4212-4212;
+SG_MUL_VAL_ 1800 MIS_ALL R 4261-4261;
+SG_MUL_VAL_ 1800 MIS_1 R 4263-4263;
+SG_MUL_VAL_ 1800 MIS_2 R 4263-4263;
+SG_MUL_VAL_ 1800 MIS_3 R 4263-4263;
+SG_MUL_VAL_ 1800 MIS_4 R 4263-4263;
+SG_MUL_VAL_ 1800 LFPS R 4301-4301;
+SG_MUL_VAL_ 1800 EOT_V2 R 8028-8028;
+SG_MUL_VAL_ 1832 R S 98-98;
+SG_MUL_VAL_ 1832 CX50_FLV R 25009-25009;
+SG_MUL_VAL_ 1835 R S 98-98;
+SG_MUL_VAL_ 1835 CX50_HVBAT_VOLTAGE R 18445-18445;
+SG_MUL_VAL_ 1835 CX50_12V_VOLTAGE R 55566-55566;
+SG_MUL_VAL_ 1835 CX50_HV_EV_BATT_SOC R 55572-55572;
+SG_MUL_VAL_ 1835 CX50_IG_ON_TIMER R 56545-56545;
+SG_MUL_VAL_ 1835 CX50_12V_SOC R 56546-56546;
+SG_MUL_VAL_ 1835 CX50_ODO R 56577-56577;
+SG_MUL_VAL_ 1835 CX50_AAT R 56581-56581;
+SG_MUL_VAL_ 1835 S22F4PID0C_EngineRPM R 62476-62476;
+SG_MUL_VAL_ 1835 S22F4PID0D_VehicleSpeed R 62477-62477;
+SG_MUL_VAL_ 1835 S22F4PID1F_TimeSinceEngStart R 62495-62495;
+SG_MUL_VAL_ 1837 R S 98-98;
+SG_MUL_VAL_ 1837 CX50_MOTOR_TRQ_REQ R 56715-56715;
+SG_MUL_VAL_ 1837 CX50_COOL_TEMP R 56716-56716;
+SG_MUL_VAL_ 1837 CX50_CAPACITOR_V R 56751-56751;
+SG_MUL_VAL_ 1837 CX50_MOTOR_AAT R 56753-56753;
+SG_MUL_VAL_ 1837 CX50_IGBT_TEMP R 56755-56755;
+SG_MUL_VAL_ 1837 CX50_MOTOR_RPM R 56771-56771;
+SG_MUL_VAL_ 1837 CX50_MOTOR_IAT R 56815-56815;
+SG_MUL_VAL_ 1837 CX50_MOTOR_TRQ_EST R 56820-56820;
+SG_MUL_VAL_ 1838 R S 98-98;
+SG_MUL_VAL_ 1838 CX50_TP_FL R 55586-55586;
+SG_MUL_VAL_ 1838 CX50_TP_FR R 55587-55587;
+SG_MUL_VAL_ 1838 CX50_TP_RL R 55588-55588;
+SG_MUL_VAL_ 1838 CX50_TP_RR R 55589-55589;
+SG_MUL_VAL_ 1838 CX50_TT_FL R 55590-55590;
+SG_MUL_VAL_ 1838 CX50_TT_FR R 55591-55591;
+SG_MUL_VAL_ 1838 CX50_TT_RL R 55592-55592;
+SG_MUL_VAL_ 1838 CX50_TT_RR R 55593-55593;
+SG_MUL_VAL_ 1838 BRAKE_SWITCH R 55813-55813;
+SG_MUL_VAL_ 1871 R S 98-98;
+SG_MUL_VAL_ 1871 ODO R 259-259;
+SG_MUL_VAL_ 1871 HVBAT_C01_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C02_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C03_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C04_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C05_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C06_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C07_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C08_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C09_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C10_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C11_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C12_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C13_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C14_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C15_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C16_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C17_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C18_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C19_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C20_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C21_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C22_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C23_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C24_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C25_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C26_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C27_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C28_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C29_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C30_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C31_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C32_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C33_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C34_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C35_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C36_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C37_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C38_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C39_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C40_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C41_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C42_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C43_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C44_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C45_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C46_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C47_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C48_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C49_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C50_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C51_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C52_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C53_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C54_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C55_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C56_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C57_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C58_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C59_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C60_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C61_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C62_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C63_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C64_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C65_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C66_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C67_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C68_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C69_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C70_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C71_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C72_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C73_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C74_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C75_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C76_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C77_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C78_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C79_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C80_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C81_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C82_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C83_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C84_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C85_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C86_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C87_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C88_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C89_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C90_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C91_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C92_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C93_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C94_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C95_V R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_C96_V R 6190-6190;
+SG_MUL_VAL_ 1976 R S 98-98;
+SG_MUL_VAL_ 1976 R21 S 97-97;
+SG_MUL_VAL_ 1976 TIRE_FR_SPD R21 3-3;
+SG_MUL_VAL_ 1976 TIRE_FL_SPD R21 3-3;
+SG_MUL_VAL_ 1976 TIRE_RR_SPD R21 3-3;
+SG_MUL_VAL_ 1976 TIRE_RL_SPD R21 3-3;
+SG_MUL_VAL_ 1976 VSS_V1 R21 33-33;
+SG_MUL_VAL_ 1976 LAT_G R21 71-71;
+SG_MUL_VAL_ 1976 LNG_G R21 71-71;
+SG_MUL_VAL_ 1976 YAW_RATE R21 71-71;
+SG_MUL_VAL_ 1976 STEER_ANGLE R21 71-71;
+SG_MUL_VAL_ 1976 MASTER_CYL_TEMP R 4102-4102;
+SG_MUL_VAL_ 1979 R S 98-98;
+SG_MUL_VAL_ 1979 STEERING_ANGLE R 4100-4100;
+SG_MUL_VAL_ 1992 R S 98-98;
+SG_MUL_VAL_ 1992 R21 S 97-97;
+SG_MUL_VAL_ 1992 FLI_VOL R21 41-41;
+SG_MUL_VAL_ 1992 BATTERY_VOLTAGE R 4129-4129;
+SG_MUL_VAL_ 1992 FLV R 4130-4130;
+SG_MUL_VAL_ 2010 R S 98-98;
+SG_MUL_VAL_ 2010 R21 S 97-97;
+SG_MUL_VAL_ 2010 PARKING_BRAKE R21 98-98;
+SG_MUL_VAL_ 2010 ODO_V2 R 259-259;
+SG_MUL_VAL_ 2010 TRANSAXLE_OIL_T R 4160-4160;
+SG_MUL_VAL_ 2010 HVBAT_SOC_MAX R 4204-4204;
+SG_MUL_VAL_ 2010 HVBAT_SOC_MIN R 4204-4204;
+SG_MUL_VAL_ 2010 FR_WHEEL_VSS R 4213-4213;
+SG_MUL_VAL_ 2010 FL_WHEEL_VSS R 4213-4213;
+SG_MUL_VAL_ 2010 RR_WHEEL_VSS R 4213-4213;
+SG_MUL_VAL_ 2010 RL_WHEEL_VSS R 4213-4213;
+SG_MUL_VAL_ 2010 RPM R 4257-4257;
+SG_MUL_VAL_ 2010 TQ R 4257-4257;
+SG_MUL_VAL_ 2010 RM_TQ_REQ R 4258-4258;
+SG_MUL_VAL_ 2010 RM_TQ R 4258-4258;
+SG_MUL_VAL_ 2010 RM_INVRT_COOL_T R 4262-4262;
+SG_MUL_VAL_ 2010 M_INVRT_MAX_T R 4262-4262;
+SG_MUL_VAL_ 2010 INVRT_COOLANT_T R 4274-4274;
+SG_MUL_VAL_ 2010 S_12V_V R 5614-5614;
+SG_MUL_VAL_ 2010 S_12V_C R 5623-5623;
+SG_MUL_VAL_ 2010 S_12V_T R 5624-5624;
+SG_MUL_VAL_ 2010 HVBAT_CHRG_V R 5641-5641;
+SG_MUL_VAL_ 2010 HVBAT_MAX_T R 6185-6185;
+SG_MUL_VAL_ 2010 HVBAT_MIN_T R 6186-6186;
+SG_MUL_VAL_ 2010 COOL_T R 7941-7941;
+SG_MUL_VAL_ 2010 VSS_V2 R 7949-7949;
+SG_MUL_VAL_ 2010 AAT R 8006-8006;
+SG_MUL_VAL_ 2010 ACC_PEDAL_POS_1 R 8009-8009;
+SG_MUL_VAL_ 2010 ACC_PEDAL_POS_2 R 8010-8010;
+SG_MUL_VAL_ 2010 SOC R 8027-8027;
+SG_MUL_VAL_ 2010 HVBAT_V R 8090-8090;
+SG_MUL_VAL_ 2010 HVBAT_C R 8090-8090;
+SG_MUL_VAL_ 2024 R S 98-98;
+SG_MUL_VAL_ 2024 R21 S 97-97;
+SG_MUL_VAL_ 2024 CC_S R21 33-33;
+SG_MUL_VAL_ 2024 PREV_TRIP_DST R21 81-81;
+SG_MUL_VAL_ 2024 VVTOT R21 81-81;
+SG_MUL_VAL_ 2024 EOT_V1 R21 81-81;
+SG_MUL_VAL_ 2024 ATF_PAN_T R21 130-130;
+SG_MUL_VAL_ 2024 ATF_TQC_T R21 130-130;
+SG_MUL_VAL_ 2024 CX50_DTC_CNTD R 514-514;
+SG_MUL_VAL_ 2024 CX50_MAP R 769-769;
+SG_MUL_VAL_ 2024 CMD_GEN_V R 772-772;
+SG_MUL_VAL_ 2024 CX50_FP_LD R 775-775;
+SG_MUL_VAL_ 2024 GEN_CTRL R 888-888;
+SG_MUL_VAL_ 2024 COOLING_FAN_DUTY R 953-953;
+SG_MUL_VAL_ 2024 CX50_EOP R 1045-1045;
+SG_MUL_VAL_ 2024 GLOW_PLUG_CMD_STAT R 1046-1046;
+SG_MUL_VAL_ 2024 LOW_OIL_P_SWITCH R 1046-1046;
+SG_MUL_VAL_ 2024 CX50_FUEL_T R 1314-1314;
+SG_MUL_VAL_ 2024 CATDMG_MIS_1 R 1339-1339;
+SG_MUL_VAL_ 2024 CATDMG_MIS_2 R 1339-1339;
+SG_MUL_VAL_ 2024 CATDMG_MIS_3 R 1339-1339;
+SG_MUL_VAL_ 2024 CATDMG_MIS_4 R 1339-1339;
+SG_MUL_VAL_ 2024 EMISSION_FAILURE_MIS_1 R 1339-1339;
+SG_MUL_VAL_ 2024 EMISSION_FAILURE_MIS_2 R 1339-1339;
+SG_MUL_VAL_ 2024 EMISSION_FAILURE_MIS_3 R 1339-1339;
+SG_MUL_VAL_ 2024 EMISSION_FAILURE_MIS_4 R 1339-1339;
+SG_MUL_VAL_ 2024 CATDMG_MIS_TOT R 1339-1339;
+SG_MUL_VAL_ 2024 EMISSION_FAILURE_MIS R 1339-1339;
+SG_MUL_VAL_ 2024 CX50_APP1_V R 2324-2324;
+SG_MUL_VAL_ 2024 CX50_APP2_V R 2325-2325;
+SG_MUL_VAL_ 2024 CX50_TP1_V R 2327-2327;
+SG_MUL_VAL_ 2024 CX50_TP2_V R 2328-2328;
+SG_MUL_VAL_ 2024 CX50_ETC_DSD_DEG R 2330-2330;
+SG_MUL_VAL_ 2024 CX50_ETC_ACT_DEG R 2364-2364;
+SG_MUL_VAL_ 2024 CX50_EOT R 4880-4880;
+SG_MUL_VAL_ 2024 CX50_GEN_FC R 5864-5864;
+SG_MUL_VAL_ 2024 CX50_GEN_V R 5865-5865;
+SG_MUL_VAL_ 2024 BRAKE_BOOSTER_P R 8232-8232;
+SG_MUL_VAL_ 2024 BRAKE_FLUID_P R 10250-10250;
+SG_MUL_VAL_ 2024 BAT_ESTIMATED_ST_CHG R 16424-16424;
+SG_MUL_VAL_ 2024 BAT_FLUID_T R 16425-16425;
+SG_MUL_VAL_ 2024 BAT_ACCUMULATED_AMP R 55688-55688;
+SG_MUL_VAL_ 2024 OIL_P_SOLENOID_VLV R 55809-55809;
+SG_MUL_VAL_ 2024 BAT_INTERNAL_RES R 55965-55965;
+SG_MUL_VAL_ 2024 MIS_AVG_1 R 55990-55990;
+SG_MUL_VAL_ 2024 MIS_AVG_2 R 55990-55990;
+SG_MUL_VAL_ 2024 MIS_AVG_3 R 55990-55990;
+SG_MUL_VAL_ 2024 MIS_AVG_4 R 55990-55990;
+SG_MUL_VAL_ 2024 MIS_AVG_5 R 55990-55990;
+SG_MUL_VAL_ 2024 MIS_AVG_6 R 55990-55990;
+SG_MUL_VAL_ 2024 MIS_AVG_7 R 55990-55990;
+SG_MUL_VAL_ 2024 MIS_AVG_8 R 55990-55990;
+SG_MUL_VAL_ 2024 S22F4PID05_CYL_HEAD_T_7E0_2 R 62469-62469;
+SG_MUL_VAL_ 2024 S22F4PID0E_TimingAdvance R 62478-62478;
+SG_MUL_VAL_ 2024 S22F4PID11_ThrottlePosition R 62481-62481;
+SG_MUL_VAL_ 2024 S22F4PID23_FUEL_P R 62499-62499;
+SG_MUL_VAL_ 2024 S22F4PID33_AbsBaroPres R 62515-62515;
+SG_MUL_VAL_ 2024 S22F4PID34_AIR_FUEL_RAT R 62516-62516;
+SG_MUL_VAL_ 2024 S22F4PID42_ControlModuleVolt R 62530-62530;
+SG_MUL_VAL_ 2024 S22F4PID49_AccelPedalPosD R 62537-62537;
+SG_MUL_VAL_ 2024 S22F4PID4A_AccelPedalPosE R 62538-62538;
+SG_MUL_VAL_ 2024 S22F4PID5E_EngineFuelRate R 62558-62558;
+SG_MUL_VAL_ 2024 S22F4PID69_EGR_VLV_POS_DES R 62569-62569;
+SG_MUL_VAL_ 2024 S22F4PID69_EGR_VLV_POS R 62569-62569;
+SG_MUL_VAL_ 2024 S22F4PID69_EGR_ERROR R 62569-62569;
+SG_MUL_VAL_ 2024 S22F4PID69_EGR_B_VLV_POS_DES R 62569-62569;
+SG_MUL_VAL_ 2024 S22F4PID69_EGR_B_VLV_POS R 62569-62569;
+SG_MUL_VAL_ 2024 S22F4PID69_EGR_B_ERROR R 62569-62569;
+SG_MUL_VAL_ 2025 R S 98-98;
+SG_MUL_VAL_ 2025 GEAR_7E1 R 7698-7698;
+SG_MUL_VAL_ 2025 ACT_GEAR_RAT R 7702-7702;
+SG_MUL_VAL_ 2025 SLAVE_T R 7707-7707;
+SG_MUL_VAL_ 2025 CX50_TRANS_T_V2 R 7708-7708;
+SG_MUL_VAL_ 2025 TQ_CONV_LOCK_UP R 7716-7716;
+SG_MUL_VAL_ 2025 TQ_DES R 7879-7879;
+SG_MUL_VAL_ 2025 TQ_ACT R 7908-7908;
+SG_MUL_VAL_ 2025 TRANS_ODO R 56577-56577;

@@ -1,0 +1,11 @@
+{
+"key":"volkswagen-multivan",
+"make":"Volkswagen",
+"model":"Multivan",
+"years":[2006,2017],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2017":["0101","0104","0105","010B","010C","010D","010F","0110","0111","0113","011C","011F","0121","0123","0124","0130","0131","0133","0141","0142","0145","0146","0149","014A","014C","014F","0167","0169"]},"request_ids_by_year":{"2017":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/volkswagen-multivan/volkswagen-multivan-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/volkswagen-multivan/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":1,"requests":13,"signals":16,"signals_obd2":0,"signals_verified":10,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Volkswagen-Multivan","commit":"0491ba0fd8c016156a93a87dca7bc54cb9f971e2","license":"CC-BY-SA-4.0"}]
+}

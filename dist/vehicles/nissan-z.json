@@ -1,0 +1,11 @@
+{
+"key":"nissan-z",
+"make":"Nissan",
+"model":"Z",
+"years":[2024,2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2024":["0101","0103","0104","0105","0106","0107","0108","0109","010B","010C","010D","010E","0111","0113","0115","0119","011C","011F","0121","0124","012E","012F","0130","0131","0132","0133","013C","013D","0141","0142"],"2025":["0101","0103","0104","0105","0106","0107","0108","0109","010B","010C","010D","010E","010F","0111","0113","0115","0119","011C","011F","0121","0124","012E","012F","0130","0131","0132","0133","013C","013D","0141","0142","0145","0147"]},"request_ids_by_year":{"2024":["7DF"],"2025":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/nissan-z/nissan-z-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/nissan-z/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":4,"requests":65,"signals":76,"signals_obd2":0,"signals_verified":9,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Nissan-Z","commit":"cda99a5aee9bf3e93297e0c553d723d138e843ae","license":"CC-BY-SA-4.0"}]
+}

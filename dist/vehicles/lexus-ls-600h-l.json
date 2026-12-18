@@ -1,0 +1,11 @@
+{
+"key":"lexus-ls-600h-l",
+"make":"Lexus",
+"model":"LS-600h L",
+"years":[2008],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2008":["0101","0103","0104","0105","0106","0107","0108","0109","010C","010D","010E","010F","0110","0111","0113","0115","0119","011C","011F","0121","0123","0124","012E","0130","0131","0133","0134","013C","013D","013E"]},"request_ids_by_year":{"2008":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/lexus-ls-600h-l/lexus-ls-600h-l-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/lexus-ls-600h-l/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":5,"requests":80,"signals":227,"signals_obd2":0,"signals_verified":93,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Lexus-LS-600h-L","commit":"78e7dff899d2257fa765cc3b9a170877f9bc35da","license":"CC-BY-SA-4.0"}]
+}

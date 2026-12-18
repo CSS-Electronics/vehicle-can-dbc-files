@@ -1,0 +1,11 @@
+{
+"key":"mercedes-benz-cl-class",
+"make":"Mercedes-Benz",
+"model":"CL Class",
+"years":[2009],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2009":["0101","0103","0104","0105","0106","0107","0108","0109","010B","010C","010D","010E","010F","0110","0111","0112","0113","0115","0119","011C","011F","0121","012E","012F","0130","0131","0132","0133","0134","013C","0141","0142","0143"]},"request_ids_by_year":{"2009":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mercedes-benz-cl-class/mercedes-benz-cl-class-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/mercedes-benz-cl-class/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":2,"requests":12,"signals":16,"signals_obd2":0,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Mercedes-Benz-CL-Class","commit":"eb1a9f08219f004d738676f4595fffc42a765ae6","license":"CC-BY-SA-4.0"}]
+}

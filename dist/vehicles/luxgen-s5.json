@@ -1,0 +1,11 @@
+{
+"key":"luxgen-s5",
+"make":"Luxgen",
+"model":"S5",
+"years":[],
+"obd2":null,
+"uds":null,
+"can":[{"source":"opendbc","name":"luxgen_s5_2015","bus":"pt","platforms":[],"years":[2015],"variants":[],"note":"Community DBC in opendbc, not tied to an openpilot platform (mapped in catalog/vehicles.yaml). Bus and coverage vary.","file":"mit/opendbc/luxgen_s5_2015.dbc","excluded":false,"modified":false,"fixes":[],"messages":21,"signals":59}],
+"flags":[],
+"sources":[{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

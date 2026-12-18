@@ -1,0 +1,12 @@
+{
+"schema":"vehicle-can-dbc-files/uds-requests/1",
+"vehicle":"renault-kadjar",
+"make":"Renault",
+"model":"Kadjar",
+"dbc_files":[{"file":"renault-kadjar-uds.dbc","years":null,"addressing":"normal"}],
+"license_tree":"cc-by-sa-4.0",
+"sources":[{"source":"obdb","ref":"OBDb/Renault-Kadjar","commit":"e428494b38636526a040e45901ec0a43635301f8"}],
+"requests":[
+{"ecu":"ECU_74B","tx_id":"743","rx_id":"74B","service":"22","did":"0207","response_length":6,"suggested_period_s":2,"source":"obdb","signals":[{"name":"ODO","unit":"km","description":"Odometer","group":"Trips"}]}
+]
+}

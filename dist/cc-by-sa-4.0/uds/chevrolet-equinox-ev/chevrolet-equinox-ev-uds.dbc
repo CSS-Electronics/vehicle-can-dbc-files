@@ -1,0 +1,200 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 2497376552 Abs_14DAF128: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ FL_WHEEL_VSS m19066 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ FR_WHEEL_VSS m19066 : 39|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ RL_WHEEL_VSS m19066 : 47|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ RR_WHEEL_VSS m19066 : 55|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ BP m19068 : 31|8@0- (100,-1000) [-13800|11700] "kPa" Vector__XXX
+ SG_ STEER_ANGLE m19501 : 31|16@0- (0.022,0) [-720.896|720.874] "deg" Vector__XXX
+ SG_ LAT_G m19503 : 31|16@0- (0.001592796725,0) [-52.192763085|52.191170288] "g" Vector__XXX
+ SG_ LNG_G m19504 : 31|16@0- (0.001592796725,0) [-52.192763085|52.191170288] "g" Vector__XXX
+
+BO_ 2564485399 UDS_Motor_18DAF117: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_C m9236 : 31|16@0- (0.05,0) [-1638.4|1638.35] "A" Vector__XXX
+ SG_ HVBAT_NOM_V m9257 : 31|16@0+ (0.015625,0) [0|1023.984375] "V" Vector__XXX
+
+BO_ 2564485405 UDS_Motor_18DAF11D: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_V m13285 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+
+BO_ 2564485440 UDS_BodyControl_18DAF140: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_COOL_T1 m16613 : 31|16@0+ (0.03125,0) [0|2047.96875] "degC" Vector__XXX
+ SG_ HVBAT_COOL_T2 m16614 : 31|16@0+ (0.03125,0) [0|2047.96875] "degC" Vector__XXX
+ SG_ HVBAT_T_B m16676 : 31|16@0+ (0.03125,0) [0|2047.96875] "degC" Vector__XXX
+ SG_ HVBAT_T_A m16679 : 31|16@0+ (0.03125,0) [0|2047.96875] "degC" Vector__XXX
+ SG_ EVSE_PILOT_C m16713 : 31|16@0+ (0.1,0) [0|6553.5] "A" Vector__XXX
+ SG_ HVBAT_GRP1_V m16748 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ HVBAT_GRP2_V m16749 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ HVBAT_GRP3_V m16750 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ HVBAT_T m17231 : 31|8@0+ (1,-40) [-39|215] "degC" Vector__XXX
+ SG_ ODO m17551 : 31|32@0+ (0.015625,0) [0|67108863.9844] "km" Vector__XXX
+ SG_ TP_FL m20485 : 31|16@0+ (0.0625,0) [0|4095.9375] "kPa" Vector__XXX
+ SG_ TP_FR m20486 : 31|16@0+ (0.0625,0) [0|4095.9375] "kPa" Vector__XXX
+ SG_ TP_RR m20487 : 31|16@0+ (0.0625,0) [0|4095.9375] "kPa" Vector__XXX
+ SG_ TP_RL m20488 : 31|16@0+ (0.0625,0) [0|4095.9375] "kPa" Vector__XXX
+
+BO_ 2564485579 UDS_Battery_18DAF1CB: 9 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ SOC_HD m10182 : 31|16@0+ (0.00152590218967,0) [0|100] "%" Vector__XXX
+ SG_ HVBAT_C_V_AVG m10997 : 31|16@0+ (0.0001,0) [0|6.5535] "V" Vector__XXX
+ SG_ HVBAT_C_V_MIN m10997 : 47|16@0+ (0.0001,0) [0|6.5535] "V" Vector__XXX
+ SG_ HVBAT_C_V_MAX m10997 : 63|16@0+ (0.0001,0) [0|6.5535] "V" Vector__XXX
+ SG_ SOC m11075 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+
+
+CM_ "UDS DBC for Chevrolet Equinox EV. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Chevrolet-Equinox-EV (CC BY-SA 4.0).";
+CM_ BO_ 2497376552 "UDS responses from Abs (request ID 14DA28F1). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 2497376552 FL_WHEEL_VSS "Front left wheel speed. Request 14DA28F1 22 4A7A, unverified in source.";
+CM_ SG_ 2497376552 FR_WHEEL_VSS "Front right wheel speed. Request 14DA28F1 22 4A7A, unverified in source.";
+CM_ SG_ 2497376552 RL_WHEEL_VSS "Rear left wheel speed. Request 14DA28F1 22 4A7A, unverified in source.";
+CM_ SG_ 2497376552 RR_WHEEL_VSS "Rear right wheel speed. Request 14DA28F1 22 4A7A, unverified in source.";
+CM_ SG_ 2497376552 BP "Brake pressure. Request 14DA28F1 22 4A7C, unverified in source.";
+CM_ SG_ 2497376552 STEER_ANGLE "Steering wheel angle. Request 14DA28F1 22 4C2D, unverified in source.";
+CM_ SG_ 2497376552 LAT_G "Lateral acceleration. Request 14DA28F1 22 4C2F, unverified in source.";
+CM_ SG_ 2497376552 LNG_G "Longitudinal acceleration. Request 14DA28F1 22 4C30, unverified in source.";
+CM_ BO_ 2564485399 "UDS responses from Motor (request ID 18DA17F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485399 HVBAT_C "Traction battery current. Signed pack current from the drive-motor/power-electronics controller (negative = charging). Confirmed -22.75 A at a steady 9.22 kW AC charge and +0.9 A accessory draw in Ready. Same register family as Chevy Bolt 7E1 222414. Request 18DA17F1 22 2414, unverified in source.";
+CM_ SG_ 2564485399 HVBAT_NOM_V "Traction battery nominal voltage. Constant rated (nominal) pack voltage, 352.1 V on a 2025 LYRIQ - identical while charging at 70% SOC and at rest at 80% SOC, so it is not a live measurement. Duplicates at 2428/242D/2434/2489. Request 18DA17F1 22 2429, unverified in source.";
+CM_ BO_ 2564485405 "UDS responses from Motor (request ID 18DA1DF1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485405 HVBAT_V "DMCM battery voltage. From the Drive Motor Control Module. Request 18DA1DF1 22 33E5.";
+CM_ BO_ 2564485440 "UDS responses from BodyControl (request ID 18DA40F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485440 HVBAT_COOL_T1 "Traction battery coolant temperature 1. Request 18DA40F1 22 40E5, unverified in source.";
+CM_ SG_ 2564485440 HVBAT_COOL_T2 "Traction battery coolant temperature 2. Request 18DA40F1 22 40E6, unverified in source.";
+CM_ SG_ 2564485440 HVBAT_T_B "Traction battery temperature sensor B. Holds one value per session on a 2025 LYRIQ rather than tracking temperature: 0x01A2 (13.06 C) on every sample of a drive and of a 9 h charge to 100 % three days later, while 40E5 and 40E6 rose by several degrees; an earlier session read 0x03DC (30.9 C). Possibly a value latched at wake. Hidden so it is not read as a live pack temperature. Request 18DA40F1 22 4124, unverified in source.";
+CM_ SG_ 2564485440 HVBAT_T_A "Traction battery temperature sensor A. Not live on a 2025 LYRIQ: read exactly 0x0418 (32.75 C) on every sample from August to late September 2026, across four multi-hour charges and a Ready dwell, while 40E5 and 40E6 moved. The 2025 capture in this repo reads 0x00EA (7.31 C), so it is not a fixed constant either; meaning unknown. Hidden so it is not read as a live pack temperature. Request 18DA40F1 22 4127, unverified in source.";
+CM_ SG_ 2564485440 EVSE_PILOT_C "Charge station pilot current. Matches the J1772 pilot-advertised AC current limit with the car awake: 38.8 A on a 9.2 kW EVSE while plugged, snapping to a 10.0 A default when unplugged. During an unattended overnight AC charge it read 16.0 A and later 9.6 A while charging at about 7.9 kW DC (roughly 9.4 kW AC, about 39 A at 240 V, more than either reading allows), so in that low-power wake mode it does not track the pilot. Request 18DA40F1 22 4149, unverified in source.";
+CM_ SG_ 2564485440 HVBAT_GRP1_V "Traction battery group 1 voltage. Request 18DA40F1 22 416C, unverified in source.";
+CM_ SG_ 2564485440 HVBAT_GRP2_V "Traction battery group 2 voltage. Request 18DA40F1 22 416D, unverified in source.";
+CM_ SG_ 2564485440 HVBAT_GRP3_V "Traction battery group 3 voltage. ~51 V battery groups; they moved with charge and load (51.14 V charging, 50.98 V idle) and read 0 with the vehicle off. During an unattended overnight AC charge the group 1 voltage read 0, then held 51.08 V for 3 h of ~21 A charging, so they are not live in every wake mode. Request 18DA40F1 22 416E, unverified in source.";
+CM_ SG_ 2564485440 HVBAT_T "Traction battery temperature. Same encoding as Chevy Bolt 7E4 22434F. Raw 0x00 (-40 C) means no reading: during an unattended AC charge it was 0x00 in 644 of 710 replies, with the rest between 3 and 30 C. Request 18DA40F1 22 434F, unverified in source.";
+CM_ SG_ 2564485440 ODO "Odometer. u32/64 km. Verified against the dash to the mile (2,031,186/64 = 31,737 km = 19,720 mi). 22415B returns the same register. Request 18DA40F1 22 448F, unverified in source.";
+CM_ SG_ 2564485440 TP_FL "Front left tire pressure. Request 18DA40F1 22 5005, unverified in source.";
+CM_ SG_ 2564485440 TP_FR "Front right tire pressure. Request 18DA40F1 22 5006, unverified in source.";
+CM_ SG_ 2564485440 TP_RR "Rear right tire pressure. Request 18DA40F1 22 5007, unverified in source.";
+CM_ SG_ 2564485440 TP_RL "Rear left tire pressure. Request 18DA40F1 22 5008, unverified in source.";
+CM_ BO_ 2564485579 "UDS responses from Battery (request ID 18DACBF1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485579 SOC_HD "SoC (high res). A high resolution measure of the battery pack's remaining state of charge. Request 18DACBF1 22 27C6.";
+CM_ SG_ 2564485579 HVBAT_C_V_AVG "Cell voltage (avg). Request 18DACBF1 22 2AF5.";
+CM_ SG_ 2564485579 HVBAT_C_V_MIN "Cell voltage (min). Request 18DACBF1 22 2AF5.";
+CM_ SG_ 2564485579 HVBAT_C_V_MAX "Cell voltage (max). Request 18DACBF1 22 2AF5.";
+CM_ SG_ 2564485579 SOC "SoC. Request 18DACBF1 22 2B43.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Chevrolet-Equinox-EV";
+BA_ "SignalIgnore" SG_ 2497376552 R 1;
+BA_ "SignalIgnore" SG_ 2497376552 S 1;
+BA_ "VFrameFormat" BO_ 2497376552 1;
+BA_ "TransportProtocolType" BO_ 2497376552 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485399 R 1;
+BA_ "SignalIgnore" SG_ 2564485399 S 1;
+BA_ "VFrameFormat" BO_ 2564485399 1;
+BA_ "TransportProtocolType" BO_ 2564485399 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485405 R 1;
+BA_ "SignalIgnore" SG_ 2564485405 S 1;
+BA_ "VFrameFormat" BO_ 2564485405 1;
+BA_ "TransportProtocolType" BO_ 2564485405 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485440 R 1;
+BA_ "SignalIgnore" SG_ 2564485440 S 1;
+BA_ "VFrameFormat" BO_ 2564485440 1;
+BA_ "TransportProtocolType" BO_ 2564485440 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485579 R 1;
+BA_ "SignalIgnore" SG_ 2564485579 S 1;
+BA_ "VFrameFormat" BO_ 2564485579 1;
+BA_ "TransportProtocolType" BO_ 2564485579 "ISOTP";
+SG_MUL_VAL_ 2497376552 R S 98-98;
+SG_MUL_VAL_ 2497376552 FL_WHEEL_VSS R 19066-19066;
+SG_MUL_VAL_ 2497376552 FR_WHEEL_VSS R 19066-19066;
+SG_MUL_VAL_ 2497376552 RL_WHEEL_VSS R 19066-19066;
+SG_MUL_VAL_ 2497376552 RR_WHEEL_VSS R 19066-19066;
+SG_MUL_VAL_ 2497376552 BP R 19068-19068;
+SG_MUL_VAL_ 2497376552 STEER_ANGLE R 19501-19501;
+SG_MUL_VAL_ 2497376552 LAT_G R 19503-19503;
+SG_MUL_VAL_ 2497376552 LNG_G R 19504-19504;
+SG_MUL_VAL_ 2564485399 R S 98-98;
+SG_MUL_VAL_ 2564485399 HVBAT_C R 9236-9236;
+SG_MUL_VAL_ 2564485399 HVBAT_NOM_V R 9257-9257;
+SG_MUL_VAL_ 2564485405 R S 98-98;
+SG_MUL_VAL_ 2564485405 HVBAT_V R 13285-13285;
+SG_MUL_VAL_ 2564485440 R S 98-98;
+SG_MUL_VAL_ 2564485440 HVBAT_COOL_T1 R 16613-16613;
+SG_MUL_VAL_ 2564485440 HVBAT_COOL_T2 R 16614-16614;
+SG_MUL_VAL_ 2564485440 HVBAT_T_B R 16676-16676;
+SG_MUL_VAL_ 2564485440 HVBAT_T_A R 16679-16679;
+SG_MUL_VAL_ 2564485440 EVSE_PILOT_C R 16713-16713;
+SG_MUL_VAL_ 2564485440 HVBAT_GRP1_V R 16748-16748;
+SG_MUL_VAL_ 2564485440 HVBAT_GRP2_V R 16749-16749;
+SG_MUL_VAL_ 2564485440 HVBAT_GRP3_V R 16750-16750;
+SG_MUL_VAL_ 2564485440 HVBAT_T R 17231-17231;
+SG_MUL_VAL_ 2564485440 ODO R 17551-17551;
+SG_MUL_VAL_ 2564485440 TP_FL R 20485-20485;
+SG_MUL_VAL_ 2564485440 TP_FR R 20486-20486;
+SG_MUL_VAL_ 2564485440 TP_RR R 20487-20487;
+SG_MUL_VAL_ 2564485440 TP_RL R 20488-20488;
+SG_MUL_VAL_ 2564485579 R S 98-98;
+SG_MUL_VAL_ 2564485579 SOC_HD R 10182-10182;
+SG_MUL_VAL_ 2564485579 HVBAT_C_V_AVG R 10997-10997;
+SG_MUL_VAL_ 2564485579 HVBAT_C_V_MIN R 10997-10997;
+SG_MUL_VAL_ 2564485579 HVBAT_C_V_MAX R 10997-10997;
+SG_MUL_VAL_ 2564485579 SOC R 11075-11075;

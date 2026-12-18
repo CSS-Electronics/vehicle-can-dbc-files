@@ -1,0 +1,15 @@
+{
+"schema":"vehicle-can-dbc-files/uds-requests/1",
+"vehicle":"volvo-v50",
+"make":"Volvo",
+"model":"V50",
+"dbc_files":[{"file":"volvo-v50-uds.dbc","years":null,"addressing":"normal"}],
+"license_tree":"cc-by-sa-4.0",
+"sources":[{"source":"obdb","ref":"OBDb/Volvo-V50","commit":"665621b14cce7a710eb7e56276693600c48351a9"}],
+"requests":[
+{"ecu":"UDS_ECU_18DAF110","tx_id":"18DA10F1","rx_id":"18DAF110","service":"22","did":"F40A","response_length":4,"suggested_period_s":1,"years":{"to":2014},"unverified":true,"obd2":true,"source":"obdb","signals":[{"name":"S22F4PID0A_FUEL_P_DA10","unit":"kPa","description":"Fuel pressure","group":"Fuel","source_name":"FUEL_P_DA10"}]},
+{"ecu":"UDS_ECU_18DAF118","tx_id":"18DA18F1","rx_id":"18DAF118","service":"22","did":"1E3F","response_length":5,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"ATF_T_1E3F","unit":"degC","description":"Transmission fluid temperature","group":"Transmission"}]},
+{"ecu":"UDS_ECU_18DAF118","tx_id":"18DA18F1","rx_id":"18DAF118","service":"22","did":"E004","response_length":5,"suggested_period_s":5,"years":{"to":2014},"unverified":true,"source":"obdb","signals":[{"name":"ATF_T_DA18","unit":"degC","description":"Transmission fluid temperature","group":"Transmission"}]},
+{"ecu":"UDS_ECU_18DAF118","tx_id":"18DA18F1","rx_id":"18DAF118","service":"22","did":"E501","response_length":5,"suggested_period_s":0.25,"years":{"to":2014},"unverified":true,"source":"obdb","signals":[{"name":"TQ_ENG","unit":"Nm","description":"Torque from engine","group":"Engine"}]}
+]
+}

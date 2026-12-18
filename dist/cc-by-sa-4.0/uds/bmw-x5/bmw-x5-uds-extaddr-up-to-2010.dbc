@@ -1,0 +1,191 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1549 ECU_60D: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ VSS_INSTR m53824 : 31|16@0+ (1,0) [0|65535] "km/h" Vector__XXX
+
+BO_ 1554 ECU_612: 9 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ LAMBDA m16395 : 71|8@0+ (0.01,0) [0|2.55] "" Vector__XXX
+ SG_ BARO m16897 : 31|16@0+ (0.00390625,0) [0|255.99609375] "kPa" Vector__XXX
+ SG_ BOOST_P m16901 : 31|16@0+ (0.0078125,0) [0|511.9921875] "kPa" Vector__XXX
+ SG_ S_4436 m17462 : 31|16@0+ (0.1,0) [0.1|6553.5] "kPa" Vector__XXX
+ SG_ S_4650 m18000 : 31|8@0+ (0.75,-48) [-46.5|143.25] "degC" Vector__XXX
+ SG_ RPM m18439 : 31|16@0- (0.5,0) [-16384|16383.5] "rpm" Vector__XXX
+ SG_ PEDAL_POS m18443 : 31|16@0- (0.01220703125,0) [-400|399.987792969] "%" Vector__XXX
+ SG_ COOLANT_FILT m18977 : 31|16@0- (0.1,-273.15) [-3549.95|3003.55] "degC" Vector__XXX
+ SG_ BOOST_P_SET m19120 : 31|16@0+ (0.00390625,0) [0|255.99609375] "kPa" Vector__XXX
+ SG_ LAMBDA_PROBE m22080 : 31|16@0+ (0.000244140625,0) [0|15.999755859] "" Vector__XXX
+ SG_ LAMBDA_SETPOINT m22550 : 31|16@0+ (0.000244140625,0) [0|15.999755859] "" Vector__XXX
+ SG_ OIL_TEMP_V2 m22562 : 31|8@0+ (1,-60) [-60|195] "degC" Vector__XXX
+ SG_ CAT_T m22575 : 31|16@0- (0.1,-273.15) [-3549.95|3003.55] "degC" Vector__XXX
+ SG_ FUEL_LEVEL m22587 : 31|8@0+ (1,0) [0|255] "L" Vector__XXX
+ SG_ BATTERY_V m22634 : 31|16@0- (0.02,0) [-655.36|655.34] "V" Vector__XXX
+ SG_ EOP m22639 : 31|16@0+ (0.001,0) [0|65.535] "bar" Vector__XXX
+ SG_ LAMBDA_6F1 m22665 : 31|16@0+ (0.000244140625,0) [0|15.999755859] "" Vector__XXX
+ SG_ COOLANT_OUTLET m22672 : 31|8@0+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+ SG_ EGT_BEHIND_CAT m22678 : 31|16@0- (0.1,-273.15) [-3549.95|3003.55] "degC" Vector__XXX
+ SG_ IAT_PRE_THROTTLE m22996 : 31|16@0- (0.0234375,-273) [-1041|494.9765625] "degC" Vector__XXX
+
+BO_ 1560 ECU_618: 15 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ KICKDOWN m55839 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ODO_LOWRES m55843 : 31|32@0+ (8,0) [0|34359738360] "km" Vector__XXX
+ SG_ BRAKE_SWITCH m55848 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TIME_D m55863 : 31|32@0+ (1,0) [0|4294967294] "" Vector__XXX
+ SG_ TIME_S m55863 : 63|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ TIME_M m55863 : 95|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+
+
+CM_ "UDS DBC for BMW X5. ISO-TP EXTENDED addressing (address byte in every CAN frame): decode with e.g. python-can + can-isotp; not supported by CSS MF4 decoders / webCAN yet. Model years <=2010. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/BMW-X5 (CC BY-SA 4.0).";
+CM_ BO_ 1549 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 0D, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X60D, target_address=0X0D, source_address=0XF1).";
+CM_ SG_ 1549 VSS_INSTR "Vehicle speed, instrument cluster. Instrument cluster vehicle speed. Request 6F1 22 D240.";
+CM_ BO_ 1554 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 12, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X612, target_address=0X12, source_address=0XF1).";
+CM_ SG_ 1554 LAMBDA "Lambda 1, excess air ratio. Request 6F1 22 400B.";
+CM_ SG_ 1554 BARO "Barometric pressure. Request 6F1 22 4201.";
+CM_ SG_ 1554 BOOST_P "Boost pressure. Request 6F1 22 4205.";
+CM_ SG_ 1554 S_4436 "Absolute oil pressure. Request 6F1 22 4436.";
+CM_ SG_ 1554 S_4650 "Transmission temperature. Request 6F1 22 4650.";
+CM_ SG_ 1554 RPM "Engine speed. Request 6F1 22 4807.";
+CM_ SG_ 1554 PEDAL_POS "Accelerator pedal position. Request 6F1 22 480B.";
+CM_ SG_ 1554 COOLANT_FILT "Coolant temperature, filtered. Request 6F1 22 4A21.";
+CM_ SG_ 1554 BOOST_P_SET "Boost pressure, set point. Request 6F1 22 4AB0.";
+CM_ SG_ 1554 LAMBDA_PROBE "Actual lambda from probe. Request 6F1 22 5640.";
+CM_ SG_ 1554 LAMBDA_SETPOINT "Lambda target. Request 6F1 22 5816.";
+CM_ SG_ 1554 OIL_TEMP_V2 "Engine oil temperature, variant 2. Request 6F1 22 5822.";
+CM_ SG_ 1554 CAT_T "Exhaust gas temperature after catalytic converter. Request 6F1 22 582F.";
+CM_ SG_ 1554 FUEL_LEVEL "Fuel tank level. Request 6F1 22 583B.";
+CM_ SG_ 1554 BATTERY_V "Battery voltage. Request 6F1 22 586A.";
+CM_ SG_ 1554 EOP "Engine oil pressure. Request 6F1 22 586F.";
+CM_ SG_ 1554 LAMBDA_6F1 "Lambda actual value. Request 6F1 22 5889.";
+CM_ SG_ 1554 COOLANT_OUTLET "Engine radiator outlet coolant temperature. Request 6F1 22 5890.";
+CM_ SG_ 1554 EGT_BEHIND_CAT "Exhaust gas temperature behind main catalyst. Request 6F1 22 5896.";
+CM_ SG_ 1554 IAT_PRE_THROTTLE "Intake air temperature before throttle valve. Request 6F1 22 59D4.";
+CM_ BO_ 1560 "Responses from ECU (request ID 6F1). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 18, responses: F1). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X6F1, rxid=0X618, target_address=0X18, source_address=0XF1).";
+CM_ SG_ 1560 KICKDOWN "Kickdown. Request 6F1 22 DA1F, model years <=2006 or >=2011.";
+CM_ SG_ 1560 ODO_LOWRES "Odometer, low resolution. Request 6F1 22 DA23, model years <=2006 or >=2011.";
+CM_ SG_ 1560 BRAKE_SWITCH "Brake switch. Request 6F1 22 DA28, model years <=2006 or >=2011.";
+CM_ SG_ 1560 TIME_D "Time in drive. Request 6F1 22 DA37.";
+CM_ SG_ 1560 TIME_S "Time in sport. Request 6F1 22 DA37.";
+CM_ SG_ 1560 TIME_M "Time in manual. Request 6F1 22 DA37.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_ BO_  "IsoTpAddressing" ENUM  "Normal","Extended";
+BA_DEF_ BO_  "IsoTpTxId" INT 0 536870911;
+BA_DEF_ BO_  "IsoTpTxAddress" INT 0 255;
+BA_DEF_ BO_  "IsoTpRxAddress" INT 0 255;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_DEF_DEF_  "IsoTpAddressing" "Normal";
+BA_DEF_DEF_  "IsoTpTxId" 0;
+BA_DEF_DEF_  "IsoTpTxAddress" 0;
+BA_DEF_DEF_  "IsoTpRxAddress" 0;
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/BMW-X5";
+BA_ "SignalIgnore" SG_ 1549 R 1;
+BA_ "IsoTpAddressing" BO_ 1549 1;
+BA_ "IsoTpTxId" BO_ 1549 1777;
+BA_ "IsoTpTxAddress" BO_ 1549 13;
+BA_ "IsoTpRxAddress" BO_ 1549 241;
+BA_ "SignalIgnore" SG_ 1549 S 1;
+BA_ "VFrameFormat" BO_ 1549 0;
+BA_ "TransportProtocolType" BO_ 1549 "ISOTP";
+BA_ "SignalIgnore" SG_ 1554 R 1;
+BA_ "IsoTpAddressing" BO_ 1554 1;
+BA_ "IsoTpTxId" BO_ 1554 1777;
+BA_ "IsoTpTxAddress" BO_ 1554 18;
+BA_ "IsoTpRxAddress" BO_ 1554 241;
+BA_ "SignalIgnore" SG_ 1554 S 1;
+BA_ "VFrameFormat" BO_ 1554 0;
+BA_ "TransportProtocolType" BO_ 1554 "ISOTP";
+BA_ "SignalIgnore" SG_ 1560 R 1;
+BA_ "IsoTpAddressing" BO_ 1560 1;
+BA_ "IsoTpTxId" BO_ 1560 1777;
+BA_ "IsoTpTxAddress" BO_ 1560 24;
+BA_ "IsoTpRxAddress" BO_ 1560 241;
+BA_ "SignalIgnore" SG_ 1560 S 1;
+BA_ "VFrameFormat" BO_ 1560 0;
+BA_ "TransportProtocolType" BO_ 1560 "ISOTP";
+SG_MUL_VAL_ 1549 R S 98-98;
+SG_MUL_VAL_ 1549 VSS_INSTR R 53824-53824;
+SG_MUL_VAL_ 1554 R S 98-98;
+SG_MUL_VAL_ 1554 LAMBDA R 16395-16395;
+SG_MUL_VAL_ 1554 BARO R 16897-16897;
+SG_MUL_VAL_ 1554 BOOST_P R 16901-16901;
+SG_MUL_VAL_ 1554 S_4436 R 17462-17462;
+SG_MUL_VAL_ 1554 S_4650 R 18000-18000;
+SG_MUL_VAL_ 1554 RPM R 18439-18439;
+SG_MUL_VAL_ 1554 PEDAL_POS R 18443-18443;
+SG_MUL_VAL_ 1554 COOLANT_FILT R 18977-18977;
+SG_MUL_VAL_ 1554 BOOST_P_SET R 19120-19120;
+SG_MUL_VAL_ 1554 LAMBDA_PROBE R 22080-22080;
+SG_MUL_VAL_ 1554 LAMBDA_SETPOINT R 22550-22550;
+SG_MUL_VAL_ 1554 OIL_TEMP_V2 R 22562-22562;
+SG_MUL_VAL_ 1554 CAT_T R 22575-22575;
+SG_MUL_VAL_ 1554 FUEL_LEVEL R 22587-22587;
+SG_MUL_VAL_ 1554 BATTERY_V R 22634-22634;
+SG_MUL_VAL_ 1554 EOP R 22639-22639;
+SG_MUL_VAL_ 1554 LAMBDA_6F1 R 22665-22665;
+SG_MUL_VAL_ 1554 COOLANT_OUTLET R 22672-22672;
+SG_MUL_VAL_ 1554 EGT_BEHIND_CAT R 22678-22678;
+SG_MUL_VAL_ 1554 IAT_PRE_THROTTLE R 22996-22996;
+SG_MUL_VAL_ 1560 R S 98-98;
+SG_MUL_VAL_ 1560 KICKDOWN R 55839-55839;
+SG_MUL_VAL_ 1560 ODO_LOWRES R 55843-55843;
+SG_MUL_VAL_ 1560 BRAKE_SWITCH R 55848-55848;
+SG_MUL_VAL_ 1560 TIME_D R 55863-55863;
+SG_MUL_VAL_ 1560 TIME_S R 55863-55863;
+SG_MUL_VAL_ 1560 TIME_M R 55863-55863;

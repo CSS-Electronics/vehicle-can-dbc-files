@@ -1,0 +1,27 @@
+{
+"schema":"vehicle-can-dbc-files/uds-requests/1",
+"vehicle":"nissan-navara",
+"make":"Nissan",
+"model":"Navara",
+"dbc_files":[{"file":"nissan-navara-uds.dbc","years":null,"addressing":"normal"}],
+"license_tree":"cc-by-sa-4.0",
+"sources":[{"source":"obdb","ref":"OBDb/Nissan-Navara","commit":"64122cf53c11a76f67bad59fc8debf531e3bfb91"}],
+"requests":[
+{"ecu":"ECU_727","tx_id":"707","rx_id":"727","service":"22","did":"0103","response_length":4,"suggested_period_s":0.1,"unverified_years":{"from":2023,"to":2021},"confirmed_years":[2022],"source":"obdb","signals":[{"name":"TURN_SIGNAL_RIGHT","description":"Right turn signal","group":"Control"},{"name":"TURN_SIGNAL_LEFT","description":"Left turn signal","group":"Control"}]},
+{"ecu":"ECU_735","tx_id":"723","rx_id":"735","service":"22","did":"0101","response_length":5,"suggested_period_s":0.1,"unverified_years":{"from":2023,"to":2021},"confirmed_years":[2022],"source":"obdb","signals":[{"name":"YAW_RATE","unit":"deg","description":"Yaw rate","group":"Control"}]},
+{"ecu":"ECU_735","tx_id":"723","rx_id":"735","service":"22","did":"0107","response_length":5,"suggested_period_s":0.1,"unverified_years":{"from":2023,"to":2021},"confirmed_years":[2022],"source":"obdb","signals":[{"name":"RADAR_DISTANCE","unit":"m","description":"Radar distance","group":"Cruise control"}]},
+{"ecu":"ECU_735","tx_id":"723","rx_id":"735","service":"22","did":"0108","response_length":5,"suggested_period_s":0.1,"unverified_years":{"from":2023,"to":2021},"confirmed_years":[2022],"source":"obdb","signals":[{"name":"RADAR_SPEED","unit":"m/s","description":"Relative speed","group":"Cruise control"}]},
+{"ecu":"ECU_735","tx_id":"723","rx_id":"735","service":"22","did":"0110","response_length":5,"suggested_period_s":0.1,"unverified_years":{"from":2023,"to":2021},"confirmed_years":[2022],"source":"obdb","signals":[{"name":"STEER_ANGLE","unit":"deg","description":"Steering wheel angle. Negative values are clockwise, positive values are counter-clockwise.","group":"Control"}]},
+{"ecu":"ECU_763","tx_id":"743","rx_id":"763","service":"22","did":"0E00","response_length":5,"suggested_period_s":0.25,"unverified":true,"source":"obdb","signals":[{"name":"METER_VSS_OUT","unit":"km/h","description":"Vehicle speed output","group":"Movement"}]},
+{"ecu":"ECU_763","tx_id":"743","rx_id":"763","service":"22","did":"0E01","response_length":6,"suggested_period_s":30,"unverified_years":{"from":2023,"to":2021},"confirmed_years":[2022],"source":"obdb","signals":[{"name":"ODO_0E01","unit":"km","description":"Odometer","group":"Trips"}]},
+{"ecu":"ECU_763","tx_id":"743","rx_id":"763","service":"22","did":"0E03","response_length":4,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"METER_FUEL","unit":"L","description":"Fuel gauge volume","group":"Fuel"}]},
+{"ecu":"ECU_763","tx_id":"743","rx_id":"763","service":"22","did":"0E04","response_length":4,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"METER_ECT","unit":"degC","description":"Coolant temperature gauge","group":"Engine"}]},
+{"ecu":"ECU_763","tx_id":"743","rx_id":"763","service":"22","did":"0E09","response_length":4,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"METER_AAT","unit":"degC","description":"Outside air temperature","group":"Climate"}]},
+{"ecu":"ECU_763","tx_id":"743","rx_id":"763","service":"22","did":"0E25","response_length":4,"suggested_period_s":15,"unverified":true,"confirmed_years":[2022],"source":"obdb","signals":[{"name":"TP_FR","unit":"psi","description":"Front right tire pressure","group":"Tires"}]},
+{"ecu":"ECU_763","tx_id":"743","rx_id":"763","service":"22","did":"0E26","response_length":4,"suggested_period_s":15,"unverified":true,"confirmed_years":[2022],"source":"obdb","signals":[{"name":"TP_FL","unit":"psi","description":"Front left tire pressure","group":"Tires"}]},
+{"ecu":"ECU_763","tx_id":"743","rx_id":"763","service":"22","did":"0E27","response_length":4,"suggested_period_s":15,"unverified":true,"confirmed_years":[2022],"source":"obdb","signals":[{"name":"TP_RR","unit":"psi","description":"Rear right tire pressure","group":"Tires"}]},
+{"ecu":"ECU_763","tx_id":"743","rx_id":"763","service":"22","did":"0E28","response_length":4,"suggested_period_s":15,"unverified":true,"confirmed_years":[2022],"source":"obdb","signals":[{"name":"TP_RL","unit":"psi","description":"Rear left tire pressure","group":"Tires"}]},
+{"ecu":"ECU_763","tx_id":"743","rx_id":"763","service":"22","did":"F40D","response_length":5,"suggested_period_s":0.25,"unverified":true,"source":"obdb","signals":[{"name":"METER_VSS","unit":"km/h","description":"Speedometer speed","group":"Movement"}]},
+{"ecu":"UDS_ECU_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"122B","response_length":5,"suggested_period_s":30,"unverified_years":{"from":2023,"to":2021},"source":"obdb","signals":[{"name":"S_7E0_122B_RAW","description":"Engine read 122B, raw","group":"Engine"}]}
+]
+}

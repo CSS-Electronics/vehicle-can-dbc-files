@@ -1,0 +1,232 @@
+# Canonical vehicles + how each source names them. Hand-curated.
+#
+# key:      <make>-<model> slug (dots removed: ID.4 -> id4), used in dist/ paths and index.json
+# aliases:  per source, the source's own identifiers (only needed where automatic matching fails or for
+#           sources without make/model metadata)
+#   obdb:      OBDb repo names (Make-Model)                  - matched automatically by slug
+#   opendbc:   opendbc CARS.md "Make Model" (no years)        - matched automatically by slug
+#   opendbc_dbc: extra opendbc DBC files not referenced by any opendbc platform (e.g. vehicle-bus DBCs);
+#                "name" or {dbc: name, years: [from, to]}
+#   tesla_boggyver: DBC files from the BogGyver/opendbc fork (branch tesla_unity_dev), published as a marked variant
+#   model3dbc: DBC files in joshwardell/model3dbc
+#   abrp:      PID files in Iternio-Planning-AB/ev-obd-pids (see its obdble_cars.json)
+#   mg_ev_pids: CSV files in peternixon/MG-EV-OBD-PID
+# Vehicles not listed here are matched by normalized make + model (bulk build).
+
+pilot: [kia-ev6, hyundai-kona-electric, nissan-leaf, volkswagen-id4, skoda-enyaq, tesla-model-3,
+        renault-zoe, toyota-rav4, ford-f-150, bmw-i3, porsche-taycan, mg-zs-ev]
+
+# OBDb repo names whose make has a hyphen
+multiword_makes: [Mercedes-Benz, Land-Rover, Alfa-Romeo, Aston-Martin, Rolls-Royce, Harley-Davidson]
+
+# One spelling per make (display name and key). Sources write FIAT / Fiat, VauxhallOpel, Land-Rover etc.
+make_names: {FIAT: Fiat, CUPRA: Cupra, Škoda: Skoda, INFINITI: Infiniti, smart: Smart, VauxhallOpel: Opel,
+             Land-Rover: Land Rover, Alfa-Romeo: Alfa Romeo}
+
+# Other names people search for, per make (written to index.json)
+make_aliases:
+  Opel: [Vauxhall]
+  Volkswagen: [VW]
+  Mercedes-Benz: [Mercedes, Benz]
+  Chevrolet: [Chevy]
+
+# OBDb repo names use "-" for spaces and hyphens alike. Model names (parts) that really have a hyphen:
+hyphenated: [e-tron, C-HR, CR-V, CR-Z, HR-V, ZR-V, M-NV, FR-S, T-Roc, T-Cross, B-Max, C-Max, S-Max, D-Max, E-Series,
+             Mach-E, E-Tech, e-Golf, e-Up, E-PACE, F-PACE, I-PACE, F-TYPE, X-Trail, Plug-in, e-Crafter]
+model_names:                        # "<make> <model>" -> model
+  Volkswagen ID3: ID.3
+  Volkswagen ID5: ID.5
+  Volkswagen ID7 Tourer: ID.7 Tourer
+  Volkswagen ID Buzz: ID. Buzz
+
+exclude: [comma-body]               # not a car (comma.ai robot)
+
+vehicles:
+  # ---- one car, named differently by the sources
+  - key: audi-rs-3
+    make: Audi
+    model: RS-3
+    aliases: {opendbc: [Audi RS3]}
+  - key: hyundai-ioniq-plug-in-hybrid
+    make: Hyundai
+    model: IONIQ Plug-in Hybrid
+    aliases: {obdb: [Hyundai-IONIQ-PlugIn-Hybrid]}
+  - key: kia-sportage-hybrid
+    make: Kia
+    model: Sportage Hybrid
+    aliases: {obdb: [Kia-Sportage-HEV]}
+  - key: kia-sportage-plug-in-hybrid
+    make: Kia
+    model: Sportage Plug-in Hybrid
+    aliases: {obdb: [Kia-Sportage-PHEV]}
+  - key: citroen-e-c4-x
+    make: Citroen
+    model: e-C4 X
+    aliases: {obdb: [Citroen-eC4-X]}
+
+  - key: kia-ev6
+    make: Kia
+    model: EV6
+    aliases:
+      abrp: [hkmc/Ioniq5.json]        # ABRP: kia:ev6:22*
+
+  - key: hyundai-kona-electric
+    make: Hyundai
+    model: Kona Electric
+    aliases:
+      abrp: [hkmc/hkmc2019.json]      # ABRP: hyundai:kona*
+
+  - key: nissan-leaf
+    make: Nissan
+    model: Leaf
+
+  - key: volkswagen-id4
+    make: Volkswagen
+    model: ID.4
+    aliases:
+      abrp: [volkswagen/MEB.json]     # ABRP: volkswagen:id*
+
+  - key: skoda-enyaq
+    make: Skoda
+    model: Enyaq
+    aliases:
+      abrp: [volkswagen/MEB.json]     # ABRP: skoda:enyaq*
+
+  - key: tesla-model-3
+    make: Tesla
+    model: Model 3
+    aliases:
+      model3dbc: [Model3CAN.dbc]
+      opendbc_dbc: [tesla_model3_vehicle]
+
+  - key: renault-zoe
+    make: Renault
+    model: Zoe
+    aliases:
+      obdb: [Renault-ZOE]
+      abrp: [renault/zoe2.json]       # ABRP: renault:zoe:20* (ZE50, 2020+)
+
+  - key: toyota-rav4
+    make: Toyota
+    model: RAV4
+
+  - key: ford-f-150
+    make: Ford
+    model: F-150
+
+  - key: bmw-i3
+    make: BMW
+    model: i3
+
+  - key: porsche-taycan
+    make: Porsche
+    model: Taycan
+
+  - key: mg-zs-ev
+    make: MG
+    model: ZS EV
+    aliases:
+      abrp: [mg/mgzsev.json]
+      mg_ev_pids: [extendedpids/MG ZS EV.csv]
+
+  # ---- opendbc community DBCs not tied to an openpilot platform (vehicle bus; checked to add data not
+  #      already covered by a shipped DBC). Skipped: radar/ADAS-only files, files >60% covered by a shipped
+  #      DBC, and platform files not clearly tied to one model (ford_cgea*, vw_mqbevo, gm_global_a_lowspeed*,
+  #      gm_global_a_high_voltage_management, hyundai_2015_mcan, tesla_powertrain, toyota_2017_ref_pt).
+  - key: bmw-3-series
+    make: BMW
+    model: 3 Series
+    aliases:
+      opendbc_dbc: [{dbc: bmw_e9x_e8x, years: [2005, 2013]}]   # E90-E93
+  - key: bmw-1-series
+    make: BMW
+    model: 1 Series
+    aliases:
+      opendbc_dbc: [{dbc: bmw_e9x_e8x, years: [2004, 2013]}]   # E81-E88
+  - key: alfa-romeo-giulia
+    make: Alfa Romeo
+    model: Giulia
+    aliases:
+      opendbc_dbc: [fca_giorgio]                                # Giorgio platform (Giulia / Stelvio)
+  - key: ford-fusion
+    make: Ford
+    model: Fusion
+    aliases:
+      opendbc_dbc: [{dbc: ford_fusion_2018_pt, years: [2018, 2018]}]
+  - key: hyundai-i30
+    make: Hyundai
+    model: i30
+    aliases:
+      opendbc_dbc: [{dbc: hyundai_i30_2014, years: [2014, 2014]}]
+  - key: hyundai-santa-fe
+    make: Hyundai
+    model: Santa Fe
+    aliases:
+      opendbc_dbc: [{dbc: hyundai_santafe_2007, years: [2007, 2007]}]
+  - key: mazda-3
+    make: Mazda
+    model: "3"
+    aliases:
+      opendbc_dbc: [{dbc: mazda_3_2019, years: [2019, 2019]}]
+  - key: mazda-rx-8
+    make: Mazda
+    model: RX-8
+    aliases:
+      opendbc_dbc: [mazda_rx8]
+  - key: mercedes-benz-e-class
+    make: Mercedes-Benz
+    model: E-Class
+    aliases:
+      opendbc_dbc: [{dbc: mercedes_benz_e350_2010, years: [2010, 2010]}]
+  - key: nissan-xterra
+    make: Nissan
+    model: Xterra
+    aliases:
+      opendbc_dbc: [{dbc: nissan_xterra_2011, years: [2011, 2011]}]
+  - key: volvo-v40
+    make: Volvo
+    model: V40
+    aliases:
+      opendbc_dbc: [{dbc: volvo_v40_2017_pt, years: [2017, 2017]}]
+  - key: volvo-v60
+    make: Volvo
+    model: V60
+    aliases:
+      opendbc_dbc: [{dbc: volvo_v60_2015_pt, years: [2015, 2015]}]
+  - key: toyota-iq
+    make: Toyota
+    model: iQ
+    aliases:
+      opendbc_dbc: [{dbc: toyota_iQ_2009_can, years: [2009, 2009]}]
+  - key: tesla-model-s
+    make: Tesla
+    model: Model S
+    aliases:
+      opendbc_dbc: [tesla_can]                                  # pre-2021 Model S chassis bus
+      tesla_boggyver: [tesla_can, tesla_can_pre1916]            # extended community fork (marked variant)
+  - key: tesla-model-x
+    make: Tesla
+    model: Model X
+    aliases:
+      opendbc_dbc: [tesla_can]
+      tesla_boggyver: [tesla_can, tesla_can_pre1916]
+  - key: haval-h6-phev
+    make: Haval
+    model: H6 PHEV
+    aliases:
+      opendbc_dbc: [{dbc: gwm_haval_h6_phev_2024, years: [2024, 2024]}]
+  - key: hongqi-hs5
+    make: Hongqi
+    model: HS5
+    aliases:
+      opendbc_dbc: [hongqi_hs5]
+  - key: luxgen-s5
+    make: Luxgen
+    model: S5
+    aliases:
+      opendbc_dbc: [{dbc: luxgen_s5_2015, years: [2015, 2015]}]
+  - key: opel-omega
+    make: Opel
+    model: Omega
+    aliases:
+      opendbc_dbc: [{dbc: opel_omega_2001, years: [2001, 2001]}]

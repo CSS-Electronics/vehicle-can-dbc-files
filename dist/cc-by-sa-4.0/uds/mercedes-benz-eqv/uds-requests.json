@@ -1,0 +1,31 @@
+{
+"schema":"vehicle-can-dbc-files/uds-requests/1",
+"vehicle":"mercedes-benz-eqv",
+"make":"Mercedes-Benz",
+"model":"EQV",
+"dbc_files":[{"file":"mercedes-benz-eqv-uds.dbc","years":null,"addressing":"normal"}],
+"license_tree":"cc-by-sa-4.0",
+"sources":[{"source":"obdb","ref":"OBDb/Mercedes-Benz-EQV","commit":"9e6f6cb9ecceec3d615383d07ae54c6d14a5cb98"}],
+"requests":[
+{"ecu":"UDS_ECU_7ED","tx_id":"7E5","rx_id":"7ED","service":"22","did":"2006","response_length":5,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"KLEMME_87_FEEDBACK","unit":"V","description":"Terminal 87 feedback","group":"Engine"}]},
+{"ecu":"UDS_ECU_7ED","tx_id":"7E5","rx_id":"7ED","service":"22","did":"2525","response_length":5,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"POWER_ELEC_UNIT_T_5","unit":"degC","description":"Power electric unit temperature sensor, B11/5","group":"Engine"}]},
+{"ecu":"UDS_ECU_7ED","tx_id":"7E5","rx_id":"7ED","service":"22","did":"2526","response_length":5,"suggested_period_s":5,"unverified_years":{"from":2025,"to":2023},"confirmed_years":[2024],"source":"obdb","signals":[{"name":"HV_COOLANT_T","unit":"degC","description":"HV battery coolant temperature","group":"Battery"}]},
+{"ecu":"UDS_ECU_7ED","tx_id":"7E5","rx_id":"7ED","service":"22","did":"3008","response_length":4,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"KLEMME_15_STAT","description":"Terminal 15 status","group":"Engine"}]},
+{"ecu":"UDS_ECU_7ED","tx_id":"7E5","rx_id":"7ED","service":"22","did":"3505","response_length":4,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"KLEMME_50_STAT","description":"Terminal 50 status","group":"Engine"}]},
+{"ecu":"UDS_ECU_7ED","tx_id":"7E5","rx_id":"7ED","service":"22","did":"5504","response_length":4,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"CLT_PMP_V_M13_5","unit":"V","description":"Coolant pump voltage, M13/5","group":"Battery"}]},
+{"ecu":"UDS_ECU_7ED","tx_id":"7E5","rx_id":"7ED","service":"22","did":"5506","response_length":4,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"CLT_PMP_V_M43_1","unit":"V","description":"Coolant pump voltage, M43/1","group":"Battery"}]},
+{"ecu":"UDS_ECU_7ED","tx_id":"7E5","rx_id":"7ED","service":"22","did":"550A","response_length":5,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"HIGH_V_PTC_HEATER_V_5","unit":"V","description":"High voltage PTC heater voltage, N33/5","group":"Battery"}]},
+{"ecu":"UDS_ECU_7ED","tx_id":"7E5","rx_id":"7ED","service":"22","did":"550C","response_length":4,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"HIGH_V_PTC_HEATER_ST_5","description":"High voltage PTC heater state, N33/5","group":"Engine"}]},
+{"ecu":"UDS_ECU_7ED","tx_id":"7E5","rx_id":"7ED","service":"22","did":"550F","response_length":4,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"RADIATOR_GRILL_M2_39_POS","unit":"%","description":"Radiator grill, M2/39 position","group":"Engine"}]},
+{"ecu":"UDS_ECU_7ED","tx_id":"7E5","rx_id":"7ED","service":"22","did":"5510","response_length":4,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"RADIATOR_GRILL_M2_39","description":"Radiator grill, M2/39 status, closing","group":"Engine"}]},
+{"ecu":"UDS_ECU_7ED","tx_id":"7E5","rx_id":"7ED","service":"22","did":"6050","response_length":5,"suggested_period_s":1,"unverified_years":{"from":2025,"to":2023},"confirmed_years":[2024],"source":"obdb","signals":[{"name":"HV_SOC","unit":"%","description":"HV battery state of charge","group":"Battery"}]},
+{"ecu":"UDS_ECU_7ED","tx_id":"7E5","rx_id":"7ED","service":"22","did":"6053","response_length":5,"suggested_period_s":1,"unverified_years":{"from":2025,"to":2023},"confirmed_years":[2024],"source":"obdb","signals":[{"name":"HV_A","unit":"A","description":"HV battery amperage","group":"Battery"}]},
+{"ecu":"UDS_ECU_7ED","tx_id":"7E5","rx_id":"7ED","service":"22","did":"6071","response_length":5,"suggested_period_s":1,"unverified_years":{"from":2025,"to":2023},"confirmed_years":[2024],"source":"obdb","signals":[{"name":"CNVRTR_REQ_V","unit":"V","description":"DC converter requested voltage","group":"Battery"}]},
+{"ecu":"UDS_ECU_7ED","tx_id":"7E5","rx_id":"7ED","service":"22","did":"6074","response_length":4,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"DC_DC_MODULE_ST","unit":"A","description":"DC/DC module state, boost","group":"Engine"}]},
+{"ecu":"UDS_ECU_7ED","tx_id":"7E5","rx_id":"7ED","service":"22","did":"6075","response_length":5,"suggested_period_s":1,"unverified_years":{"from":2025,"to":2023},"confirmed_years":[2024],"source":"obdb","signals":[{"name":"HV_V","unit":"V","description":"HV battery voltage","group":"Battery"}]},
+{"ecu":"UDS_ECU_7ED","tx_id":"7E5","rx_id":"7ED","service":"22","did":"6503","response_length":5,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"REMAINING_OP_TIME","description":"Remaining operating time","group":"Engine"}]},
+{"ecu":"UDS_ECU_7ED","tx_id":"7E5","rx_id":"7ED","service":"22","did":"6504","response_length":5,"suggested_period_s":1,"unverified_years":{"from":2025,"to":2023},"confirmed_years":[2024],"source":"obdb","signals":[{"name":"SERVICE_DIST","unit":"km","description":"Distance to next service","group":"Engine"}]},
+{"ecu":"UDS_ECU_7ED","tx_id":"7E5","rx_id":"7ED","service":"22","did":"D027","response_length":4,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"KLEMME_87_STAT","description":"Terminal 87 status","group":"Engine"}]},
+{"ecu":"UDS_ECU_7ED","tx_id":"7E5","rx_id":"7ED","service":"22","did":"D50A","response_length":4,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"FAN_MOTOR_DUTY_M4_7","unit":"%","description":"Fan motor duty, M4/7","group":"Engine"}]}
+]
+}

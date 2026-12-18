@@ -1,0 +1,11 @@
+{
+"key":"fiat-500e",
+"make":"Fiat",
+"model":"500e",
+"years":[2021,2022,2024],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/fiat-500e/fiat-500e-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/fiat-500e/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":3,"requests":43,"signals":280,"signals_obd2":0,"signals_verified":1,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/FIAT-500e","commit":"d3c008524b31dde009ffad20bab160c8894f1c8c","license":"CC-BY-SA-4.0"}]
+}

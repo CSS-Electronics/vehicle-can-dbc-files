@@ -1,0 +1,954 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1816 ECU_718: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ GWM_ODO m47393 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ GWM_STATUS m53249 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1836 ECU_72C: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TP_FL m45057 : 31|8@0+ (4,0) [0|1020] "kPa" Vector__XXX
+ SG_ TP_FR m45057 : 39|8@0+ (4,0) [0|1020] "kPa" Vector__XXX
+ SG_ TP_RR m45057 : 47|8@0+ (4,0) [0|1020] "kPa" Vector__XXX
+ SG_ TP_RL m45057 : 55|8@0+ (4,0) [0|1020] "kPa" Vector__XXX
+ SG_ TT_FL m45059 : 31|8@0+ (0.5,0) [0|127.5] "degC" Vector__XXX
+ SG_ TT_FR m45059 : 39|8@0+ (0.5,0) [0|127.5] "degC" Vector__XXX
+ SG_ TT_RR m45059 : 47|8@0+ (0.5,0) [0|127.5] "degC" Vector__XXX
+ SG_ TT_RL m45059 : 55|8@0+ (0.5,0) [0|127.5] "degC" Vector__XXX
+
+BO_ 1864 ECU_748: 11 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DRL m53527 : 31|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BCM_ODO m57601 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ BCM_TP_FL m57865 : 31|8@0+ (2,0) [0|510] "kPa" Vector__XXX
+ SG_ BCM_TP_FR m57865 : 39|8@0+ (2,0) [0|510] "kPa" Vector__XXX
+ SG_ BCM_TP_RL m57865 : 47|8@0+ (2,0) [0|510] "kPa" Vector__XXX
+ SG_ BCM_TP_RR m57865 : 55|8@0+ (2,0) [0|510] "kPa" Vector__XXX
+ SG_ BCM_TT_FL m57865 : 63|8@0+ (1,-60) [-60|195] "degC" Vector__XXX
+ SG_ BCM_TT_FR m57865 : 71|8@0+ (1,-60) [-60|195] "degC" Vector__XXX
+ SG_ BCM_TT_RL m57865 : 79|8@0+ (1,-60) [-60|195] "degC" Vector__XXX
+ SG_ BCM_TT_RR m57865 : 87|8@0+ (1,-60) [-60|195] "degC" Vector__XXX
+
+BO_ 1869 ECU_74D: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ UNLOCKED m45075 : 48|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1880 ECU_758: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BLOWER m57359 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ FACE_OUTLET_T m57363 : 31|16@0+ (0.1,-30) [-30|6523.5] "degC" Vector__XXX
+ SG_ AAT_ATC m57371 : 31|16@0+ (0.1,-40) [-40|6513.5] "degC" Vector__XXX
+ SG_ PTC_T m57372 : 31|16@0+ (0.1,-40) [-40|6513.5] "degC" Vector__XXX
+
+BO_ 1888 ECU_760: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Odometer m45313 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+
+BO_ 1896 ECU_768: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ODO_V2 m45313 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+
+BO_ 1921 ECU_781: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ Voltage m45122 : 31|16@0+ (0.25,0) [0|16383.75] "V" Vector__XXX
+ SG_ Current m45123 : 31|16@0+ (0.025,-1000) [-1000|638.375] "A" Vector__XXX
+ SG_ Soc m45126 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ BattTemp m45142 : 31|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ Soh m45153 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+
+BO_ 1929 ECU_789: 13 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CMU01_Circuit m45057 : 79|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU01_Max m45057 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ CMU01_Min m45057 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ CMU01_Temp1 m45057 : 71|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU01_Temp2 m45057 : 63|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU02_Circuit m45065 : 79|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU02_Max m45065 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ CMU02_Min m45065 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ CMU02_Temp1 m45065 : 71|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU02_Temp2 m45065 : 63|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU03_Circuit m45073 : 79|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU03_Max m45073 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ CMU03_Min m45073 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ CMU03_Temp1 m45073 : 71|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU03_Temp2 m45073 : 63|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU04_Circuit m45081 : 79|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU04_Max m45081 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ CMU04_Min m45081 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ CMU04_Temp1 m45081 : 71|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU04_Temp2 m45081 : 63|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU05_Circuit m45089 : 79|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU05_Max m45089 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ CMU05_Min m45089 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ CMU05_Temp1 m45089 : 71|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU05_Temp2 m45089 : 63|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU06_Circuit m45097 : 79|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU06_Max m45097 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ CMU06_Min m45097 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ CMU06_Temp1 m45097 : 71|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU06_Temp2 m45097 : 63|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ HVBAT_BUS_VOLTAGE_GEN1 m45121 : 31|16@0+ (0.25,0) [0|16383.75] "V" Vector__XXX
+ SG_ HBAT_V m45122 : 31|16@0+ (0.25,0) [0|16383.75] "V" Vector__XXX
+ SG_ HBAT_C m45123 : 31|16@0+ (0.025,-1000) [-1000|638.375] "mA" Vector__XXX
+ SG_ Resistance m45125 : 31|16@0+ (0.5,0) [0|32767.5] "Ohm" Vector__XXX
+ SG_ SOC m45126 : 31|16@0+ (0.1,0) [0|6553.5] "%" Vector__XXX
+ SG_ HVBAT_ERR_GEN1 m45127 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IS_CHARGING m45128 : 25|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ IS_DCFC m45128 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HVBAT_RELAY_B_GEN1 m45129 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HVBAT_RELAY_G_GEN1 m45130 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HVBAT_RELAY_P_GEN1 m45138 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HVBAT_TEMP_GEN1 m45142 : 31|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CELL_V_MAX_GEN1 m45144 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ MaxVoltCell m45144 : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HVBAT_CELL_V_MIN_GEN1 m45145 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ MinVoltCell m45145 : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HVBAT_COOLANT_TEMP_GEN1 m45148 : 31|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ SOH m45153 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ CMU07_Circuit m45219 : 79|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU07_Max m45219 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ CMU07_Min m45219 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ CMU07_Temp1 m45219 : 71|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU07_Temp2 m45219 : 63|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU08_Circuit m45227 : 79|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU08_Max m45227 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ CMU08_Min m45227 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ CMU08_Temp1 m45227 : 71|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU08_Temp2 m45227 : 63|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU09_Circuit m45235 : 79|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU09_Max m45235 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ CMU09_Min m45235 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ CMU09_Temp1 m45235 : 71|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ CMU09_Temp2 m45235 : 63|8@0+ (0.5,-40) [-40|87.5] "C" Vector__XXX
+ SG_ HVBAT_RANGE_RAW_GEN1 m45262 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ not_for_display m61844 : 87|24@0+ (1,0) [0|16777215] "" Vector__XXX
+
+BO_ 1932 ECU_78C: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ EVCC m45057 : 31|16@0+ (0.1,0) [0|6553.5] "A" Vector__XXX
+ SG_ EVCC_Max_Amps m45059 : 31|16@0+ (0.25,0) [0|16383.75] "A" Vector__XXX
+ SG_ EVCC_3133 m45072 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+
+BO_ 1933 ECU_78D: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DCDC_LOAD m45093 : 31|16@0+ (0.25,0) [0|16383.75] "%" Vector__XXX
+ SG_ DCDC_T m45094 : 31|16@0+ (1,-40) [-40|65495] "degC" Vector__XXX
+
+BO_ 2027 UDS_Transmission_7EB: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ S_12V_V m274 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ BRAKE m45344 : 31|16@0+ (0.1,0) [0|6553.5] "%" Vector__XXX
+ SG_ IGN m45452 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MOTOR_COOLANT_T m45833 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ MOTOR_TQ m46081 : 31|16@0+ (1,-32767) [-32767|32768] "Nm" Vector__XXX
+ SG_ MOTOR_RPM m46082 : 31|16@0+ (1,-32767) [-32767|32768] "rpm" Vector__XXX
+ SG_ MOTOR_T m46085 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ DCDC_MODE m46464 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ DCDC_IN_A m46465 : 31|16@0+ (0.1,-3276.7) [-3276.7|3276.8] "A" Vector__XXX
+ SG_ DCDC_IN_V m46466 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ DCDC_OUT_A m46467 : 31|16@0+ (0.1,0) [0|6553.5] "A" Vector__XXX
+ SG_ DCDC_OUT_V m46468 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ DCDC_T_VCU m46471 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ HV_CONTACTOR m46851 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HVBAT_V_VCU m46853 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ CHG_A_LIMIT m46866 : 31|16@0+ (0.1,0) [0|6553.5] "A" Vector__XXX
+ SG_ CHG_CONNECTED m46875 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ GEAR_RAW m47360 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ VSS m47616 : 31|16@0+ (0.01,-200) [-200|455.35] "km/h" Vector__XXX
+ SG_ PARK_BRAKE m47680 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ AC_P m47873 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ AAT m47877 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ HOOD m47878 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RAD_FAN m48017 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ DOOR_BOOT m53522 : 29|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ DOOR_BONNET m53522 : 28|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ DOOR_RH_REAR m53522 : 27|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ DOOR_LH_REAR m53522 : 26|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ DOOR_PASSENGER m53522 : 25|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ DOOR_DRIVER m53522 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 2028 UDS_ECU_7EC: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ EVCC_CURRENT m45057 : 31|16@0+ (0.2,-409.6) [-409.6|12697.4] "A" Vector__XXX
+ SG_ EVCC_MAX_CURRENT m45059 : 31|8@0+ (0.434782609,0) [0|110.869565295] "A" Vector__XXX
+ SG_ EVCC_CHARGING m45071 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EVCC_VOLTAGE m45072 : 31|16@0+ (0.0103092783,0) [0|675.61855339] "V" Vector__XXX
+
+BO_ 2029 UDS_ECU_7ED: 9 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_CMU01_MINVOLT m45057 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU01_MAXVOLT m45057 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU01_MINTEMP m45057 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU01_MAXTEMP m45057 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU02_MINVOLT m45065 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU02_MAXVOLT m45065 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU02_MINTEMP m45065 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU02_MAXTEMP m45065 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU03_MINVOLT m45073 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU03_MAXVOLT m45073 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU03_MINTEMP m45073 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU03_MAXTEMP m45073 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU04_MINVOLT m45081 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU04_MAXVOLT m45081 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU04_MINTEMP m45081 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU04_MAXTEMP m45081 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU05_MINVOLT m45089 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU05_MAXVOLT m45089 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU05_MINTEMP m45089 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU05_MAXTEMP m45089 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU06_MINVOLT m45097 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU06_MAXVOLT m45097 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU06_MINTEMP m45097 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU06_MAXTEMP m45097 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_BUS_VOLTAGE m45121 : 31|16@0+ (0.25,0) [0|16383.75] "V" Vector__XXX
+ SG_ HVBAT_VOLTAGE m45122 : 31|16@0+ (0.25,0) [0|16383.75] "V" Vector__XXX
+ SG_ HVBAT_CURRENT m45123 : 31|16@0+ (0.025,-1000) [-1000|638.375] "A" Vector__XXX
+ SG_ HVBAT_RESISTANCE m45125 : 31|16@0+ (0.5,0) [0|32767.5] "" Vector__XXX
+ SG_ HVBAT_ERR m45127 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HVBAT_CHARGING m45128 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HVBAT_RELAY_B m45129 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HVBAT_RELAY_G m45130 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HVBAT_RELAY_P m45138 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HVBAT_TEMP m45142 : 31|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CELL_V_MAX m45144 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_MIN m45145 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_COOLANT_TEMP m45148 : 31|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_SOH m45153 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ HVBAT_CMU07_MINVOLT m45219 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU07_MAXVOLT m45219 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU07_MINTEMP m45219 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU07_MAXTEMP m45219 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU08_MINVOLT m45227 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU08_MAXVOLT m45227 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU08_MINTEMP m45227 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU08_MAXTEMP m45227 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU09_MINVOLT m45235 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU09_MAXVOLT m45235 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU09_MINTEMP m45235 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU09_MAXTEMP m45235 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU10_MINVOLT m45243 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU10_MAXVOLT m45243 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU10_MINTEMP m45243 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU10_MAXTEMP m45243 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU11_MINVOLT m45251 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU11_MAXVOLT m45251 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU11_MINTEMP m45251 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU11_MAXTEMP m45251 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU12_MINVOLT m45259 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU12_MAXVOLT m45259 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU12_MINTEMP m45259 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU12_MAXTEMP m45259 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_RANGE_RAW m45262 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_CMU13_MINVOLT m45275 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU13_MAXVOLT m45275 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU13_MINTEMP m45275 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU13_MAXTEMP m45275 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU14_MINVOLT m45276 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU14_MAXVOLT m45276 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU14_MINTEMP m45276 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU14_MAXTEMP m45276 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU15_MINVOLT m45277 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU15_MAXVOLT m45277 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU15_MINTEMP m45277 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU15_MAXTEMP m45277 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU16_MINVOLT m45278 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU16_MAXVOLT m45278 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU16_MINTEMP m45278 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU16_MAXTEMP m45278 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU17_MINVOLT m45326 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU17_MAXVOLT m45326 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU17_MINTEMP m45326 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU17_MAXTEMP m45326 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU18_MINVOLT m45327 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU18_MAXVOLT m45327 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU18_MINTEMP m45327 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU18_MAXTEMP m45327 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU19_MINVOLT m45328 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU19_MAXVOLT m45328 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU19_MINTEMP m45328 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU19_MAXTEMP m45328 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU20_MINVOLT m45329 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU20_MAXVOLT m45329 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU20_MINTEMP m45329 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU20_MAXTEMP m45329 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU21_MINVOLT m45330 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU21_MAXVOLT m45330 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU21_MINTEMP m45330 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU21_MAXTEMP m45330 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU22_MINVOLT m45331 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU22_MAXVOLT m45331 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU22_MINTEMP m45331 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU22_MAXTEMP m45331 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU23_MINVOLT m45332 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU23_MAXVOLT m45332 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU23_MINTEMP m45332 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU23_MAXTEMP m45332 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU24_MINVOLT m45333 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU24_MAXVOLT m45333 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU24_MINTEMP m45333 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU24_MAXTEMP m45333 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+
+
+CM_ "UDS DBC for MG ZS EV. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/MG-ZS-EV (CC BY-SA 4.0), https://github.com/Iternio-Planning-AB/ev-obd-pids (Apache-2.0), https://github.com/peternixon/MG-EV-OBD-PID (Apache-2.0).";
+CM_ BO_ 1816 "UDS responses from ECU (request ID 710). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1816 GWM_ODO "Odometer. Request 710 22 B921.";
+CM_ SG_ 1816 GWM_STATUS "Vehicle gateway status. Request 710 22 D001.";
+CM_ BO_ 1836 "UDS responses from ECU (request ID 724). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1836 TP_FL "Front left tire pressure. Request 724 22 B001.";
+CM_ SG_ 1836 TP_FR "Front right tire pressure. Request 724 22 B001.";
+CM_ SG_ 1836 TP_RR "Rear right tire pressure. Request 724 22 B001.";
+CM_ SG_ 1836 TP_RL "Rear left tire pressure. Request 724 22 B001.";
+CM_ SG_ 1836 TT_FL "Front left tire temperature. Request 724 22 B003.";
+CM_ SG_ 1836 TT_FR "Front right tire temperature. Request 724 22 B003.";
+CM_ SG_ 1836 TT_RR "Rear right tire temperature. Request 724 22 B003.";
+CM_ SG_ 1836 TT_RL "Rear left tire temperature. Request 724 22 B003.";
+CM_ BO_ 1864 "UDS responses from ECU (request ID 740). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1864 DRL "Headlights on. Request 740 22 D117.";
+CM_ SG_ 1864 BCM_ODO "Odometer, body control module. Request 740 22 E101.";
+CM_ SG_ 1864 BCM_TP_FL "Front left tire pressure. Request 740 22 E209, unverified in source.";
+CM_ SG_ 1864 BCM_TP_FR "Front right tire pressure. Request 740 22 E209, unverified in source.";
+CM_ SG_ 1864 BCM_TP_RL "Rear left tire pressure. Request 740 22 E209, unverified in source.";
+CM_ SG_ 1864 BCM_TP_RR "Rear right tire pressure. Request 740 22 E209, unverified in source.";
+CM_ SG_ 1864 BCM_TT_FL "Front left tire temperature. Request 740 22 E209, unverified in source.";
+CM_ SG_ 1864 BCM_TT_FR "Front right tire temperature. Request 740 22 E209, unverified in source.";
+CM_ SG_ 1864 BCM_TT_RL "Rear left tire temperature. Request 740 22 E209, unverified in source.";
+CM_ SG_ 1864 BCM_TT_RR "Rear right tire temperature. Request 740 22 E209, unverified in source.";
+CM_ BO_ 1869 "UDS responses from ECU (request ID 745). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1869 UNLOCKED "Vehicle unlocked. Request 745 22 B013.";
+CM_ BO_ 1880 "UDS responses from ECU (request ID 750). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1880 BLOWER "Blower speed. Request 750 22 E00F.";
+CM_ SG_ 1880 FACE_OUTLET_T "Face vent outlet temperature. Request 750 22 E013.";
+CM_ SG_ 1880 AAT_ATC "Ambient temperature, climate control. Request 750 22 E01B.";
+CM_ SG_ 1880 PTC_T "Cabin heater temperature. Request 750 22 E01C.";
+CM_ BO_ 1888 "UDS responses from ECU (request ID 760). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1888 Odometer "Odometer (ABRP key 'odometer', equation (A*65536+B*256+C)). Request 760 22 B101.";
+CM_ BO_ 1896 "UDS responses from ECU (request ID 760). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1896 ODO_V2 "Odometer. Request 760 22 B101.";
+CM_ BO_ 1921 "UDS responses from ECU (request ID 781). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1921 Voltage "HV battery voltage (ABRP key 'voltage', equation (A*256+B)*0.25). Request 781 22 B042.";
+CM_ SG_ 1921 Current "HV battery current (ABRP: positive = discharge) (ABRP key 'current', equation ((A*256+B)-40000)*0.25/10). Request 781 22 B043.";
+CM_ SG_ 1921 Soc "State of charge (displayed) (ABRP key 'soc', equation (A*256+B)/100). Request 781 22 B046.";
+CM_ SG_ 1921 BattTemp "HV battery temperature (ABRP key 'batt_temp', equation (A/2)-40). Request 781 22 B056.";
+CM_ SG_ 1921 Soh "State of health (ABRP key 'soh', equation (A*256+B)/100). Request 781 22 B061.";
+CM_ BO_ 1929 "UDS responses from ECU (request ID 781). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1929 CMU01_Circuit "MG BMS CMU01 Circuit Temp (equation (g/2)-40). Request 781 22 B001.";
+CM_ SG_ 1929 CMU01_Max "MG BMS CMU01 MaxVolt (equation (INT16(C:D)/2000)+1). Request 781 22 B001.";
+CM_ SG_ 1929 CMU01_Min "MG BMS CMU01 MinVolt (equation (INT16(A:B)/2000)+1). Request 781 22 B001.";
+CM_ SG_ 1929 CMU01_Temp1 "MG BMS CMU01 Temp1 (equation (f/2)-40). Request 781 22 B001.";
+CM_ SG_ 1929 CMU01_Temp2 "MG BMS CMU01 Temp2 (equation (e/2)-40). Request 781 22 B001.";
+CM_ SG_ 1929 CMU02_Circuit "MG BMS CMU02 Circuit Temp (equation (g/2)-40). Request 781 22 B009.";
+CM_ SG_ 1929 CMU02_Max "MG BMS CMU02 MaxVolt (equation (INT16(C:D)/2000)+1). Request 781 22 B009.";
+CM_ SG_ 1929 CMU02_Min "MG BMS CMU02 MinVolt (equation (INT16(A:B)/2000)+1). Request 781 22 B009.";
+CM_ SG_ 1929 CMU02_Temp1 "MG BMS CMU02 Temp1 (equation (f/2)-40). Request 781 22 B009.";
+CM_ SG_ 1929 CMU02_Temp2 "MG BMS CMU02 Temp2 (equation (e/2)-40). Request 781 22 B009.";
+CM_ SG_ 1929 CMU03_Circuit "MG BMS CMU03 Circuit Temp (equation (g/2)-40). Request 781 22 B011.";
+CM_ SG_ 1929 CMU03_Max "MG BMS CMU03 MaxVolt (equation (INT16(C:D)/2000)+1). Request 781 22 B011.";
+CM_ SG_ 1929 CMU03_Min "MG BMS CMU03 MinVolt (equation (INT16(A:B)/2000)+1). Request 781 22 B011.";
+CM_ SG_ 1929 CMU03_Temp1 "MG BMS CMU03 Temp1 (equation (f/2)-40). Request 781 22 B011.";
+CM_ SG_ 1929 CMU03_Temp2 "MG BMS CMU03 Temp2 (equation (e/2)-40). Request 781 22 B011.";
+CM_ SG_ 1929 CMU04_Circuit "MG BMS CMU04 Circuit Temp (equation (g/2)-40). Request 781 22 B019.";
+CM_ SG_ 1929 CMU04_Max "MG BMS CMU04 MaxVolt (equation (INT16(C:D)/2000)+1). Request 781 22 B019.";
+CM_ SG_ 1929 CMU04_Min "MG BMS CMU04 MinVolt (equation (INT16(A:B)/2000)+1). Request 781 22 B019.";
+CM_ SG_ 1929 CMU04_Temp1 "MG BMS CMU04 Temp1 (equation (f/2)-40). Request 781 22 B019.";
+CM_ SG_ 1929 CMU04_Temp2 "MG BMS CMU04 Temp2 (equation (e/2)-40). Request 781 22 B019.";
+CM_ SG_ 1929 CMU05_Circuit "MG BMS CMU05 Circuit Temp (equation (g/2)-40). Request 781 22 B021.";
+CM_ SG_ 1929 CMU05_Max "MG BMS CMU05 MaxVolt (equation (INT16(C:D)/2000)+1). Request 781 22 B021.";
+CM_ SG_ 1929 CMU05_Min "MG BMS CMU05 MinVolt (equation (INT16(A:B)/2000)+1). Request 781 22 B021.";
+CM_ SG_ 1929 CMU05_Temp1 "MG BMS CMU05 Temp1 (equation (f/2)-40). Request 781 22 B021.";
+CM_ SG_ 1929 CMU05_Temp2 "MG BMS CMU05 Temp2 (equation (e/2)-40). Request 781 22 B021.";
+CM_ SG_ 1929 CMU06_Circuit "MG BMS CMU06 Circuit Temp (equation (g/2)-40). Request 781 22 B029.";
+CM_ SG_ 1929 CMU06_Max "MG BMS CMU06 MaxVolt (equation (INT16(C:D)/2000)+1). Request 781 22 B029.";
+CM_ SG_ 1929 CMU06_Min "MG BMS CMU06 MinVolt (equation (INT16(A:B)/2000)+1). Request 781 22 B029.";
+CM_ SG_ 1929 CMU06_Temp1 "MG BMS CMU06 Temp1 (equation (f/2)-40). Request 781 22 B029.";
+CM_ SG_ 1929 CMU06_Temp2 "MG BMS CMU06 Temp2 (equation (e/2)-40). Request 781 22 B029.";
+CM_ SG_ 1929 HVBAT_BUS_VOLTAGE_GEN1 "HV battery bus voltage. Request 781 22 B041.";
+CM_ SG_ 1929 HBAT_V "High voltage battery voltage. Request 781 22 B042.";
+CM_ SG_ 1929 HBAT_C "High voltage battery current. Request 781 22 B043.";
+CM_ SG_ 1929 Resistance "MG Battery Resistance (equation INT16(A:B)/2). Request 781 22 B045.";
+CM_ SG_ 1929 SOC "State of charge. Request 781 22 B046.";
+CM_ SG_ 1929 HVBAT_ERR_GEN1 "HV battery error code. Request 781 22 B047, unverified in source.";
+CM_ SG_ 1929 IS_CHARGING "Is charging. Request 781 22 B048.";
+CM_ SG_ 1929 IS_DCFC "Is DC fast charging. Request 781 22 B048.";
+CM_ SG_ 1929 HVBAT_RELAY_B_GEN1 "HV battery main relay B state. Request 781 22 B049, unverified in source.";
+CM_ SG_ 1929 HVBAT_RELAY_G_GEN1 "HV battery main relay G state. Request 781 22 B04A, unverified in source.";
+CM_ SG_ 1929 HVBAT_RELAY_P_GEN1 "HV battery main relay P state. Request 781 22 B052, unverified in source.";
+CM_ SG_ 1929 HVBAT_TEMP_GEN1 "HV battery temperature. Request 781 22 B056.";
+CM_ SG_ 1929 HVBAT_CELL_V_MAX_GEN1 "Highest cell voltage. Request 781 22 B058, unverified in source.";
+CM_ SG_ 1929 MaxVoltCell "MG Max Cell Voltage (equation C). Request 781 22 B058, unverified in source.";
+CM_ SG_ 1929 HVBAT_CELL_V_MIN_GEN1 "Lowest cell voltage. Request 781 22 B059, unverified in source.";
+CM_ SG_ 1929 MinVoltCell "MG Min Cell Voltage (equation C). Request 781 22 B059, unverified in source.";
+CM_ SG_ 1929 HVBAT_COOLANT_TEMP_GEN1 "HV battery coolant temperature. Request 781 22 B05C.";
+CM_ SG_ 1929 SOH "State of health. Request 781 22 B061.";
+CM_ SG_ 1929 CMU07_Circuit "MG BMS CMU07 Circuit Temp (equation (g/2)-40). Request 781 22 B0A3.";
+CM_ SG_ 1929 CMU07_Max "MG BMS CMU07 MaxVolt (equation (INT16(C:D)/2000)+1). Request 781 22 B0A3.";
+CM_ SG_ 1929 CMU07_Min "MG BMS CMU07 MinVolt (equation (INT16(A:B)/2000)+1). Request 781 22 B0A3.";
+CM_ SG_ 1929 CMU07_Temp1 "MG BMS CMU07 Temp1 (equation (f/2)-40). Request 781 22 B0A3.";
+CM_ SG_ 1929 CMU07_Temp2 "MG BMS CMU07 Temp2 (equation (e/2)-40). Request 781 22 B0A3.";
+CM_ SG_ 1929 CMU08_Circuit "MG BMS CMU08 Circuit Temp (equation (g/2)-40). Request 781 22 B0AB.";
+CM_ SG_ 1929 CMU08_Max "MG BMS CMU08 MaxVolt (equation (INT16(C:D)/2000)+1). Request 781 22 B0AB.";
+CM_ SG_ 1929 CMU08_Min "MG BMS CMU08 MinVolt (equation (INT16(A:B)/2000)+1). Request 781 22 B0AB.";
+CM_ SG_ 1929 CMU08_Temp1 "MG BMS CMU08 Temp1 (equation (f/2)-40). Request 781 22 B0AB.";
+CM_ SG_ 1929 CMU08_Temp2 "MG BMS CMU08 Temp2 (equation (e/2)-40). Request 781 22 B0AB.";
+CM_ SG_ 1929 CMU09_Circuit "MG BMS CMU09 Circuit Temp (equation (g/2)-40). Request 781 22 B0B3.";
+CM_ SG_ 1929 CMU09_Max "MG BMS CMU09 MaxVolt (equation (INT16(C:D)/2000)+1). Request 781 22 B0B3.";
+CM_ SG_ 1929 CMU09_Min "MG BMS CMU09 MinVolt (equation (INT16(A:B)/2000)+1). Request 781 22 B0B3.";
+CM_ SG_ 1929 CMU09_Temp1 "MG BMS CMU09 Temp1 (equation (f/2)-40). Request 781 22 B0B3.";
+CM_ SG_ 1929 CMU09_Temp2 "MG BMS CMU09 Temp2 (equation (e/2)-40). Request 781 22 B0B3.";
+CM_ SG_ 1929 HVBAT_RANGE_RAW_GEN1 "HV battery range count. Request 781 22 B0CE, unverified in source.";
+CM_ SG_ 1929 not_for_display "XX_BMS_SW_Ver_Raw (equation INT24(H:I:J)). Request 781 22 F194.";
+CM_ BO_ 1932 "UDS responses from ECU (request ID 784). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1932 EVCC "MG EVCC Current (equation INT16(A:B) / 10). Request 784 22 B001.";
+CM_ SG_ 1932 EVCC_Max_Amps "MG EVCC Max Current (equation INT16(A:B) / 4). Request 784 22 B003.";
+CM_ SG_ 1932 EVCC_3133 "MG EVCC Voltage (equation INT16(A:B) / 100). Request 784 22 B010.";
+CM_ BO_ 1933 "UDS responses from ECU (request ID 785). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1933 DCDC_LOAD "DC/DC converter load. Request 785 22 B025, unverified in source.";
+CM_ SG_ 1933 DCDC_T "DC/DC converter temperature. Request 785 22 B026, unverified in source.";
+CM_ BO_ 2027 "UDS responses from Transmission (request ID 7E3). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2027 S_12V_V "12V supply voltage. Request 7E3 22 0112.";
+CM_ SG_ 2027 BRAKE "Brake pedal. Request 7E3 22 B120.";
+CM_ SG_ 2027 IGN "Ignition state. Request 7E3 22 B18C.";
+CM_ SG_ 2027 MOTOR_COOLANT_T "Motor coolant temperature. Request 7E3 22 B309.";
+CM_ SG_ 2027 MOTOR_TQ "Motor torque. Request 7E3 22 B401.";
+CM_ SG_ 2027 MOTOR_RPM "Motor speed. Request 7E3 22 B402.";
+CM_ SG_ 2027 MOTOR_T "Motor temperature. Request 7E3 22 B405.";
+CM_ SG_ 2027 DCDC_MODE "DC/DC converter mode. Request 7E3 22 B580.";
+CM_ SG_ 2027 DCDC_IN_A "DC/DC converter input current. Request 7E3 22 B581.";
+CM_ SG_ 2027 DCDC_IN_V "DC/DC converter input voltage. Request 7E3 22 B582.";
+CM_ SG_ 2027 DCDC_OUT_A "DC/DC converter output current. Request 7E3 22 B583.";
+CM_ SG_ 2027 DCDC_OUT_V "DC/DC converter output voltage. Request 7E3 22 B584.";
+CM_ SG_ 2027 DCDC_T_VCU "DC/DC converter temperature, vehicle control unit. Request 7E3 22 B587.";
+CM_ SG_ 2027 HV_CONTACTOR "HV contactor closed. Request 7E3 22 B703.";
+CM_ SG_ 2027 HVBAT_V_VCU "HV battery voltage, vehicle control unit. Request 7E3 22 B705.";
+CM_ SG_ 2027 CHG_A_LIMIT "Charge current limit. Request 7E3 22 B712.";
+CM_ SG_ 2027 CHG_CONNECTED "Charger connected. Request 7E3 22 B71B.";
+CM_ SG_ 2027 GEAR_RAW "Gear selector code. Request 7E3 22 B900.";
+CM_ SG_ 2027 VSS "Vehicle reported speed. Request 7E3 22 BA00.";
+CM_ SG_ 2027 PARK_BRAKE "Parking brake applied. Request 7E3 22 BA40.";
+CM_ SG_ 2027 AC_P "A/C power. Request 7E3 22 BB01.";
+CM_ SG_ 2027 AAT "External temperature. Request 7E3 22 BB05.";
+CM_ SG_ 2027 HOOD "Hood open. Request 7E3 22 BB06.";
+CM_ SG_ 2027 RAD_FAN "Radiator fan state. Request 7E3 22 BB91.";
+CM_ SG_ 2027 DOOR_BOOT "Door open, boot. Request 7E3 22 D112, model years 2021+, unverified in source.";
+CM_ SG_ 2027 DOOR_BONNET "Door open, bonnet. Request 7E3 22 D112, model years 2021+, unverified in source.";
+CM_ SG_ 2027 DOOR_RH_REAR "Door open, RH rear. Request 7E3 22 D112, model years 2021+, unverified in source.";
+CM_ SG_ 2027 DOOR_LH_REAR "Door open, LH rear. Request 7E3 22 D112, model years 2021+, unverified in source.";
+CM_ SG_ 2027 DOOR_PASSENGER "Door open, passenger. Request 7E3 22 D112, model years 2021+, unverified in source.";
+CM_ SG_ 2027 DOOR_DRIVER "Door open, driver. Request 7E3 22 D112, model years 2021+, unverified in source.";
+CM_ BO_ 2028 "UDS responses from ECU (request ID 7E4). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2028 EVCC_CURRENT "Current. Request 7E4 22 B001, model years 2021+, unverified in source.";
+CM_ SG_ 2028 EVCC_MAX_CURRENT "Max Current. Request 7E4 22 B003, model years 2021+.";
+CM_ SG_ 2028 EVCC_CHARGING "Charging. Request 7E4 22 B00F, model years 2021+, unverified in source.";
+CM_ SG_ 2028 EVCC_VOLTAGE "Voltage. Request 7E4 22 B010, model years 2021+.";
+CM_ BO_ 2029 "UDS responses from ECU (request ID 7E5). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2029 HVBAT_CMU01_MINVOLT "HV battery module 01 min voltage. Request 7E5 22 B001.";
+CM_ SG_ 2029 HVBAT_CMU01_MAXVOLT "HV battery module 01 max voltage. Request 7E5 22 B001.";
+CM_ SG_ 2029 HVBAT_CMU01_MINTEMP "HV battery module 01 min temperature. Request 7E5 22 B001.";
+CM_ SG_ 2029 HVBAT_CMU01_MAXTEMP "HV battery module 01 max temperature. Request 7E5 22 B001.";
+CM_ SG_ 2029 HVBAT_CMU02_MINVOLT "HV battery module 02 min voltage. Request 7E5 22 B009, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU02_MAXVOLT "HV battery module 02 max voltage. Request 7E5 22 B009, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU02_MINTEMP "HV battery module 02 min temperature. Request 7E5 22 B009, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU02_MAXTEMP "HV battery module 02 max temperature. Request 7E5 22 B009, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU03_MINVOLT "HV battery module 03 min voltage. Request 7E5 22 B011, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU03_MAXVOLT "HV battery module 03 max voltage. Request 7E5 22 B011, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU03_MINTEMP "HV battery module 03 min temperature. Request 7E5 22 B011, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU03_MAXTEMP "HV battery module 03 max temperature. Request 7E5 22 B011, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU04_MINVOLT "HV battery module 04 min voltage. Request 7E5 22 B019, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU04_MAXVOLT "HV battery module 04 max voltage. Request 7E5 22 B019, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU04_MINTEMP "HV battery module 04 min temperature. Request 7E5 22 B019, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU04_MAXTEMP "HV battery module 04 max temperature. Request 7E5 22 B019, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU05_MINVOLT "HV battery module 05 min voltage. Request 7E5 22 B021, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU05_MAXVOLT "HV battery module 05 max voltage. Request 7E5 22 B021, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU05_MINTEMP "HV battery module 05 min temperature. Request 7E5 22 B021, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU05_MAXTEMP "HV battery module 05 max temperature. Request 7E5 22 B021, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU06_MINVOLT "HV battery module 06 min voltage. Request 7E5 22 B029, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU06_MAXVOLT "HV battery module 06 max voltage. Request 7E5 22 B029, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU06_MINTEMP "HV battery module 06 min temperature. Request 7E5 22 B029, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU06_MAXTEMP "HV battery module 06 max temperature. Request 7E5 22 B029, model years 2021+.";
+CM_ SG_ 2029 HVBAT_BUS_VOLTAGE "HV battery bus voltage. Request 7E5 22 B041, model years 2021+.";
+CM_ SG_ 2029 HVBAT_VOLTAGE "HV battery voltage. Request 7E5 22 B042, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CURRENT "HV battery current. Request 7E5 22 B043, model years 2021+.";
+CM_ SG_ 2029 HVBAT_RESISTANCE "HV battery internal resistance. Request 7E5 22 B045, model years 2021+.";
+CM_ SG_ 2029 HVBAT_ERR "HV battery error code. Request 7E5 22 B047.";
+CM_ SG_ 2029 HVBAT_CHARGING "HV battery is charging?. Request 7E5 22 B048, model years 2021+.";
+CM_ SG_ 2029 HVBAT_RELAY_B "HV battery main relay B state. Request 7E5 22 B049.";
+CM_ SG_ 2029 HVBAT_RELAY_G "HV battery main relay G state. Request 7E5 22 B04A.";
+CM_ SG_ 2029 HVBAT_RELAY_P "HV battery main relay P state. Request 7E5 22 B052.";
+CM_ SG_ 2029 HVBAT_TEMP "HV battery temperature. Request 7E5 22 B056, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CELL_V_MAX "Highest cell voltage. Request 7E5 22 B058.";
+CM_ SG_ 2029 HVBAT_CELL_V_MIN "Lowest cell voltage. Request 7E5 22 B059.";
+CM_ SG_ 2029 HVBAT_COOLANT_TEMP "HV battery coolant temperature. Request 7E5 22 B05C, model years 2021+.";
+CM_ SG_ 2029 HVBAT_SOH "HV battery health. Request 7E5 22 B061, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU07_MINVOLT "HV battery module 07 min voltage. Request 7E5 22 B0A3, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU07_MAXVOLT "HV battery module 07 max voltage. Request 7E5 22 B0A3, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU07_MINTEMP "HV battery module 07 min temperature. Request 7E5 22 B0A3, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU07_MAXTEMP "HV battery module 07 max temperature. Request 7E5 22 B0A3, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU08_MINVOLT "HV battery module 08 min voltage. Request 7E5 22 B0AB, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU08_MAXVOLT "HV battery module 08 max voltage. Request 7E5 22 B0AB, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU08_MINTEMP "HV battery module 08 min temperature. Request 7E5 22 B0AB, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU08_MAXTEMP "HV battery module 08 max temperature. Request 7E5 22 B0AB, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU09_MINVOLT "HV battery module 09 min voltage. Request 7E5 22 B0B3, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU09_MAXVOLT "HV battery module 09 max voltage. Request 7E5 22 B0B3, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU09_MINTEMP "HV battery module 09 min temperature. Request 7E5 22 B0B3, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU09_MAXTEMP "HV battery module 09 max temperature. Request 7E5 22 B0B3, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU10_MINVOLT "HV battery module 10 min voltage. Request 7E5 22 B0BB, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU10_MAXVOLT "HV battery module 10 max voltage. Request 7E5 22 B0BB, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU10_MINTEMP "HV battery module 10 min temperature. Request 7E5 22 B0BB, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU10_MAXTEMP "HV battery module 10 max temperature. Request 7E5 22 B0BB, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU11_MINVOLT "HV battery module 11 min voltage. Request 7E5 22 B0C3, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU11_MAXVOLT "HV battery module 11 max voltage. Request 7E5 22 B0C3, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU11_MINTEMP "HV battery module 11 min temperature. Request 7E5 22 B0C3, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU11_MAXTEMP "HV battery module 11 max temperature. Request 7E5 22 B0C3, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU12_MINVOLT "HV battery module 12 min voltage. Request 7E5 22 B0CB, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU12_MAXVOLT "HV battery module 12 max voltage. Request 7E5 22 B0CB, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU12_MINTEMP "HV battery module 12 min temperature. Request 7E5 22 B0CB, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU12_MAXTEMP "HV battery module 12 max temperature. Request 7E5 22 B0CB, model years 2021+.";
+CM_ SG_ 2029 HVBAT_RANGE_RAW "HV battery range count. Request 7E5 22 B0CE.";
+CM_ SG_ 2029 HVBAT_CMU13_MINVOLT "HV battery module 13 min voltage. Request 7E5 22 B0DB, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU13_MAXVOLT "HV battery module 13 max voltage. Request 7E5 22 B0DB, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU13_MINTEMP "HV battery module 13 min temperature. Request 7E5 22 B0DB, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU13_MAXTEMP "HV battery module 13 max temperature. Request 7E5 22 B0DB, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU14_MINVOLT "HV battery module 14 min voltage. Request 7E5 22 B0DC, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU14_MAXVOLT "HV battery module 14 max voltage. Request 7E5 22 B0DC, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU14_MINTEMP "HV battery module 14 min temperature. Request 7E5 22 B0DC, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU14_MAXTEMP "HV battery module 14 max temperature. Request 7E5 22 B0DC, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU15_MINVOLT "HV battery module 15 min voltage. Request 7E5 22 B0DD, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU15_MAXVOLT "HV battery module 15 max voltage. Request 7E5 22 B0DD, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU15_MINTEMP "HV battery module 15 min temperature. Request 7E5 22 B0DD, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU15_MAXTEMP "HV battery module 15 max temperature. Request 7E5 22 B0DD, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU16_MINVOLT "HV battery module 16 min voltage. Request 7E5 22 B0DE, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU16_MAXVOLT "HV battery module 16 max voltage. Request 7E5 22 B0DE, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU16_MINTEMP "HV battery module 16 min temperature. Request 7E5 22 B0DE, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU16_MAXTEMP "HV battery module 16 max temperature. Request 7E5 22 B0DE, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU17_MINVOLT "HV battery module 17 min voltage. Request 7E5 22 B10E, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU17_MAXVOLT "HV battery module 17 max voltage. Request 7E5 22 B10E, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU17_MINTEMP "HV battery module 17 min temperature. Request 7E5 22 B10E, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU17_MAXTEMP "HV battery module 17 max temperature. Request 7E5 22 B10E, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU18_MINVOLT "HV battery module 18 min voltage. Request 7E5 22 B10F, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU18_MAXVOLT "HV battery module 18 max voltage. Request 7E5 22 B10F, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU18_MINTEMP "HV battery module 18 min temperature. Request 7E5 22 B10F, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU18_MAXTEMP "HV battery module 18 max temperature. Request 7E5 22 B10F, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU19_MINVOLT "HV battery module 19 min voltage. Request 7E5 22 B110, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU19_MAXVOLT "HV battery module 19 max voltage. Request 7E5 22 B110, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU19_MINTEMP "HV battery module 19 min temperature. Request 7E5 22 B110, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU19_MAXTEMP "HV battery module 19 max temperature. Request 7E5 22 B110, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU20_MINVOLT "HV battery module 20 min voltage. Request 7E5 22 B111, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU20_MAXVOLT "HV battery module 20 max voltage. Request 7E5 22 B111, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU20_MINTEMP "HV battery module 20 min temperature. Request 7E5 22 B111, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU20_MAXTEMP "HV battery module 20 max temperature. Request 7E5 22 B111, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU21_MINVOLT "HV battery module 21 min voltage. Request 7E5 22 B112, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU21_MAXVOLT "HV battery module 21 max voltage. Request 7E5 22 B112, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU21_MINTEMP "HV battery module 21 min temperature. Request 7E5 22 B112, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU21_MAXTEMP "HV battery module 21 max temperature. Request 7E5 22 B112, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU22_MINVOLT "HV battery module 22 min voltage. Request 7E5 22 B113, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU22_MAXVOLT "HV battery module 22 max voltage. Request 7E5 22 B113, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU22_MINTEMP "HV battery module 22 min temperature. Request 7E5 22 B113, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU22_MAXTEMP "HV battery module 22 max temperature. Request 7E5 22 B113, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU23_MINVOLT "HV battery module 23 min voltage. Request 7E5 22 B114, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU23_MAXVOLT "HV battery module 23 max voltage. Request 7E5 22 B114, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU23_MINTEMP "HV battery module 23 min temperature. Request 7E5 22 B114, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU23_MAXTEMP "HV battery module 23 max temperature. Request 7E5 22 B114, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU24_MINVOLT "HV battery module 24 min voltage. Request 7E5 22 B115, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU24_MAXVOLT "HV battery module 24 max voltage. Request 7E5 22 B115, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU24_MINTEMP "HV battery module 24 min temperature. Request 7E5 22 B115, model years 2021+.";
+CM_ SG_ 2029 HVBAT_CMU24_MAXTEMP "HV battery module 24 max temperature. Request 7E5 22 B115, model years 2021+.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/MG-ZS-EV, https://github.com/Iternio-Planning-AB/ev-obd-pids, https://github.com/peternixon/MG-EV-OBD-PID";
+BA_ "SignalIgnore" SG_ 1816 R 1;
+BA_ "SignalIgnore" SG_ 1816 S 1;
+BA_ "VFrameFormat" BO_ 1816 0;
+BA_ "TransportProtocolType" BO_ 1816 "ISOTP";
+BA_ "SignalIgnore" SG_ 1836 R 1;
+BA_ "SignalIgnore" SG_ 1836 S 1;
+BA_ "VFrameFormat" BO_ 1836 0;
+BA_ "TransportProtocolType" BO_ 1836 "ISOTP";
+BA_ "SignalIgnore" SG_ 1864 R 1;
+BA_ "SignalIgnore" SG_ 1864 S 1;
+BA_ "VFrameFormat" BO_ 1864 0;
+BA_ "TransportProtocolType" BO_ 1864 "ISOTP";
+BA_ "SignalIgnore" SG_ 1869 R 1;
+BA_ "SignalIgnore" SG_ 1869 S 1;
+BA_ "VFrameFormat" BO_ 1869 0;
+BA_ "TransportProtocolType" BO_ 1869 "ISOTP";
+BA_ "SignalIgnore" SG_ 1880 R 1;
+BA_ "SignalIgnore" SG_ 1880 S 1;
+BA_ "VFrameFormat" BO_ 1880 0;
+BA_ "TransportProtocolType" BO_ 1880 "ISOTP";
+BA_ "SignalIgnore" SG_ 1888 R 1;
+BA_ "SignalIgnore" SG_ 1888 S 1;
+BA_ "VFrameFormat" BO_ 1888 0;
+BA_ "TransportProtocolType" BO_ 1888 "ISOTP";
+BA_ "SignalIgnore" SG_ 1896 R 1;
+BA_ "SignalIgnore" SG_ 1896 S 1;
+BA_ "VFrameFormat" BO_ 1896 0;
+BA_ "TransportProtocolType" BO_ 1896 "ISOTP";
+BA_ "SignalIgnore" SG_ 1921 R 1;
+BA_ "SignalIgnore" SG_ 1921 S 1;
+BA_ "VFrameFormat" BO_ 1921 0;
+BA_ "TransportProtocolType" BO_ 1921 "ISOTP";
+BA_ "SignalIgnore" SG_ 1929 R 1;
+BA_ "SignalIgnore" SG_ 1929 S 1;
+BA_ "VFrameFormat" BO_ 1929 0;
+BA_ "TransportProtocolType" BO_ 1929 "ISOTP";
+BA_ "SignalIgnore" SG_ 1932 R 1;
+BA_ "SignalIgnore" SG_ 1932 S 1;
+BA_ "VFrameFormat" BO_ 1932 0;
+BA_ "TransportProtocolType" BO_ 1932 "ISOTP";
+BA_ "SignalIgnore" SG_ 1933 R 1;
+BA_ "SignalIgnore" SG_ 1933 S 1;
+BA_ "VFrameFormat" BO_ 1933 0;
+BA_ "TransportProtocolType" BO_ 1933 "ISOTP";
+BA_ "SignalIgnore" SG_ 2027 R 1;
+BA_ "SignalIgnore" SG_ 2027 S 1;
+BA_ "VFrameFormat" BO_ 2027 0;
+BA_ "TransportProtocolType" BO_ 2027 "ISOTP";
+BA_ "SignalIgnore" SG_ 2028 R 1;
+BA_ "SignalIgnore" SG_ 2028 S 1;
+BA_ "VFrameFormat" BO_ 2028 0;
+BA_ "TransportProtocolType" BO_ 2028 "ISOTP";
+BA_ "SignalIgnore" SG_ 2029 R 1;
+BA_ "SignalIgnore" SG_ 2029 S 1;
+BA_ "VFrameFormat" BO_ 2029 0;
+BA_ "TransportProtocolType" BO_ 2029 "ISOTP";
+VAL_ 1864 DRL 0 "Off" 1 "On" ;
+VAL_ 1869 UNLOCKED 0 "Yes" 1 "No" ;
+VAL_ 1929 IS_CHARGING 0 "Yes" 1 "No" ;
+VAL_ 1929 IS_DCFC 0 "Yes" 1 "No" ;
+VAL_ 2027 HV_CONTACTOR 0 "Yes" 1 "No" ;
+VAL_ 2027 CHG_CONNECTED 0 "Yes" 1 "No" ;
+VAL_ 2027 HOOD 0 "Yes" 1 "No" ;
+VAL_ 2027 DOOR_BOOT 0 "Yes" 1 "No" ;
+VAL_ 2027 DOOR_BONNET 0 "Yes" 1 "No" ;
+VAL_ 2027 DOOR_RH_REAR 0 "Yes" 1 "No" ;
+VAL_ 2027 DOOR_LH_REAR 0 "Yes" 1 "No" ;
+VAL_ 2027 DOOR_PASSENGER 0 "Yes" 1 "No" ;
+VAL_ 2027 DOOR_DRIVER 0 "Yes" 1 "No" ;
+SG_MUL_VAL_ 1816 R S 98-98;
+SG_MUL_VAL_ 1816 GWM_ODO R 47393-47393;
+SG_MUL_VAL_ 1816 GWM_STATUS R 53249-53249;
+SG_MUL_VAL_ 1836 R S 98-98;
+SG_MUL_VAL_ 1836 TP_FL R 45057-45057;
+SG_MUL_VAL_ 1836 TP_FR R 45057-45057;
+SG_MUL_VAL_ 1836 TP_RR R 45057-45057;
+SG_MUL_VAL_ 1836 TP_RL R 45057-45057;
+SG_MUL_VAL_ 1836 TT_FL R 45059-45059;
+SG_MUL_VAL_ 1836 TT_FR R 45059-45059;
+SG_MUL_VAL_ 1836 TT_RR R 45059-45059;
+SG_MUL_VAL_ 1836 TT_RL R 45059-45059;
+SG_MUL_VAL_ 1864 R S 98-98;
+SG_MUL_VAL_ 1864 DRL R 53527-53527;
+SG_MUL_VAL_ 1864 BCM_ODO R 57601-57601;
+SG_MUL_VAL_ 1864 BCM_TP_FL R 57865-57865;
+SG_MUL_VAL_ 1864 BCM_TP_FR R 57865-57865;
+SG_MUL_VAL_ 1864 BCM_TP_RL R 57865-57865;
+SG_MUL_VAL_ 1864 BCM_TP_RR R 57865-57865;
+SG_MUL_VAL_ 1864 BCM_TT_FL R 57865-57865;
+SG_MUL_VAL_ 1864 BCM_TT_FR R 57865-57865;
+SG_MUL_VAL_ 1864 BCM_TT_RL R 57865-57865;
+SG_MUL_VAL_ 1864 BCM_TT_RR R 57865-57865;
+SG_MUL_VAL_ 1869 R S 98-98;
+SG_MUL_VAL_ 1869 UNLOCKED R 45075-45075;
+SG_MUL_VAL_ 1880 R S 98-98;
+SG_MUL_VAL_ 1880 BLOWER R 57359-57359;
+SG_MUL_VAL_ 1880 FACE_OUTLET_T R 57363-57363;
+SG_MUL_VAL_ 1880 AAT_ATC R 57371-57371;
+SG_MUL_VAL_ 1880 PTC_T R 57372-57372;
+SG_MUL_VAL_ 1888 R S 98-98;
+SG_MUL_VAL_ 1888 Odometer R 45313-45313;
+SG_MUL_VAL_ 1896 R S 98-98;
+SG_MUL_VAL_ 1896 ODO_V2 R 45313-45313;
+SG_MUL_VAL_ 1921 R S 98-98;
+SG_MUL_VAL_ 1921 Voltage R 45122-45122;
+SG_MUL_VAL_ 1921 Current R 45123-45123;
+SG_MUL_VAL_ 1921 Soc R 45126-45126;
+SG_MUL_VAL_ 1921 BattTemp R 45142-45142;
+SG_MUL_VAL_ 1921 Soh R 45153-45153;
+SG_MUL_VAL_ 1929 R S 98-98;
+SG_MUL_VAL_ 1929 CMU01_Circuit R 45057-45057;
+SG_MUL_VAL_ 1929 CMU01_Max R 45057-45057;
+SG_MUL_VAL_ 1929 CMU01_Min R 45057-45057;
+SG_MUL_VAL_ 1929 CMU01_Temp1 R 45057-45057;
+SG_MUL_VAL_ 1929 CMU01_Temp2 R 45057-45057;
+SG_MUL_VAL_ 1929 CMU02_Circuit R 45065-45065;
+SG_MUL_VAL_ 1929 CMU02_Max R 45065-45065;
+SG_MUL_VAL_ 1929 CMU02_Min R 45065-45065;
+SG_MUL_VAL_ 1929 CMU02_Temp1 R 45065-45065;
+SG_MUL_VAL_ 1929 CMU02_Temp2 R 45065-45065;
+SG_MUL_VAL_ 1929 CMU03_Circuit R 45073-45073;
+SG_MUL_VAL_ 1929 CMU03_Max R 45073-45073;
+SG_MUL_VAL_ 1929 CMU03_Min R 45073-45073;
+SG_MUL_VAL_ 1929 CMU03_Temp1 R 45073-45073;
+SG_MUL_VAL_ 1929 CMU03_Temp2 R 45073-45073;
+SG_MUL_VAL_ 1929 CMU04_Circuit R 45081-45081;
+SG_MUL_VAL_ 1929 CMU04_Max R 45081-45081;
+SG_MUL_VAL_ 1929 CMU04_Min R 45081-45081;
+SG_MUL_VAL_ 1929 CMU04_Temp1 R 45081-45081;
+SG_MUL_VAL_ 1929 CMU04_Temp2 R 45081-45081;
+SG_MUL_VAL_ 1929 CMU05_Circuit R 45089-45089;
+SG_MUL_VAL_ 1929 CMU05_Max R 45089-45089;
+SG_MUL_VAL_ 1929 CMU05_Min R 45089-45089;
+SG_MUL_VAL_ 1929 CMU05_Temp1 R 45089-45089;
+SG_MUL_VAL_ 1929 CMU05_Temp2 R 45089-45089;
+SG_MUL_VAL_ 1929 CMU06_Circuit R 45097-45097;
+SG_MUL_VAL_ 1929 CMU06_Max R 45097-45097;
+SG_MUL_VAL_ 1929 CMU06_Min R 45097-45097;
+SG_MUL_VAL_ 1929 CMU06_Temp1 R 45097-45097;
+SG_MUL_VAL_ 1929 CMU06_Temp2 R 45097-45097;
+SG_MUL_VAL_ 1929 HVBAT_BUS_VOLTAGE_GEN1 R 45121-45121;
+SG_MUL_VAL_ 1929 HBAT_V R 45122-45122;
+SG_MUL_VAL_ 1929 HBAT_C R 45123-45123;
+SG_MUL_VAL_ 1929 Resistance R 45125-45125;
+SG_MUL_VAL_ 1929 SOC R 45126-45126;
+SG_MUL_VAL_ 1929 HVBAT_ERR_GEN1 R 45127-45127;
+SG_MUL_VAL_ 1929 IS_CHARGING R 45128-45128;
+SG_MUL_VAL_ 1929 IS_DCFC R 45128-45128;
+SG_MUL_VAL_ 1929 HVBAT_RELAY_B_GEN1 R 45129-45129;
+SG_MUL_VAL_ 1929 HVBAT_RELAY_G_GEN1 R 45130-45130;
+SG_MUL_VAL_ 1929 HVBAT_RELAY_P_GEN1 R 45138-45138;
+SG_MUL_VAL_ 1929 HVBAT_TEMP_GEN1 R 45142-45142;
+SG_MUL_VAL_ 1929 HVBAT_CELL_V_MAX_GEN1 R 45144-45144;
+SG_MUL_VAL_ 1929 MaxVoltCell R 45144-45144;
+SG_MUL_VAL_ 1929 HVBAT_CELL_V_MIN_GEN1 R 45145-45145;
+SG_MUL_VAL_ 1929 MinVoltCell R 45145-45145;
+SG_MUL_VAL_ 1929 HVBAT_COOLANT_TEMP_GEN1 R 45148-45148;
+SG_MUL_VAL_ 1929 SOH R 45153-45153;
+SG_MUL_VAL_ 1929 CMU07_Circuit R 45219-45219;
+SG_MUL_VAL_ 1929 CMU07_Max R 45219-45219;
+SG_MUL_VAL_ 1929 CMU07_Min R 45219-45219;
+SG_MUL_VAL_ 1929 CMU07_Temp1 R 45219-45219;
+SG_MUL_VAL_ 1929 CMU07_Temp2 R 45219-45219;
+SG_MUL_VAL_ 1929 CMU08_Circuit R 45227-45227;
+SG_MUL_VAL_ 1929 CMU08_Max R 45227-45227;
+SG_MUL_VAL_ 1929 CMU08_Min R 45227-45227;
+SG_MUL_VAL_ 1929 CMU08_Temp1 R 45227-45227;
+SG_MUL_VAL_ 1929 CMU08_Temp2 R 45227-45227;
+SG_MUL_VAL_ 1929 CMU09_Circuit R 45235-45235;
+SG_MUL_VAL_ 1929 CMU09_Max R 45235-45235;
+SG_MUL_VAL_ 1929 CMU09_Min R 45235-45235;
+SG_MUL_VAL_ 1929 CMU09_Temp1 R 45235-45235;
+SG_MUL_VAL_ 1929 CMU09_Temp2 R 45235-45235;
+SG_MUL_VAL_ 1929 HVBAT_RANGE_RAW_GEN1 R 45262-45262;
+SG_MUL_VAL_ 1929 not_for_display R 61844-61844;
+SG_MUL_VAL_ 1932 R S 98-98;
+SG_MUL_VAL_ 1932 EVCC R 45057-45057;
+SG_MUL_VAL_ 1932 EVCC_Max_Amps R 45059-45059;
+SG_MUL_VAL_ 1932 EVCC_3133 R 45072-45072;
+SG_MUL_VAL_ 1933 R S 98-98;
+SG_MUL_VAL_ 1933 DCDC_LOAD R 45093-45093;
+SG_MUL_VAL_ 1933 DCDC_T R 45094-45094;
+SG_MUL_VAL_ 2027 R S 98-98;
+SG_MUL_VAL_ 2027 S_12V_V R 274-274;
+SG_MUL_VAL_ 2027 BRAKE R 45344-45344;
+SG_MUL_VAL_ 2027 IGN R 45452-45452;
+SG_MUL_VAL_ 2027 MOTOR_COOLANT_T R 45833-45833;
+SG_MUL_VAL_ 2027 MOTOR_TQ R 46081-46081;
+SG_MUL_VAL_ 2027 MOTOR_RPM R 46082-46082;
+SG_MUL_VAL_ 2027 MOTOR_T R 46085-46085;
+SG_MUL_VAL_ 2027 DCDC_MODE R 46464-46464;
+SG_MUL_VAL_ 2027 DCDC_IN_A R 46465-46465;
+SG_MUL_VAL_ 2027 DCDC_IN_V R 46466-46466;
+SG_MUL_VAL_ 2027 DCDC_OUT_A R 46467-46467;
+SG_MUL_VAL_ 2027 DCDC_OUT_V R 46468-46468;
+SG_MUL_VAL_ 2027 DCDC_T_VCU R 46471-46471;
+SG_MUL_VAL_ 2027 HV_CONTACTOR R 46851-46851;
+SG_MUL_VAL_ 2027 HVBAT_V_VCU R 46853-46853;
+SG_MUL_VAL_ 2027 CHG_A_LIMIT R 46866-46866;
+SG_MUL_VAL_ 2027 CHG_CONNECTED R 46875-46875;
+SG_MUL_VAL_ 2027 GEAR_RAW R 47360-47360;
+SG_MUL_VAL_ 2027 VSS R 47616-47616;
+SG_MUL_VAL_ 2027 PARK_BRAKE R 47680-47680;
+SG_MUL_VAL_ 2027 AC_P R 47873-47873;
+SG_MUL_VAL_ 2027 AAT R 47877-47877;
+SG_MUL_VAL_ 2027 HOOD R 47878-47878;
+SG_MUL_VAL_ 2027 RAD_FAN R 48017-48017;
+SG_MUL_VAL_ 2027 DOOR_BOOT R 53522-53522;
+SG_MUL_VAL_ 2027 DOOR_BONNET R 53522-53522;
+SG_MUL_VAL_ 2027 DOOR_RH_REAR R 53522-53522;
+SG_MUL_VAL_ 2027 DOOR_LH_REAR R 53522-53522;
+SG_MUL_VAL_ 2027 DOOR_PASSENGER R 53522-53522;
+SG_MUL_VAL_ 2027 DOOR_DRIVER R 53522-53522;
+SG_MUL_VAL_ 2028 R S 98-98;
+SG_MUL_VAL_ 2028 EVCC_CURRENT R 45057-45057;
+SG_MUL_VAL_ 2028 EVCC_MAX_CURRENT R 45059-45059;
+SG_MUL_VAL_ 2028 EVCC_CHARGING R 45071-45071;
+SG_MUL_VAL_ 2028 EVCC_VOLTAGE R 45072-45072;
+SG_MUL_VAL_ 2029 R S 98-98;
+SG_MUL_VAL_ 2029 HVBAT_CMU01_MINVOLT R 45057-45057;
+SG_MUL_VAL_ 2029 HVBAT_CMU01_MAXVOLT R 45057-45057;
+SG_MUL_VAL_ 2029 HVBAT_CMU01_MINTEMP R 45057-45057;
+SG_MUL_VAL_ 2029 HVBAT_CMU01_MAXTEMP R 45057-45057;
+SG_MUL_VAL_ 2029 HVBAT_CMU02_MINVOLT R 45065-45065;
+SG_MUL_VAL_ 2029 HVBAT_CMU02_MAXVOLT R 45065-45065;
+SG_MUL_VAL_ 2029 HVBAT_CMU02_MINTEMP R 45065-45065;
+SG_MUL_VAL_ 2029 HVBAT_CMU02_MAXTEMP R 45065-45065;
+SG_MUL_VAL_ 2029 HVBAT_CMU03_MINVOLT R 45073-45073;
+SG_MUL_VAL_ 2029 HVBAT_CMU03_MAXVOLT R 45073-45073;
+SG_MUL_VAL_ 2029 HVBAT_CMU03_MINTEMP R 45073-45073;
+SG_MUL_VAL_ 2029 HVBAT_CMU03_MAXTEMP R 45073-45073;
+SG_MUL_VAL_ 2029 HVBAT_CMU04_MINVOLT R 45081-45081;
+SG_MUL_VAL_ 2029 HVBAT_CMU04_MAXVOLT R 45081-45081;
+SG_MUL_VAL_ 2029 HVBAT_CMU04_MINTEMP R 45081-45081;
+SG_MUL_VAL_ 2029 HVBAT_CMU04_MAXTEMP R 45081-45081;
+SG_MUL_VAL_ 2029 HVBAT_CMU05_MINVOLT R 45089-45089;
+SG_MUL_VAL_ 2029 HVBAT_CMU05_MAXVOLT R 45089-45089;
+SG_MUL_VAL_ 2029 HVBAT_CMU05_MINTEMP R 45089-45089;
+SG_MUL_VAL_ 2029 HVBAT_CMU05_MAXTEMP R 45089-45089;
+SG_MUL_VAL_ 2029 HVBAT_CMU06_MINVOLT R 45097-45097;
+SG_MUL_VAL_ 2029 HVBAT_CMU06_MAXVOLT R 45097-45097;
+SG_MUL_VAL_ 2029 HVBAT_CMU06_MINTEMP R 45097-45097;
+SG_MUL_VAL_ 2029 HVBAT_CMU06_MAXTEMP R 45097-45097;
+SG_MUL_VAL_ 2029 HVBAT_BUS_VOLTAGE R 45121-45121;
+SG_MUL_VAL_ 2029 HVBAT_VOLTAGE R 45122-45122;
+SG_MUL_VAL_ 2029 HVBAT_CURRENT R 45123-45123;
+SG_MUL_VAL_ 2029 HVBAT_RESISTANCE R 45125-45125;
+SG_MUL_VAL_ 2029 HVBAT_ERR R 45127-45127;
+SG_MUL_VAL_ 2029 HVBAT_CHARGING R 45128-45128;
+SG_MUL_VAL_ 2029 HVBAT_RELAY_B R 45129-45129;
+SG_MUL_VAL_ 2029 HVBAT_RELAY_G R 45130-45130;
+SG_MUL_VAL_ 2029 HVBAT_RELAY_P R 45138-45138;
+SG_MUL_VAL_ 2029 HVBAT_TEMP R 45142-45142;
+SG_MUL_VAL_ 2029 HVBAT_CELL_V_MAX R 45144-45144;
+SG_MUL_VAL_ 2029 HVBAT_CELL_V_MIN R 45145-45145;
+SG_MUL_VAL_ 2029 HVBAT_COOLANT_TEMP R 45148-45148;
+SG_MUL_VAL_ 2029 HVBAT_SOH R 45153-45153;
+SG_MUL_VAL_ 2029 HVBAT_CMU07_MINVOLT R 45219-45219;
+SG_MUL_VAL_ 2029 HVBAT_CMU07_MAXVOLT R 45219-45219;
+SG_MUL_VAL_ 2029 HVBAT_CMU07_MINTEMP R 45219-45219;
+SG_MUL_VAL_ 2029 HVBAT_CMU07_MAXTEMP R 45219-45219;
+SG_MUL_VAL_ 2029 HVBAT_CMU08_MINVOLT R 45227-45227;
+SG_MUL_VAL_ 2029 HVBAT_CMU08_MAXVOLT R 45227-45227;
+SG_MUL_VAL_ 2029 HVBAT_CMU08_MINTEMP R 45227-45227;
+SG_MUL_VAL_ 2029 HVBAT_CMU08_MAXTEMP R 45227-45227;
+SG_MUL_VAL_ 2029 HVBAT_CMU09_MINVOLT R 45235-45235;
+SG_MUL_VAL_ 2029 HVBAT_CMU09_MAXVOLT R 45235-45235;
+SG_MUL_VAL_ 2029 HVBAT_CMU09_MINTEMP R 45235-45235;
+SG_MUL_VAL_ 2029 HVBAT_CMU09_MAXTEMP R 45235-45235;
+SG_MUL_VAL_ 2029 HVBAT_CMU10_MINVOLT R 45243-45243;
+SG_MUL_VAL_ 2029 HVBAT_CMU10_MAXVOLT R 45243-45243;
+SG_MUL_VAL_ 2029 HVBAT_CMU10_MINTEMP R 45243-45243;
+SG_MUL_VAL_ 2029 HVBAT_CMU10_MAXTEMP R 45243-45243;
+SG_MUL_VAL_ 2029 HVBAT_CMU11_MINVOLT R 45251-45251;
+SG_MUL_VAL_ 2029 HVBAT_CMU11_MAXVOLT R 45251-45251;
+SG_MUL_VAL_ 2029 HVBAT_CMU11_MINTEMP R 45251-45251;
+SG_MUL_VAL_ 2029 HVBAT_CMU11_MAXTEMP R 45251-45251;
+SG_MUL_VAL_ 2029 HVBAT_CMU12_MINVOLT R 45259-45259;
+SG_MUL_VAL_ 2029 HVBAT_CMU12_MAXVOLT R 45259-45259;
+SG_MUL_VAL_ 2029 HVBAT_CMU12_MINTEMP R 45259-45259;
+SG_MUL_VAL_ 2029 HVBAT_CMU12_MAXTEMP R 45259-45259;
+SG_MUL_VAL_ 2029 HVBAT_RANGE_RAW R 45262-45262;
+SG_MUL_VAL_ 2029 HVBAT_CMU13_MINVOLT R 45275-45275;
+SG_MUL_VAL_ 2029 HVBAT_CMU13_MAXVOLT R 45275-45275;
+SG_MUL_VAL_ 2029 HVBAT_CMU13_MINTEMP R 45275-45275;
+SG_MUL_VAL_ 2029 HVBAT_CMU13_MAXTEMP R 45275-45275;
+SG_MUL_VAL_ 2029 HVBAT_CMU14_MINVOLT R 45276-45276;
+SG_MUL_VAL_ 2029 HVBAT_CMU14_MAXVOLT R 45276-45276;
+SG_MUL_VAL_ 2029 HVBAT_CMU14_MINTEMP R 45276-45276;
+SG_MUL_VAL_ 2029 HVBAT_CMU14_MAXTEMP R 45276-45276;
+SG_MUL_VAL_ 2029 HVBAT_CMU15_MINVOLT R 45277-45277;
+SG_MUL_VAL_ 2029 HVBAT_CMU15_MAXVOLT R 45277-45277;
+SG_MUL_VAL_ 2029 HVBAT_CMU15_MINTEMP R 45277-45277;
+SG_MUL_VAL_ 2029 HVBAT_CMU15_MAXTEMP R 45277-45277;
+SG_MUL_VAL_ 2029 HVBAT_CMU16_MINVOLT R 45278-45278;
+SG_MUL_VAL_ 2029 HVBAT_CMU16_MAXVOLT R 45278-45278;
+SG_MUL_VAL_ 2029 HVBAT_CMU16_MINTEMP R 45278-45278;
+SG_MUL_VAL_ 2029 HVBAT_CMU16_MAXTEMP R 45278-45278;
+SG_MUL_VAL_ 2029 HVBAT_CMU17_MINVOLT R 45326-45326;
+SG_MUL_VAL_ 2029 HVBAT_CMU17_MAXVOLT R 45326-45326;
+SG_MUL_VAL_ 2029 HVBAT_CMU17_MINTEMP R 45326-45326;
+SG_MUL_VAL_ 2029 HVBAT_CMU17_MAXTEMP R 45326-45326;
+SG_MUL_VAL_ 2029 HVBAT_CMU18_MINVOLT R 45327-45327;
+SG_MUL_VAL_ 2029 HVBAT_CMU18_MAXVOLT R 45327-45327;
+SG_MUL_VAL_ 2029 HVBAT_CMU18_MINTEMP R 45327-45327;
+SG_MUL_VAL_ 2029 HVBAT_CMU18_MAXTEMP R 45327-45327;
+SG_MUL_VAL_ 2029 HVBAT_CMU19_MINVOLT R 45328-45328;
+SG_MUL_VAL_ 2029 HVBAT_CMU19_MAXVOLT R 45328-45328;
+SG_MUL_VAL_ 2029 HVBAT_CMU19_MINTEMP R 45328-45328;
+SG_MUL_VAL_ 2029 HVBAT_CMU19_MAXTEMP R 45328-45328;
+SG_MUL_VAL_ 2029 HVBAT_CMU20_MINVOLT R 45329-45329;
+SG_MUL_VAL_ 2029 HVBAT_CMU20_MAXVOLT R 45329-45329;
+SG_MUL_VAL_ 2029 HVBAT_CMU20_MINTEMP R 45329-45329;
+SG_MUL_VAL_ 2029 HVBAT_CMU20_MAXTEMP R 45329-45329;
+SG_MUL_VAL_ 2029 HVBAT_CMU21_MINVOLT R 45330-45330;
+SG_MUL_VAL_ 2029 HVBAT_CMU21_MAXVOLT R 45330-45330;
+SG_MUL_VAL_ 2029 HVBAT_CMU21_MINTEMP R 45330-45330;
+SG_MUL_VAL_ 2029 HVBAT_CMU21_MAXTEMP R 45330-45330;
+SG_MUL_VAL_ 2029 HVBAT_CMU22_MINVOLT R 45331-45331;
+SG_MUL_VAL_ 2029 HVBAT_CMU22_MAXVOLT R 45331-45331;
+SG_MUL_VAL_ 2029 HVBAT_CMU22_MINTEMP R 45331-45331;
+SG_MUL_VAL_ 2029 HVBAT_CMU22_MAXTEMP R 45331-45331;
+SG_MUL_VAL_ 2029 HVBAT_CMU23_MINVOLT R 45332-45332;
+SG_MUL_VAL_ 2029 HVBAT_CMU23_MAXVOLT R 45332-45332;
+SG_MUL_VAL_ 2029 HVBAT_CMU23_MINTEMP R 45332-45332;
+SG_MUL_VAL_ 2029 HVBAT_CMU23_MAXTEMP R 45332-45332;
+SG_MUL_VAL_ 2029 HVBAT_CMU24_MINVOLT R 45333-45333;
+SG_MUL_VAL_ 2029 HVBAT_CMU24_MAXVOLT R 45333-45333;
+SG_MUL_VAL_ 2029 HVBAT_CMU24_MINTEMP R 45333-45333;
+SG_MUL_VAL_ 2029 HVBAT_CMU24_MAXTEMP R 45333-45333;

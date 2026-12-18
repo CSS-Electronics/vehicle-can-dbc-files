@@ -1,0 +1,11 @@
+{
+"key":"buick-lesabre",
+"make":"Buick",
+"model":"LeSabre",
+"years":[1997],
+"obd2":{"source":"obdb","supported_pids_by_year":{"1997":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0114","0115","011C"]},"request_ids_by_year":{"1997":[]}},
+"uds":null,
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Buick-LeSabre","commit":"046527c06203df8fa1c938741d3d48de193eb4e0","license":"CC-BY-SA-4.0"}]
+}

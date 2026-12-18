@@ -1,0 +1,274 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1914 ECU_77A: 26 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BAT_INT_R m10766 : 31|8@0+ (0.2,0) [0|51] "" Vector__XXX
+ SG_ HVBAT_E_MAX_RAW m10930 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ RANGE_TOTAL_RAW m10934 : 31|16@0+ (1,0) [0|2044] "" Vector__XXX
+ SG_ RANGE_PRI_RAW m10934 : 47|16@0+ (1,0) [0|2044] "" Vector__XXX
+ SG_ RANGE_SEC_RAW m10934 : 63|16@0+ (1,0) [0|2044] "" Vector__XXX
+ SG_ RANGE_UNIT m10934 : 72|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ AVG_CSMP_CAT0 m10935 : 31|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ AVG_CSMP_CAT1 m10935 : 47|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ AVG_CSMP_CAT2 m10935 : 63|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ AVG_CSMP_CAT3 m10935 : 79|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ AVG_CSMP_CAT4 m10935 : 95|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ AVG_CSMP_CAT5 m10935 : 111|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ AVG_CSMP_CAT6 m10935 : 127|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ S_2AB8_RAW m10936 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ AUX_BAT_V m10999 : 31|16@0+ (0.001,4) [4|69.535] "V" Vector__XXX
+ SG_ AUX_BAT_C m10999 : 47|32@0- (0.001,0) [-2147483.648|2147483.647] "A" Vector__XXX
+ SG_ AUX_BAT_SOC m10999 : 87|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ AUX_BAT_T m10999 : 95|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ AUX_BAT_T_S m10999 : 103|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ AUX_BAT_CHRG_TOT m10999 : 127|32@0+ (0.1,0) [0|429496729.5] "Ah" Vector__XXX
+ SG_ AUX_BAT_DSCH_TOT m10999 : 159|32@0+ (0.1,0) [0|429496729.5] "Ah" Vector__XXX
+ SG_ AUX_BAT_AGE_CAP m10999 : 191|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ AUX_BAT_AGE_POW m10999 : 199|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ AUX_BAT_CAP m10999 : 207|8@0+ (1,0) [0|255] "Ah" Vector__XXX
+
+BO_ 1918 ECU_77E: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DASH_AMBIENT_AIR_T m4116 : 31|8@0+ (0.5,-50) [-50|77.5] "degC" Vector__XXX
+ SG_ DASH_OIL_THERMAL_WEAR m8779 : 31|16@0+ (1,0) [0|65535] "km" Vector__XXX
+ SG_ DASH_AVG_FUEL_CONS m8857 : 31|16@0+ (0.1,0) [0|6553.5] "L" Vector__XXX
+
+BO_ 1968 ECU_7B0: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CLIMATE_A_C_COMP_SPD m9731 : 31|8@0+ (100,0) [0|25500] "rpm" Vector__XXX
+ SG_ CLIMATE_A_C_COMP_LOAD m9732 : 31|8@0+ (0.1,0) [0|25.5] "Nm" Vector__XXX
+ SG_ CLIMATE_REFRIG_P m9733 : 31|8@0+ (0.2,0) [0|51] "bar" Vector__XXX
+ SG_ CLIMATE_RAD_FAN_ACT_DUTY m9734 : 31|8@0+ (0.4,0) [0|102] "%" Vector__XXX
+ SG_ CLIMATE_RAD_FAN_CMD_DUTY m9735 : 31|8@0+ (0.4,0) [0|102] "%" Vector__XXX
+ SG_ AAT m9737 : 31|8@0- (0.5,0) [-64|63.5] "degC" Vector__XXX
+ SG_ CLIMATE_FR_L_DEFL_T m9740 : 31|8@0+ (0.333,0) [0|84.915] "degC" Vector__XXX
+ SG_ CLIMATE_FR_R_DEFL_T m9741 : 31|8@0+ (0.333,0) [0|84.915] "degC" Vector__XXX
+ SG_ CLIMATE_LEG_DEFL_T m9745 : 31|8@0+ (0.333,0) [0|84.915] "degC" Vector__XXX
+ SG_ CLIMATE_T_AFTER_EVAP m9746 : 31|8@0- (0.333,0) [-42.624|42.291] "degC" Vector__XXX
+ SG_ CABIN_T m9747 : 31|16@0- (0.1,0) [-3276.8|3276.7] "degC" Vector__XXX
+ SG_ CLIMATE_FR_L_T_FLP_ACT_VALUE m9762 : 47|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ CLIMATE_FR_R_T_FLP_ACT_VALUE m9766 : 47|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ CLIMATE_RR_DEFL_T m9789 : 31|8@0+ (0.333,0) [0|84.915] "degC" Vector__XXX
+ SG_ CLIMATE_AIR_POLUTION_LVL m9965 : 31|8@0- (0.1,0) [-12.8|12.7] "" Vector__XXX
+ SG_ CLIMATE_A_C_CLCH m18475 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2001 ECU_7D1: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ECALL_SOC m2104 : 39|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ ECALL_STATUS m2104 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ GPS_SATS_VISIBLE m9265 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ GPS_SATS_TRACKED m9265 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2025 UDS_ECU_7E9: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TCM_1001_RAW m4097 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TCM_1002_RAW m4098 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TCM_1003_RAW m4099 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TCM_1004_RAW m4100 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ODO_101A m4122 : 24|24@1+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ ATF_T m8452 : 31|8@0- (1,0) [-128|127] "degC" Vector__XXX
+ SG_ ODO_TCM m14401 : 24|32@1+ (0.1,0) [0|429496729.5] "km" Vector__XXX
+
+
+CM_ "UDS DBC for Volkswagen Caddy. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Volkswagen-Caddy (CC BY-SA 4.0).";
+CM_ BO_ 1914 "UDS responses from ECU (request ID 710). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1914 BAT_INT_R "Battery internal resistance. Request 710 22 2A0E.";
+CM_ SG_ 1914 HVBAT_E_MAX_RAW "HV battery maximum energy, raw count. Request 710 22 2AB2.";
+CM_ SG_ 1914 RANGE_TOTAL_RAW "Total range, in the cluster's unit. Request 710 22 2AB6.";
+CM_ SG_ 1914 RANGE_PRI_RAW "Primary drive range, in the cluster's unit. Request 710 22 2AB6.";
+CM_ SG_ 1914 RANGE_SEC_RAW "Secondary drive range, in the cluster's unit. Request 710 22 2AB6.";
+CM_ SG_ 1914 RANGE_UNIT "Range distance unit. Request 710 22 2AB6.";
+CM_ SG_ 1914 AVG_CSMP_CAT0 "Average consumption, category 0. Request 710 22 2AB7.";
+CM_ SG_ 1914 AVG_CSMP_CAT1 "Average consumption, category 1. Request 710 22 2AB7.";
+CM_ SG_ 1914 AVG_CSMP_CAT2 "Average consumption, category 2. Request 710 22 2AB7.";
+CM_ SG_ 1914 AVG_CSMP_CAT3 "Average consumption, category 3. Request 710 22 2AB7.";
+CM_ SG_ 1914 AVG_CSMP_CAT4 "Average consumption, category 4. Request 710 22 2AB7.";
+CM_ SG_ 1914 AVG_CSMP_CAT5 "Average consumption, category 5. Request 710 22 2AB7.";
+CM_ SG_ 1914 AVG_CSMP_CAT6 "Average consumption, category 6. Request 710 22 2AB7.";
+CM_ SG_ 1914 S_2AB8_RAW "Energy read 2AB8, raw. Request 710 22 2AB8.";
+CM_ SG_ 1914 AUX_BAT_V "12V battery voltage. Request 710 22 2AF7.";
+CM_ SG_ 1914 AUX_BAT_C "12V battery current. Request 710 22 2AF7.";
+CM_ SG_ 1914 AUX_BAT_SOC "12V battery soc. Request 710 22 2AF7.";
+CM_ SG_ 1914 AUX_BAT_T "12V battery temperature. Request 710 22 2AF7.";
+CM_ SG_ 1914 AUX_BAT_T_S "12V battery sensor temperature. Request 710 22 2AF7.";
+CM_ SG_ 1914 AUX_BAT_CHRG_TOT "12V battery total charge. Request 710 22 2AF7.";
+CM_ SG_ 1914 AUX_BAT_DSCH_TOT "12V battery total discharge. Request 710 22 2AF7.";
+CM_ SG_ 1914 AUX_BAT_AGE_CAP "12V battery aging by capacity. Request 710 22 2AF7.";
+CM_ SG_ 1914 AUX_BAT_AGE_POW "12V battery aging by power. Request 710 22 2AF7.";
+CM_ SG_ 1914 AUX_BAT_CAP "12V battery adapted capacity. Request 710 22 2AF7.";
+CM_ BO_ 1918 "UDS responses from ECU (request ID 714). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1918 DASH_AMBIENT_AIR_T "Ambient air temperature. Request 714 22 1014.";
+CM_ SG_ 1918 DASH_OIL_THERMAL_WEAR "Oil thermal wear. Request 714 22 224B, unverified in source.";
+CM_ SG_ 1918 DASH_AVG_FUEL_CONS "Average fuel consumption. Request 714 22 2299, unverified in source.";
+CM_ BO_ 1968 "UDS responses from ECU (request ID 746). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1968 CLIMATE_A_C_COMP_SPD "A/C compressor speed. Request 746 22 2603, unverified in source.";
+CM_ SG_ 1968 CLIMATE_A_C_COMP_LOAD "A/C compressor load. Request 746 22 2604, unverified in source.";
+CM_ SG_ 1968 CLIMATE_REFRIG_P "Refrigerant pressure. Request 746 22 2605, unverified in source.";
+CM_ SG_ 1968 CLIMATE_RAD_FAN_ACT_DUTY "Radiator fan actual duty. Request 746 22 2606, unverified in source.";
+CM_ SG_ 1968 CLIMATE_RAD_FAN_CMD_DUTY "Radiator fan commanded duty. Request 746 22 2607, unverified in source.";
+CM_ SG_ 1968 AAT "Outside temperature. Request 746 22 2609, model years <=2020, unverified in source.";
+CM_ SG_ 1968 CLIMATE_FR_L_DEFL_T "Front left deflector temperature. Request 746 22 260C, unverified in source.";
+CM_ SG_ 1968 CLIMATE_FR_R_DEFL_T "Front right deflector temperature. Request 746 22 260D, unverified in source.";
+CM_ SG_ 1968 CLIMATE_LEG_DEFL_T "Leg deflector temperature. Request 746 22 2611, unverified in source.";
+CM_ SG_ 1968 CLIMATE_T_AFTER_EVAP "Temperature after evaporator. Request 746 22 2612, unverified in source.";
+CM_ SG_ 1968 CABIN_T "Cabin temperature. Request 746 22 2613, unverified in source.";
+CM_ SG_ 1968 CLIMATE_FR_L_T_FLP_ACT_VALUE "Front left temperature flap actual value. Request 746 22 2622, unverified in source.";
+CM_ SG_ 1968 CLIMATE_FR_R_T_FLP_ACT_VALUE "Front right temperature flap actual value. Request 746 22 2626, unverified in source.";
+CM_ SG_ 1968 CLIMATE_RR_DEFL_T "Rear deflector temperature. Request 746 22 263D, unverified in source.";
+CM_ SG_ 1968 CLIMATE_AIR_POLUTION_LVL "Air pollution level. Request 746 22 26ED.";
+CM_ SG_ 1968 CLIMATE_A_C_CLCH "A/C clutch. Request 746 22 482B, unverified in source.";
+CM_ BO_ 2001 "UDS responses from ECU (request ID 767). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 2001 ECALL_SOC "eCall battery charge level. Request 767 22 0838, unverified in source.";
+CM_ SG_ 2001 ECALL_STATUS "eCall battery status. Request 767 22 0838, unverified in source.";
+CM_ SG_ 2001 GPS_SATS_VISIBLE "Satellites, visible. Request 767 22 2431.";
+CM_ SG_ 2001 GPS_SATS_TRACKED "Satellites, tracked. Request 767 22 2431.";
+CM_ BO_ 2025 "UDS responses from ECU (request ID 7E1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2025 TCM_1001_RAW "Transmission value 1001, raw. Request 7E1 22 1001.";
+CM_ SG_ 2025 TCM_1002_RAW "Transmission read 1002, raw. Request 7E1 22 1002, unverified in source.";
+CM_ SG_ 2025 TCM_1003_RAW "Transmission read 1003, raw. Request 7E1 22 1003, unverified in source.";
+CM_ SG_ 2025 TCM_1004_RAW "Transmission value 1004, raw. Request 7E1 22 1004.";
+CM_ SG_ 2025 ODO_101A "Odometer #3. Request 7E1 22 101A.";
+CM_ SG_ 2025 ATF_T "Transmission fluid temperature, dual-clutch. Request 7E1 22 2104.";
+CM_ SG_ 2025 ODO_TCM "Transmission odometer. Request 7E1 22 3841.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Volkswagen-Caddy";
+BA_ "SignalIgnore" SG_ 1914 R 1;
+BA_ "SignalIgnore" SG_ 1914 S 1;
+BA_ "VFrameFormat" BO_ 1914 0;
+BA_ "TransportProtocolType" BO_ 1914 "ISOTP";
+BA_ "SignalIgnore" SG_ 1918 R 1;
+BA_ "SignalIgnore" SG_ 1918 S 1;
+BA_ "VFrameFormat" BO_ 1918 0;
+BA_ "TransportProtocolType" BO_ 1918 "ISOTP";
+BA_ "SignalIgnore" SG_ 1968 R 1;
+BA_ "SignalIgnore" SG_ 1968 S 1;
+BA_ "VFrameFormat" BO_ 1968 0;
+BA_ "TransportProtocolType" BO_ 1968 "ISOTP";
+BA_ "SignalIgnore" SG_ 2001 R 1;
+BA_ "SignalIgnore" SG_ 2001 S 1;
+BA_ "VFrameFormat" BO_ 2001 0;
+BA_ "TransportProtocolType" BO_ 2001 "ISOTP";
+BA_ "SignalIgnore" SG_ 2025 R 1;
+BA_ "SignalIgnore" SG_ 2025 S 1;
+BA_ "VFrameFormat" BO_ 2025 0;
+BA_ "TransportProtocolType" BO_ 2025 "ISOTP";
+VAL_ 1914 RANGE_UNIT 0 "KM" 1 "MI" ;
+VAL_ 2001 ECALL_STATUS 1 "CRITICAL" 2 "NORMAL" ;
+SG_MUL_VAL_ 1914 R S 98-98;
+SG_MUL_VAL_ 1914 BAT_INT_R R 10766-10766;
+SG_MUL_VAL_ 1914 HVBAT_E_MAX_RAW R 10930-10930;
+SG_MUL_VAL_ 1914 RANGE_TOTAL_RAW R 10934-10934;
+SG_MUL_VAL_ 1914 RANGE_PRI_RAW R 10934-10934;
+SG_MUL_VAL_ 1914 RANGE_SEC_RAW R 10934-10934;
+SG_MUL_VAL_ 1914 RANGE_UNIT R 10934-10934;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT0 R 10935-10935;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT1 R 10935-10935;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT2 R 10935-10935;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT3 R 10935-10935;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT4 R 10935-10935;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT5 R 10935-10935;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT6 R 10935-10935;
+SG_MUL_VAL_ 1914 S_2AB8_RAW R 10936-10936;
+SG_MUL_VAL_ 1914 AUX_BAT_V R 10999-10999;
+SG_MUL_VAL_ 1914 AUX_BAT_C R 10999-10999;
+SG_MUL_VAL_ 1914 AUX_BAT_SOC R 10999-10999;
+SG_MUL_VAL_ 1914 AUX_BAT_T R 10999-10999;
+SG_MUL_VAL_ 1914 AUX_BAT_T_S R 10999-10999;
+SG_MUL_VAL_ 1914 AUX_BAT_CHRG_TOT R 10999-10999;
+SG_MUL_VAL_ 1914 AUX_BAT_DSCH_TOT R 10999-10999;
+SG_MUL_VAL_ 1914 AUX_BAT_AGE_CAP R 10999-10999;
+SG_MUL_VAL_ 1914 AUX_BAT_AGE_POW R 10999-10999;
+SG_MUL_VAL_ 1914 AUX_BAT_CAP R 10999-10999;
+SG_MUL_VAL_ 1918 R S 98-98;
+SG_MUL_VAL_ 1918 DASH_AMBIENT_AIR_T R 4116-4116;
+SG_MUL_VAL_ 1918 DASH_OIL_THERMAL_WEAR R 8779-8779;
+SG_MUL_VAL_ 1918 DASH_AVG_FUEL_CONS R 8857-8857;
+SG_MUL_VAL_ 1968 R S 98-98;
+SG_MUL_VAL_ 1968 CLIMATE_A_C_COMP_SPD R 9731-9731;
+SG_MUL_VAL_ 1968 CLIMATE_A_C_COMP_LOAD R 9732-9732;
+SG_MUL_VAL_ 1968 CLIMATE_REFRIG_P R 9733-9733;
+SG_MUL_VAL_ 1968 CLIMATE_RAD_FAN_ACT_DUTY R 9734-9734;
+SG_MUL_VAL_ 1968 CLIMATE_RAD_FAN_CMD_DUTY R 9735-9735;
+SG_MUL_VAL_ 1968 AAT R 9737-9737;
+SG_MUL_VAL_ 1968 CLIMATE_FR_L_DEFL_T R 9740-9740;
+SG_MUL_VAL_ 1968 CLIMATE_FR_R_DEFL_T R 9741-9741;
+SG_MUL_VAL_ 1968 CLIMATE_LEG_DEFL_T R 9745-9745;
+SG_MUL_VAL_ 1968 CLIMATE_T_AFTER_EVAP R 9746-9746;
+SG_MUL_VAL_ 1968 CABIN_T R 9747-9747;
+SG_MUL_VAL_ 1968 CLIMATE_FR_L_T_FLP_ACT_VALUE R 9762-9762;
+SG_MUL_VAL_ 1968 CLIMATE_FR_R_T_FLP_ACT_VALUE R 9766-9766;
+SG_MUL_VAL_ 1968 CLIMATE_RR_DEFL_T R 9789-9789;
+SG_MUL_VAL_ 1968 CLIMATE_AIR_POLUTION_LVL R 9965-9965;
+SG_MUL_VAL_ 1968 CLIMATE_A_C_CLCH R 18475-18475;
+SG_MUL_VAL_ 2001 R S 98-98;
+SG_MUL_VAL_ 2001 ECALL_SOC R 2104-2104;
+SG_MUL_VAL_ 2001 ECALL_STATUS R 2104-2104;
+SG_MUL_VAL_ 2001 GPS_SATS_VISIBLE R 9265-9265;
+SG_MUL_VAL_ 2001 GPS_SATS_TRACKED R 9265-9265;
+SG_MUL_VAL_ 2025 R S 98-98;
+SG_MUL_VAL_ 2025 TCM_1001_RAW R 4097-4097;
+SG_MUL_VAL_ 2025 TCM_1002_RAW R 4098-4098;
+SG_MUL_VAL_ 2025 TCM_1003_RAW R 4099-4099;
+SG_MUL_VAL_ 2025 TCM_1004_RAW R 4100-4100;
+SG_MUL_VAL_ 2025 ODO_101A R 4122-4122;
+SG_MUL_VAL_ 2025 ATF_T R 8452-8452;
+SG_MUL_VAL_ 2025 ODO_TCM R 14401-14401;

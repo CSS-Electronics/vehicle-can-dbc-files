@@ -1,0 +1,11 @@
+{
+"key":"ford-tourneo",
+"make":"Ford",
+"model":"Tourneo",
+"years":[2022],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2022":["0101","0104","0105","010B","010C","010D","010F","0110","011C","011F","0121","012F","0130","0131","0133","0141","0142","0146","0149","014A","014D","014E","0151","0159","015C","015D","015E","0161","0162","0163"]},"request_ids_by_year":{"2022":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/ford-tourneo/ford-tourneo-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/ford-tourneo/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":9,"requests":280,"signals":270,"signals_obd2":24,"signals_verified":17,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Ford-Tourneo","commit":"3233e6fa56018ab4db2a6629cf287840a440aec2","license":"CC-BY-SA-4.0"}]
+}

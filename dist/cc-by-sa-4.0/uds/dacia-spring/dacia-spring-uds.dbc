@@ -1,0 +1,800 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1867 ECU_74B: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ODO m519 : 24|24@1+ (1,0) [1|16777215] "km" Vector__XXX
+
+BO_ 1891 ECU_763: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BAT_V m8198 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+
+BO_ 1892 ECU_764: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CABIN_T m16393 : 31|16@0- (0.1,-40) [-3316.8|3236.7] "degC" Vector__XXX
+ SG_ EVAP_T m16394 : 31|16@0+ (0.1,-40) [-40|6513.5] "degC" Vector__XXX
+ SG_ PTC_REQ m17217 : 27|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ EVAP_T_SET m17256 : 31|16@0+ (0.1,-40) [-40|6513.5] "degC" Vector__XXX
+ SG_ COMP_P m17257 : 31|16@0+ (0.1,0) [0|6553.5] "bar" Vector__XXX
+ SG_ HEAT_T m17316 : 31|16@0+ (0.00390625,-40) [-40|215.99609375] "degC" Vector__XXX
+ SG_ COND_T_SET m17317 : 31|16@0+ (0.001953125,-40) [-40|87.998046875] "degC" Vector__XXX
+ SG_ COMP_RPM m17368 : 31|16@0+ (1,0) [0|65535] "rpm" Vector__XXX
+ SG_ COMP_MODE m17410 : 27|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ COMP_RPM_REQ m17412 : 31|16@0+ (1,0) [0|65535] "rpm" Vector__XXX
+ SG_ COMP_DIS_T m17420 : 31|16@0+ (0.5,-30) [-30|32737.5] "degC" Vector__XXX
+ SG_ COMP_SUC_T m17421 : 31|16@0+ (0.5,-30) [-30|32737.5] "degC" Vector__XXX
+ SG_ COND_T m17449 : 31|16@0+ (0.00390625,-40) [-40|215.99609375] "degC" Vector__XXX
+ SG_ COMP_PWR m17462 : 31|16@0+ (0.25,0) [0|16383.75] "W" Vector__XXX
+
+BO_ 1893 ECU_765: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TP_FL_ALERT m16649 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TP_FR_ALERT m16650 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TP_RL_ALERT m16651 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TP_RR_ALERT m16652 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ LOW_BEAM m16774 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ FL_DOOR m24614 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ FR_DOOR m24615 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TAILGATE m24731 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ IGN m24774 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ RL_DOOR m25010 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ RR_DOOR m25011 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TP_FL m25344 : 31|16@0+ (0.75,0) [0|766.5] "kPa" Vector__XXX
+ SG_ TP_FR m25345 : 31|16@0+ (0.75,0) [0|766.5] "kPa" Vector__XXX
+ SG_ TP_RL m25346 : 31|16@0+ (0.75,0) [0|766.5] "kPa" Vector__XXX
+ SG_ TP_RR m25347 : 31|16@0+ (0.75,0) [0|766.5] "kPa" Vector__XXX
+ SG_ TT_FL m25360 : 31|8@0+ (1,-30) [-30|96] "degC" Vector__XXX
+ SG_ TT_FR m25361 : 31|8@0+ (1,-30) [-30|96] "degC" Vector__XXX
+ SG_ TT_RL m25362 : 31|8@0+ (1,-30) [-30|96] "degC" Vector__XXX
+ SG_ TT_RR m25363 : 31|8@0+ (1,-30) [-30|96] "degC" Vector__XXX
+ SG_ LOCKED m32772 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+
+BO_ 2564485594 UDS_ECU_18DAF1DA: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ SOC_EVC m8194 : 31|16@0+ (0.02,0) [0|1310.7] "%" Vector__XXX
+ SG_ VSS m8195 : 31|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ S_12V_V m8197 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ ODO_EVC m8198 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ HV_V_EVC m8446 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ HV_A_EVC m8652 : 31|16@0+ (0.25,-500) [-500|15883.75] "A" Vector__XXX
+ SG_ INV_STATE m8655 : 27|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ AAT m8728 : 31|16@0+ (0.1,-273) [-273|6280.5] "degC" Vector__XXX
+ SG_ CHG_STATE m11117 : 27|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ CHG_TYPE m11130 : 27|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ PLUG m11141 : 27|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ AC_V m11146 : 31|16@0+ (0.5,0) [0|32767.5] "V" Vector__XXX
+ SG_ AC_PHASES m12299 : 27|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ AC_A m12301 : 31|16@0+ (0.1,0) [0|6553.5] "A" Vector__XXX
+ SG_ AC_P_AVAIL m12303 : 31|16@0+ (0.025,0) [0|1638.375] "kW" Vector__XXX
+ SG_ HV_A_3042 m12354 : 31|16@0+ (0.5,-16383.75) [-16383.75|16383.75] "A" Vector__XXX
+ SG_ MOTOR_RPM m12388 : 31|16@0+ (1,0) [0|65535] "rpm" Vector__XXX
+ SG_ SOC_9002 m36866 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+
+BO_ 2564485595 UDS_ECU_18DAF1DB: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ SOC_9001 m36865 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ SOC m36866 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ SOH m36867 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ HV_V m36869 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ AVG_V_CELLS m36870 : 31|32@0- (1.43612132353e-05,0) [-30840.4705882|30840.4705739] "V" Vector__XXX
+ SG_ HIGHEST_CELL_V_LEVEL m36871 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ CELL_HIGHEST_V m36872 : 31|8@0+ (1,1) [1|256] "" Vector__XXX
+ SG_ LOWEST_CELL_V_LEVEL m36873 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ CELL_LOWEST_V m36874 : 31|8@0+ (1,1) [1|256] "" Vector__XXX
+ SG_ COMPUTER_POWER_SUP m36881 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HV_T m36882 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ TRACTION_BAT_MIN_T m36883 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ TRACTION_BAT_MAX_T m36884 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ CHG_P_MAX m36888 : 31|16@0+ (0.01,0) [0|655.35] "kW" Vector__XXX
+ SG_ CELL_V1 m36897 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V2 m36898 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V3 m36899 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V4 m36900 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V5 m36901 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V6 m36902 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V7 m36903 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V8 m36904 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V9 m36905 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V10 m36906 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V11 m36907 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V12 m36908 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V13 m36909 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V14 m36910 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V15 m36911 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V16 m36912 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V17 m36913 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V18 m36914 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V19 m36915 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V20 m36916 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V21 m36917 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V22 m36918 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V23 m36919 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V24 m36920 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V25 m36921 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V26 m36922 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V27 m36923 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V28 m36924 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V29 m36925 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V30 m36926 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V31 m36927 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V32 m36929 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V33 m36930 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V34 m36931 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V35 m36932 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V36 m36933 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V37 m36934 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V38 m36935 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V39 m36936 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V40 m36937 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V41 m36938 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V42 m36939 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V43 m36940 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V44 m36941 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V45 m36942 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V46 m36943 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V47 m36944 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V48 m36945 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V49 m36946 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V50 m36947 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V51 m36948 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V52 m36949 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V53 m36950 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V54 m36951 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V55 m36952 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V56 m36953 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V57 m36954 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V58 m36955 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V59 m36956 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V60 m36957 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V61 m36958 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V62 m36959 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V63 m36961 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V64 m36962 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V65 m36963 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V66 m36964 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V67 m36965 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V68 m36966 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V69 m36967 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V70 m36968 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V71 m36969 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V72 m36970 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V73 m36971 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V74 m36972 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V75 m36973 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V76 m36974 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V77 m36975 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V78 m36976 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V79 m36977 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V80 m36978 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V81 m36979 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V82 m36980 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V83 m36981 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V84 m36982 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V85 m36983 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V86 m36984 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V87 m36985 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V88 m36986 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V89 m36987 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V90 m36988 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V91 m36989 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V92 m36990 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V93 m36991 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V94 m36993 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V95 m36994 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ CELL_V96 m36995 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ FAN_SPD m37166 : 31|8@0+ (32,0) [0|8160] "rpm" Vector__XXX
+ SG_ PACK_T1 m37169 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ PACK_T2 m37170 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ PACK_T3 m37171 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ PACK_T4 m37172 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ PACK_T5 m37173 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ PACK_T6 m37174 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ PACK_T7 m37175 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ PACK_T8 m37176 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ PACK_T9 m37177 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ PACK_T10 m37178 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ PACK_T11 m37179 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ PACK_T12 m37180 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ HV_E_AVAIL m37320 : 31|24@0+ (0.001,0) [0|16777.215] "kWh" Vector__XXX
+ SG_ MOTOR_DRIVEN_FAN m37321 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ TRACTION_BAT_INPUT_T m37325 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ TRACTION_BAT_TOT m37327 : 31|32@0- (0.03125,67108864) [0|134217727.969] "km" Vector__XXX
+ SG_ FAN_UNIT m37359 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ FAN_SPD_DADB m37360 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TRACTION_BAT_SERVICE m37366 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TRACTION_BAT_INTERLOCK m37367 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CYCLES m37392 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TRACTION_BAT m37398 : 31|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELLS_OVERVOLTAGE m37398 : 30|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TRACTION_BAT_OVERCURRENT m37398 : 29|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELLS_UNDERVOLTAGE m37398 : 28|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BUSBAR_V_NO_1 m37409 : 31|16@0- (0.000976563,0) [-32.000016384|31.999039821] "V" Vector__XXX
+ SG_ BUSBAR_V_NO_2 m37410 : 31|16@0- (0.000976563,0) [-32.000016384|31.999039821] "V" Vector__XXX
+ SG_ BUSBAR_V_NO_3 m37411 : 31|16@0- (0.000976563,0) [-32.000016384|31.999039821] "V" Vector__XXX
+ SG_ BUSBAR_V_NO_4 m37412 : 31|16@0- (0.000976563,0) [-32.000016384|31.999039821] "V" Vector__XXX
+ SG_ BUSBAR_V_NO_5 m37413 : 31|16@0- (0.000976563,0) [-32.000016384|31.999039821] "V" Vector__XXX
+ SG_ BUSBAR_V_NO_6 m37414 : 31|16@0- (0.000976563,0) [-32.000016384|31.999039821] "V" Vector__XXX
+ SG_ BUSBAR_V_NO_7 m37415 : 31|16@0- (0.000976563,0) [-32.000016384|31.999039821] "V" Vector__XXX
+ SG_ BUSBAR_V_NO_8 m37416 : 31|16@0- (0.000976563,0) [-32.000016384|31.999039821] "V" Vector__XXX
+ SG_ MODULE_MIN_T m37442 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ E_CHG m37443 : 31|32@0+ (0.001,0) [0|4294967.295] "kWh" Vector__XXX
+ SG_ E_DISCHG m37445 : 31|32@0+ (0.001,0) [0|4294967.295] "kWh" Vector__XXX
+ SG_ E_REGEN m37447 : 31|32@0+ (0.001,0) [0|4294967.295] "kWh" Vector__XXX
+ SG_ FAN_UNIT_FEED m37466 : 31|8@0+ (4,0) [0|1020] "Hz" Vector__XXX
+ SG_ HV_A m37469 : 31|16@0+ (-0.03125,1020) [-1027.96875|1020] "A" Vector__XXX
+ SG_ ABS_TIME_SINCE_FIRST m37473 : 31|24@0+ (1,0) [0|16777215] "min" Vector__XXX
+ SG_ TRACTION_BAT_CURRENT m37508 : 31|32@0- (-0.001,0) [-2147483.647|2147483.648] "A" Vector__XXX
+ SG_ FAULT_FINDING m61856 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2564485599 UDS_ECU_18DAF1DF: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ INV_HV_V m8196 : 31|16@0+ (0.03125,0) [0|2047.96875] "V" Vector__XXX
+ SG_ ROTOR_A1 m28675 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "A" Vector__XXX
+ SG_ ROTOR_A2 m28676 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "A" Vector__XXX
+ SG_ STATOR_A_U m28679 : 31|16@0+ (0.03125,-500) [-500|1547.96875] "A" Vector__XXX
+ SG_ STATOR_A_V m28680 : 31|16@0+ (0.03125,-500) [-500|1547.96875] "A" Vector__XXX
+ SG_ STATOR_A_W m28681 : 31|16@0+ (0.03125,-500) [-500|1547.96875] "A" Vector__XXX
+ SG_ INV_T m28684 : 31|24@0+ (0.001953125,-40) [-40|32727.9980469] "degC" Vector__XXX
+ SG_ STATOR_T1 m28687 : 31|24@0+ (0.001953125,-40) [-40|32727.9980469] "degC" Vector__XXX
+ SG_ STATOR_T2 m28688 : 31|24@0+ (0.001953125,-40) [-40|32727.9980469] "degC" Vector__XXX
+ SG_ ROTOR_T_RAW m28728 : 31|16@0+ (0.0078125,-40) [-40|471.9921875] "degC" Vector__XXX
+ SG_ INV_HV_A m28745 : 31|16@0+ (0.03125,-500) [-500|1547.96875] "A" Vector__XXX
+ SG_ ROTOR_R m28752 : 31|16@0+ (0.001953125,0) [0|127.998046875] "Ohm" Vector__XXX
+ SG_ ROTOR_T m28808 : 31|16@0+ (0.0078125,-40) [-40|471.9921875] "degC" Vector__XXX
+
+
+CM_ "UDS DBC for Dacia Spring. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Dacia-Spring (CC BY-SA 4.0).";
+CM_ BO_ 1867 "UDS responses from ECU (request ID 743). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1867 ODO "Odometer. Request 743 22 0207.";
+CM_ BO_ 1891 "UDS responses from ECU (request ID 743). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1891 BAT_V "Battery voltage. Request 743 22 2006, unverified in source.";
+CM_ BO_ 1892 "UDS responses from ECU (request ID 744). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1892 CABIN_T "Cabin temperature. Request 744 22 4009, unverified in source.";
+CM_ SG_ 1892 EVAP_T "Evaporator temperature. Request 744 22 400A, unverified in source.";
+CM_ SG_ 1892 PTC_REQ "Electric heater request. Request 744 22 4341, unverified in source.";
+CM_ SG_ 1892 EVAP_T_SET "Evaporator temperature set point. Request 744 22 4368, unverified in source.";
+CM_ SG_ 1892 COMP_P "A/C compressor pressure. Request 744 22 4369, unverified in source.";
+CM_ SG_ 1892 HEAT_T "Heating temperature. Request 744 22 43A4, unverified in source.";
+CM_ SG_ 1892 COND_T_SET "Heating condenser temperature set point. Request 744 22 43A5, unverified in source.";
+CM_ SG_ 1892 COMP_RPM "A/C compressor speed. Request 744 22 43D8, unverified in source.";
+CM_ SG_ 1892 COMP_MODE "A/C compressor mode. Request 744 22 4402, unverified in source.";
+CM_ SG_ 1892 COMP_RPM_REQ "A/C compressor speed request. Request 744 22 4404, unverified in source.";
+CM_ SG_ 1892 COMP_DIS_T "A/C compressor discharge temperature. Request 744 22 440C, unverified in source.";
+CM_ SG_ 1892 COMP_SUC_T "A/C compressor suction temperature. Request 744 22 440D, unverified in source.";
+CM_ SG_ 1892 COND_T "Heating condenser temperature. Request 744 22 4429, unverified in source.";
+CM_ SG_ 1892 COMP_PWR "A/C compressor power. Request 744 22 4436, unverified in source.";
+CM_ BO_ 1893 "UDS responses from ECU (request ID 745). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1893 TP_FL_ALERT "Front left tire pressure alert. Request 745 22 4109, unverified in source.";
+CM_ SG_ 1893 TP_FR_ALERT "Front right tire pressure alert. Request 745 22 410A, unverified in source.";
+CM_ SG_ 1893 TP_RL_ALERT "Rear left tire pressure alert. Request 745 22 410B, unverified in source.";
+CM_ SG_ 1893 TP_RR_ALERT "Rear right tire pressure alert. Request 745 22 410C, unverified in source.";
+CM_ SG_ 1893 LOW_BEAM "Low beams on. Request 745 22 4186, unverified in source.";
+CM_ SG_ 1893 FL_DOOR "Front left door open. Request 745 22 6026, unverified in source.";
+CM_ SG_ 1893 FR_DOOR "Front right door open. Request 745 22 6027, unverified in source.";
+CM_ SG_ 1893 TAILGATE "Tailgate open. Request 745 22 609B, unverified in source.";
+CM_ SG_ 1893 IGN "Ignition relay on. Request 745 22 60C6, unverified in source.";
+CM_ SG_ 1893 RL_DOOR "Rear left door open. Request 745 22 61B2, unverified in source.";
+CM_ SG_ 1893 RR_DOOR "Rear right door open. Request 745 22 61B3, unverified in source.";
+CM_ SG_ 1893 TP_FL "Front left tire pressure. Request 745 22 6300, unverified in source.";
+CM_ SG_ 1893 TP_FR "Front right tire pressure. Request 745 22 6301, unverified in source.";
+CM_ SG_ 1893 TP_RL "Rear left tire pressure. Request 745 22 6302, unverified in source.";
+CM_ SG_ 1893 TP_RR "Rear right tire pressure. Request 745 22 6303, unverified in source.";
+CM_ SG_ 1893 TT_FL "Front left tire temperature. Request 745 22 6310, unverified in source.";
+CM_ SG_ 1893 TT_FR "Front right tire temperature. Request 745 22 6311, unverified in source.";
+CM_ SG_ 1893 TT_RL "Rear left tire temperature. Request 745 22 6312, unverified in source.";
+CM_ SG_ 1893 TT_RR "Rear right tire temperature. Request 745 22 6313, unverified in source.";
+CM_ SG_ 1893 LOCKED "Vehicle locked. Request 745 22 8004, unverified in source.";
+CM_ BO_ 2564485594 "UDS responses from ECU (request ID 18DADAF1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485594 SOC_EVC "State of charge, vehicle controller. Request 18DADAF1 22 2002, unverified in source.";
+CM_ SG_ 2564485594 VSS "Vehicle speed. Request 18DADAF1 22 2003, unverified in source.";
+CM_ SG_ 2564485594 S_12V_V "12V battery voltage. Request 18DADAF1 22 2005, unverified in source.";
+CM_ SG_ 2564485594 ODO_EVC "Odometer. Request 18DADAF1 22 2006, unverified in source.";
+CM_ SG_ 2564485594 HV_V_EVC "High voltage battery voltage, vehicle controller. Request 18DADAF1 22 20FE, unverified in source.";
+CM_ SG_ 2564485594 HV_A_EVC "High voltage battery current, vehicle controller. Request 18DADAF1 22 21CC, unverified in source.";
+CM_ SG_ 2564485594 INV_STATE "Inverter state. Request 18DADAF1 22 21CF, unverified in source.";
+CM_ SG_ 2564485594 AAT "Ambient air temperature. Request 18DADAF1 22 2218, unverified in source.";
+CM_ SG_ 2564485594 CHG_STATE "Charge state. Request 18DADAF1 22 2B6D, unverified in source.";
+CM_ SG_ 2564485594 CHG_TYPE "Charge type. Request 18DADAF1 22 2B7A, unverified in source.";
+CM_ SG_ 2564485594 PLUG "Charge plug present. Request 18DADAF1 22 2B85, unverified in source.";
+CM_ SG_ 2564485594 AC_V "AC mains voltage. Request 18DADAF1 22 2B8A, unverified in source.";
+CM_ SG_ 2564485594 AC_PHASES "AC mains phases. Request 18DADAF1 22 300B, unverified in source.";
+CM_ SG_ 2564485594 AC_A "AC mains current. Request 18DADAF1 22 300D, unverified in source.";
+CM_ SG_ 2564485594 AC_P_AVAIL "AC charging power available. Request 18DADAF1 22 300F, unverified in source.";
+CM_ SG_ 2564485594 HV_A_3042 "High voltage battery current. Request 18DADAF1 22 3042, unverified in source.";
+CM_ SG_ 2564485594 MOTOR_RPM "Motor speed. Request 18DADAF1 22 3064, unverified in source.";
+CM_ SG_ 2564485594 SOC_9002 "State of charge. Request 18DADAF1 22 9002, unverified in source.";
+CM_ BO_ 2564485595 "UDS responses from ECU (request ID 18DADBF1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485595 SOC_9001 "State of charge, battery controller. Request 18DADBF1 22 9001, unverified in source.";
+CM_ SG_ 2564485595 SOC "State of charge. Request 18DADBF1 22 9002, unverified in source.";
+CM_ SG_ 2564485595 SOH "State of health. Request 18DADBF1 22 9003, unverified in source.";
+CM_ SG_ 2564485595 HV_V "High voltage battery voltage. Request 18DADBF1 22 9005, unverified in source.";
+CM_ SG_ 2564485595 AVG_V_CELLS "Average voltage of cells. Request 18DADBF1 22 9006, unverified in source.";
+CM_ SG_ 2564485595 HIGHEST_CELL_V_LEVEL "Highest cell voltage level. Request 18DADBF1 22 9007, unverified in source.";
+CM_ SG_ 2564485595 CELL_HIGHEST_V "Cell with the highest voltage. Request 18DADBF1 22 9008, unverified in source.";
+CM_ SG_ 2564485595 LOWEST_CELL_V_LEVEL "Lowest cell voltage level. Request 18DADBF1 22 9009, unverified in source.";
+CM_ SG_ 2564485595 CELL_LOWEST_V "Cell with the lowest voltage. Request 18DADBF1 22 900A, unverified in source.";
+CM_ SG_ 2564485595 COMPUTER_POWER_SUP "Computer power supply. Request 18DADBF1 22 9011, unverified in source.";
+CM_ SG_ 2564485595 HV_T "High voltage battery average temperature. Request 18DADBF1 22 9012, unverified in source.";
+CM_ SG_ 2564485595 TRACTION_BAT_MIN_T "Traction battery min. temperature. Request 18DADBF1 22 9013, unverified in source.";
+CM_ SG_ 2564485595 TRACTION_BAT_MAX_T "Traction battery max temperature. Request 18DADBF1 22 9014, unverified in source.";
+CM_ SG_ 2564485595 CHG_P_MAX "Maximum charge power. Request 18DADBF1 22 9018, unverified in source.";
+CM_ SG_ 2564485595 CELL_V1 "Cell 1 voltage. Request 18DADBF1 22 9021, unverified in source.";
+CM_ SG_ 2564485595 CELL_V2 "Cell 2 voltage. Request 18DADBF1 22 9022, unverified in source.";
+CM_ SG_ 2564485595 CELL_V3 "Cell 3 voltage. Request 18DADBF1 22 9023, unverified in source.";
+CM_ SG_ 2564485595 CELL_V4 "Cell 4 voltage. Request 18DADBF1 22 9024, unverified in source.";
+CM_ SG_ 2564485595 CELL_V5 "Cell 5 voltage. Request 18DADBF1 22 9025, unverified in source.";
+CM_ SG_ 2564485595 CELL_V6 "Cell 6 voltage. Request 18DADBF1 22 9026, unverified in source.";
+CM_ SG_ 2564485595 CELL_V7 "Cell 7 voltage. Request 18DADBF1 22 9027, unverified in source.";
+CM_ SG_ 2564485595 CELL_V8 "Cell 8 voltage. Request 18DADBF1 22 9028, unverified in source.";
+CM_ SG_ 2564485595 CELL_V9 "Cell 9 voltage. Request 18DADBF1 22 9029, unverified in source.";
+CM_ SG_ 2564485595 CELL_V10 "Cell 10 voltage. Request 18DADBF1 22 902A, unverified in source.";
+CM_ SG_ 2564485595 CELL_V11 "Cell 11 voltage. Request 18DADBF1 22 902B, unverified in source.";
+CM_ SG_ 2564485595 CELL_V12 "Cell 12 voltage. Request 18DADBF1 22 902C, unverified in source.";
+CM_ SG_ 2564485595 CELL_V13 "Cell 13 voltage. Request 18DADBF1 22 902D, unverified in source.";
+CM_ SG_ 2564485595 CELL_V14 "Cell 14 voltage. Request 18DADBF1 22 902E, unverified in source.";
+CM_ SG_ 2564485595 CELL_V15 "Cell 15 voltage. Request 18DADBF1 22 902F, unverified in source.";
+CM_ SG_ 2564485595 CELL_V16 "Cell 16 voltage. Request 18DADBF1 22 9030, unverified in source.";
+CM_ SG_ 2564485595 CELL_V17 "Cell 17 voltage. Request 18DADBF1 22 9031, unverified in source.";
+CM_ SG_ 2564485595 CELL_V18 "Cell 18 voltage. Request 18DADBF1 22 9032, unverified in source.";
+CM_ SG_ 2564485595 CELL_V19 "Cell 19 voltage. Request 18DADBF1 22 9033, unverified in source.";
+CM_ SG_ 2564485595 CELL_V20 "Cell 20 voltage. Request 18DADBF1 22 9034, unverified in source.";
+CM_ SG_ 2564485595 CELL_V21 "Cell 21 voltage. Request 18DADBF1 22 9035, unverified in source.";
+CM_ SG_ 2564485595 CELL_V22 "Cell 22 voltage. Request 18DADBF1 22 9036, unverified in source.";
+CM_ SG_ 2564485595 CELL_V23 "Cell 23 voltage. Request 18DADBF1 22 9037, unverified in source.";
+CM_ SG_ 2564485595 CELL_V24 "Cell 24 voltage. Request 18DADBF1 22 9038, unverified in source.";
+CM_ SG_ 2564485595 CELL_V25 "Cell 25 voltage. Request 18DADBF1 22 9039, unverified in source.";
+CM_ SG_ 2564485595 CELL_V26 "Cell 26 voltage. Request 18DADBF1 22 903A, unverified in source.";
+CM_ SG_ 2564485595 CELL_V27 "Cell 27 voltage. Request 18DADBF1 22 903B, unverified in source.";
+CM_ SG_ 2564485595 CELL_V28 "Cell 28 voltage. Request 18DADBF1 22 903C, unverified in source.";
+CM_ SG_ 2564485595 CELL_V29 "Cell 29 voltage. Request 18DADBF1 22 903D, unverified in source.";
+CM_ SG_ 2564485595 CELL_V30 "Cell 30 voltage. Request 18DADBF1 22 903E, unverified in source.";
+CM_ SG_ 2564485595 CELL_V31 "Cell 31 voltage. Request 18DADBF1 22 903F, unverified in source.";
+CM_ SG_ 2564485595 CELL_V32 "Cell 32 voltage. Request 18DADBF1 22 9041, unverified in source.";
+CM_ SG_ 2564485595 CELL_V33 "Cell 33 voltage. Request 18DADBF1 22 9042, unverified in source.";
+CM_ SG_ 2564485595 CELL_V34 "Cell 34 voltage. Request 18DADBF1 22 9043, unverified in source.";
+CM_ SG_ 2564485595 CELL_V35 "Cell 35 voltage. Request 18DADBF1 22 9044, unverified in source.";
+CM_ SG_ 2564485595 CELL_V36 "Cell 36 voltage. Request 18DADBF1 22 9045, unverified in source.";
+CM_ SG_ 2564485595 CELL_V37 "Cell 37 voltage. Request 18DADBF1 22 9046, unverified in source.";
+CM_ SG_ 2564485595 CELL_V38 "Cell 38 voltage. Request 18DADBF1 22 9047, unverified in source.";
+CM_ SG_ 2564485595 CELL_V39 "Cell 39 voltage. Request 18DADBF1 22 9048, unverified in source.";
+CM_ SG_ 2564485595 CELL_V40 "Cell 40 voltage. Request 18DADBF1 22 9049, unverified in source.";
+CM_ SG_ 2564485595 CELL_V41 "Cell 41 voltage. Request 18DADBF1 22 904A, unverified in source.";
+CM_ SG_ 2564485595 CELL_V42 "Cell 42 voltage. Request 18DADBF1 22 904B, unverified in source.";
+CM_ SG_ 2564485595 CELL_V43 "Cell 43 voltage. Request 18DADBF1 22 904C, unverified in source.";
+CM_ SG_ 2564485595 CELL_V44 "Cell 44 voltage. Request 18DADBF1 22 904D, unverified in source.";
+CM_ SG_ 2564485595 CELL_V45 "Cell 45 voltage. Request 18DADBF1 22 904E, unverified in source.";
+CM_ SG_ 2564485595 CELL_V46 "Cell 46 voltage. Request 18DADBF1 22 904F, unverified in source.";
+CM_ SG_ 2564485595 CELL_V47 "Cell 47 voltage. Request 18DADBF1 22 9050, unverified in source.";
+CM_ SG_ 2564485595 CELL_V48 "Cell 48 voltage. Request 18DADBF1 22 9051, unverified in source.";
+CM_ SG_ 2564485595 CELL_V49 "Cell 49 voltage. Request 18DADBF1 22 9052, unverified in source.";
+CM_ SG_ 2564485595 CELL_V50 "Cell 50 voltage. Request 18DADBF1 22 9053, unverified in source.";
+CM_ SG_ 2564485595 CELL_V51 "Cell 51 voltage. Request 18DADBF1 22 9054, unverified in source.";
+CM_ SG_ 2564485595 CELL_V52 "Cell 52 voltage. Request 18DADBF1 22 9055, unverified in source.";
+CM_ SG_ 2564485595 CELL_V53 "Cell 53 voltage. Request 18DADBF1 22 9056, unverified in source.";
+CM_ SG_ 2564485595 CELL_V54 "Cell 54 voltage. Request 18DADBF1 22 9057, unverified in source.";
+CM_ SG_ 2564485595 CELL_V55 "Cell 55 voltage. Request 18DADBF1 22 9058, unverified in source.";
+CM_ SG_ 2564485595 CELL_V56 "Cell 56 voltage. Request 18DADBF1 22 9059, unverified in source.";
+CM_ SG_ 2564485595 CELL_V57 "Cell 57 voltage. Request 18DADBF1 22 905A, unverified in source.";
+CM_ SG_ 2564485595 CELL_V58 "Cell 58 voltage. Request 18DADBF1 22 905B, unverified in source.";
+CM_ SG_ 2564485595 CELL_V59 "Cell 59 voltage. Request 18DADBF1 22 905C, unverified in source.";
+CM_ SG_ 2564485595 CELL_V60 "Cell 60 voltage. Request 18DADBF1 22 905D, unverified in source.";
+CM_ SG_ 2564485595 CELL_V61 "Cell 61 voltage. Request 18DADBF1 22 905E, unverified in source.";
+CM_ SG_ 2564485595 CELL_V62 "Cell 62 voltage. Request 18DADBF1 22 905F, unverified in source.";
+CM_ SG_ 2564485595 CELL_V63 "Cell 63 voltage. Request 18DADBF1 22 9061, unverified in source.";
+CM_ SG_ 2564485595 CELL_V64 "Cell 64 voltage. Request 18DADBF1 22 9062, unverified in source.";
+CM_ SG_ 2564485595 CELL_V65 "Cell 65 voltage. Request 18DADBF1 22 9063, unverified in source.";
+CM_ SG_ 2564485595 CELL_V66 "Cell 66 voltage. Request 18DADBF1 22 9064, unverified in source.";
+CM_ SG_ 2564485595 CELL_V67 "Cell 67 voltage. Request 18DADBF1 22 9065, unverified in source.";
+CM_ SG_ 2564485595 CELL_V68 "Cell 68 voltage. Request 18DADBF1 22 9066, unverified in source.";
+CM_ SG_ 2564485595 CELL_V69 "Cell 69 voltage. Request 18DADBF1 22 9067, unverified in source.";
+CM_ SG_ 2564485595 CELL_V70 "Cell 70 voltage. Request 18DADBF1 22 9068, unverified in source.";
+CM_ SG_ 2564485595 CELL_V71 "Cell 71 voltage. Request 18DADBF1 22 9069, unverified in source.";
+CM_ SG_ 2564485595 CELL_V72 "Cell 72 voltage. Request 18DADBF1 22 906A, unverified in source.";
+CM_ SG_ 2564485595 CELL_V73 "Cell 73 voltage. Request 18DADBF1 22 906B, unverified in source.";
+CM_ SG_ 2564485595 CELL_V74 "Cell 74 voltage. Request 18DADBF1 22 906C, unverified in source.";
+CM_ SG_ 2564485595 CELL_V75 "Cell 75 voltage. Request 18DADBF1 22 906D, unverified in source.";
+CM_ SG_ 2564485595 CELL_V76 "Cell 76 voltage. Request 18DADBF1 22 906E, unverified in source.";
+CM_ SG_ 2564485595 CELL_V77 "Cell 77 voltage. Request 18DADBF1 22 906F, unverified in source.";
+CM_ SG_ 2564485595 CELL_V78 "Cell 78 voltage. Request 18DADBF1 22 9070, unverified in source.";
+CM_ SG_ 2564485595 CELL_V79 "Cell 79 voltage. Request 18DADBF1 22 9071, unverified in source.";
+CM_ SG_ 2564485595 CELL_V80 "Cell 80 voltage. Request 18DADBF1 22 9072, unverified in source.";
+CM_ SG_ 2564485595 CELL_V81 "Cell 81 voltage. Request 18DADBF1 22 9073, unverified in source.";
+CM_ SG_ 2564485595 CELL_V82 "Cell 82 voltage. Request 18DADBF1 22 9074, unverified in source.";
+CM_ SG_ 2564485595 CELL_V83 "Cell 83 voltage. Request 18DADBF1 22 9075, unverified in source.";
+CM_ SG_ 2564485595 CELL_V84 "Cell 84 voltage. Request 18DADBF1 22 9076, unverified in source.";
+CM_ SG_ 2564485595 CELL_V85 "Cell 85 voltage. Request 18DADBF1 22 9077, unverified in source.";
+CM_ SG_ 2564485595 CELL_V86 "Cell 86 voltage. Request 18DADBF1 22 9078, unverified in source.";
+CM_ SG_ 2564485595 CELL_V87 "Cell 87 voltage. Request 18DADBF1 22 9079, unverified in source.";
+CM_ SG_ 2564485595 CELL_V88 "Cell 88 voltage. Request 18DADBF1 22 907A, unverified in source.";
+CM_ SG_ 2564485595 CELL_V89 "Cell 89 voltage. Request 18DADBF1 22 907B, unverified in source.";
+CM_ SG_ 2564485595 CELL_V90 "Cell 90 voltage. Request 18DADBF1 22 907C, unverified in source.";
+CM_ SG_ 2564485595 CELL_V91 "Cell 91 voltage. Request 18DADBF1 22 907D, unverified in source.";
+CM_ SG_ 2564485595 CELL_V92 "Cell 92 voltage. Request 18DADBF1 22 907E, unverified in source.";
+CM_ SG_ 2564485595 CELL_V93 "Cell 93 voltage. Request 18DADBF1 22 907F, unverified in source.";
+CM_ SG_ 2564485595 CELL_V94 "Cell 94 voltage. Request 18DADBF1 22 9081, unverified in source.";
+CM_ SG_ 2564485595 CELL_V95 "Cell 95 voltage. Request 18DADBF1 22 9082, unverified in source.";
+CM_ SG_ 2564485595 CELL_V96 "Cell 96 voltage. Request 18DADBF1 22 9083, unverified in source.";
+CM_ SG_ 2564485595 FAN_SPD "Fan speed. Request 18DADBF1 22 912E, unverified in source.";
+CM_ SG_ 2564485595 PACK_T1 "Pack temperature 1. Request 18DADBF1 22 9131, unverified in source.";
+CM_ SG_ 2564485595 PACK_T2 "Pack temperature 2. Request 18DADBF1 22 9132, unverified in source.";
+CM_ SG_ 2564485595 PACK_T3 "Pack temperature 3. Request 18DADBF1 22 9133, unverified in source.";
+CM_ SG_ 2564485595 PACK_T4 "Pack temperature 4. Request 18DADBF1 22 9134, unverified in source.";
+CM_ SG_ 2564485595 PACK_T5 "Pack temperature 5. Request 18DADBF1 22 9135, unverified in source.";
+CM_ SG_ 2564485595 PACK_T6 "Pack temperature 6. Request 18DADBF1 22 9136, unverified in source.";
+CM_ SG_ 2564485595 PACK_T7 "Pack temperature 7. Request 18DADBF1 22 9137, unverified in source.";
+CM_ SG_ 2564485595 PACK_T8 "Pack temperature 8. Request 18DADBF1 22 9138, unverified in source.";
+CM_ SG_ 2564485595 PACK_T9 "Pack temperature 9. Request 18DADBF1 22 9139, unverified in source.";
+CM_ SG_ 2564485595 PACK_T10 "Pack temperature 10. Request 18DADBF1 22 913A, unverified in source.";
+CM_ SG_ 2564485595 PACK_T11 "Pack temperature 11. Request 18DADBF1 22 913B, unverified in source.";
+CM_ SG_ 2564485595 PACK_T12 "Pack temperature 12. Request 18DADBF1 22 913C, unverified in source.";
+CM_ SG_ 2564485595 HV_E_AVAIL "High voltage battery available energy. Request 18DADBF1 22 91C8, unverified in source.";
+CM_ SG_ 2564485595 MOTOR_DRIVEN_FAN "Motor-driven fan unit request. Request 18DADBF1 22 91C9, unverified in source.";
+CM_ SG_ 2564485595 TRACTION_BAT_INPUT_T "Traction battery input water temperature. Request 18DADBF1 22 91CD, unverified in source.";
+CM_ SG_ 2564485595 TRACTION_BAT_TOT "Traction battery total mileage. Request 18DADBF1 22 91CF, unverified in source.";
+CM_ SG_ 2564485595 FAN_UNIT "Fan unit. Request 18DADBF1 22 91EF, unverified in source.";
+CM_ SG_ 2564485595 FAN_SPD_DADB "Fan speed. Request 18DADBF1 22 91F0, unverified in source.";
+CM_ SG_ 2564485595 TRACTION_BAT_SERVICE "Traction battery service plug interlock. Request 18DADBF1 22 91F6, unverified in source.";
+CM_ SG_ 2564485595 TRACTION_BAT_INTERLOCK "Traction battery interlock. Request 18DADBF1 22 91F7, unverified in source.";
+CM_ SG_ 2564485595 CYCLES "Complete charge cycles. Request 18DADBF1 22 9210, unverified in source.";
+CM_ SG_ 2564485595 TRACTION_BAT "Traction battery overheating. Request 18DADBF1 22 9216, unverified in source.";
+CM_ SG_ 2564485595 CELLS_OVERVOLTAGE "Cell overvoltage. Request 18DADBF1 22 9216, unverified in source.";
+CM_ SG_ 2564485595 TRACTION_BAT_OVERCURRENT "Traction battery overcurrent. Request 18DADBF1 22 9216, unverified in source.";
+CM_ SG_ 2564485595 CELLS_UNDERVOLTAGE "Cells undervoltage. Request 18DADBF1 22 9216, unverified in source.";
+CM_ SG_ 2564485595 BUSBAR_V_NO_1 "Busbar voltage no. 1. Request 18DADBF1 22 9221, unverified in source.";
+CM_ SG_ 2564485595 BUSBAR_V_NO_2 "Busbar voltage no. 2. Request 18DADBF1 22 9222, unverified in source.";
+CM_ SG_ 2564485595 BUSBAR_V_NO_3 "Busbar voltage no. 3. Request 18DADBF1 22 9223, unverified in source.";
+CM_ SG_ 2564485595 BUSBAR_V_NO_4 "Busbar voltage no. 4. Request 18DADBF1 22 9224, unverified in source.";
+CM_ SG_ 2564485595 BUSBAR_V_NO_5 "Busbar voltage no. 5. Request 18DADBF1 22 9225, unverified in source.";
+CM_ SG_ 2564485595 BUSBAR_V_NO_6 "Busbar voltage no. 6. Request 18DADBF1 22 9226, unverified in source.";
+CM_ SG_ 2564485595 BUSBAR_V_NO_7 "Busbar voltage no. 7. Request 18DADBF1 22 9227, unverified in source.";
+CM_ SG_ 2564485595 BUSBAR_V_NO_8 "Busbar voltage no. 8. Request 18DADBF1 22 9228, unverified in source.";
+CM_ SG_ 2564485595 MODULE_MIN_T "Module with, minimum temperature. Request 18DADBF1 22 9242, unverified in source.";
+CM_ SG_ 2564485595 E_CHG "Energy charged, total. Request 18DADBF1 22 9243, unverified in source.";
+CM_ SG_ 2564485595 E_DISCHG "Energy discharged, total. Request 18DADBF1 22 9245, unverified in source.";
+CM_ SG_ 2564485595 E_REGEN "Energy regenerated, total. Request 18DADBF1 22 9247, unverified in source.";
+CM_ SG_ 2564485595 FAN_UNIT_FEED "Fan unit feed. Request 18DADBF1 22 925A, unverified in source.";
+CM_ SG_ 2564485595 HV_A "High voltage battery current. Request 18DADBF1 22 925D, unverified in source.";
+CM_ SG_ 2564485595 ABS_TIME_SINCE_FIRST "Absolute time since first ignition. Request 18DADBF1 22 9261, unverified in source.";
+CM_ SG_ 2564485595 TRACTION_BAT_CURRENT "Traction battery, current. Request 18DADBF1 22 9284, unverified in source.";
+CM_ SG_ 2564485595 FAULT_FINDING "Fault finding version. Request 18DADBF1 22 F1A0, unverified in source.";
+CM_ BO_ 2564485599 "UDS responses from ECU (request ID 18DADFF1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485599 INV_HV_V "Inverter high voltage. Request 18DADFF1 22 2004, unverified in source.";
+CM_ SG_ 2564485599 ROTOR_A1 "Rotor current sensor 1. Request 18DADFF1 22 7003, unverified in source.";
+CM_ SG_ 2564485599 ROTOR_A2 "Rotor current sensor 2. Request 18DADFF1 22 7004, unverified in source.";
+CM_ SG_ 2564485599 STATOR_A_U "Stator current, phase U. Request 18DADFF1 22 7007, unverified in source.";
+CM_ SG_ 2564485599 STATOR_A_V "Stator current, phase V. Request 18DADFF1 22 7008, unverified in source.";
+CM_ SG_ 2564485599 STATOR_A_W "Stator current, phase W. Request 18DADFF1 22 7009, unverified in source.";
+CM_ SG_ 2564485599 INV_T "Inverter temperature. Request 18DADFF1 22 700C, unverified in source.";
+CM_ SG_ 2564485599 STATOR_T1 "Stator temperature 1. Request 18DADFF1 22 700F, unverified in source.";
+CM_ SG_ 2564485599 STATOR_T2 "Stator temperature 2. Request 18DADFF1 22 7010, unverified in source.";
+CM_ SG_ 2564485599 ROTOR_T_RAW "Rotor temperature, raw. Request 18DADFF1 22 7038, unverified in source.";
+CM_ SG_ 2564485599 INV_HV_A "Inverter high voltage current. Request 18DADFF1 22 7049, unverified in source.";
+CM_ SG_ 2564485599 ROTOR_R "Rotor reference resistance. Request 18DADFF1 22 7050, unverified in source.";
+CM_ SG_ 2564485599 ROTOR_T "Rotor temperature, estimated. Request 18DADFF1 22 7088, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Dacia-Spring";
+BA_ "SignalIgnore" SG_ 1867 R 1;
+BA_ "SignalIgnore" SG_ 1867 S 1;
+BA_ "VFrameFormat" BO_ 1867 0;
+BA_ "TransportProtocolType" BO_ 1867 "ISOTP";
+BA_ "SignalIgnore" SG_ 1891 R 1;
+BA_ "SignalIgnore" SG_ 1891 S 1;
+BA_ "VFrameFormat" BO_ 1891 0;
+BA_ "TransportProtocolType" BO_ 1891 "ISOTP";
+BA_ "SignalIgnore" SG_ 1892 R 1;
+BA_ "SignalIgnore" SG_ 1892 S 1;
+BA_ "VFrameFormat" BO_ 1892 0;
+BA_ "TransportProtocolType" BO_ 1892 "ISOTP";
+BA_ "SignalIgnore" SG_ 1893 R 1;
+BA_ "SignalIgnore" SG_ 1893 S 1;
+BA_ "VFrameFormat" BO_ 1893 0;
+BA_ "TransportProtocolType" BO_ 1893 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485594 R 1;
+BA_ "SignalIgnore" SG_ 2564485594 S 1;
+BA_ "VFrameFormat" BO_ 2564485594 1;
+BA_ "TransportProtocolType" BO_ 2564485594 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485595 R 1;
+BA_ "SignalIgnore" SG_ 2564485595 S 1;
+BA_ "VFrameFormat" BO_ 2564485595 1;
+BA_ "TransportProtocolType" BO_ 2564485595 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485599 R 1;
+BA_ "SignalIgnore" SG_ 2564485599 S 1;
+BA_ "VFrameFormat" BO_ 2564485599 1;
+BA_ "TransportProtocolType" BO_ 2564485599 "ISOTP";
+VAL_ 1892 COMP_MODE 1 "AC" 2 "DEICE" 4 "HEAT_PUMP" 6 "DEMIST" 7 "IDLE" ;
+VAL_ 1893 TP_FL_ALERT 0 "NONE" 1 "ALERT" 2 "WARNING" 3 "ALERT 3" 4 "WARNING 4" 5 "ALERT 5" 6 "WARNING 6" 7 "ALERT 7" ;
+VAL_ 1893 TP_FR_ALERT 0 "NONE" 1 "ALERT" 2 "WARNING" 3 "ALERT 3" 4 "WARNING 4" 5 "ALERT 5" 6 "WARNING 6" 7 "ALERT 7" ;
+VAL_ 1893 TP_RL_ALERT 0 "NONE" 1 "ALERT" 2 "WARNING" 3 "ALERT 3" 4 "WARNING 4" 5 "ALERT 5" 6 "WARNING 6" 7 "ALERT 7" ;
+VAL_ 1893 TP_RR_ALERT 0 "NONE" 1 "ALERT" 2 "WARNING" 3 "ALERT 3" 4 "WARNING 4" 5 "ALERT 5" 6 "WARNING 6" 7 "ALERT 7" ;
+VAL_ 2564485594 INV_STATE 1 "OFF" 2 "ON" 3 "DISCHARGING" 4 "ALTERNATOR" 5 "SLEEP_READY" ;
+VAL_ 2564485594 CHG_STATE 0 "STOPPED" 1 "TIMER_WAIT" 2 "DONE" 3 "CHARGING" 4 "INTERRUPTED" 5 "POWER_WAIT" 6 "FLAP_OPEN" 8 "PREPARING" ;
+VAL_ 2564485594 CHG_TYPE 1 "TYPE2" 2 "TYPE2 2" 3 "CHADEMO" 4 "CCS" ;
+VAL_ 2564485594 AC_PHASES 0 "ONE" 1 "TWO" 2 "THREE" 3 "NONE" ;
+VAL_ 2564485595 FAN_UNIT 0 "Off" 1 "On" ;
+SG_MUL_VAL_ 1867 R S 98-98;
+SG_MUL_VAL_ 1867 ODO R 519-519;
+SG_MUL_VAL_ 1891 R S 98-98;
+SG_MUL_VAL_ 1891 BAT_V R 8198-8198;
+SG_MUL_VAL_ 1892 R S 98-98;
+SG_MUL_VAL_ 1892 CABIN_T R 16393-16393;
+SG_MUL_VAL_ 1892 EVAP_T R 16394-16394;
+SG_MUL_VAL_ 1892 PTC_REQ R 17217-17217;
+SG_MUL_VAL_ 1892 EVAP_T_SET R 17256-17256;
+SG_MUL_VAL_ 1892 COMP_P R 17257-17257;
+SG_MUL_VAL_ 1892 HEAT_T R 17316-17316;
+SG_MUL_VAL_ 1892 COND_T_SET R 17317-17317;
+SG_MUL_VAL_ 1892 COMP_RPM R 17368-17368;
+SG_MUL_VAL_ 1892 COMP_MODE R 17410-17410;
+SG_MUL_VAL_ 1892 COMP_RPM_REQ R 17412-17412;
+SG_MUL_VAL_ 1892 COMP_DIS_T R 17420-17420;
+SG_MUL_VAL_ 1892 COMP_SUC_T R 17421-17421;
+SG_MUL_VAL_ 1892 COND_T R 17449-17449;
+SG_MUL_VAL_ 1892 COMP_PWR R 17462-17462;
+SG_MUL_VAL_ 1893 R S 98-98;
+SG_MUL_VAL_ 1893 TP_FL_ALERT R 16649-16649;
+SG_MUL_VAL_ 1893 TP_FR_ALERT R 16650-16650;
+SG_MUL_VAL_ 1893 TP_RL_ALERT R 16651-16651;
+SG_MUL_VAL_ 1893 TP_RR_ALERT R 16652-16652;
+SG_MUL_VAL_ 1893 LOW_BEAM R 16774-16774;
+SG_MUL_VAL_ 1893 FL_DOOR R 24614-24614;
+SG_MUL_VAL_ 1893 FR_DOOR R 24615-24615;
+SG_MUL_VAL_ 1893 TAILGATE R 24731-24731;
+SG_MUL_VAL_ 1893 IGN R 24774-24774;
+SG_MUL_VAL_ 1893 RL_DOOR R 25010-25010;
+SG_MUL_VAL_ 1893 RR_DOOR R 25011-25011;
+SG_MUL_VAL_ 1893 TP_FL R 25344-25344;
+SG_MUL_VAL_ 1893 TP_FR R 25345-25345;
+SG_MUL_VAL_ 1893 TP_RL R 25346-25346;
+SG_MUL_VAL_ 1893 TP_RR R 25347-25347;
+SG_MUL_VAL_ 1893 TT_FL R 25360-25360;
+SG_MUL_VAL_ 1893 TT_FR R 25361-25361;
+SG_MUL_VAL_ 1893 TT_RL R 25362-25362;
+SG_MUL_VAL_ 1893 TT_RR R 25363-25363;
+SG_MUL_VAL_ 1893 LOCKED R 32772-32772;
+SG_MUL_VAL_ 2564485594 R S 98-98;
+SG_MUL_VAL_ 2564485594 SOC_EVC R 8194-8194;
+SG_MUL_VAL_ 2564485594 VSS R 8195-8195;
+SG_MUL_VAL_ 2564485594 S_12V_V R 8197-8197;
+SG_MUL_VAL_ 2564485594 ODO_EVC R 8198-8198;
+SG_MUL_VAL_ 2564485594 HV_V_EVC R 8446-8446;
+SG_MUL_VAL_ 2564485594 HV_A_EVC R 8652-8652;
+SG_MUL_VAL_ 2564485594 INV_STATE R 8655-8655;
+SG_MUL_VAL_ 2564485594 AAT R 8728-8728;
+SG_MUL_VAL_ 2564485594 CHG_STATE R 11117-11117;
+SG_MUL_VAL_ 2564485594 CHG_TYPE R 11130-11130;
+SG_MUL_VAL_ 2564485594 PLUG R 11141-11141;
+SG_MUL_VAL_ 2564485594 AC_V R 11146-11146;
+SG_MUL_VAL_ 2564485594 AC_PHASES R 12299-12299;
+SG_MUL_VAL_ 2564485594 AC_A R 12301-12301;
+SG_MUL_VAL_ 2564485594 AC_P_AVAIL R 12303-12303;
+SG_MUL_VAL_ 2564485594 HV_A_3042 R 12354-12354;
+SG_MUL_VAL_ 2564485594 MOTOR_RPM R 12388-12388;
+SG_MUL_VAL_ 2564485594 SOC_9002 R 36866-36866;
+SG_MUL_VAL_ 2564485595 R S 98-98;
+SG_MUL_VAL_ 2564485595 SOC_9001 R 36865-36865;
+SG_MUL_VAL_ 2564485595 SOC R 36866-36866;
+SG_MUL_VAL_ 2564485595 SOH R 36867-36867;
+SG_MUL_VAL_ 2564485595 HV_V R 36869-36869;
+SG_MUL_VAL_ 2564485595 AVG_V_CELLS R 36870-36870;
+SG_MUL_VAL_ 2564485595 HIGHEST_CELL_V_LEVEL R 36871-36871;
+SG_MUL_VAL_ 2564485595 CELL_HIGHEST_V R 36872-36872;
+SG_MUL_VAL_ 2564485595 LOWEST_CELL_V_LEVEL R 36873-36873;
+SG_MUL_VAL_ 2564485595 CELL_LOWEST_V R 36874-36874;
+SG_MUL_VAL_ 2564485595 COMPUTER_POWER_SUP R 36881-36881;
+SG_MUL_VAL_ 2564485595 HV_T R 36882-36882;
+SG_MUL_VAL_ 2564485595 TRACTION_BAT_MIN_T R 36883-36883;
+SG_MUL_VAL_ 2564485595 TRACTION_BAT_MAX_T R 36884-36884;
+SG_MUL_VAL_ 2564485595 CHG_P_MAX R 36888-36888;
+SG_MUL_VAL_ 2564485595 CELL_V1 R 36897-36897;
+SG_MUL_VAL_ 2564485595 CELL_V2 R 36898-36898;
+SG_MUL_VAL_ 2564485595 CELL_V3 R 36899-36899;
+SG_MUL_VAL_ 2564485595 CELL_V4 R 36900-36900;
+SG_MUL_VAL_ 2564485595 CELL_V5 R 36901-36901;
+SG_MUL_VAL_ 2564485595 CELL_V6 R 36902-36902;
+SG_MUL_VAL_ 2564485595 CELL_V7 R 36903-36903;
+SG_MUL_VAL_ 2564485595 CELL_V8 R 36904-36904;
+SG_MUL_VAL_ 2564485595 CELL_V9 R 36905-36905;
+SG_MUL_VAL_ 2564485595 CELL_V10 R 36906-36906;
+SG_MUL_VAL_ 2564485595 CELL_V11 R 36907-36907;
+SG_MUL_VAL_ 2564485595 CELL_V12 R 36908-36908;
+SG_MUL_VAL_ 2564485595 CELL_V13 R 36909-36909;
+SG_MUL_VAL_ 2564485595 CELL_V14 R 36910-36910;
+SG_MUL_VAL_ 2564485595 CELL_V15 R 36911-36911;
+SG_MUL_VAL_ 2564485595 CELL_V16 R 36912-36912;
+SG_MUL_VAL_ 2564485595 CELL_V17 R 36913-36913;
+SG_MUL_VAL_ 2564485595 CELL_V18 R 36914-36914;
+SG_MUL_VAL_ 2564485595 CELL_V19 R 36915-36915;
+SG_MUL_VAL_ 2564485595 CELL_V20 R 36916-36916;
+SG_MUL_VAL_ 2564485595 CELL_V21 R 36917-36917;
+SG_MUL_VAL_ 2564485595 CELL_V22 R 36918-36918;
+SG_MUL_VAL_ 2564485595 CELL_V23 R 36919-36919;
+SG_MUL_VAL_ 2564485595 CELL_V24 R 36920-36920;
+SG_MUL_VAL_ 2564485595 CELL_V25 R 36921-36921;
+SG_MUL_VAL_ 2564485595 CELL_V26 R 36922-36922;
+SG_MUL_VAL_ 2564485595 CELL_V27 R 36923-36923;
+SG_MUL_VAL_ 2564485595 CELL_V28 R 36924-36924;
+SG_MUL_VAL_ 2564485595 CELL_V29 R 36925-36925;
+SG_MUL_VAL_ 2564485595 CELL_V30 R 36926-36926;
+SG_MUL_VAL_ 2564485595 CELL_V31 R 36927-36927;
+SG_MUL_VAL_ 2564485595 CELL_V32 R 36929-36929;
+SG_MUL_VAL_ 2564485595 CELL_V33 R 36930-36930;
+SG_MUL_VAL_ 2564485595 CELL_V34 R 36931-36931;
+SG_MUL_VAL_ 2564485595 CELL_V35 R 36932-36932;
+SG_MUL_VAL_ 2564485595 CELL_V36 R 36933-36933;
+SG_MUL_VAL_ 2564485595 CELL_V37 R 36934-36934;
+SG_MUL_VAL_ 2564485595 CELL_V38 R 36935-36935;
+SG_MUL_VAL_ 2564485595 CELL_V39 R 36936-36936;
+SG_MUL_VAL_ 2564485595 CELL_V40 R 36937-36937;
+SG_MUL_VAL_ 2564485595 CELL_V41 R 36938-36938;
+SG_MUL_VAL_ 2564485595 CELL_V42 R 36939-36939;
+SG_MUL_VAL_ 2564485595 CELL_V43 R 36940-36940;
+SG_MUL_VAL_ 2564485595 CELL_V44 R 36941-36941;
+SG_MUL_VAL_ 2564485595 CELL_V45 R 36942-36942;
+SG_MUL_VAL_ 2564485595 CELL_V46 R 36943-36943;
+SG_MUL_VAL_ 2564485595 CELL_V47 R 36944-36944;
+SG_MUL_VAL_ 2564485595 CELL_V48 R 36945-36945;
+SG_MUL_VAL_ 2564485595 CELL_V49 R 36946-36946;
+SG_MUL_VAL_ 2564485595 CELL_V50 R 36947-36947;
+SG_MUL_VAL_ 2564485595 CELL_V51 R 36948-36948;
+SG_MUL_VAL_ 2564485595 CELL_V52 R 36949-36949;
+SG_MUL_VAL_ 2564485595 CELL_V53 R 36950-36950;
+SG_MUL_VAL_ 2564485595 CELL_V54 R 36951-36951;
+SG_MUL_VAL_ 2564485595 CELL_V55 R 36952-36952;
+SG_MUL_VAL_ 2564485595 CELL_V56 R 36953-36953;
+SG_MUL_VAL_ 2564485595 CELL_V57 R 36954-36954;
+SG_MUL_VAL_ 2564485595 CELL_V58 R 36955-36955;
+SG_MUL_VAL_ 2564485595 CELL_V59 R 36956-36956;
+SG_MUL_VAL_ 2564485595 CELL_V60 R 36957-36957;
+SG_MUL_VAL_ 2564485595 CELL_V61 R 36958-36958;
+SG_MUL_VAL_ 2564485595 CELL_V62 R 36959-36959;
+SG_MUL_VAL_ 2564485595 CELL_V63 R 36961-36961;
+SG_MUL_VAL_ 2564485595 CELL_V64 R 36962-36962;
+SG_MUL_VAL_ 2564485595 CELL_V65 R 36963-36963;
+SG_MUL_VAL_ 2564485595 CELL_V66 R 36964-36964;
+SG_MUL_VAL_ 2564485595 CELL_V67 R 36965-36965;
+SG_MUL_VAL_ 2564485595 CELL_V68 R 36966-36966;
+SG_MUL_VAL_ 2564485595 CELL_V69 R 36967-36967;
+SG_MUL_VAL_ 2564485595 CELL_V70 R 36968-36968;
+SG_MUL_VAL_ 2564485595 CELL_V71 R 36969-36969;
+SG_MUL_VAL_ 2564485595 CELL_V72 R 36970-36970;
+SG_MUL_VAL_ 2564485595 CELL_V73 R 36971-36971;
+SG_MUL_VAL_ 2564485595 CELL_V74 R 36972-36972;
+SG_MUL_VAL_ 2564485595 CELL_V75 R 36973-36973;
+SG_MUL_VAL_ 2564485595 CELL_V76 R 36974-36974;
+SG_MUL_VAL_ 2564485595 CELL_V77 R 36975-36975;
+SG_MUL_VAL_ 2564485595 CELL_V78 R 36976-36976;
+SG_MUL_VAL_ 2564485595 CELL_V79 R 36977-36977;
+SG_MUL_VAL_ 2564485595 CELL_V80 R 36978-36978;
+SG_MUL_VAL_ 2564485595 CELL_V81 R 36979-36979;
+SG_MUL_VAL_ 2564485595 CELL_V82 R 36980-36980;
+SG_MUL_VAL_ 2564485595 CELL_V83 R 36981-36981;
+SG_MUL_VAL_ 2564485595 CELL_V84 R 36982-36982;
+SG_MUL_VAL_ 2564485595 CELL_V85 R 36983-36983;
+SG_MUL_VAL_ 2564485595 CELL_V86 R 36984-36984;
+SG_MUL_VAL_ 2564485595 CELL_V87 R 36985-36985;
+SG_MUL_VAL_ 2564485595 CELL_V88 R 36986-36986;
+SG_MUL_VAL_ 2564485595 CELL_V89 R 36987-36987;
+SG_MUL_VAL_ 2564485595 CELL_V90 R 36988-36988;
+SG_MUL_VAL_ 2564485595 CELL_V91 R 36989-36989;
+SG_MUL_VAL_ 2564485595 CELL_V92 R 36990-36990;
+SG_MUL_VAL_ 2564485595 CELL_V93 R 36991-36991;
+SG_MUL_VAL_ 2564485595 CELL_V94 R 36993-36993;
+SG_MUL_VAL_ 2564485595 CELL_V95 R 36994-36994;
+SG_MUL_VAL_ 2564485595 CELL_V96 R 36995-36995;
+SG_MUL_VAL_ 2564485595 FAN_SPD R 37166-37166;
+SG_MUL_VAL_ 2564485595 PACK_T1 R 37169-37169;
+SG_MUL_VAL_ 2564485595 PACK_T2 R 37170-37170;
+SG_MUL_VAL_ 2564485595 PACK_T3 R 37171-37171;
+SG_MUL_VAL_ 2564485595 PACK_T4 R 37172-37172;
+SG_MUL_VAL_ 2564485595 PACK_T5 R 37173-37173;
+SG_MUL_VAL_ 2564485595 PACK_T6 R 37174-37174;
+SG_MUL_VAL_ 2564485595 PACK_T7 R 37175-37175;
+SG_MUL_VAL_ 2564485595 PACK_T8 R 37176-37176;
+SG_MUL_VAL_ 2564485595 PACK_T9 R 37177-37177;
+SG_MUL_VAL_ 2564485595 PACK_T10 R 37178-37178;
+SG_MUL_VAL_ 2564485595 PACK_T11 R 37179-37179;
+SG_MUL_VAL_ 2564485595 PACK_T12 R 37180-37180;
+SG_MUL_VAL_ 2564485595 HV_E_AVAIL R 37320-37320;
+SG_MUL_VAL_ 2564485595 MOTOR_DRIVEN_FAN R 37321-37321;
+SG_MUL_VAL_ 2564485595 TRACTION_BAT_INPUT_T R 37325-37325;
+SG_MUL_VAL_ 2564485595 TRACTION_BAT_TOT R 37327-37327;
+SG_MUL_VAL_ 2564485595 FAN_UNIT R 37359-37359;
+SG_MUL_VAL_ 2564485595 FAN_SPD_DADB R 37360-37360;
+SG_MUL_VAL_ 2564485595 TRACTION_BAT_SERVICE R 37366-37366;
+SG_MUL_VAL_ 2564485595 TRACTION_BAT_INTERLOCK R 37367-37367;
+SG_MUL_VAL_ 2564485595 CYCLES R 37392-37392;
+SG_MUL_VAL_ 2564485595 TRACTION_BAT R 37398-37398;
+SG_MUL_VAL_ 2564485595 CELLS_OVERVOLTAGE R 37398-37398;
+SG_MUL_VAL_ 2564485595 TRACTION_BAT_OVERCURRENT R 37398-37398;
+SG_MUL_VAL_ 2564485595 CELLS_UNDERVOLTAGE R 37398-37398;
+SG_MUL_VAL_ 2564485595 BUSBAR_V_NO_1 R 37409-37409;
+SG_MUL_VAL_ 2564485595 BUSBAR_V_NO_2 R 37410-37410;
+SG_MUL_VAL_ 2564485595 BUSBAR_V_NO_3 R 37411-37411;
+SG_MUL_VAL_ 2564485595 BUSBAR_V_NO_4 R 37412-37412;
+SG_MUL_VAL_ 2564485595 BUSBAR_V_NO_5 R 37413-37413;
+SG_MUL_VAL_ 2564485595 BUSBAR_V_NO_6 R 37414-37414;
+SG_MUL_VAL_ 2564485595 BUSBAR_V_NO_7 R 37415-37415;
+SG_MUL_VAL_ 2564485595 BUSBAR_V_NO_8 R 37416-37416;
+SG_MUL_VAL_ 2564485595 MODULE_MIN_T R 37442-37442;
+SG_MUL_VAL_ 2564485595 E_CHG R 37443-37443;
+SG_MUL_VAL_ 2564485595 E_DISCHG R 37445-37445;
+SG_MUL_VAL_ 2564485595 E_REGEN R 37447-37447;
+SG_MUL_VAL_ 2564485595 FAN_UNIT_FEED R 37466-37466;
+SG_MUL_VAL_ 2564485595 HV_A R 37469-37469;
+SG_MUL_VAL_ 2564485595 ABS_TIME_SINCE_FIRST R 37473-37473;
+SG_MUL_VAL_ 2564485595 TRACTION_BAT_CURRENT R 37508-37508;
+SG_MUL_VAL_ 2564485595 FAULT_FINDING R 61856-61856;
+SG_MUL_VAL_ 2564485599 R S 98-98;
+SG_MUL_VAL_ 2564485599 INV_HV_V R 8196-8196;
+SG_MUL_VAL_ 2564485599 ROTOR_A1 R 28675-28675;
+SG_MUL_VAL_ 2564485599 ROTOR_A2 R 28676-28676;
+SG_MUL_VAL_ 2564485599 STATOR_A_U R 28679-28679;
+SG_MUL_VAL_ 2564485599 STATOR_A_V R 28680-28680;
+SG_MUL_VAL_ 2564485599 STATOR_A_W R 28681-28681;
+SG_MUL_VAL_ 2564485599 INV_T R 28684-28684;
+SG_MUL_VAL_ 2564485599 STATOR_T1 R 28687-28687;
+SG_MUL_VAL_ 2564485599 STATOR_T2 R 28688-28688;
+SG_MUL_VAL_ 2564485599 ROTOR_T_RAW R 28728-28728;
+SG_MUL_VAL_ 2564485599 INV_HV_A R 28745-28745;
+SG_MUL_VAL_ 2564485599 ROTOR_R R 28752-28752;
+SG_MUL_VAL_ 2564485599 ROTOR_T R 28808-28808;

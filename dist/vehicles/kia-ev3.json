@@ -1,0 +1,11 @@
+{
+"key":"kia-ev3",
+"make":"Kia",
+"model":"EV3",
+"years":[2024,2025,2026],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2024":["0101","0121","0130","0131","015B","019A"],"2025":["0101","0104","0105","010B","010C","010D","010F","0110","0111","0112","011C","0121","0123","0130","0131","015B","019A"],"2026":["0101","0121","0130","0131","015B","019A"]},"request_ids_by_year":{"2024":["7DF"],"2025":["7DF"],"2026":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/kia-ev3/kia-ev3-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/kia-ev3/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":11,"requests":50,"signals":459,"signals_obd2":0,"signals_verified":403,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Kia-EV3","commit":"07fd281dd96e58a160f9ef2d68b0094ea69ae550","license":"CC-BY-SA-4.0"}]
+}

@@ -1,0 +1,11 @@
+{
+"key":"audi-q6-e-tron",
+"make":"Audi",
+"model":"Q6 e-tron",
+"years":[2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2025":["0101","0104","0105","010C","010D","0141","0142","0146","0149"]},"request_ids_by_year":{"2025":["18DB33F1"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/audi-q6-e-tron/audi-q6-e-tron-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/audi-q6-e-tron/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":3,"requests":25,"signals":47,"signals_obd2":1,"signals_verified":39,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Audi-Q6-e-tron","commit":"6ea029dab735611c3b761ab218a2ad17ffe1e279","license":"CC-BY-SA-4.0"}]
+}

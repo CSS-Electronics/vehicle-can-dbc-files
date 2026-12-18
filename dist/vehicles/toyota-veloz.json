@@ -1,0 +1,11 @@
+{
+"key":"toyota-veloz",
+"make":"Toyota",
+"model":"Veloz",
+"years":[2024],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2024":["0101","0103","0104","0105","0106","0107","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","0124","012E","0130","0131","0133","013C","013E","0142","0144","0145","0146","0147","0149","014A"]},"request_ids_by_year":{"2024":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/toyota-veloz/toyota-veloz-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/toyota-veloz/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":3,"requests":80,"signals":304,"signals_obd2":0,"signals_verified":13,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Toyota-Veloz","commit":"359605e6e59d246fd960c07236b6e0f27de1e06b","license":"CC-BY-SA-4.0"}]
+}

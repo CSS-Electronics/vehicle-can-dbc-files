@@ -1,0 +1,11 @@
+{
+"key":"daihatsu-hijet",
+"make":"Daihatsu",
+"model":"Hijet",
+"years":[2023],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/daihatsu-hijet/daihatsu-hijet-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/daihatsu-hijet/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":3,"requests":82,"signals":306,"signals_obd2":0,"signals_verified":11,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Daihatsu-Hijet","commit":"869042cdeaf6657be3d90288bc836b9bc5b20c12","license":"CC-BY-SA-4.0"}]
+}

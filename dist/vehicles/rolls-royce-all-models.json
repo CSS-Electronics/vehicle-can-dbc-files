@@ -1,0 +1,11 @@
+{
+"key":"rolls-royce-all-models",
+"make":"Rolls-Royce",
+"model":"(all models)",
+"years":[],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/rolls-royce-all-models/rolls-royce-all-models-uds-extaddr.dbc","years":null,"addressing":"extended"}],"requests_file":"cc-by-sa-4.0/uds/rolls-royce-all-models/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":10,"requests":30,"signals":80,"signals_obd2":0,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Rolls-Royce","commit":"e687eac3e2d83e9c842009f7b82129cc9a689f8b","license":"CC-BY-SA-4.0"}]
+}

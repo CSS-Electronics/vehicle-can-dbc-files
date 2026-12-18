@@ -1,0 +1,92 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 2564485392 UDS_ECU_18DAF110: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ S22F4PID0A_FUEL_P_DA10 m62474 : 31|8@0+ (1,0) [0|255] "kPa" Vector__XXX
+
+BO_ 2564485400 UDS_ECU_18DAF118: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ATF_T_1E3F m7743 : 31|16@0- (1,0) [-32768|32767] "degC" Vector__XXX
+ SG_ ATF_T_DA18 m57348 : 31|16@0- (1,0) [-32768|32767] "degC" Vector__XXX
+ SG_ TQ_ENG m58625 : 31|16@0+ (1,0) [0|65535] "Nm" Vector__XXX
+
+
+CM_ "UDS DBC for Volvo V50. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Volvo-V50 (CC BY-SA 4.0).";
+CM_ BO_ 2564485392 "UDS responses from ECU (request ID 18DA10F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485392 S22F4PID0A_FUEL_P_DA10 "Fuel pressure. Standard OBD2 PID 0A over UDS, source name FUEL_P_DA10. Request 18DA10F1 22 F40A, model years <=2014, unverified in source.";
+CM_ BO_ 2564485400 "UDS responses from ECU (request ID 18DA18F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485400 ATF_T_1E3F "Transmission fluid temperature. Request 18DA18F1 22 1E3F, unverified in source.";
+CM_ SG_ 2564485400 ATF_T_DA18 "Transmission fluid temperature. Request 18DA18F1 22 E004, model years <=2014, unverified in source.";
+CM_ SG_ 2564485400 TQ_ENG "Torque from engine. Request 18DA18F1 22 E501, model years <=2014, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Volvo-V50";
+BA_ "SignalIgnore" SG_ 2564485392 R 1;
+BA_ "SignalIgnore" SG_ 2564485392 S 1;
+BA_ "VFrameFormat" BO_ 2564485392 1;
+BA_ "TransportProtocolType" BO_ 2564485392 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485400 R 1;
+BA_ "SignalIgnore" SG_ 2564485400 S 1;
+BA_ "VFrameFormat" BO_ 2564485400 1;
+BA_ "TransportProtocolType" BO_ 2564485400 "ISOTP";
+SG_MUL_VAL_ 2564485392 R S 98-98;
+SG_MUL_VAL_ 2564485392 S22F4PID0A_FUEL_P_DA10 R 62474-62474;
+SG_MUL_VAL_ 2564485400 R S 98-98;
+SG_MUL_VAL_ 2564485400 ATF_T_1E3F R 7743-7743;
+SG_MUL_VAL_ 2564485400 ATF_T_DA18 R 57348-57348;
+SG_MUL_VAL_ 2564485400 TQ_ENG R 58625-58625;

@@ -1,0 +1,11 @@
+{
+"key":"mazda-5",
+"make":"Mazda",
+"model":"5",
+"years":[2012,2013],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2012":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","012C","012E","012F","0130","0131","0132","0133","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","0155","0156"],"2013":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","012C","012E","012F","0130","0131","0132","0133","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","0151","0155","0156"]},"request_ids_by_year":{"2012":["7DF"],"2013":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mazda-5/mazda-5-uds.dbc","years":null,"addressing":"normal"},{"file":"cc-by-sa-4.0/uds/mazda-5/mazda-5-uds-extaddr.dbc","years":null,"addressing":"extended"}],"requests_file":"cc-by-sa-4.0/uds/mazda-5/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":13,"requests":296,"signals":332,"signals_obd2":33,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Mazda-5","commit":"385a90ecd25dcb79db29da36ae9baa212f02247c","license":"CC-BY-SA-4.0"}]
+}

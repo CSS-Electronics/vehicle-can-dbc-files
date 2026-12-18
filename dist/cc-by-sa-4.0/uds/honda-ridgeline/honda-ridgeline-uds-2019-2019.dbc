@@ -1,0 +1,343 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 2564485390 UDS_Engine_18DAF10E: 54 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BAT_DIST m8768 : 111|32@0+ (1,0) [0|4294967295] "km" Vector__XXX
+ SG_ GENERATOR_PCM m9744 : 215|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ AC_CLU_PCM m9744 : 281|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ AIRGAS_RAT_PCM m9745 : 95|16@0+ (0.000448615243763,0) [0|29.399551385] "" Vector__XXX
+ SG_ VTEC_VALVE_CTRL_PCM m9746 : 192|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CURRENT_GEAR_VAR_2 m9746 : 383|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CURRENT_GEAR_VAR_3 m9746 : 399|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ AC_P m9747 : 151|16@0+ (1,0) [0|65535] "kPa" Vector__XXX
+ SG_ ACTIVE_CYL_PCM m9749 : 431|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ODO_PCM m9824 : 375|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ RUNTM_PCM m9824 : 399|16@0+ (1,0) [0|65535] "s" Vector__XXX
+ SG_ FUELAIR_CAR_PCM m9825 : 95|16@0+ (0.000448615243763,0) [0|29.4] "" Vector__XXX
+ SG_ KNOCK_CTRL_PCM m9826 : 111|8@0+ (0.0078431372549,0) [0|2] "" Vector__XXX
+ SG_ VTC_DUTY_PCM m9826 : 255|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ MIS_CNT_1_VAR_3_PCM m9827 : 191|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_CNT_2_VAR_3_PCM m9827 : 207|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_CNT_3_VAR_3_PCM m9827 : 223|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_CNT_4_VAR_3_PCM m9827 : 239|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_CNT_5_VAR_3_PCM m9827 : 255|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_CNT_6_VAR_3_PCM m9827 : 271|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_1_PCM m9827 : 303|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_2_PCM m9827 : 319|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_3_PCM m9827 : 335|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_4_PCM m9827 : 351|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_5_PCM m9827 : 367|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_6_PCM m9827 : 383|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ EOT_VAR_3_PCM m9830 : 119|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ EOT_VAR_4_PCM m9830 : 143|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ MIS_CNT_1_VAR_1_PCM m9836 : 79|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_CNT_2_VAR_1_PCM m9836 : 87|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_CNT_3_VAR_1_PCM m9836 : 95|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_CNT_4_VAR_1_PCM m9836 : 103|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_CNT_5_VAR_1_PCM m9836 : 111|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_CNT_6_VAR_1_PCM m9836 : 119|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ AIR_FUEL_MIXTURE m9837 : 103|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+
+BO_ 2564485392 UDS_Engine_18DAF110: 54 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ GENERATOR m9744 : 215|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ AC_CLUTCH m9744 : 281|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ AIRGAS_RATIO m9745 : 95|16@0+ (0.000448615243763,0) [0|29.4] "" Vector__XXX
+ SG_ VTEC_PSW m9746 : 193|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VTEC_SOL m9746 : 192|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ACTIVE_CYL m9749 : 431|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ODO m9824 : 375|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ RUNTM m9824 : 399|16@0+ (1,0) [0|65535] "s" Vector__XXX
+ SG_ FUELAIR_CAR m9825 : 95|16@0+ (0.000448615243763,0) [0|29.4] "" Vector__XXX
+ SG_ KNOCK_CONTROL m9826 : 111|8@0+ (0.0078431372549,0) [0|2] "" Vector__XXX
+ SG_ VTC_DUTY m9826 : 255|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ MIS_1 m9827 : 303|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_2 m9827 : 319|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_3 m9827 : 335|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_4 m9827 : 351|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_5 m9827 : 367|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_6 m9827 : 383|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DRIVE_TM m9829 : 95|16@0+ (1,0) [0|65535] "s" Vector__XXX
+ SG_ BAT_SNS_V m9857 : 79|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ FUEL_PRESSURE_PF m9870 : 79|16@0+ (10,0) [0|655350] "kPa" Vector__XXX
+ SG_ FUEL_PRESSURE_DI m9870 : 95|16@0+ (10,0) [0|655350] "kPa" Vector__XXX
+
+BO_ 2564485406 UDS_Transmission_18DAF11E: 24 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ATF_T_DA1E m12419 : 143|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ GEAR m12422 : 191|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2564485414 UDS_ECU_18DAF126: 31 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TP_FR m24577 : 95|16@0+ (1,0) [0|65535] "kPa" Vector__XXX
+ SG_ TP_FL m24577 : 111|16@0+ (1,0) [0|65535] "kPa" Vector__XXX
+ SG_ TP_RR m24577 : 127|16@0+ (1,0) [0|65535] "kPa" Vector__XXX
+ SG_ TP_RL m24577 : 143|16@0+ (1,0) [0|65535] "kPa" Vector__XXX
+ SG_ TT_FR m24577 : 223|8@0- (1,0) [-128|127] "degC" Vector__XXX
+ SG_ TT_FL m24577 : 231|8@0- (1,0) [-128|127] "degC" Vector__XXX
+ SG_ TT_RR m24577 : 239|8@0- (1,0) [-128|127] "degC" Vector__XXX
+ SG_ TT_RL m24577 : 247|8@0- (1,0) [-128|127] "degC" Vector__XXX
+
+BO_ 2564485416 UDS_ECU_18DAF128: 19 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BRK_SW m16388 : 144|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BRK_P m16389 : 87|16@0+ (1,-25) [-25|65510] "bar" Vector__XXX
+
+BO_ 2564485472 UDS_Cluster_18DAF160: 21 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ODO_V3 m28706 : 79|24@0+ (1,0) [0|16777215] "mi" Vector__XXX
+ SG_ AAT_C m28712 : 155|12@0- (1,0) [-2048|60] "degC" Vector__XXX
+ SG_ FLV m28713 : 127|16@0+ (0.01,0) [0|655.35] "L" Vector__XXX
+ SG_ RANGE m28714 : 127|16@0+ (1,0) [0|65535] "km" Vector__XXX
+
+
+CM_ "UDS DBC for Honda Ridgeline. Model years 2019-2019. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Honda-Ridgeline (CC BY-SA 4.0).";
+CM_ BO_ 2564485390 "UDS responses from Engine (request ID 18DA0EF1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485390 BAT_DIST "Distance traveled since last charge. Request 18DA0EF1 22 2240.";
+CM_ SG_ 2564485390 GENERATOR_PCM "Generator. Request 18DA0EF1 22 2610, unverified in source.";
+CM_ SG_ 2564485390 AC_CLU_PCM "A/C clutch. Request 18DA0EF1 22 2610, unverified in source.";
+CM_ SG_ 2564485390 AIRGAS_RAT_PCM "Air/gas ratio. Request 18DA0EF1 22 2611, unverified in source.";
+CM_ SG_ 2564485390 VTEC_VALVE_CTRL_PCM "VTEC valve control. Request 18DA0EF1 22 2612, unverified in source.";
+CM_ SG_ 2564485390 CURRENT_GEAR_VAR_2 "Current gear var.2. Request 18DA0EF1 22 2612, unverified in source.";
+CM_ SG_ 2564485390 CURRENT_GEAR_VAR_3 "Current gear var.3. Request 18DA0EF1 22 2612, unverified in source.";
+CM_ SG_ 2564485390 AC_P "A/C pressure. Request 18DA0EF1 22 2613.";
+CM_ SG_ 2564485390 ACTIVE_CYL_PCM "Active cylinders. Request 18DA0EF1 22 2615, unverified in source.";
+CM_ SG_ 2564485390 ODO_PCM "Odometer. Request 18DA0EF1 22 2660, unverified in source.";
+CM_ SG_ 2564485390 RUNTM_PCM "Time since engine start. How long it's been since the engine started. Request 18DA0EF1 22 2660, unverified in source.";
+CM_ SG_ 2564485390 FUELAIR_CAR_PCM "Fuel/air commanded equivalence ratio. Request 18DA0EF1 22 2661, unverified in source.";
+CM_ SG_ 2564485390 KNOCK_CTRL_PCM "Knock control. Request 18DA0EF1 22 2662, unverified in source.";
+CM_ SG_ 2564485390 VTC_DUTY_PCM "Variable valve timing duty. Request 18DA0EF1 22 2662, unverified in source.";
+CM_ SG_ 2564485390 MIS_CNT_1_VAR_3_PCM "Misfire count #1, variant 3. Request 18DA0EF1 22 2663, unverified in source.";
+CM_ SG_ 2564485390 MIS_CNT_2_VAR_3_PCM "Misfire count #2, variant 3. Request 18DA0EF1 22 2663, unverified in source.";
+CM_ SG_ 2564485390 MIS_CNT_3_VAR_3_PCM "Misfire count #3, variant 3. Request 18DA0EF1 22 2663, unverified in source.";
+CM_ SG_ 2564485390 MIS_CNT_4_VAR_3_PCM "Misfire count #4, variant 3. Request 18DA0EF1 22 2663, unverified in source.";
+CM_ SG_ 2564485390 MIS_CNT_5_VAR_3_PCM "Misfire count #5, variant 3. Request 18DA0EF1 22 2663, unverified in source.";
+CM_ SG_ 2564485390 MIS_CNT_6_VAR_3_PCM "Misfire count #6, variant 3. Request 18DA0EF1 22 2663, unverified in source.";
+CM_ SG_ 2564485390 MIS_1_PCM "Misfire count, cylinder 1. Request 18DA0EF1 22 2663, unverified in source.";
+CM_ SG_ 2564485390 MIS_2_PCM "Misfire count, cylinder 2. Request 18DA0EF1 22 2663, unverified in source.";
+CM_ SG_ 2564485390 MIS_3_PCM "Misfire count, cylinder 3. Request 18DA0EF1 22 2663, unverified in source.";
+CM_ SG_ 2564485390 MIS_4_PCM "Misfire count, cylinder 4. Request 18DA0EF1 22 2663, unverified in source.";
+CM_ SG_ 2564485390 MIS_5_PCM "Misfire count, cylinder 5. Request 18DA0EF1 22 2663, unverified in source.";
+CM_ SG_ 2564485390 MIS_6_PCM "Misfire count, cylinder 6. Request 18DA0EF1 22 2663, unverified in source.";
+CM_ SG_ 2564485390 EOT_VAR_3_PCM "Engine oil temperature, variant 3. Request 18DA0EF1 22 2666, unverified in source.";
+CM_ SG_ 2564485390 EOT_VAR_4_PCM "Engine oil temperature, variant 4. Request 18DA0EF1 22 2666, unverified in source.";
+CM_ SG_ 2564485390 MIS_CNT_1_VAR_1_PCM "Misfire count #1, variant 1. Request 18DA0EF1 22 266C, unverified in source.";
+CM_ SG_ 2564485390 MIS_CNT_2_VAR_1_PCM "Misfire count #2, variant 1. Request 18DA0EF1 22 266C, unverified in source.";
+CM_ SG_ 2564485390 MIS_CNT_3_VAR_1_PCM "Misfire count #3, variant 1. Request 18DA0EF1 22 266C, unverified in source.";
+CM_ SG_ 2564485390 MIS_CNT_4_VAR_1_PCM "Misfire count #4, variant 1. Request 18DA0EF1 22 266C, unverified in source.";
+CM_ SG_ 2564485390 MIS_CNT_5_VAR_1_PCM "Misfire count #5, variant 1. Request 18DA0EF1 22 266C, unverified in source.";
+CM_ SG_ 2564485390 MIS_CNT_6_VAR_1_PCM "Misfire count #6, variant 1. Request 18DA0EF1 22 266C, unverified in source.";
+CM_ SG_ 2564485390 AIR_FUEL_MIXTURE "Air-fuel mixture heater. Request 18DA0EF1 22 266D, unverified in source.";
+CM_ BO_ 2564485392 "UDS responses from Engine (request ID 18DA10F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485392 GENERATOR "Generator. Request 18DA10F1 22 2610.";
+CM_ SG_ 2564485392 AC_CLUTCH "A/C clutch. Request 18DA10F1 22 2610.";
+CM_ SG_ 2564485392 AIRGAS_RATIO "Air/gas ratio. Request 18DA10F1 22 2611.";
+CM_ SG_ 2564485392 VTEC_PSW "VTEC pressure switch. Request 18DA10F1 22 2612.";
+CM_ SG_ 2564485392 VTEC_SOL "VTEC solenoid valve. Request 18DA10F1 22 2612.";
+CM_ SG_ 2564485392 ACTIVE_CYL "Active cylinders. Request 18DA10F1 22 2615.";
+CM_ SG_ 2564485392 ODO "Odometer. Request 18DA10F1 22 2660.";
+CM_ SG_ 2564485392 RUNTM "Time since engine start. How long it's been since the engine started. Request 18DA10F1 22 2660.";
+CM_ SG_ 2564485392 FUELAIR_CAR "Fuel/air commanded equivalence ratio. Request 18DA10F1 22 2661.";
+CM_ SG_ 2564485392 KNOCK_CONTROL "Knock control. ECU's determination of fuel quality. Request 18DA10F1 22 2662.";
+CM_ SG_ 2564485392 VTC_DUTY "Variable timing control duty. How long the valve is energized versus how long it's not energized, expressed as a percentage. The higher the duty percentage, the more the cam timing is advanced toward its maximum potential. Request 18DA10F1 22 2662.";
+CM_ SG_ 2564485392 MIS_1 "Misfire count #1. Request 18DA10F1 22 2663.";
+CM_ SG_ 2564485392 MIS_2 "Misfire count #2. Request 18DA10F1 22 2663.";
+CM_ SG_ 2564485392 MIS_3 "Misfire count #3. Request 18DA10F1 22 2663.";
+CM_ SG_ 2564485392 MIS_4 "Misfire count #4. Request 18DA10F1 22 2663.";
+CM_ SG_ 2564485392 MIS_5 "Misfire count #5. Request 18DA10F1 22 2663.";
+CM_ SG_ 2564485392 MIS_6 "Misfire count #6. Request 18DA10F1 22 2663.";
+CM_ SG_ 2564485392 DRIVE_TM "Drive time since engine start. Placed by position and range, not confirmed against a standard reading. It counts up one per second from engine start and returns to 0 when the engine restarts. Layout and readings from the Civic. Request 18DA10F1 22 2665, unverified in source.";
+CM_ SG_ 2564485392 BAT_SNS_V "Battery voltage at the battery sensor. Placed by position and range, not confirmed against a standard reading. Reads 14.4-14.6 V while charging, about 0.1 V below the engine computer's module voltage. Layout and readings from the Civic. Request 18DA10F1 22 2681, unverified in source.";
+CM_ SG_ 2564485392 FUEL_PRESSURE_PF "Fuel pressure converted from PF sensor. Placed by position and range, not confirmed against a standard PID. First of the listed contents; reads 500-1130 counts on the 2023, 5.0-11.3 MPa at 10 kPa a count, the size of the fuel rail pressure Service 01 reads there (5040-5350 kPa, untimed). Layout and readings from the Pilot. Request 18DA10F1 22 268E, unverified in source.";
+CM_ SG_ 2564485392 FUEL_PRESSURE_DI "Direct injection fuel pressure. Placed by position and range, not confirmed against a standard PID. Second of the listed contents; within 20 counts of the PF reading in all six 2023 replies, so a second measure of the same rail. Layout and readings from the Pilot. Request 18DA10F1 22 268E, unverified in source.";
+CM_ BO_ 2564485406 "UDS responses from Transmission (request ID 18DA1EF1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485406 ATF_T_DA1E "Transmission fluid temperature. Request 18DA1EF1 22 3083.";
+CM_ SG_ 2564485406 GEAR "Transmission gear. Request 18DA1EF1 22 3086.";
+CM_ BO_ 2564485414 "UDS responses from ECU (request ID 18DA26F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485414 TP_FR "Front right tire pressure. Request 18DA26F1 22 6001.";
+CM_ SG_ 2564485414 TP_FL "Front left tire pressure. Request 18DA26F1 22 6001.";
+CM_ SG_ 2564485414 TP_RR "Rear right tire pressure. Request 18DA26F1 22 6001.";
+CM_ SG_ 2564485414 TP_RL "Rear left tire pressure. Request 18DA26F1 22 6001.";
+CM_ SG_ 2564485414 TT_FR "Front right tire temperature. Request 18DA26F1 22 6001.";
+CM_ SG_ 2564485414 TT_FL "Front left tire temperature. Request 18DA26F1 22 6001.";
+CM_ SG_ 2564485414 TT_RR "Rear right tire temperature. Request 18DA26F1 22 6001.";
+CM_ SG_ 2564485414 TT_RL "Rear left tire temperature. Request 18DA26F1 22 6001.";
+CM_ BO_ 2564485416 "UDS responses from ECU (request ID 18DA28F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485416 BRK_SW "Brake switch. Request 18DA28F1 22 4004.";
+CM_ SG_ 2564485416 BRK_P "Brake pressure. Request 18DA28F1 22 4005.";
+CM_ BO_ 2564485472 "UDS responses from Cluster (request ID 18DA60F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485472 ODO_V3 "Odometer, variation 3. Request 18DA60F1 22 7022.";
+CM_ SG_ 2564485472 AAT_C "Outside air temperature. Request 18DA60F1 22 7028, model years 2019.";
+CM_ SG_ 2564485472 FLV "Fuel level. Request 18DA60F1 22 7029.";
+CM_ SG_ 2564485472 RANGE "Estimated range. Placed by position and range, not confirmed against a standard PID. Tracks the fuel level read at DA60 22 7029 in proportion in timed 2019 replies (472, 470 and 469 km beside 50.6 to 50.3 L; 463 and 460 km beside 49.6 and 49.3 L), and reads 610-625 km on the 2023. Kilometers by magnitude. Layout and readings from the Pilot. Request 18DA60F1 22 702A, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Honda-Ridgeline";
+BA_ "SignalIgnore" SG_ 2564485390 R 1;
+BA_ "SignalIgnore" SG_ 2564485390 S 1;
+BA_ "VFrameFormat" BO_ 2564485390 1;
+BA_ "TransportProtocolType" BO_ 2564485390 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485392 R 1;
+BA_ "SignalIgnore" SG_ 2564485392 S 1;
+BA_ "VFrameFormat" BO_ 2564485392 1;
+BA_ "TransportProtocolType" BO_ 2564485392 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485406 R 1;
+BA_ "SignalIgnore" SG_ 2564485406 S 1;
+BA_ "VFrameFormat" BO_ 2564485406 1;
+BA_ "TransportProtocolType" BO_ 2564485406 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485414 R 1;
+BA_ "SignalIgnore" SG_ 2564485414 S 1;
+BA_ "VFrameFormat" BO_ 2564485414 1;
+BA_ "TransportProtocolType" BO_ 2564485414 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485416 R 1;
+BA_ "SignalIgnore" SG_ 2564485416 S 1;
+BA_ "VFrameFormat" BO_ 2564485416 1;
+BA_ "TransportProtocolType" BO_ 2564485416 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485472 R 1;
+BA_ "SignalIgnore" SG_ 2564485472 S 1;
+BA_ "VFrameFormat" BO_ 2564485472 1;
+BA_ "TransportProtocolType" BO_ 2564485472 "ISOTP";
+VAL_ 2564485390 AC_CLU_PCM 0 "Off" 1 "On" ;
+VAL_ 2564485390 VTEC_VALVE_CTRL_PCM 0 "Off" 1 "On" ;
+VAL_ 2564485392 AC_CLUTCH 0 "Off" 1 "On" ;
+VAL_ 2564485392 VTEC_PSW 0 "Off" 1 "On" ;
+VAL_ 2564485392 VTEC_SOL 0 "Off" 1 "On" ;
+VAL_ 2564485406 GEAR 0 "PARK" 1 "D1" 2 "D2" 3 "D3" 4 "D4" 5 "D5" 6 "D6" 7 "D7" 8 "D8" 9 "D9" 14 "NEUTRAL" 15 "REVERSE" ;
+VAL_ 2564485416 BRK_SW 0 "Off" 1 "On" ;
+SG_MUL_VAL_ 2564485390 R S 98-98;
+SG_MUL_VAL_ 2564485390 BAT_DIST R 8768-8768;
+SG_MUL_VAL_ 2564485390 GENERATOR_PCM R 9744-9744;
+SG_MUL_VAL_ 2564485390 AC_CLU_PCM R 9744-9744;
+SG_MUL_VAL_ 2564485390 AIRGAS_RAT_PCM R 9745-9745;
+SG_MUL_VAL_ 2564485390 VTEC_VALVE_CTRL_PCM R 9746-9746;
+SG_MUL_VAL_ 2564485390 CURRENT_GEAR_VAR_2 R 9746-9746;
+SG_MUL_VAL_ 2564485390 CURRENT_GEAR_VAR_3 R 9746-9746;
+SG_MUL_VAL_ 2564485390 AC_P R 9747-9747;
+SG_MUL_VAL_ 2564485390 ACTIVE_CYL_PCM R 9749-9749;
+SG_MUL_VAL_ 2564485390 ODO_PCM R 9824-9824;
+SG_MUL_VAL_ 2564485390 RUNTM_PCM R 9824-9824;
+SG_MUL_VAL_ 2564485390 FUELAIR_CAR_PCM R 9825-9825;
+SG_MUL_VAL_ 2564485390 KNOCK_CTRL_PCM R 9826-9826;
+SG_MUL_VAL_ 2564485390 VTC_DUTY_PCM R 9826-9826;
+SG_MUL_VAL_ 2564485390 MIS_CNT_1_VAR_3_PCM R 9827-9827;
+SG_MUL_VAL_ 2564485390 MIS_CNT_2_VAR_3_PCM R 9827-9827;
+SG_MUL_VAL_ 2564485390 MIS_CNT_3_VAR_3_PCM R 9827-9827;
+SG_MUL_VAL_ 2564485390 MIS_CNT_4_VAR_3_PCM R 9827-9827;
+SG_MUL_VAL_ 2564485390 MIS_CNT_5_VAR_3_PCM R 9827-9827;
+SG_MUL_VAL_ 2564485390 MIS_CNT_6_VAR_3_PCM R 9827-9827;
+SG_MUL_VAL_ 2564485390 MIS_1_PCM R 9827-9827;
+SG_MUL_VAL_ 2564485390 MIS_2_PCM R 9827-9827;
+SG_MUL_VAL_ 2564485390 MIS_3_PCM R 9827-9827;
+SG_MUL_VAL_ 2564485390 MIS_4_PCM R 9827-9827;
+SG_MUL_VAL_ 2564485390 MIS_5_PCM R 9827-9827;
+SG_MUL_VAL_ 2564485390 MIS_6_PCM R 9827-9827;
+SG_MUL_VAL_ 2564485390 EOT_VAR_3_PCM R 9830-9830;
+SG_MUL_VAL_ 2564485390 EOT_VAR_4_PCM R 9830-9830;
+SG_MUL_VAL_ 2564485390 MIS_CNT_1_VAR_1_PCM R 9836-9836;
+SG_MUL_VAL_ 2564485390 MIS_CNT_2_VAR_1_PCM R 9836-9836;
+SG_MUL_VAL_ 2564485390 MIS_CNT_3_VAR_1_PCM R 9836-9836;
+SG_MUL_VAL_ 2564485390 MIS_CNT_4_VAR_1_PCM R 9836-9836;
+SG_MUL_VAL_ 2564485390 MIS_CNT_5_VAR_1_PCM R 9836-9836;
+SG_MUL_VAL_ 2564485390 MIS_CNT_6_VAR_1_PCM R 9836-9836;
+SG_MUL_VAL_ 2564485390 AIR_FUEL_MIXTURE R 9837-9837;
+SG_MUL_VAL_ 2564485392 R S 98-98;
+SG_MUL_VAL_ 2564485392 GENERATOR R 9744-9744;
+SG_MUL_VAL_ 2564485392 AC_CLUTCH R 9744-9744;
+SG_MUL_VAL_ 2564485392 AIRGAS_RATIO R 9745-9745;
+SG_MUL_VAL_ 2564485392 VTEC_PSW R 9746-9746;
+SG_MUL_VAL_ 2564485392 VTEC_SOL R 9746-9746;
+SG_MUL_VAL_ 2564485392 ACTIVE_CYL R 9749-9749;
+SG_MUL_VAL_ 2564485392 ODO R 9824-9824;
+SG_MUL_VAL_ 2564485392 RUNTM R 9824-9824;
+SG_MUL_VAL_ 2564485392 FUELAIR_CAR R 9825-9825;
+SG_MUL_VAL_ 2564485392 KNOCK_CONTROL R 9826-9826;
+SG_MUL_VAL_ 2564485392 VTC_DUTY R 9826-9826;
+SG_MUL_VAL_ 2564485392 MIS_1 R 9827-9827;
+SG_MUL_VAL_ 2564485392 MIS_2 R 9827-9827;
+SG_MUL_VAL_ 2564485392 MIS_3 R 9827-9827;
+SG_MUL_VAL_ 2564485392 MIS_4 R 9827-9827;
+SG_MUL_VAL_ 2564485392 MIS_5 R 9827-9827;
+SG_MUL_VAL_ 2564485392 MIS_6 R 9827-9827;
+SG_MUL_VAL_ 2564485392 DRIVE_TM R 9829-9829;
+SG_MUL_VAL_ 2564485392 BAT_SNS_V R 9857-9857;
+SG_MUL_VAL_ 2564485392 FUEL_PRESSURE_PF R 9870-9870;
+SG_MUL_VAL_ 2564485392 FUEL_PRESSURE_DI R 9870-9870;
+SG_MUL_VAL_ 2564485406 R S 98-98;
+SG_MUL_VAL_ 2564485406 ATF_T_DA1E R 12419-12419;
+SG_MUL_VAL_ 2564485406 GEAR R 12422-12422;
+SG_MUL_VAL_ 2564485414 R S 98-98;
+SG_MUL_VAL_ 2564485414 TP_FR R 24577-24577;
+SG_MUL_VAL_ 2564485414 TP_FL R 24577-24577;
+SG_MUL_VAL_ 2564485414 TP_RR R 24577-24577;
+SG_MUL_VAL_ 2564485414 TP_RL R 24577-24577;
+SG_MUL_VAL_ 2564485414 TT_FR R 24577-24577;
+SG_MUL_VAL_ 2564485414 TT_FL R 24577-24577;
+SG_MUL_VAL_ 2564485414 TT_RR R 24577-24577;
+SG_MUL_VAL_ 2564485414 TT_RL R 24577-24577;
+SG_MUL_VAL_ 2564485416 R S 98-98;
+SG_MUL_VAL_ 2564485416 BRK_SW R 16388-16388;
+SG_MUL_VAL_ 2564485416 BRK_P R 16389-16389;
+SG_MUL_VAL_ 2564485472 R S 98-98;
+SG_MUL_VAL_ 2564485472 ODO_V3 R 28706-28706;
+SG_MUL_VAL_ 2564485472 AAT_C R 28712-28712;
+SG_MUL_VAL_ 2564485472 FLV R 28713-28713;
+SG_MUL_VAL_ 2564485472 RANGE R 28714-28714;

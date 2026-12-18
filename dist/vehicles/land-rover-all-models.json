@@ -1,0 +1,11 @@
+{
+"key":"land-rover-all-models",
+"make":"Land Rover",
+"model":"(all models)",
+"years":[],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/land-rover-all-models/land-rover-all-models-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/land-rover-all-models/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":17,"requests":217,"signals":208,"signals_obd2":52,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Land-Rover","commit":"8aea5250852dbdeccdafd914354a733a5f01fb63","license":"CC-BY-SA-4.0"}]
+}

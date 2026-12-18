@@ -1,0 +1,117 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1992 BMS_7C8: 9 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_CURRENT m45317 : 31|16@0+ (0.1,-3276.8) [-3276.8|3276.7] "A" Vector__XXX
+ SG_ HVBAT_TEMP_MAX m45328 : 31|16@0+ (0.1,0) [0|6553.5] "degC" Vector__XXX
+ SG_ HVBAT_TEMP_MIN m45328 : 47|16@0+ (0.1,0) [0|6553.5] "degC" Vector__XXX
+ SG_ HVBAT_TEMP_AVG m45328 : 63|16@0+ (0.1,0) [0|6553.5] "degC" Vector__XXX
+ SG_ HVBAT_VOLTAGE m45342 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ HVBAT_SOC m53527 : 31|16@0+ (0.1,0) [0|6553.5] "%" Vector__XXX
+
+BO_ 2027 UDS_VCU_7EB: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_SOC_VCU m57346 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ HVBAT_SOH m57347 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ HVAC_TEMP m57360 : 31|16@0+ (0.1,0) [0|6553.5] "degC" Vector__XXX
+ SG_ IGNITION_STATE m57365 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HV_ACTIVE_STATE m57368 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ AMBIENT_TEMP m57381 : 31|16@0+ (0.1,0) [0|6553.5] "degC" Vector__XXX
+
+
+CM_ "UDS DBC for Maxus T90 EV. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3 (MIT).";
+CM_ BO_ 1992 "UDS responses from BMS (request ID 748). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1992 HVBAT_CURRENT "HV battery current, negative = charging. Request 748 22 B105.";
+CM_ SG_ 1992 HVBAT_TEMP_MAX "Highest cell temperature. Request 748 22 B110.";
+CM_ SG_ 1992 HVBAT_TEMP_MIN "Lowest cell temperature. Request 748 22 B110.";
+CM_ SG_ 1992 HVBAT_TEMP_AVG "Average cell temperature. Request 748 22 B110.";
+CM_ SG_ 1992 HVBAT_VOLTAGE "HV battery voltage. Request 748 22 B11E.";
+CM_ SG_ 1992 HVBAT_SOC "HV battery state of charge (BMS). Request 748 22 D117.";
+CM_ BO_ 2027 "UDS responses from VCU (request ID 7E3). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2027 HVBAT_SOC_VCU "HV battery state of charge (VCU, integer). Request 7E3 22 E002.";
+CM_ SG_ 2027 HVBAT_SOH "HV battery state of health. Request 7E3 22 E003.";
+CM_ SG_ 2027 HVAC_TEMP "HVAC / coolant temperature. Request 7E3 22 E010.";
+CM_ SG_ 2027 IGNITION_STATE "Ignition state. Request 7E3 22 E015.";
+CM_ SG_ 2027 HV_ACTIVE_STATE "HV active state (2 = charging or driving, 0 = inactive). Request 7E3 22 E018.";
+CM_ SG_ 2027 AMBIENT_TEMP "Ambient temperature. Request 7E3 22 E025.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3";
+BA_ "SignalIgnore" SG_ 1992 R 1;
+BA_ "SignalIgnore" SG_ 1992 S 1;
+BA_ "VFrameFormat" BO_ 1992 0;
+BA_ "TransportProtocolType" BO_ 1992 "ISOTP";
+BA_ "SignalIgnore" SG_ 2027 R 1;
+BA_ "SignalIgnore" SG_ 2027 S 1;
+BA_ "VFrameFormat" BO_ 2027 0;
+BA_ "TransportProtocolType" BO_ 2027 "ISOTP";
+VAL_ 2027 IGNITION_STATE 0 "Off" 3 "On" ;
+SG_MUL_VAL_ 1992 R S 98-98;
+SG_MUL_VAL_ 1992 HVBAT_CURRENT R 45317-45317;
+SG_MUL_VAL_ 1992 HVBAT_TEMP_MAX R 45328-45328;
+SG_MUL_VAL_ 1992 HVBAT_TEMP_MIN R 45328-45328;
+SG_MUL_VAL_ 1992 HVBAT_TEMP_AVG R 45328-45328;
+SG_MUL_VAL_ 1992 HVBAT_VOLTAGE R 45342-45342;
+SG_MUL_VAL_ 1992 HVBAT_SOC R 53527-53527;
+SG_MUL_VAL_ 2027 R S 98-98;
+SG_MUL_VAL_ 2027 HVBAT_SOC_VCU R 57346-57346;
+SG_MUL_VAL_ 2027 HVBAT_SOH R 57347-57347;
+SG_MUL_VAL_ 2027 HVAC_TEMP R 57360-57360;
+SG_MUL_VAL_ 2027 IGNITION_STATE R 57365-57365;
+SG_MUL_VAL_ 2027 HV_ACTIVE_STATE R 57368-57368;
+SG_MUL_VAL_ 2027 AMBIENT_TEMP R 57381-57381;

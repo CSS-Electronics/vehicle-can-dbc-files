@@ -1,0 +1,664 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1864 ECU_748: 23 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CRUZ_AWD_CALC_CMD_TQ m417 : 71|16@0- (0.125,0) [-4096|4095.875] "Nm" Vector__XXX
+ SG_ CRUZ_AWD_PMP_PWM_DUTY m417 : 87|16@0- (0.1,0) [-3276.8|3276.7] "%" Vector__XXX
+ SG_ CRUZ_AWD_MAX_CLU_STRESS m417 : 119|16@0+ (0.0019531,0) [0|127.9964085] "%" Vector__XXX
+ SG_ CRUZ_AWD_PMP_CURRENT m417 : 143|16@0- (0.0078125,0) [-256|255.9921875] "A" Vector__XXX
+ SG_ CRUZ_AWD_CLU_ACT_TQ m417 : 159|16@0- (0.125,0) [-4096|4095.875] "Nm" Vector__XXX
+ SG_ CRUZ_AWD_CLU_ACT_P m417 : 175|16@0- (0.001953,0) [-63.995904|63.993951] "bar" Vector__XXX
+ SG_ CRUZ_AWD_CALC_CLU_POWER m419 : 87|16@0+ (0.0039062,0) [0|255.992817] "kWh" Vector__XXX
+ SG_ CRUZ_AWD_CALC_ENG_POWER m419 : 103|16@0+ (0.0009766,0) [0|64.001481] "kWh" Vector__XXX
+
+BO_ 1912 ECU_778: 11 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CRUZ_TRUNK m48131 : 63|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_DOOR_FL m48131 : 61|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_DOOR_FR m48131 : 60|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_HANDBRAKE m48131 : 59|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_DOOR_RR m48131 : 58|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_DOOR_RL m48131 : 56|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_BELT_PASS m48131 : 66|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_BELT_DRIV m48131 : 65|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_HOOD m48131 : 64|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_DEFOG_SW m48131 : 81|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_GEAR_R m48132 : 60|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_LOCK_FL m48132 : 59|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_LOCK_FR m48132 : 58|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_BELT_RM m48132 : 75|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_BELT_RL m48132 : 74|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_BELT_RR m48132 : 73|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_HAZARD_SW m48133 : 63|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRUZ_HL_SW m48133 : 79|8@0+ (1,0) [1|1] "" Vector__XXX
+ SG_ CRUZ_BRAKE_LIGHT m48134 : 63|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRUZ_DEFOG_LIGHT m48135 : 64|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_TURN_R m48136 : 58|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_TURN_L m48136 : 57|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_HL_HIGH m48137 : 72|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_HL_LOW m48137 : 80|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_LIGHTS_CODE m48144 : 63|4@0+ (1,0) [0|15] "" Vector__XXX
+
+BO_ 1960 BodyControl_7A8: 46 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CRUZ_BRAKE_SW m45064 : 76|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_PARKING_SENS_REAR m45065 : 63|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRUZ_PARKING_SENS_REAR_CENTER m45065 : 71|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRUZ_HEATED_WHEEL m45068 : 61|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_HEATED_WHEEL_ALT m45068 : 69|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_TID_1 m49154 : 63|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ CRUZ_TID_2 m49154 : 95|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ CRUZ_TID_3 m49154 : 127|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ CRUZ_TID_4 m49154 : 159|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ CRUZ_TP_FL m49163 : 63|8@0+ (0.2,0) [0.2|51] "psi" Vector__XXX
+ SG_ CRUZ_TT_FL m49163 : 71|8@0+ (1,-50) [-49|204] "degC" Vector__XXX
+ SG_ CRUZ_TW_FL m49163 : 87|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRUZ_TP_FR m49163 : 103|8@0+ (0.2,0) [0.2|51] "psi" Vector__XXX
+ SG_ CRUZ_TT_FR m49163 : 111|8@0+ (1,-50) [-49|204] "degC" Vector__XXX
+ SG_ CRUZ_TW_FR m49163 : 127|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRUZ_TP_RL m49163 : 143|8@0+ (0.2,0) [0.2|51] "psi" Vector__XXX
+ SG_ CRUZ_TT_RL m49163 : 151|8@0+ (1,-50) [-49|204] "degC" Vector__XXX
+ SG_ CRUZ_TW_RL m49163 : 167|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRUZ_TP_RR m49163 : 183|8@0+ (0.2,0) [0.2|51] "psi" Vector__XXX
+ SG_ CRUZ_TT_RR m49163 : 191|8@0+ (1,-50) [-49|204] "degC" Vector__XXX
+ SG_ CRUZ_TW_RR m49163 : 207|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRUZ_TB_FL m49163 : 79|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRUZ_TB_FR m49163 : 119|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRUZ_TB_RL m49163 : 159|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRUZ_TB_RR m49163 : 199|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRUZ_SENS_1_ODO_EVT_1 m49164 : 303|24@0+ (0.1,0) [0|1677721.4] "km" Vector__XXX
+ SG_ CRUZ_SENS_1_ODO_EVT_2 m49164 : 327|24@0+ (0.1,0) [0|1677721.4] "km" Vector__XXX
+ SG_ CRUZ_SENS_1_ODO_EVT_3 m49164 : 351|24@0+ (0.1,0) [0|1677721.4] "km" Vector__XXX
+ SG_ CRUZ_SENS_2_ODO_EVT_1 m49165 : 303|24@0+ (0.1,0) [0|1677721.4] "km" Vector__XXX
+ SG_ CRUZ_SENS_2_ODO_EVT_2 m49165 : 327|24@0+ (0.1,0) [0|1677721.4] "km" Vector__XXX
+ SG_ CRUZ_SENS_2_ODO_EVT_3 m49165 : 351|24@0+ (0.1,0) [0|1677721.4] "km" Vector__XXX
+ SG_ CRUZ_SENS_3_ODO_EVT_1 m49166 : 303|24@0+ (0.1,0) [0|1677721.4] "km" Vector__XXX
+ SG_ CRUZ_SENS_3_ODO_EVT_2 m49166 : 327|24@0+ (0.1,0) [0|1677721.4] "km" Vector__XXX
+ SG_ CRUZ_SENS_3_ODO_EVT_3 m49166 : 351|24@0+ (0.1,0) [0|1677721.4] "km" Vector__XXX
+ SG_ CRUZ_SENS_4_ODO_EVT_1 m49167 : 303|24@0+ (0.1,0) [0|1677721.4] "km" Vector__XXX
+ SG_ CRUZ_SENS_4_ODO_EVT_2 m49167 : 327|24@0+ (0.1,0) [0|1677721.4] "km" Vector__XXX
+ SG_ CRUZ_SENS_4_ODO_EVT_3 m49167 : 351|24@0+ (0.1,0) [0|1677721.4] "km" Vector__XXX
+
+BO_ 1979 ECU_7BB: 33 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CRUZ_VSS m256 : 263|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+
+BO_ 1998 ECU_7CE: 15 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CRUZ_FLI_VOL m45058 : 63|8@0+ (0.5,0) [0|127] "L" Vector__XXX
+ SG_ CRUZ_CLUSTER_VOLTAGE m45058 : 71|8@0+ (0.078125,0) [0|19.921875] "V" Vector__XXX
+ SG_ CRUZ_ODO_KM m45058 : 79|24@0+ (1,0) [1|16777215] "km" Vector__XXX
+ SG_ CRUZ_ODO_MI m45058 : 103|24@0+ (1,0) [1|16777215] "mi" Vector__XXX
+
+BO_ 2009 ECU_7D9: 18 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ FL_WHEEL_VSS m49409 : 119|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ FR_WHEEL_VSS m49409 : 127|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ RL_WHEEL_VSS m49409 : 135|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ RR_WHEEL_VSS m49409 : 143|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+
+BO_ 2012 ECU_7DC: 15 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CRUZ_MDPS_MOTOR_CURRENT m257 : 119|8@0- (1,0) [-128|127] "A" Vector__XXX
+
+BO_ 2024 UDS_Engine_7E8: 56 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CRUZ_BATTERY_V m57345 : 63|8@0+ (0.0681176470588,0) [0.068117647|17.37] "V" Vector__XXX
+ SG_ CRUZ_BATTERY_V_AFTER_IGNITION m57345 : 71|8@0+ (0.0681176470588,0) [0.068117647|17.37] "V" Vector__XXX
+ SG_ CRUZ_BATTERY_SOC m57345 : 79|8@0+ (1,0) [0|254] "%" Vector__XXX
+ SG_ CRUZ_EIT m57345 : 295|8@0+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+ SG_ CRUZ_EOT m57345 : 303|8@0+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+ SG_ CRUZ_INJ_DUR_1 m57346 : 200|16@1+ (0.000819202097157,0) [0|53.686409437] "ms" Vector__XXX
+ SG_ CRUZ_INJ_DUR_2 m57346 : 216|16@1+ (0.000819202097157,0) [0|53.686409437] "ms" Vector__XXX
+ SG_ CRUZ_INJ_DUR_3 m57346 : 232|16@1+ (0.000819202097157,0) [0|53.686409437] "ms" Vector__XXX
+ SG_ CRUZ_INJ_DUR_4 m57346 : 248|16@1+ (0.000819202097157,0) [0|53.686409437] "ms" Vector__XXX
+ SG_ CRUZ_BOOST_P_UP m57347 : 304|16@1+ (0.078,0) [0|5111.73] "" Vector__XXX
+ SG_ CRUZ_BOOST_P_UP_DES m57347 : 336|16@1+ (0.078,0) [0|5111.73] "" Vector__XXX
+ SG_ CRUZ_FUEL_CUT_7E0 m57348 : 95|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRUZ_WIDE_OPEN_THROTTLE m57348 : 103|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRUZ_KNOCK_DETECTED_7E0 m57348 : 199|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRUZ_GDI_IT_A1 m57349 : 248|16@1+ (0.1,0) [0|6553.5] "ms" Vector__XXX
+ SG_ CRUZ_GDI_IT_A2 m57349 : 264|16@1+ (0.1,0) [0|6553.5] "ms" Vector__XXX
+ SG_ CRUZ_GDI_IT_A3 m57349 : 280|16@1+ (0.1,0) [0|6553.5] "ms" Vector__XXX
+ SG_ CRUZ_GDI_IT_A4 m57349 : 296|16@1+ (0.1,0) [0|6553.5] "ms" Vector__XXX
+ SG_ CRUZ_GDI_IT_B1 m57349 : 376|16@1+ (0.1,0) [0|6553.5] "ms" Vector__XXX
+ SG_ CRUZ_GDI_IT_B2 m57349 : 392|16@1+ (0.1,0) [0|6553.5] "ms" Vector__XXX
+ SG_ CRUZ_GDI_IT_B3 m57349 : 408|16@1+ (0.1,0) [0|6553.5] "ms" Vector__XXX
+ SG_ CRUZ_GDI_IT_B4 m57349 : 424|16@1+ (0.1,0) [0|6553.5] "ms" Vector__XXX
+ SG_ FUEL_RAIL_LOW_P m57350 : 376|16@1+ (0.1,0) [0|6553.5] "kPa" Vector__XXX
+ SG_ CRUZ_FLI_INPUT m57351 : 136|16@1+ (0.1,0) [0|6553.5] "L" Vector__XXX
+ SG_ CRUZ_INJ_CORR_FACTOR_1 m57351 : 232|16@1+ (3.05180437934e-05,0) [0|2] "" Vector__XXX
+ SG_ CRUZ_INJ_CORR_FACTOR_2 m57351 : 248|16@1+ (3.05180437934e-05,0) [0|2] "" Vector__XXX
+ SG_ CRUZ_INJ_CORR_FACTOR_3 m57351 : 264|16@1+ (3.05180437934e-05,0) [0|2] "" Vector__XXX
+ SG_ CRUZ_INJ_CORR_FACTOR_4 m57351 : 280|16@1+ (3.05180437934e-05,0) [0|2] "" Vector__XXX
+ SG_ CRUZ_GPF_INLET_T_SENS_RAW_V m57353 : 280|16@1+ (0.00488281071183,0) [0|319.995] "V" Vector__XXX
+ SG_ CRUZ_GPF_OUTLET_T_SENS_V m57353 : 296|16@1+ (0.00488281071183,0) [0|319.995] "V" Vector__XXX
+ SG_ CRUZ_EXH_GAS_T_BEFORE_GPF_1 m57353 : 312|16@1+ (0.096,0) [0|6291.36] "degC" Vector__XXX
+ SG_ CRUZ_EXH_GAS_T_BEFORE_GPF_2 m57353 : 328|16@1+ (0.096,0) [0|6291.36] "degC" Vector__XXX
+ SG_ CRUZ_GPF_CHG_ST m57353 : 351|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRUZ_ODO_LAST_GPF_REGEN m57353 : 352|32@1+ (0.001,0) [0|4294967.295] "km" Vector__XXX
+ SG_ CRUZ_DIST_SINCE_GPF_REGEN m57353 : 384|32@1+ (0.001,0) [0|4294967.295] "km" Vector__XXX
+ SG_ CRUZ_COVERAGE_DRIVEN m57353 : 416|32@1+ (0.001,0) [0|4294967.295] "km" Vector__XXX
+ SG_ ENG_RUNNING_TIME_TOT m57358 : 104|16@1+ (6,0) [0|393210] "min" Vector__XXX
+ SG_ CRUZ_MAF_RATE m57360 : 239|8@0+ (0.04239,0) [0|10.80945] "" Vector__XXX
+ SG_ CRUZ_CALC_OIL_T m57361 : 335|8@0+ (1,-40) [-39|215] "degC" Vector__XXX
+ SG_ CRUZ_BRAKE_BOOSTER_P m57363 : 72|16@1- (0.04,0) [-1310.72|1310.68] "" Vector__XXX
+ SG_ CRUZ_CLT_FAN_PWM m57364 : 119|16@0+ (0.001521,0) [0|99.678735] "%" Vector__XXX
+ SG_ CRUZ_AC_P m57364 : 143|8@0+ (13.79,0) [0|3516.45] "kPa" Vector__XXX
+ SG_ CRUZ_OVERHEAT_PROTECTION m57364 : 155|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CRUZ_MIS_1_7E0 m57373 : 56|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CRUZ_MIS_2_7E0 m57373 : 72|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CRUZ_MIS_3_7E0 m57373 : 88|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CRUZ_MIS_4_7E0 m57373 : 104|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CRUZ_MIS_HARMFUL_CAT_1 m57373 : 184|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CRUZ_MIS_HARMFUL_CAT_2 m57373 : 200|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CRUZ_MIS_HARMFUL_CAT_3 m57373 : 216|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CRUZ_MIS_HARMFUL_CAT_4 m57373 : 232|16@1+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CRUZ_INT_CAM_POS m57376 : 96|16@1- (0.0078125,0) [-256|255.9921875] "deg" Vector__XXX
+ SG_ CRUZ_EXH_CAM_POS m57376 : 112|16@1- (0.0078125,0) [-256|255.9921875] "deg" Vector__XXX
+ SG_ CRUZ_TB_PRES m57377 : 87|16@0+ (0.008291,0) [0|543.350685] "kPa" Vector__XXX
+ SG_ CRUZ_WG_V m57377 : 423|16@0+ (0.000152588,0) [0|9.99985458] "V" Vector__XXX
+ SG_ CRUZ_WG_DUTY m57377 : 439|16@0+ (0.00305176,0) [0|199.9970916] "%" Vector__XXX
+ SG_ CRUZ_FUEL_P_ACT m57379 : 56|16@1+ (5.3067,0) [0|347774.5845] "" Vector__XXX
+ SG_ CRUZ_FUEL_P_SET_POINT_7E0 m57379 : 72|16@1+ (5.3067,0) [0|347774.5845] "" Vector__XXX
+ SG_ CRUZ_FUEL_P_SET_POINT_DEV m57379 : 104|16@1- (5.3066,0) [-173886.6688|173881.3622] "" Vector__XXX
+ SG_ CRUZ_INJ_IMPULSE_1_CYL_1 m57379 : 224|16@1+ (0.004,0) [0|262.14] "ms" Vector__XXX
+ SG_ CRUZ_INJ_IMPULSE_1_CYL_2 m57379 : 240|16@1+ (0.004,0) [0|262.14] "ms" Vector__XXX
+ SG_ CRUZ_INJ_IMPULSE_1_CYL_3 m57379 : 256|16@1+ (0.004,0) [0|262.14] "ms" Vector__XXX
+ SG_ CRUZ_INJ_IMPULSE_1_CYL_4 m57379 : 272|16@1+ (0.004,0) [0|262.14] "ms" Vector__XXX
+ SG_ CRUZ_INJ_IMPULSE_2_CYL_1 m57379 : 288|16@1+ (0.004,0) [0|262.14] "ms" Vector__XXX
+ SG_ CRUZ_INJ_IMPULSE_2_CYL_2 m57379 : 304|16@1+ (0.004,0) [0|262.14] "ms" Vector__XXX
+ SG_ CRUZ_INJ_IMPULSE_2_CYL_3 m57379 : 320|16@1+ (0.004,0) [0|262.14] "ms" Vector__XXX
+ SG_ CRUZ_INJ_IMPULSE_2_CYL_4 m57379 : 336|16@1+ (0.004,0) [0|262.14] "ms" Vector__XXX
+ SG_ CRUZ_INJ_IMPULSE_3_CYL_1 m57379 : 352|16@1+ (0.04,0) [0|2621.4] "ms" Vector__XXX
+ SG_ CRUZ_INJ_IMPULSE_3_CYL_2 m57379 : 368|16@1+ (0.04,0) [0|2621.4] "ms" Vector__XXX
+ SG_ CRUZ_INJ_IMPULSE_3_CYL_3 m57379 : 384|16@1+ (0.04,0) [0|2621.4] "ms" Vector__XXX
+ SG_ CRUZ_INJ_IMPULSE_3_CYL_4 m57379 : 400|16@1+ (0.04,0) [0|2621.4] "ms" Vector__XXX
+ SG_ CRUZ_CYCLE_FUEL_CONS m57379 : 447|8@0+ (0.08478,0) [0|21.6189] "" Vector__XXX
+
+BO_ 2025 UDS_Transmission_7E9: 26 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CRUZ_RPM_7E1 m416 : 63|16@0+ (0.25,0) [0|16383.75] "rpm" Vector__XXX
+ SG_ CRUZ_VSS_7E1 m416 : 79|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ CRUZ_REL_APP m416 : 95|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ CRUZ_TURBINE_SPEED_7E1 m416 : 103|16@0+ (0.25,0) [0|16383.75] "rpm" Vector__XXX
+ SG_ CRUZ_OUTPUT_SPEED_7E1 m416 : 119|16@0+ (0.25,0) [0|16383.75] "rpm" Vector__XXX
+ SG_ CRUZ_ATF_T_7E1 m416 : 135|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CRUZ_TORQUE_CONVERTER_SLIP_7E1 m416 : 159|16@0+ (0.25,-512) [-512|15871.75] "rpm" Vector__XXX
+ SG_ CRUZ_CURRENT_GEAR_7E1 m416 : 199|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRUZ_COMMANDED_GEAR_7E1 m416 : 207|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CRUZ_GEAR m416 : 191|8@0+ (1,0) [0|255] "" Vector__XXX
+
+
+CM_ "UDS DBC for Hyundai Santa Cruz. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Hyundai-Santa-Cruz (CC BY-SA 4.0).";
+CM_ BO_ 1864 "UDS responses from ECU (request ID 740). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1864 CRUZ_AWD_CALC_CMD_TQ "4WD calculated, commanded torque. Request 740 22 01A1.";
+CM_ SG_ 1864 CRUZ_AWD_PMP_PWM_DUTY "4WD pump PWM duty. Request 740 22 01A1.";
+CM_ SG_ 1864 CRUZ_AWD_MAX_CLU_STRESS "4WD max clutch stress. Request 740 22 01A1.";
+CM_ SG_ 1864 CRUZ_AWD_PMP_CURRENT "4WD pump current. Request 740 22 01A1.";
+CM_ SG_ 1864 CRUZ_AWD_CLU_ACT_TQ "4WD clutch, actual torque. Request 740 22 01A1.";
+CM_ SG_ 1864 CRUZ_AWD_CLU_ACT_P "4WD clutch, actual pressure. Request 740 22 01A1.";
+CM_ SG_ 1864 CRUZ_AWD_CALC_CLU_POWER "4WD calculated clutch power. Request 740 22 01A3.";
+CM_ SG_ 1864 CRUZ_AWD_CALC_ENG_POWER "4WD calculated engine power. Request 740 22 01A3.";
+CM_ BO_ 1912 "UDS responses from ECU (request ID 770). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1912 CRUZ_TRUNK "Trunk open?. Request 770 22 BC03.";
+CM_ SG_ 1912 CRUZ_DOOR_FL "Front left door open?. Request 770 22 BC03.";
+CM_ SG_ 1912 CRUZ_DOOR_FR "Front right door open?. Request 770 22 BC03.";
+CM_ SG_ 1912 CRUZ_HANDBRAKE "Handbrake engaged?. Request 770 22 BC03.";
+CM_ SG_ 1912 CRUZ_DOOR_RR "Rear right door open?. Request 770 22 BC03.";
+CM_ SG_ 1912 CRUZ_DOOR_RL "Rear left door open?. Request 770 22 BC03.";
+CM_ SG_ 1912 CRUZ_BELT_PASS "Passenger seatbelt latched?. Request 770 22 BC03.";
+CM_ SG_ 1912 CRUZ_BELT_DRIV "Driver seatbelt latched?. Request 770 22 BC03.";
+CM_ SG_ 1912 CRUZ_HOOD "Hood latched?. Request 770 22 BC03.";
+CM_ SG_ 1912 CRUZ_DEFOG_SW "Defogging?. Request 770 22 BC03.";
+CM_ SG_ 1912 CRUZ_GEAR_R "Reverse gear selected. Request 770 22 BC04.";
+CM_ SG_ 1912 CRUZ_LOCK_FL "Front left door locked?. Request 770 22 BC04.";
+CM_ SG_ 1912 CRUZ_LOCK_FR "Front right door locked?. Request 770 22 BC04.";
+CM_ SG_ 1912 CRUZ_BELT_RM "Rear middle seatbelt latched?. Request 770 22 BC04.";
+CM_ SG_ 1912 CRUZ_BELT_RL "Rear left seatbelt latched?. Request 770 22 BC04.";
+CM_ SG_ 1912 CRUZ_BELT_RR "Rear right seatbelt latched?. Request 770 22 BC04.";
+CM_ SG_ 1912 CRUZ_HAZARD_SW "Hazard switch. Request 770 22 BC05.";
+CM_ SG_ 1912 CRUZ_HL_SW "Headlight switch. Request 770 22 BC05.";
+CM_ SG_ 1912 CRUZ_BRAKE_LIGHT "Brake light. Request 770 22 BC06.";
+CM_ SG_ 1912 CRUZ_DEFOG_LIGHT "Defog light. Request 770 22 BC07.";
+CM_ SG_ 1912 CRUZ_TURN_R "Right turn signal on?. Request 770 22 BC08.";
+CM_ SG_ 1912 CRUZ_TURN_L "Left turn signal on?. Request 770 22 BC08.";
+CM_ SG_ 1912 CRUZ_HL_HIGH "Headlight high beam. Request 770 22 BC09.";
+CM_ SG_ 1912 CRUZ_HL_LOW "Headlight low beam. Request 770 22 BC09.";
+CM_ SG_ 1912 CRUZ_LIGHTS_CODE "Exterior lights state code. Request 770 22 BC10.";
+CM_ BO_ 1960 "UDS responses from BodyControl (request ID 7A0). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1960 CRUZ_BRAKE_SW "Brake switch. Request 7A0 22 B008.";
+CM_ SG_ 1960 CRUZ_PARKING_SENS_REAR "Parking sensor rear center left level. Request 7A0 22 B009.";
+CM_ SG_ 1960 CRUZ_PARKING_SENS_REAR_CENTER "Parking sensor rear center right level. Request 7A0 22 B009.";
+CM_ SG_ 1960 CRUZ_HEATED_WHEEL "Heated steering wheel. Request 7A0 22 B00C.";
+CM_ SG_ 1960 CRUZ_HEATED_WHEEL_ALT "Heated steering wheel, alternate bit. Request 7A0 22 B00C.";
+CM_ SG_ 1960 CRUZ_TID_1 "Tire sensor 1 ID. Request 7A0 22 C002.";
+CM_ SG_ 1960 CRUZ_TID_2 "Tire sensor 2 ID. Request 7A0 22 C002.";
+CM_ SG_ 1960 CRUZ_TID_3 "Tire sensor 3 ID. Request 7A0 22 C002.";
+CM_ SG_ 1960 CRUZ_TID_4 "Tire sensor 4 ID. Request 7A0 22 C002.";
+CM_ SG_ 1960 CRUZ_TP_FL "Front left tire pressure. Request 7A0 22 C00B.";
+CM_ SG_ 1960 CRUZ_TT_FL "Tire temperature front left. Request 7A0 22 C00B.";
+CM_ SG_ 1960 CRUZ_TW_FL "Tire alert front left. Request 7A0 22 C00B.";
+CM_ SG_ 1960 CRUZ_TP_FR "Front right tire pressure. Request 7A0 22 C00B.";
+CM_ SG_ 1960 CRUZ_TT_FR "Tire temperature front right. Request 7A0 22 C00B.";
+CM_ SG_ 1960 CRUZ_TW_FR "Tire alert front right. Request 7A0 22 C00B.";
+CM_ SG_ 1960 CRUZ_TP_RL "Rear left tire pressure. Request 7A0 22 C00B.";
+CM_ SG_ 1960 CRUZ_TT_RL "Tire temperature rear left. Request 7A0 22 C00B.";
+CM_ SG_ 1960 CRUZ_TW_RL "Tire alert rear left. Request 7A0 22 C00B.";
+CM_ SG_ 1960 CRUZ_TP_RR "Rear right tire pressure. Request 7A0 22 C00B.";
+CM_ SG_ 1960 CRUZ_TT_RR "Tire temperature rear right. Request 7A0 22 C00B.";
+CM_ SG_ 1960 CRUZ_TW_RR "Tire alert rear right. Request 7A0 22 C00B.";
+CM_ SG_ 1960 CRUZ_TB_FL "Tire battery front left. Request 7A0 22 C00B.";
+CM_ SG_ 1960 CRUZ_TB_FR "Tire battery front right. Request 7A0 22 C00B.";
+CM_ SG_ 1960 CRUZ_TB_RL "Tire battery rear left. Request 7A0 22 C00B.";
+CM_ SG_ 1960 CRUZ_TB_RR "Tire battery rear right. Request 7A0 22 C00B.";
+CM_ SG_ 1960 CRUZ_SENS_1_ODO_EVT_1 "Sensor 1 odometer event 1. Request 7A0 22 C00C.";
+CM_ SG_ 1960 CRUZ_SENS_1_ODO_EVT_2 "Sensor 1 odometer event 2. Request 7A0 22 C00C.";
+CM_ SG_ 1960 CRUZ_SENS_1_ODO_EVT_3 "Sensor 1 odometer event 3. Request 7A0 22 C00C.";
+CM_ SG_ 1960 CRUZ_SENS_2_ODO_EVT_1 "Sensor 2 odometer event 1. Request 7A0 22 C00D.";
+CM_ SG_ 1960 CRUZ_SENS_2_ODO_EVT_2 "Sensor 2 odometer event 2. Request 7A0 22 C00D.";
+CM_ SG_ 1960 CRUZ_SENS_2_ODO_EVT_3 "Sensor 2 odometer event 3. Request 7A0 22 C00D.";
+CM_ SG_ 1960 CRUZ_SENS_3_ODO_EVT_1 "Sensor 3 odometer event 1. Request 7A0 22 C00E.";
+CM_ SG_ 1960 CRUZ_SENS_3_ODO_EVT_2 "Sensor 3 odometer event 2. Request 7A0 22 C00E.";
+CM_ SG_ 1960 CRUZ_SENS_3_ODO_EVT_3 "Sensor 3 odometer event 3. Request 7A0 22 C00E.";
+CM_ SG_ 1960 CRUZ_SENS_4_ODO_EVT_1 "Sensor 4 odometer event 1. Request 7A0 22 C00F.";
+CM_ SG_ 1960 CRUZ_SENS_4_ODO_EVT_2 "Sensor 4 odometer event 2. Request 7A0 22 C00F.";
+CM_ SG_ 1960 CRUZ_SENS_4_ODO_EVT_3 "Sensor 4 odometer event 3. Request 7A0 22 C00F.";
+CM_ BO_ 1979 "UDS responses from ECU (request ID 7B3). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1979 CRUZ_VSS "Vehicle speed. Request 7B3 22 0100.";
+CM_ BO_ 1998 "UDS responses from ECU (request ID 7C6). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1998 CRUZ_FLI_VOL "Fuel level, volume. Request 7C6 22 B002.";
+CM_ SG_ 1998 CRUZ_CLUSTER_VOLTAGE "Cluster voltage. Request 7C6 22 B002.";
+CM_ SG_ 1998 CRUZ_ODO_KM "Odometer, metric. Request 7C6 22 B002.";
+CM_ SG_ 1998 CRUZ_ODO_MI "Odometer, imperial. Request 7C6 22 B002.";
+CM_ BO_ 2009 "UDS responses from ECU (request ID 7D1). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 2009 FL_WHEEL_VSS "Front left wheel speed. Request 7D1 22 C101.";
+CM_ SG_ 2009 FR_WHEEL_VSS "Front right wheel speed. Request 7D1 22 C101.";
+CM_ SG_ 2009 RL_WHEEL_VSS "Rear left wheel speed. Request 7D1 22 C101.";
+CM_ SG_ 2009 RR_WHEEL_VSS "Rear right wheel speed. Request 7D1 22 C101.";
+CM_ BO_ 2012 "UDS responses from ECU (request ID 7D4). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 2012 CRUZ_MDPS_MOTOR_CURRENT "Motor-driven power steering current. Request 7D4 22 0101.";
+CM_ BO_ 2024 "UDS responses from Engine (request ID 7E0). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2024 CRUZ_BATTERY_V "Battery voltage. Request 7E0 22 E001.";
+CM_ SG_ 2024 CRUZ_BATTERY_V_AFTER_IGNITION "Battery voltage after ignition. Request 7E0 22 E001.";
+CM_ SG_ 2024 CRUZ_BATTERY_SOC "12V battery state of charge. Request 7E0 22 E001.";
+CM_ SG_ 2024 CRUZ_EIT "Intake air temperature. Request 7E0 22 E001.";
+CM_ SG_ 2024 CRUZ_EOT "Engine oil temperature. Request 7E0 22 E001.";
+CM_ SG_ 2024 CRUZ_INJ_DUR_1 "Injection duration cylinder 1. Request 7E0 22 E002.";
+CM_ SG_ 2024 CRUZ_INJ_DUR_2 "Injection duration cylinder 2. Request 7E0 22 E002.";
+CM_ SG_ 2024 CRUZ_INJ_DUR_3 "Injection duration cylinder 3. Request 7E0 22 E002.";
+CM_ SG_ 2024 CRUZ_INJ_DUR_4 "Injection duration cylinder 4. Request 7E0 22 E002.";
+CM_ SG_ 2024 CRUZ_BOOST_P_UP "Boost pressure upstream. Request 7E0 22 E003.";
+CM_ SG_ 2024 CRUZ_BOOST_P_UP_DES "Boost pressure upstream, desired. Request 7E0 22 E003.";
+CM_ SG_ 2024 CRUZ_FUEL_CUT_7E0 "Fuel cut. Request 7E0 22 E004.";
+CM_ SG_ 2024 CRUZ_WIDE_OPEN_THROTTLE "Wide open throttle. Request 7E0 22 E004.";
+CM_ SG_ 2024 CRUZ_KNOCK_DETECTED_7E0 "Knock detected. Request 7E0 22 E004.";
+CM_ SG_ 2024 CRUZ_GDI_IT_A1 "Gasoline direct injection time bank a, 1. Request 7E0 22 E005.";
+CM_ SG_ 2024 CRUZ_GDI_IT_A2 "Gasoline direct injection time bank a, 2. Request 7E0 22 E005.";
+CM_ SG_ 2024 CRUZ_GDI_IT_A3 "Gasoline direct injection time bank a, 3. Request 7E0 22 E005.";
+CM_ SG_ 2024 CRUZ_GDI_IT_A4 "Gasoline direct injection time bank a, 4. Request 7E0 22 E005.";
+CM_ SG_ 2024 CRUZ_GDI_IT_B1 "Gasoline direct injection time bank b, 1. Request 7E0 22 E005.";
+CM_ SG_ 2024 CRUZ_GDI_IT_B2 "Gasoline direct injection time bank b, 2. Request 7E0 22 E005.";
+CM_ SG_ 2024 CRUZ_GDI_IT_B3 "Gasoline direct injection time bank b, 3. Request 7E0 22 E005.";
+CM_ SG_ 2024 CRUZ_GDI_IT_B4 "Gasoline direct injection time bank b, 4. Request 7E0 22 E005.";
+CM_ SG_ 2024 FUEL_RAIL_LOW_P "Fuel rail low pressure. Request 7E0 22 E006, unverified in source.";
+CM_ SG_ 2024 CRUZ_FLI_INPUT "Fuel level input. Request 7E0 22 E007, unverified in source.";
+CM_ SG_ 2024 CRUZ_INJ_CORR_FACTOR_1 "Injector correction factor 1. Request 7E0 22 E007, unverified in source.";
+CM_ SG_ 2024 CRUZ_INJ_CORR_FACTOR_2 "Injector correction factor 2. Request 7E0 22 E007, unverified in source.";
+CM_ SG_ 2024 CRUZ_INJ_CORR_FACTOR_3 "Injector correction factor 3. Request 7E0 22 E007, unverified in source.";
+CM_ SG_ 2024 CRUZ_INJ_CORR_FACTOR_4 "Injector correction factor 4. Request 7E0 22 E007, unverified in source.";
+CM_ SG_ 2024 CRUZ_GPF_INLET_T_SENS_RAW_V "Gasoline particulate filter inlet temperature sensor raw voltage. Request 7E0 22 E009.";
+CM_ SG_ 2024 CRUZ_GPF_OUTLET_T_SENS_V "Gasoline particulate filter outlet temperature sensor raw voltage. Request 7E0 22 E009.";
+CM_ SG_ 2024 CRUZ_EXH_GAS_T_BEFORE_GPF_1 "Exhaust gas temperature before gasoline particulate filter sensor 1. Request 7E0 22 E009.";
+CM_ SG_ 2024 CRUZ_EXH_GAS_T_BEFORE_GPF_2 "Exhaust gas temperature before gasoline particulate filter sensor 2. Request 7E0 22 E009.";
+CM_ SG_ 2024 CRUZ_GPF_CHG_ST "Gasoline particulate filter charge state. Request 7E0 22 E009.";
+CM_ SG_ 2024 CRUZ_ODO_LAST_GPF_REGEN "Odometer at last gasoline particulate filter regeneration. Request 7E0 22 E009.";
+CM_ SG_ 2024 CRUZ_DIST_SINCE_GPF_REGEN "Distance since last gasoline particulate filter regeneration. Request 7E0 22 E009.";
+CM_ SG_ 2024 CRUZ_COVERAGE_DRIVEN "Coverage driven length. Request 7E0 22 E009.";
+CM_ SG_ 2024 ENG_RUNNING_TIME_TOT "Engine running time total. Request 7E0 22 E00E, unverified in source.";
+CM_ SG_ 2024 CRUZ_MAF_RATE "Mass air flow rate. Request 7E0 22 E010.";
+CM_ SG_ 2024 CRUZ_CALC_OIL_T "Calculated oil temperature. Request 7E0 22 E011, unverified in source.";
+CM_ SG_ 2024 CRUZ_BRAKE_BOOSTER_P "Brake booster pressure. Request 7E0 22 E013.";
+CM_ SG_ 2024 CRUZ_CLT_FAN_PWM "Coolant fan PWM. Request 7E0 22 E014.";
+CM_ SG_ 2024 CRUZ_AC_P "Air conditioning pressure. Request 7E0 22 E014.";
+CM_ SG_ 2024 CRUZ_OVERHEAT_PROTECTION "Overheat protection, active. Request 7E0 22 E014.";
+CM_ SG_ 2024 CRUZ_MIS_1_7E0 "Misfires, cylinder 1. Request 7E0 22 E01D.";
+CM_ SG_ 2024 CRUZ_MIS_2_7E0 "Misfires, cylinder 2. Request 7E0 22 E01D.";
+CM_ SG_ 2024 CRUZ_MIS_3_7E0 "Misfires, cylinder 3. Request 7E0 22 E01D.";
+CM_ SG_ 2024 CRUZ_MIS_4_7E0 "Misfires, cylinder 4. Request 7E0 22 E01D.";
+CM_ SG_ 2024 CRUZ_MIS_HARMFUL_CAT_1 "Misfires harmful for catalyst, cylinder 1. Request 7E0 22 E01D.";
+CM_ SG_ 2024 CRUZ_MIS_HARMFUL_CAT_2 "Misfires harmful for catalyst, cylinder 2. Request 7E0 22 E01D.";
+CM_ SG_ 2024 CRUZ_MIS_HARMFUL_CAT_3 "Misfires harmful for catalyst, cylinder 3. Request 7E0 22 E01D.";
+CM_ SG_ 2024 CRUZ_MIS_HARMFUL_CAT_4 "Misfires harmful for catalyst, cylinder 4. Request 7E0 22 E01D.";
+CM_ SG_ 2024 CRUZ_INT_CAM_POS "Intake camshaft position. Request 7E0 22 E020.";
+CM_ SG_ 2024 CRUZ_EXH_CAM_POS "Exhaust camshaft position. Request 7E0 22 E020.";
+CM_ SG_ 2024 CRUZ_TB_PRES "Turbo boost pressure. Request 7E0 22 E021.";
+CM_ SG_ 2024 CRUZ_WG_V "Waste gate voltage. Request 7E0 22 E021.";
+CM_ SG_ 2024 CRUZ_WG_DUTY "Waste gate duty. Request 7E0 22 E021.";
+CM_ SG_ 2024 CRUZ_FUEL_P_ACT "Fuel pressure, actual. Request 7E0 22 E023.";
+CM_ SG_ 2024 CRUZ_FUEL_P_SET_POINT_7E0 "Fuel pressure, set point. Request 7E0 22 E023.";
+CM_ SG_ 2024 CRUZ_FUEL_P_SET_POINT_DEV "Fuel pressure set point deviation. Request 7E0 22 E023.";
+CM_ SG_ 2024 CRUZ_INJ_IMPULSE_1_CYL_1 "Injection impulse 1, cylinder 1. Request 7E0 22 E023.";
+CM_ SG_ 2024 CRUZ_INJ_IMPULSE_1_CYL_2 "Injection impulse 1, cylinder 2. Request 7E0 22 E023.";
+CM_ SG_ 2024 CRUZ_INJ_IMPULSE_1_CYL_3 "Injection impulse 1, cylinder 3. Request 7E0 22 E023.";
+CM_ SG_ 2024 CRUZ_INJ_IMPULSE_1_CYL_4 "Injection impulse 1, cylinder 4. Request 7E0 22 E023.";
+CM_ SG_ 2024 CRUZ_INJ_IMPULSE_2_CYL_1 "Injection impulse 2, cylinder 1. Request 7E0 22 E023.";
+CM_ SG_ 2024 CRUZ_INJ_IMPULSE_2_CYL_2 "Injection impulse 2, cylinder 2. Request 7E0 22 E023.";
+CM_ SG_ 2024 CRUZ_INJ_IMPULSE_2_CYL_3 "Injection impulse 2, cylinder 3. Request 7E0 22 E023.";
+CM_ SG_ 2024 CRUZ_INJ_IMPULSE_2_CYL_4 "Injection impulse 2, cylinder 4. Request 7E0 22 E023.";
+CM_ SG_ 2024 CRUZ_INJ_IMPULSE_3_CYL_1 "Injection impulse 3, cylinder 1. Request 7E0 22 E023.";
+CM_ SG_ 2024 CRUZ_INJ_IMPULSE_3_CYL_2 "Injection impulse 3, cylinder 2. Request 7E0 22 E023.";
+CM_ SG_ 2024 CRUZ_INJ_IMPULSE_3_CYL_3 "Injection impulse 3, cylinder 3. Request 7E0 22 E023.";
+CM_ SG_ 2024 CRUZ_INJ_IMPULSE_3_CYL_4 "Injection impulse 3, cylinder 4. Request 7E0 22 E023.";
+CM_ SG_ 2024 CRUZ_CYCLE_FUEL_CONS "Cycle fuel consumption. Request 7E0 22 E023.";
+CM_ BO_ 2025 "UDS responses from Transmission (request ID 7E1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2025 CRUZ_RPM_7E1 "Engine RPM. Request 7E1 22 01A0.";
+CM_ SG_ 2025 CRUZ_VSS_7E1 "Vehicle speed. Request 7E1 22 01A0.";
+CM_ SG_ 2025 CRUZ_REL_APP "Relative accelerator pedal position. Request 7E1 22 01A0.";
+CM_ SG_ 2025 CRUZ_TURBINE_SPEED_7E1 "Turbine speed. Request 7E1 22 01A0.";
+CM_ SG_ 2025 CRUZ_OUTPUT_SPEED_7E1 "Output speed. Request 7E1 22 01A0.";
+CM_ SG_ 2025 CRUZ_ATF_T_7E1 "Automatic transmission fluid temperature. Request 7E1 22 01A0.";
+CM_ SG_ 2025 CRUZ_TORQUE_CONVERTER_SLIP_7E1 "Torque converter slip. Request 7E1 22 01A0.";
+CM_ SG_ 2025 CRUZ_CURRENT_GEAR_7E1 "Current gear. Request 7E1 22 01A0.";
+CM_ SG_ 2025 CRUZ_COMMANDED_GEAR_7E1 "Commanded gear. Request 7E1 22 01A0.";
+CM_ SG_ 2025 CRUZ_GEAR "Gear selector. Request 7E1 22 01A0.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Hyundai-Santa-Cruz";
+BA_ "SignalIgnore" SG_ 1864 R 1;
+BA_ "SignalIgnore" SG_ 1864 S 1;
+BA_ "VFrameFormat" BO_ 1864 0;
+BA_ "TransportProtocolType" BO_ 1864 "ISOTP";
+BA_ "SignalIgnore" SG_ 1912 R 1;
+BA_ "SignalIgnore" SG_ 1912 S 1;
+BA_ "VFrameFormat" BO_ 1912 0;
+BA_ "TransportProtocolType" BO_ 1912 "ISOTP";
+BA_ "SignalIgnore" SG_ 1960 R 1;
+BA_ "SignalIgnore" SG_ 1960 S 1;
+BA_ "VFrameFormat" BO_ 1960 0;
+BA_ "TransportProtocolType" BO_ 1960 "ISOTP";
+BA_ "SignalIgnore" SG_ 1979 R 1;
+BA_ "SignalIgnore" SG_ 1979 S 1;
+BA_ "VFrameFormat" BO_ 1979 0;
+BA_ "TransportProtocolType" BO_ 1979 "ISOTP";
+BA_ "SignalIgnore" SG_ 1998 R 1;
+BA_ "SignalIgnore" SG_ 1998 S 1;
+BA_ "VFrameFormat" BO_ 1998 0;
+BA_ "TransportProtocolType" BO_ 1998 "ISOTP";
+BA_ "SignalIgnore" SG_ 2009 R 1;
+BA_ "SignalIgnore" SG_ 2009 S 1;
+BA_ "VFrameFormat" BO_ 2009 0;
+BA_ "TransportProtocolType" BO_ 2009 "ISOTP";
+BA_ "SignalIgnore" SG_ 2012 R 1;
+BA_ "SignalIgnore" SG_ 2012 S 1;
+BA_ "VFrameFormat" BO_ 2012 0;
+BA_ "TransportProtocolType" BO_ 2012 "ISOTP";
+BA_ "SignalIgnore" SG_ 2024 R 1;
+BA_ "SignalIgnore" SG_ 2024 S 1;
+BA_ "VFrameFormat" BO_ 2024 0;
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+BA_ "SignalIgnore" SG_ 2025 R 1;
+BA_ "SignalIgnore" SG_ 2025 S 1;
+BA_ "VFrameFormat" BO_ 2025 0;
+BA_ "TransportProtocolType" BO_ 2025 "ISOTP";
+VAL_ 1912 CRUZ_TRUNK 0 "No" 1 "Yes" ;
+VAL_ 1912 CRUZ_DOOR_FL 0 "No" 1 "Yes" ;
+VAL_ 1912 CRUZ_DOOR_FR 0 "No" 1 "Yes" ;
+VAL_ 1912 CRUZ_HANDBRAKE 0 "No" 1 "Yes" ;
+VAL_ 1912 CRUZ_DOOR_RR 0 "No" 1 "Yes" ;
+VAL_ 1912 CRUZ_DOOR_RL 0 "No" 1 "Yes" ;
+VAL_ 1912 CRUZ_BELT_PASS 0 "No" 1 "Yes" ;
+VAL_ 1912 CRUZ_BELT_DRIV 0 "No" 1 "Yes" ;
+VAL_ 1912 CRUZ_HOOD 0 "No" 1 "Yes" ;
+VAL_ 1912 CRUZ_DEFOG_SW 0 "No" 1 "Yes" ;
+VAL_ 1912 CRUZ_GEAR_R 0 "No" 1 "Yes" ;
+VAL_ 1912 CRUZ_BELT_RM 0 "No" 1 "Yes" ;
+VAL_ 1912 CRUZ_BELT_RL 0 "No" 1 "Yes" ;
+VAL_ 1912 CRUZ_BELT_RR 0 "No" 1 "Yes" ;
+VAL_ 1912 CRUZ_DEFOG_LIGHT 0 "Off" 1 "On" ;
+VAL_ 1912 CRUZ_TURN_R 0 "Off" 1 "On" ;
+VAL_ 1912 CRUZ_TURN_L 0 "Off" 1 "On" ;
+VAL_ 1912 CRUZ_HL_HIGH 0 "Off" 1 "On" ;
+VAL_ 1912 CRUZ_HL_LOW 0 "Off" 1 "On" ;
+VAL_ 1960 CRUZ_BRAKE_SW 0 "Off" 1 "On" ;
+VAL_ 1960 CRUZ_HEATED_WHEEL 0 "Off" 1 "On" ;
+VAL_ 1960 CRUZ_HEATED_WHEEL_ALT 0 "Off" 1 "On" ;
+VAL_ 1960 CRUZ_TB_FL 0 "3V+" 1 "27_3V" 2 "2_4_2_7V" 3 "2_4-" ;
+VAL_ 1960 CRUZ_TB_FR 0 "3V+" 1 "27_3V" 2 "2_4_2_7V" 3 "2_4-" ;
+VAL_ 1960 CRUZ_TB_RL 0 "3V+" 1 "27_3V" 2 "2_4_2_7V" 3 "2_4-" ;
+VAL_ 1960 CRUZ_TB_RR 0 "3V+" 1 "27_3V" 2 "2_4_2_7V" 3 "2_4-" ;
+VAL_ 2024 CRUZ_OVERHEAT_PROTECTION 0 "Off" 1 "On" ;
+VAL_ 2025 CRUZ_GEAR 0 "PARK" 5 "DRIVE" 6 "NEUTRAL" 7 "REVERSE" 8 "DRIVE 8" 9 "NEUTRAL 9" 10 "REVERSE 10" 11 "PARK 11" 12 "MANUAL" ;
+SG_MUL_VAL_ 1864 R S 98-98;
+SG_MUL_VAL_ 1864 CRUZ_AWD_CALC_CMD_TQ R 417-417;
+SG_MUL_VAL_ 1864 CRUZ_AWD_PMP_PWM_DUTY R 417-417;
+SG_MUL_VAL_ 1864 CRUZ_AWD_MAX_CLU_STRESS R 417-417;
+SG_MUL_VAL_ 1864 CRUZ_AWD_PMP_CURRENT R 417-417;
+SG_MUL_VAL_ 1864 CRUZ_AWD_CLU_ACT_TQ R 417-417;
+SG_MUL_VAL_ 1864 CRUZ_AWD_CLU_ACT_P R 417-417;
+SG_MUL_VAL_ 1864 CRUZ_AWD_CALC_CLU_POWER R 419-419;
+SG_MUL_VAL_ 1864 CRUZ_AWD_CALC_ENG_POWER R 419-419;
+SG_MUL_VAL_ 1912 R S 98-98;
+SG_MUL_VAL_ 1912 CRUZ_TRUNK R 48131-48131;
+SG_MUL_VAL_ 1912 CRUZ_DOOR_FL R 48131-48131;
+SG_MUL_VAL_ 1912 CRUZ_DOOR_FR R 48131-48131;
+SG_MUL_VAL_ 1912 CRUZ_HANDBRAKE R 48131-48131;
+SG_MUL_VAL_ 1912 CRUZ_DOOR_RR R 48131-48131;
+SG_MUL_VAL_ 1912 CRUZ_DOOR_RL R 48131-48131;
+SG_MUL_VAL_ 1912 CRUZ_BELT_PASS R 48131-48131;
+SG_MUL_VAL_ 1912 CRUZ_BELT_DRIV R 48131-48131;
+SG_MUL_VAL_ 1912 CRUZ_HOOD R 48131-48131;
+SG_MUL_VAL_ 1912 CRUZ_DEFOG_SW R 48131-48131;
+SG_MUL_VAL_ 1912 CRUZ_GEAR_R R 48132-48132;
+SG_MUL_VAL_ 1912 CRUZ_LOCK_FL R 48132-48132;
+SG_MUL_VAL_ 1912 CRUZ_LOCK_FR R 48132-48132;
+SG_MUL_VAL_ 1912 CRUZ_BELT_RM R 48132-48132;
+SG_MUL_VAL_ 1912 CRUZ_BELT_RL R 48132-48132;
+SG_MUL_VAL_ 1912 CRUZ_BELT_RR R 48132-48132;
+SG_MUL_VAL_ 1912 CRUZ_HAZARD_SW R 48133-48133;
+SG_MUL_VAL_ 1912 CRUZ_HL_SW R 48133-48133;
+SG_MUL_VAL_ 1912 CRUZ_BRAKE_LIGHT R 48134-48134;
+SG_MUL_VAL_ 1912 CRUZ_DEFOG_LIGHT R 48135-48135;
+SG_MUL_VAL_ 1912 CRUZ_TURN_R R 48136-48136;
+SG_MUL_VAL_ 1912 CRUZ_TURN_L R 48136-48136;
+SG_MUL_VAL_ 1912 CRUZ_HL_HIGH R 48137-48137;
+SG_MUL_VAL_ 1912 CRUZ_HL_LOW R 48137-48137;
+SG_MUL_VAL_ 1912 CRUZ_LIGHTS_CODE R 48144-48144;
+SG_MUL_VAL_ 1960 R S 98-98;
+SG_MUL_VAL_ 1960 CRUZ_BRAKE_SW R 45064-45064;
+SG_MUL_VAL_ 1960 CRUZ_PARKING_SENS_REAR R 45065-45065;
+SG_MUL_VAL_ 1960 CRUZ_PARKING_SENS_REAR_CENTER R 45065-45065;
+SG_MUL_VAL_ 1960 CRUZ_HEATED_WHEEL R 45068-45068;
+SG_MUL_VAL_ 1960 CRUZ_HEATED_WHEEL_ALT R 45068-45068;
+SG_MUL_VAL_ 1960 CRUZ_TID_1 R 49154-49154;
+SG_MUL_VAL_ 1960 CRUZ_TID_2 R 49154-49154;
+SG_MUL_VAL_ 1960 CRUZ_TID_3 R 49154-49154;
+SG_MUL_VAL_ 1960 CRUZ_TID_4 R 49154-49154;
+SG_MUL_VAL_ 1960 CRUZ_TP_FL R 49163-49163;
+SG_MUL_VAL_ 1960 CRUZ_TT_FL R 49163-49163;
+SG_MUL_VAL_ 1960 CRUZ_TW_FL R 49163-49163;
+SG_MUL_VAL_ 1960 CRUZ_TP_FR R 49163-49163;
+SG_MUL_VAL_ 1960 CRUZ_TT_FR R 49163-49163;
+SG_MUL_VAL_ 1960 CRUZ_TW_FR R 49163-49163;
+SG_MUL_VAL_ 1960 CRUZ_TP_RL R 49163-49163;
+SG_MUL_VAL_ 1960 CRUZ_TT_RL R 49163-49163;
+SG_MUL_VAL_ 1960 CRUZ_TW_RL R 49163-49163;
+SG_MUL_VAL_ 1960 CRUZ_TP_RR R 49163-49163;
+SG_MUL_VAL_ 1960 CRUZ_TT_RR R 49163-49163;
+SG_MUL_VAL_ 1960 CRUZ_TW_RR R 49163-49163;
+SG_MUL_VAL_ 1960 CRUZ_TB_FL R 49163-49163;
+SG_MUL_VAL_ 1960 CRUZ_TB_FR R 49163-49163;
+SG_MUL_VAL_ 1960 CRUZ_TB_RL R 49163-49163;
+SG_MUL_VAL_ 1960 CRUZ_TB_RR R 49163-49163;
+SG_MUL_VAL_ 1960 CRUZ_SENS_1_ODO_EVT_1 R 49164-49164;
+SG_MUL_VAL_ 1960 CRUZ_SENS_1_ODO_EVT_2 R 49164-49164;
+SG_MUL_VAL_ 1960 CRUZ_SENS_1_ODO_EVT_3 R 49164-49164;
+SG_MUL_VAL_ 1960 CRUZ_SENS_2_ODO_EVT_1 R 49165-49165;
+SG_MUL_VAL_ 1960 CRUZ_SENS_2_ODO_EVT_2 R 49165-49165;
+SG_MUL_VAL_ 1960 CRUZ_SENS_2_ODO_EVT_3 R 49165-49165;
+SG_MUL_VAL_ 1960 CRUZ_SENS_3_ODO_EVT_1 R 49166-49166;
+SG_MUL_VAL_ 1960 CRUZ_SENS_3_ODO_EVT_2 R 49166-49166;
+SG_MUL_VAL_ 1960 CRUZ_SENS_3_ODO_EVT_3 R 49166-49166;
+SG_MUL_VAL_ 1960 CRUZ_SENS_4_ODO_EVT_1 R 49167-49167;
+SG_MUL_VAL_ 1960 CRUZ_SENS_4_ODO_EVT_2 R 49167-49167;
+SG_MUL_VAL_ 1960 CRUZ_SENS_4_ODO_EVT_3 R 49167-49167;
+SG_MUL_VAL_ 1979 R S 98-98;
+SG_MUL_VAL_ 1979 CRUZ_VSS R 256-256;
+SG_MUL_VAL_ 1998 R S 98-98;
+SG_MUL_VAL_ 1998 CRUZ_FLI_VOL R 45058-45058;
+SG_MUL_VAL_ 1998 CRUZ_CLUSTER_VOLTAGE R 45058-45058;
+SG_MUL_VAL_ 1998 CRUZ_ODO_KM R 45058-45058;
+SG_MUL_VAL_ 1998 CRUZ_ODO_MI R 45058-45058;
+SG_MUL_VAL_ 2009 R S 98-98;
+SG_MUL_VAL_ 2009 FL_WHEEL_VSS R 49409-49409;
+SG_MUL_VAL_ 2009 FR_WHEEL_VSS R 49409-49409;
+SG_MUL_VAL_ 2009 RL_WHEEL_VSS R 49409-49409;
+SG_MUL_VAL_ 2009 RR_WHEEL_VSS R 49409-49409;
+SG_MUL_VAL_ 2012 R S 98-98;
+SG_MUL_VAL_ 2012 CRUZ_MDPS_MOTOR_CURRENT R 257-257;
+SG_MUL_VAL_ 2024 R S 98-98;
+SG_MUL_VAL_ 2024 CRUZ_BATTERY_V R 57345-57345;
+SG_MUL_VAL_ 2024 CRUZ_BATTERY_V_AFTER_IGNITION R 57345-57345;
+SG_MUL_VAL_ 2024 CRUZ_BATTERY_SOC R 57345-57345;
+SG_MUL_VAL_ 2024 CRUZ_EIT R 57345-57345;
+SG_MUL_VAL_ 2024 CRUZ_EOT R 57345-57345;
+SG_MUL_VAL_ 2024 CRUZ_INJ_DUR_1 R 57346-57346;
+SG_MUL_VAL_ 2024 CRUZ_INJ_DUR_2 R 57346-57346;
+SG_MUL_VAL_ 2024 CRUZ_INJ_DUR_3 R 57346-57346;
+SG_MUL_VAL_ 2024 CRUZ_INJ_DUR_4 R 57346-57346;
+SG_MUL_VAL_ 2024 CRUZ_BOOST_P_UP R 57347-57347;
+SG_MUL_VAL_ 2024 CRUZ_BOOST_P_UP_DES R 57347-57347;
+SG_MUL_VAL_ 2024 CRUZ_FUEL_CUT_7E0 R 57348-57348;
+SG_MUL_VAL_ 2024 CRUZ_WIDE_OPEN_THROTTLE R 57348-57348;
+SG_MUL_VAL_ 2024 CRUZ_KNOCK_DETECTED_7E0 R 57348-57348;
+SG_MUL_VAL_ 2024 CRUZ_GDI_IT_A1 R 57349-57349;
+SG_MUL_VAL_ 2024 CRUZ_GDI_IT_A2 R 57349-57349;
+SG_MUL_VAL_ 2024 CRUZ_GDI_IT_A3 R 57349-57349;
+SG_MUL_VAL_ 2024 CRUZ_GDI_IT_A4 R 57349-57349;
+SG_MUL_VAL_ 2024 CRUZ_GDI_IT_B1 R 57349-57349;
+SG_MUL_VAL_ 2024 CRUZ_GDI_IT_B2 R 57349-57349;
+SG_MUL_VAL_ 2024 CRUZ_GDI_IT_B3 R 57349-57349;
+SG_MUL_VAL_ 2024 CRUZ_GDI_IT_B4 R 57349-57349;
+SG_MUL_VAL_ 2024 FUEL_RAIL_LOW_P R 57350-57350;
+SG_MUL_VAL_ 2024 CRUZ_FLI_INPUT R 57351-57351;
+SG_MUL_VAL_ 2024 CRUZ_INJ_CORR_FACTOR_1 R 57351-57351;
+SG_MUL_VAL_ 2024 CRUZ_INJ_CORR_FACTOR_2 R 57351-57351;
+SG_MUL_VAL_ 2024 CRUZ_INJ_CORR_FACTOR_3 R 57351-57351;
+SG_MUL_VAL_ 2024 CRUZ_INJ_CORR_FACTOR_4 R 57351-57351;
+SG_MUL_VAL_ 2024 CRUZ_GPF_INLET_T_SENS_RAW_V R 57353-57353;
+SG_MUL_VAL_ 2024 CRUZ_GPF_OUTLET_T_SENS_V R 57353-57353;
+SG_MUL_VAL_ 2024 CRUZ_EXH_GAS_T_BEFORE_GPF_1 R 57353-57353;
+SG_MUL_VAL_ 2024 CRUZ_EXH_GAS_T_BEFORE_GPF_2 R 57353-57353;
+SG_MUL_VAL_ 2024 CRUZ_GPF_CHG_ST R 57353-57353;
+SG_MUL_VAL_ 2024 CRUZ_ODO_LAST_GPF_REGEN R 57353-57353;
+SG_MUL_VAL_ 2024 CRUZ_DIST_SINCE_GPF_REGEN R 57353-57353;
+SG_MUL_VAL_ 2024 CRUZ_COVERAGE_DRIVEN R 57353-57353;
+SG_MUL_VAL_ 2024 ENG_RUNNING_TIME_TOT R 57358-57358;
+SG_MUL_VAL_ 2024 CRUZ_MAF_RATE R 57360-57360;
+SG_MUL_VAL_ 2024 CRUZ_CALC_OIL_T R 57361-57361;
+SG_MUL_VAL_ 2024 CRUZ_BRAKE_BOOSTER_P R 57363-57363;
+SG_MUL_VAL_ 2024 CRUZ_CLT_FAN_PWM R 57364-57364;
+SG_MUL_VAL_ 2024 CRUZ_AC_P R 57364-57364;
+SG_MUL_VAL_ 2024 CRUZ_OVERHEAT_PROTECTION R 57364-57364;
+SG_MUL_VAL_ 2024 CRUZ_MIS_1_7E0 R 57373-57373;
+SG_MUL_VAL_ 2024 CRUZ_MIS_2_7E0 R 57373-57373;
+SG_MUL_VAL_ 2024 CRUZ_MIS_3_7E0 R 57373-57373;
+SG_MUL_VAL_ 2024 CRUZ_MIS_4_7E0 R 57373-57373;
+SG_MUL_VAL_ 2024 CRUZ_MIS_HARMFUL_CAT_1 R 57373-57373;
+SG_MUL_VAL_ 2024 CRUZ_MIS_HARMFUL_CAT_2 R 57373-57373;
+SG_MUL_VAL_ 2024 CRUZ_MIS_HARMFUL_CAT_3 R 57373-57373;
+SG_MUL_VAL_ 2024 CRUZ_MIS_HARMFUL_CAT_4 R 57373-57373;
+SG_MUL_VAL_ 2024 CRUZ_INT_CAM_POS R 57376-57376;
+SG_MUL_VAL_ 2024 CRUZ_EXH_CAM_POS R 57376-57376;
+SG_MUL_VAL_ 2024 CRUZ_TB_PRES R 57377-57377;
+SG_MUL_VAL_ 2024 CRUZ_WG_V R 57377-57377;
+SG_MUL_VAL_ 2024 CRUZ_WG_DUTY R 57377-57377;
+SG_MUL_VAL_ 2024 CRUZ_FUEL_P_ACT R 57379-57379;
+SG_MUL_VAL_ 2024 CRUZ_FUEL_P_SET_POINT_7E0 R 57379-57379;
+SG_MUL_VAL_ 2024 CRUZ_FUEL_P_SET_POINT_DEV R 57379-57379;
+SG_MUL_VAL_ 2024 CRUZ_INJ_IMPULSE_1_CYL_1 R 57379-57379;
+SG_MUL_VAL_ 2024 CRUZ_INJ_IMPULSE_1_CYL_2 R 57379-57379;
+SG_MUL_VAL_ 2024 CRUZ_INJ_IMPULSE_1_CYL_3 R 57379-57379;
+SG_MUL_VAL_ 2024 CRUZ_INJ_IMPULSE_1_CYL_4 R 57379-57379;
+SG_MUL_VAL_ 2024 CRUZ_INJ_IMPULSE_2_CYL_1 R 57379-57379;
+SG_MUL_VAL_ 2024 CRUZ_INJ_IMPULSE_2_CYL_2 R 57379-57379;
+SG_MUL_VAL_ 2024 CRUZ_INJ_IMPULSE_2_CYL_3 R 57379-57379;
+SG_MUL_VAL_ 2024 CRUZ_INJ_IMPULSE_2_CYL_4 R 57379-57379;
+SG_MUL_VAL_ 2024 CRUZ_INJ_IMPULSE_3_CYL_1 R 57379-57379;
+SG_MUL_VAL_ 2024 CRUZ_INJ_IMPULSE_3_CYL_2 R 57379-57379;
+SG_MUL_VAL_ 2024 CRUZ_INJ_IMPULSE_3_CYL_3 R 57379-57379;
+SG_MUL_VAL_ 2024 CRUZ_INJ_IMPULSE_3_CYL_4 R 57379-57379;
+SG_MUL_VAL_ 2024 CRUZ_CYCLE_FUEL_CONS R 57379-57379;
+SG_MUL_VAL_ 2025 R S 98-98;
+SG_MUL_VAL_ 2025 CRUZ_RPM_7E1 R 416-416;
+SG_MUL_VAL_ 2025 CRUZ_VSS_7E1 R 416-416;
+SG_MUL_VAL_ 2025 CRUZ_REL_APP R 416-416;
+SG_MUL_VAL_ 2025 CRUZ_TURBINE_SPEED_7E1 R 416-416;
+SG_MUL_VAL_ 2025 CRUZ_OUTPUT_SPEED_7E1 R 416-416;
+SG_MUL_VAL_ 2025 CRUZ_ATF_T_7E1 R 416-416;
+SG_MUL_VAL_ 2025 CRUZ_TORQUE_CONVERTER_SLIP_7E1 R 416-416;
+SG_MUL_VAL_ 2025 CRUZ_CURRENT_GEAR_7E1 R 416-416;
+SG_MUL_VAL_ 2025 CRUZ_COMMANDED_GEAR_7E1 R 416-416;
+SG_MUL_VAL_ 2025 CRUZ_GEAR R 416-416;

@@ -1,0 +1,11 @@
+{
+"key":"chevrolet-silverado-ev",
+"make":"Chevrolet",
+"model":"Silverado EV",
+"years":[2024,2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2024":["0101","010D","011C","011F","0121","0130","0131","0142","01A6"],"2025":["0101","010D","011C","011F","0121","0130","0131","0142","01A6"]},"request_ids_by_year":{"2024":["18DB33F1"],"2025":["18DB33F1"]}},
+"uds":null,
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Chevrolet-Silverado-EV","commit":"d2f2817e99bf79fe0d8f251d8bcea54ba6161438","license":"CC-BY-SA-4.0"}]
+}

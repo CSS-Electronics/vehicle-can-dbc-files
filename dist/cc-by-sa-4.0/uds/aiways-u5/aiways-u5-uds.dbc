@@ -1,0 +1,167 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1803 ECU_70B: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVB_MIN_CELL_V m4096 : 31|16@0+ (0.001,1) [1|66.535] "V" Vector__XXX
+ SG_ HVB_MAX_CELL_V m4097 : 31|16@0+ (0.001,1) [1|66.535] "V" Vector__XXX
+ SG_ HVB_MIN_CELL_T m4098 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ HVB_MAX_CELL_T m4099 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ HVB_V m4100 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ HVB_C m4101 : 31|16@0+ (0.1,-700) [-700|5853.5] "A" Vector__XXX
+ SG_ SOC_DISP m4102 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ SOC m4103 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ HVBAT_CELL_SOC_MIN m4104 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ HVBAT_CELL_SOC_MAX m4105 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ SOH_ALT m4112 : 31|16@0+ (0.1,0) [0|6553.5] "%" Vector__XXX
+ SG_ SOH m4114 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ WATER_IN_T m4124 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ WATER_OUT_T m4125 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ ISO_RES m4128 : 31|16@0+ (1,0) [0|65535] "kOhm" Vector__XXX
+ SG_ MAX_CELL_V_NUM m4145 : 31|8@0+ (1,1) [1|256] "" Vector__XXX
+ SG_ HVB_MAX_CELL_ID m4610 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HVB_MIN_CELL_ID m4610 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HVB_MAX_CELL_T_e7d7 m4611 : 31|8@0+ (1,1) [1|256] "" Vector__XXX
+ SG_ VSS m57088 : 31|16@0+ (0.05625,0) [0|3686.34375] "km/h" Vector__XXX
+ SG_ ODO m57093 : 31|24@0+ (0.1,0) [0|1677721.5] "km" Vector__XXX
+
+BO_ 1804 ECU_70C: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MOTOR_RPM m8195 : 31|16@0- (1,0) [-32768|32767] "rpm" Vector__XXX
+ SG_ TORQUE m8196 : 31|16@0- (0.0625,0) [-2048|2047.9375] "Nm" Vector__XXX
+ SG_ STATOR_T m8199 : 31|16@0- (0.015625,0) [-512|511.984375] "degC" Vector__XXX
+ SG_ MCU_T1 m8200 : 31|16@0- (0.015625,0) [-512|511.984375] "degC" Vector__XXX
+ SG_ MCU_T2 m8201 : 31|16@0- (0.015625,0) [-512|511.984375] "degC" Vector__XXX
+ SG_ CMD_TORQUE m8206 : 31|16@0- (0.0625,0) [-2048|2047.9375] "Nm" Vector__XXX
+ SG_ CMD_SPEED m8207 : 31|16@0- (1,0) [-32768|32767] "rpm" Vector__XXX
+ SG_ AVAIL_TORQUE m8210 : 31|16@0+ (0.0625,0) [0|4095.9375] "Nm" Vector__XXX
+
+
+CM_ "UDS DBC for Aiways U5. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Aiways-U5 (CC BY-SA 4.0).";
+CM_ BO_ 1803 "UDS responses from ECU (request ID 703). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1803 HVB_MIN_CELL_V "Minimum cell voltage. Request 703 22 1000.";
+CM_ SG_ 1803 HVB_MAX_CELL_V "Maximum cell voltage. Request 703 22 1001.";
+CM_ SG_ 1803 HVB_MIN_CELL_T "Minimum cell temperature. Request 703 22 1002.";
+CM_ SG_ 1803 HVB_MAX_CELL_T "Maximum cell temperature. Request 703 22 1003.";
+CM_ SG_ 1803 HVB_V "High voltage battery pack voltage. Request 703 22 1004.";
+CM_ SG_ 1803 HVB_C "High voltage battery current. Request 703 22 1005.";
+CM_ SG_ 1803 SOC_DISP "State of charge, displayed. Request 703 22 1006.";
+CM_ SG_ 1803 SOC "State of charge, actual. Request 703 22 1007.";
+CM_ SG_ 1803 HVBAT_CELL_SOC_MIN "Minimum cell state of charge. Request 703 22 1008.";
+CM_ SG_ 1803 HVBAT_CELL_SOC_MAX "Maximum cell state of charge. Request 703 22 1009.";
+CM_ SG_ 1803 SOH_ALT "State of health, alternative. Request 703 22 1010.";
+CM_ SG_ 1803 SOH "State of health. Request 703 22 1012.";
+CM_ SG_ 1803 WATER_IN_T "Water inlet temperature. Request 703 22 101C.";
+CM_ SG_ 1803 WATER_OUT_T "Water outlet temperature. Request 703 22 101D.";
+CM_ SG_ 1803 ISO_RES "Insulation resistance. Request 703 22 1020.";
+CM_ SG_ 1803 MAX_CELL_V_NUM "Max cell voltage number. Request 703 22 1031.";
+CM_ SG_ 1803 HVB_MAX_CELL_ID "Maximum cell cell state of charge id. Request 703 22 1202.";
+CM_ SG_ 1803 HVB_MIN_CELL_ID "Minimum cell cell state of charge id. Request 703 22 1202.";
+CM_ SG_ 1803 HVB_MAX_CELL_T_e7d7 "Maximum cell temperature id. Request 703 22 1203.";
+CM_ SG_ 1803 VSS "Vehicle speed. Request 703 22 DF00.";
+CM_ SG_ 1803 ODO "Odometer. Request 703 22 DF05.";
+CM_ BO_ 1804 "UDS responses from ECU (request ID 704). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1804 MOTOR_RPM "Actual motor speed. Request 704 22 2003.";
+CM_ SG_ 1804 TORQUE "Torque. Request 704 22 2004.";
+CM_ SG_ 1804 STATOR_T "Stator temperature. Request 704 22 2007.";
+CM_ SG_ 1804 MCU_T1 "MCU temperature 1. Request 704 22 2008.";
+CM_ SG_ 1804 MCU_T2 "MCU temperature 2. Request 704 22 2009.";
+CM_ SG_ 1804 CMD_TORQUE "Commanded torque. Request 704 22 200E.";
+CM_ SG_ 1804 CMD_SPEED "Commanded motor speed. Request 704 22 200F.";
+CM_ SG_ 1804 AVAIL_TORQUE "Available drive torque. Request 704 22 2012.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Aiways-U5";
+BA_ "SignalIgnore" SG_ 1803 R 1;
+BA_ "SignalIgnore" SG_ 1803 S 1;
+BA_ "VFrameFormat" BO_ 1803 0;
+BA_ "TransportProtocolType" BO_ 1803 "ISOTP";
+BA_ "SignalIgnore" SG_ 1804 R 1;
+BA_ "SignalIgnore" SG_ 1804 S 1;
+BA_ "VFrameFormat" BO_ 1804 0;
+BA_ "TransportProtocolType" BO_ 1804 "ISOTP";
+SG_MUL_VAL_ 1803 R S 98-98;
+SG_MUL_VAL_ 1803 HVB_MIN_CELL_V R 4096-4096;
+SG_MUL_VAL_ 1803 HVB_MAX_CELL_V R 4097-4097;
+SG_MUL_VAL_ 1803 HVB_MIN_CELL_T R 4098-4098;
+SG_MUL_VAL_ 1803 HVB_MAX_CELL_T R 4099-4099;
+SG_MUL_VAL_ 1803 HVB_V R 4100-4100;
+SG_MUL_VAL_ 1803 HVB_C R 4101-4101;
+SG_MUL_VAL_ 1803 SOC_DISP R 4102-4102;
+SG_MUL_VAL_ 1803 SOC R 4103-4103;
+SG_MUL_VAL_ 1803 HVBAT_CELL_SOC_MIN R 4104-4104;
+SG_MUL_VAL_ 1803 HVBAT_CELL_SOC_MAX R 4105-4105;
+SG_MUL_VAL_ 1803 SOH_ALT R 4112-4112;
+SG_MUL_VAL_ 1803 SOH R 4114-4114;
+SG_MUL_VAL_ 1803 WATER_IN_T R 4124-4124;
+SG_MUL_VAL_ 1803 WATER_OUT_T R 4125-4125;
+SG_MUL_VAL_ 1803 ISO_RES R 4128-4128;
+SG_MUL_VAL_ 1803 MAX_CELL_V_NUM R 4145-4145;
+SG_MUL_VAL_ 1803 HVB_MAX_CELL_ID R 4610-4610;
+SG_MUL_VAL_ 1803 HVB_MIN_CELL_ID R 4610-4610;
+SG_MUL_VAL_ 1803 HVB_MAX_CELL_T_e7d7 R 4611-4611;
+SG_MUL_VAL_ 1803 VSS R 57088-57088;
+SG_MUL_VAL_ 1803 ODO R 57093-57093;
+SG_MUL_VAL_ 1804 R S 98-98;
+SG_MUL_VAL_ 1804 MOTOR_RPM R 8195-8195;
+SG_MUL_VAL_ 1804 TORQUE R 8196-8196;
+SG_MUL_VAL_ 1804 STATOR_T R 8199-8199;
+SG_MUL_VAL_ 1804 MCU_T1 R 8200-8200;
+SG_MUL_VAL_ 1804 MCU_T2 R 8201-8201;
+SG_MUL_VAL_ 1804 CMD_TORQUE R 8206-8206;
+SG_MUL_VAL_ 1804 CMD_SPEED R 8207-8207;
+SG_MUL_VAL_ 1804 AVAIL_TORQUE R 8210-8210;

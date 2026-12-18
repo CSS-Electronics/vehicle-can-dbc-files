@@ -1,0 +1,11 @@
+{
+"key":"citroen-e-c4-x",
+"make":"Citroen",
+"model":"e-C4 X",
+"years":[],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/citroen-e-c4-x/citroen-e-c4-x-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/citroen-e-c4-x/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":1,"requests":28,"signals":254,"signals_obd2":0,"signals_verified":1,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Citroen-eC4-X","commit":"a3179b236172daece1e4fb6b401e22adbeaf2d85","license":"CC-BY-SA-4.0"}]
+}

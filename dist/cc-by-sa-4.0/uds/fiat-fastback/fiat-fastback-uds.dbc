@@ -1,0 +1,177 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 2564485392 UDS_ECU_18DAF110: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ENGINE_STATUS m4098 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ECT_ECU m4099 : 31|16@0+ (0.02,-40) [-40|1270.7] "degC" Vector__XXX
+ SG_ WATER_FUEL_DIST m4105 : 31|16@0+ (1,0) [0|65535] "km" Vector__XXX
+ SG_ SWIRL_CMD m6299 : 31|16@0+ (0.01,-327.68) [-327.68|327.67] "%" Vector__XXX
+ SG_ VGT_CMD m6303 : 31|16@0+ (0.00152590218967,0) [0|100] "%" Vector__XXX
+ SG_ VGT_ACT m6304 : 31|16@0+ (0.00152590218967,0) [0|100] "%" Vector__XXX
+ SG_ REGEN_STARTED_TOT m6308 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ REGEN_INTERRUPTED m6309 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ REGEN_CONSEC_INTERRUPTED m6318 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ DPF_FLOW_RES m6376 : 31|16@0+ (0.0001,0) [0|6.5535] "" Vector__XXX
+ SG_ FORCED_REGEN m6380 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ LAMBDA_DPF_DS m6381 : 31|16@0+ (0.001953125,0) [0|127.998046875] "%" Vector__XXX
+ SG_ GEAR_ECU m6445 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ AC_P m6447 : 31|16@0+ (10,0) [0|655350] "" Vector__XXX
+ SG_ TURBO_BOOST_ACTUATOR m6458 : 31|8@0- (0.7813,0) [-100.0064|99.2251] "%" Vector__XXX
+ SG_ FUEL_RAMP_P_ADC m6472 : 31|16@0+ (0.1,0) [0|6553.5] "mV" Vector__XXX
+ SG_ OIL_PUMP m6479 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ BATT_V_ECU m6485 : 31|16@0+ (0.0005,0) [0|32.7675] "V" Vector__XXX
+ SG_ TURBO_BOOST_CMD m6489 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TURBO_BOOST_ADC m6491 : 31|16@0+ (0.1,0) [0|6553.5] "mV" Vector__XXX
+ SG_ BAT_ST_CHG m6589 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ ODO_DA10 m8193 : 31|24@0+ (0.1,0) [0|1677721.5] "km" Vector__XXX
+ SG_ MAX_RPM_REACHED m8197 : 31|8@0- (40,0) [-5120|5080] "degC" Vector__XXX
+
+BO_ 2564485400 UDS_ECU_18DAF118: 13 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ AT_OUTPUT_RPM m7431 : 31|8@0+ (25,0) [0|6375] "rpm" Vector__XXX
+ SG_ AT_INPUT_RPM m7432 : 31|8@0+ (25,0) [0|6375] "rpm" Vector__XXX
+ SG_ ATF_T m7433 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ GEAR m7442 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TIRE_SIZE m8228 : 95|16@0+ (1,0) [0|65535] "mm" Vector__XXX
+
+BO_ 2564485440 UDS_ECU_18DAF140: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BATT_V_BCM m4100 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+
+
+CM_ "UDS DBC for Fiat Fastback. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/FIAT-Fastback (CC BY-SA 4.0).";
+CM_ BO_ 2564485392 "UDS responses from ECU (request ID 18DA10F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485392 ENGINE_STATUS "Engine operational status. Request 18DA10F1 22 1002.";
+CM_ SG_ 2564485392 ECT_ECU "Coolant temperature. Request 18DA10F1 22 1003.";
+CM_ SG_ 2564485392 WATER_FUEL_DIST "Distance with water in fuel warning. Request 18DA10F1 22 1009.";
+CM_ SG_ 2564485392 SWIRL_CMD "Swirl actuator command. Request 18DA10F1 22 189B.";
+CM_ SG_ 2564485392 VGT_CMD "Variable geometry turbo position commanded. Request 18DA10F1 22 189F.";
+CM_ SG_ 2564485392 VGT_ACT "Variable geometry turbo position actual. Request 18DA10F1 22 18A0.";
+CM_ SG_ 2564485392 REGEN_STARTED_TOT "Particulate filter regeneration starts. Request 18DA10F1 22 18A4.";
+CM_ SG_ 2564485392 REGEN_INTERRUPTED "Particulate filter regen interrupted count. Request 18DA10F1 22 18A5.";
+CM_ SG_ 2564485392 REGEN_CONSEC_INTERRUPTED "Consecutive interrupted particulate filter regeneration count. Request 18DA10F1 22 18AE.";
+CM_ SG_ 2564485392 DPF_FLOW_RES "Particulate filter flow resistance. Request 18DA10F1 22 18E8.";
+CM_ SG_ 2564485392 FORCED_REGEN "Forced regen state. Request 18DA10F1 22 18EC.";
+CM_ SG_ 2564485392 LAMBDA_DPF_DS "Lambda downstream DPF O2 concentration. Request 18DA10F1 22 18ED.";
+CM_ SG_ 2564485392 GEAR_ECU "Gear engaged. Request 18DA10F1 22 192D.";
+CM_ SG_ 2564485392 AC_P "Air conditioning pressure. Request 18DA10F1 22 192F.";
+CM_ SG_ 2564485392 TURBO_BOOST_ACTUATOR "Turbo boost actuator duty. Request 18DA10F1 22 193A.";
+CM_ SG_ 2564485392 FUEL_RAMP_P_ADC "Fuel ramp pressure ADC. Request 18DA10F1 22 1948, unverified in source.";
+CM_ SG_ 2564485392 OIL_PUMP "Variable oil pump position. Request 18DA10F1 22 194F.";
+CM_ SG_ 2564485392 BATT_V_ECU "Battery voltage. Request 18DA10F1 22 1955.";
+CM_ SG_ 2564485392 TURBO_BOOST_CMD "Turbo boost, commanded. Request 18DA10F1 22 1959, unverified in source.";
+CM_ SG_ 2564485392 TURBO_BOOST_ADC "Turbo boost ADC. Request 18DA10F1 22 195B, unverified in source.";
+CM_ SG_ 2564485392 BAT_ST_CHG "Battery state of charge. Request 18DA10F1 22 19BD.";
+CM_ SG_ 2564485392 ODO_DA10 "Odometer. Request 18DA10F1 22 2001, unverified in source.";
+CM_ SG_ 2564485392 MAX_RPM_REACHED "Max RPM reached. Request 18DA10F1 22 2005.";
+CM_ BO_ 2564485400 "UDS responses from ECU (request ID 18DA18F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485400 AT_OUTPUT_RPM "Transmission output speed. Request 18DA18F1 22 1D07.";
+CM_ SG_ 2564485400 AT_INPUT_RPM "Transmission input speed. Request 18DA18F1 22 1D08.";
+CM_ SG_ 2564485400 ATF_T "Automatic transmission temperature. Request 18DA18F1 22 1D09.";
+CM_ SG_ 2564485400 GEAR "Gear. Request 18DA18F1 22 1D12.";
+CM_ SG_ 2564485400 TIRE_SIZE "Tire size. Request 18DA18F1 22 2024.";
+CM_ BO_ 2564485440 "UDS responses from ECU (request ID 18DA40F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485440 BATT_V_BCM "Battery voltage, BCM. Request 18DA40F1 22 1004.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/FIAT-Fastback";
+BA_ "SignalIgnore" SG_ 2564485392 R 1;
+BA_ "SignalIgnore" SG_ 2564485392 S 1;
+BA_ "VFrameFormat" BO_ 2564485392 1;
+BA_ "TransportProtocolType" BO_ 2564485392 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485400 R 1;
+BA_ "SignalIgnore" SG_ 2564485400 S 1;
+BA_ "VFrameFormat" BO_ 2564485400 1;
+BA_ "TransportProtocolType" BO_ 2564485400 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485440 R 1;
+BA_ "SignalIgnore" SG_ 2564485440 S 1;
+BA_ "VFrameFormat" BO_ 2564485440 1;
+BA_ "TransportProtocolType" BO_ 2564485440 "ISOTP";
+SG_MUL_VAL_ 2564485392 R S 98-98;
+SG_MUL_VAL_ 2564485392 ENGINE_STATUS R 4098-4098;
+SG_MUL_VAL_ 2564485392 ECT_ECU R 4099-4099;
+SG_MUL_VAL_ 2564485392 WATER_FUEL_DIST R 4105-4105;
+SG_MUL_VAL_ 2564485392 SWIRL_CMD R 6299-6299;
+SG_MUL_VAL_ 2564485392 VGT_CMD R 6303-6303;
+SG_MUL_VAL_ 2564485392 VGT_ACT R 6304-6304;
+SG_MUL_VAL_ 2564485392 REGEN_STARTED_TOT R 6308-6308;
+SG_MUL_VAL_ 2564485392 REGEN_INTERRUPTED R 6309-6309;
+SG_MUL_VAL_ 2564485392 REGEN_CONSEC_INTERRUPTED R 6318-6318;
+SG_MUL_VAL_ 2564485392 DPF_FLOW_RES R 6376-6376;
+SG_MUL_VAL_ 2564485392 FORCED_REGEN R 6380-6380;
+SG_MUL_VAL_ 2564485392 LAMBDA_DPF_DS R 6381-6381;
+SG_MUL_VAL_ 2564485392 GEAR_ECU R 6445-6445;
+SG_MUL_VAL_ 2564485392 AC_P R 6447-6447;
+SG_MUL_VAL_ 2564485392 TURBO_BOOST_ACTUATOR R 6458-6458;
+SG_MUL_VAL_ 2564485392 FUEL_RAMP_P_ADC R 6472-6472;
+SG_MUL_VAL_ 2564485392 OIL_PUMP R 6479-6479;
+SG_MUL_VAL_ 2564485392 BATT_V_ECU R 6485-6485;
+SG_MUL_VAL_ 2564485392 TURBO_BOOST_CMD R 6489-6489;
+SG_MUL_VAL_ 2564485392 TURBO_BOOST_ADC R 6491-6491;
+SG_MUL_VAL_ 2564485392 BAT_ST_CHG R 6589-6589;
+SG_MUL_VAL_ 2564485392 ODO_DA10 R 8193-8193;
+SG_MUL_VAL_ 2564485392 MAX_RPM_REACHED R 8197-8197;
+SG_MUL_VAL_ 2564485400 R S 98-98;
+SG_MUL_VAL_ 2564485400 AT_OUTPUT_RPM R 7431-7431;
+SG_MUL_VAL_ 2564485400 AT_INPUT_RPM R 7432-7432;
+SG_MUL_VAL_ 2564485400 ATF_T R 7433-7433;
+SG_MUL_VAL_ 2564485400 GEAR R 7442-7442;
+SG_MUL_VAL_ 2564485400 TIRE_SIZE R 8228-8228;
+SG_MUL_VAL_ 2564485440 R S 98-98;
+SG_MUL_VAL_ 2564485440 BATT_V_BCM R 4100-4100;

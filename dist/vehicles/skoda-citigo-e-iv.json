@@ -1,0 +1,11 @@
+{
+"key":"skoda-citigo-e-iv",
+"make":"Skoda",
+"model":"Citigo e iV",
+"years":[],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/skoda-citigo-e-iv/skoda-citigo-e-iv-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/skoda-citigo-e-iv/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":7,"requests":242,"signals":235,"signals_obd2":13,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Skoda-Citigo-e-iV","commit":"6282c35199e6f3e35953a62d4a77df1d3afd3eeb","license":"CC-BY-SA-4.0"}]
+}

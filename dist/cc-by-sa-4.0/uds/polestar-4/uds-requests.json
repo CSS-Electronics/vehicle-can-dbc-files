@@ -1,0 +1,12 @@
+{
+"schema":"vehicle-can-dbc-files/uds-requests/1",
+"vehicle":"polestar-4",
+"make":"Polestar",
+"model":"4",
+"dbc_files":[{"file":"polestar-4-uds.dbc","years":null,"addressing":"normal"}],
+"license_tree":"cc-by-sa-4.0",
+"sources":[{"source":"obdb","ref":"OBDb/Polestar-4","commit":"0fa697f00d9444ded7e67d6670ec4eaa1e3310a0"}],
+"requests":[
+{"ecu":"ECU_1EC6EE80","tx_id":"1DD01637","rx_id":"1EC6EE80","service":"22","did":"DD01","response_length":6,"suggested_period_s":30,"unverified_years":{"from":2027,"to":2025},"confirmed_years":[2026],"source":"obdb","signals":[{"name":"TOT_DIST","unit":"km","description":"Total distance","group":"Trips"}]}
+]
+}

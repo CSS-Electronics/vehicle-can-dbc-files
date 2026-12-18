@@ -1,0 +1,11 @@
+{
+"key":"porsche-macan-electric",
+"make":"Porsche",
+"model":"Macan Electric",
+"years":[2024,2025,2026],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2024":["0101","0104","0105","010C","010D","011C","011F","0121","0130","0131","0141","0142","0146","0149","014A","0151","015B","019A"],"2025":["0101","0104","0105","010C","010D","0141","0142","0146","0149"]},"request_ids_by_year":{"2024":["7DF","18DB33F1"],"2025":["18DB33F1"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/porsche-macan-electric/porsche-macan-electric-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/porsche-macan-electric/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":4,"requests":27,"signals":52,"signals_obd2":0,"signals_verified":29,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Porsche-Macan-Electric","commit":"968a834403d65eb76f818a4cdc54bd287eee385e","license":"CC-BY-SA-4.0"}]
+}

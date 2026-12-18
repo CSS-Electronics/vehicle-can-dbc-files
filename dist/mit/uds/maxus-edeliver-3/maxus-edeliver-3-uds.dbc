@@ -1,0 +1,722 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1992 BMS_7C8: 223 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_CURRENT m45317 : 31|16@0+ (0.1,-3276.8) [-3276.8|3276.7] "A" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_001 m45378 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_002 m45378 : 47|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_003 m45378 : 63|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_004 m45378 : 79|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_005 m45378 : 95|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_006 m45378 : 111|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_007 m45378 : 127|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_008 m45378 : 143|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_009 m45378 : 159|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_010 m45378 : 175|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_011 m45378 : 191|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_012 m45378 : 207|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_013 m45378 : 223|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_014 m45378 : 239|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_015 m45378 : 255|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_016 m45378 : 271|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_017 m45378 : 287|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_018 m45378 : 303|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_019 m45378 : 319|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_020 m45378 : 335|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_021 m45378 : 351|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_022 m45378 : 367|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_023 m45378 : 383|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_024 m45378 : 399|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_025 m45378 : 415|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_026 m45378 : 431|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_027 m45378 : 447|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_028 m45378 : 463|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_029 m45378 : 479|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_030 m45378 : 495|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_031 m45378 : 511|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_032 m45378 : 527|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_033 m45378 : 543|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_034 m45378 : 559|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_035 m45378 : 575|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_036 m45378 : 591|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_037 m45378 : 607|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_038 m45378 : 623|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_039 m45378 : 639|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_040 m45378 : 655|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_041 m45378 : 671|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_042 m45378 : 687|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_043 m45378 : 703|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_044 m45378 : 719|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_045 m45378 : 735|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_046 m45378 : 751|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_047 m45378 : 767|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_048 m45378 : 783|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_049 m45378 : 799|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_050 m45378 : 815|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_051 m45378 : 831|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_052 m45378 : 847|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_053 m45378 : 863|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_054 m45378 : 879|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_055 m45378 : 895|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_056 m45378 : 911|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_057 m45378 : 927|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_058 m45378 : 943|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_059 m45378 : 959|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_060 m45378 : 975|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_061 m45378 : 991|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_062 m45378 : 1007|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_063 m45378 : 1023|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_064 m45378 : 1039|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_065 m45378 : 1055|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_066 m45378 : 1071|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_067 m45378 : 1087|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_068 m45378 : 1103|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_069 m45378 : 1119|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_070 m45378 : 1135|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_071 m45378 : 1151|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_072 m45378 : 1167|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_073 m45378 : 1183|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_074 m45378 : 1199|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_075 m45378 : 1215|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_076 m45378 : 1231|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_077 m45378 : 1247|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_078 m45378 : 1263|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_079 m45378 : 1279|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_080 m45378 : 1295|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_081 m45378 : 1311|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_082 m45378 : 1327|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_083 m45378 : 1343|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_084 m45378 : 1359|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_085 m45378 : 1375|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_086 m45378 : 1391|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_087 m45378 : 1407|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_088 m45378 : 1423|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_089 m45378 : 1439|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_090 m45378 : 1455|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_091 m45378 : 1471|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_092 m45378 : 1487|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_093 m45378 : 1503|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_094 m45378 : 1519|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_095 m45378 : 1535|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_096 m45378 : 1551|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_097 m45378 : 1567|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_098 m45378 : 1583|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_099 m45378 : 1599|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_100 m45378 : 1615|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_101 m45378 : 1631|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_102 m45378 : 1647|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_103 m45378 : 1663|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_104 m45378 : 1679|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_105 m45378 : 1695|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_106 m45378 : 1711|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_107 m45378 : 1727|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_108 m45378 : 1743|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_109 m45378 : 1759|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_SLOT_110 m45378 : 1775|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_VOLTAGE m45379 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ HVBAT_SOC_PRECISE m53527 : 31|16@0+ (0.1,0) [0|6553.5] "%" Vector__XXX
+ SG_ HVBAT_SOH m57427 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ HVBAT_SOC m57493 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ HVBAT_SOC_RAW m57494 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ ODOMETER m57601 : 31|24@0+ (0.1,0) [0|1677721.5] "km" Vector__XXX
+ SG_ HVBAT_CELL_V_01 m57619 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_02 m57619 : 47|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_03 m57619 : 63|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_04 m57619 : 79|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_05 m57619 : 95|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_06 m57619 : 111|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_07 m57619 : 127|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_08 m57619 : 143|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_09 m57619 : 159|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_10 m57619 : 175|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_11 m57619 : 191|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_12 m57619 : 207|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_13 m57619 : 223|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_14 m57619 : 239|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_15 m57619 : 255|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_16 m57619 : 271|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_17 m57619 : 287|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_18 m57619 : 303|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_19 m57619 : 319|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_20 m57619 : 335|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_21 m57619 : 351|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_22 m57619 : 367|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_23 m57619 : 383|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_24 m57619 : 399|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_25 m57619 : 415|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_26 m57619 : 431|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_27 m57619 : 447|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_28 m57619 : 463|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_29 m57619 : 479|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_30 m57619 : 495|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_31 m57619 : 511|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_32 m57619 : 527|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_33 m57619 : 543|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_34 m57619 : 559|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_35 m57619 : 575|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_36 m57619 : 591|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_37 m57619 : 607|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_38 m57619 : 623|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_39 m57619 : 639|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_40 m57619 : 655|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_41 m57619 : 671|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_42 m57619 : 687|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_43 m57619 : 703|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_44 m57619 : 719|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_45 m57619 : 735|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_46 m57619 : 751|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_47 m57619 : 767|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_48 m57619 : 783|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_49 m57619 : 799|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_50 m57619 : 815|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_51 m57619 : 831|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_52 m57619 : 847|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_53 m57619 : 863|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_54 m57619 : 879|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_55 m57619 : 895|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_56 m57619 : 911|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_57 m57619 : 927|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_58 m57619 : 943|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_59 m57619 : 959|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_60 m57619 : 975|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_61 m57619 : 991|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_62 m57619 : 1007|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_63 m57619 : 1023|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_64 m57619 : 1039|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_65 m57619 : 1055|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_66 m57619 : 1071|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_67 m57619 : 1087|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_68 m57619 : 1103|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_69 m57619 : 1119|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_70 m57619 : 1135|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_71 m57619 : 1151|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_72 m57619 : 1167|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_73 m57619 : 1183|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_74 m57619 : 1199|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_75 m57619 : 1215|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_76 m57619 : 1231|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_77 m57619 : 1247|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_78 m57619 : 1263|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_79 m57619 : 1279|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_80 m57619 : 1295|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_81 m57619 : 1311|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_82 m57619 : 1327|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_83 m57619 : 1343|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_84 m57619 : 1359|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_85 m57619 : 1375|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_86 m57619 : 1391|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_87 m57619 : 1407|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_88 m57619 : 1423|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_89 m57619 : 1439|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_90 m57619 : 1455|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_91 m57619 : 1471|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_92 m57619 : 1487|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_93 m57619 : 1503|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_94 m57619 : 1519|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_95 m57619 : 1535|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_CELL_V_96 m57619 : 1551|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+
+BO_ 2027 UDS_VCU_7EB: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_VOLTAGE_VCU m57369 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+
+
+CM_ "UDS DBC for Maxus eDeliver 3. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3 (MIT).";
+CM_ BO_ 1992 "UDS responses from BMS (request ID 748). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1992 HVBAT_CURRENT "HV battery current, negative = charging. Request 748 22 B105, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_001 "Cell voltage slot 1 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_002 "Cell voltage slot 2 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_003 "Cell voltage slot 3 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_004 "Cell voltage slot 4 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_005 "Cell voltage slot 5 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_006 "Cell voltage slot 6 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_007 "Cell voltage slot 7 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_008 "Cell voltage slot 8 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_009 "Cell voltage slot 9 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_010 "Cell voltage slot 10 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_011 "Cell voltage slot 11 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_012 "Cell voltage slot 12 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_013 "Cell voltage slot 13 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_014 "Cell voltage slot 14 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_015 "Cell voltage slot 15 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_016 "Cell voltage slot 16 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_017 "Cell voltage slot 17 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_018 "Cell voltage slot 18 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_019 "Cell voltage slot 19 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_020 "Cell voltage slot 20 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_021 "Cell voltage slot 21 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_022 "Cell voltage slot 22 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_023 "Cell voltage slot 23 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_024 "Cell voltage slot 24 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_025 "Cell voltage slot 25 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_026 "Cell voltage slot 26 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_027 "Cell voltage slot 27 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_028 "Cell voltage slot 28 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_029 "Cell voltage slot 29 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_030 "Cell voltage slot 30 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_031 "Cell voltage slot 31 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_032 "Cell voltage slot 32 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_033 "Cell voltage slot 33 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_034 "Cell voltage slot 34 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_035 "Cell voltage slot 35 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_036 "Cell voltage slot 36 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_037 "Cell voltage slot 37 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_038 "Cell voltage slot 38 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_039 "Cell voltage slot 39 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_040 "Cell voltage slot 40 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_041 "Cell voltage slot 41 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_042 "Cell voltage slot 42 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_043 "Cell voltage slot 43 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_044 "Cell voltage slot 44 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_045 "Cell voltage slot 45 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_046 "Cell voltage slot 46 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_047 "Cell voltage slot 47 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_048 "Cell voltage slot 48 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_049 "Cell voltage slot 49 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_050 "Cell voltage slot 50 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_051 "Cell voltage slot 51 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_052 "Cell voltage slot 52 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_053 "Cell voltage slot 53 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_054 "Cell voltage slot 54 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_055 "Cell voltage slot 55 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_056 "Cell voltage slot 56 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_057 "Cell voltage slot 57 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_058 "Cell voltage slot 58 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_059 "Cell voltage slot 59 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_060 "Cell voltage slot 60 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_061 "Cell voltage slot 61 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_062 "Cell voltage slot 62 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_063 "Cell voltage slot 63 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_064 "Cell voltage slot 64 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_065 "Cell voltage slot 65 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_066 "Cell voltage slot 66 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_067 "Cell voltage slot 67 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_068 "Cell voltage slot 68 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_069 "Cell voltage slot 69 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_070 "Cell voltage slot 70 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_071 "Cell voltage slot 71 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_072 "Cell voltage slot 72 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_073 "Cell voltage slot 73 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_074 "Cell voltage slot 74 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_075 "Cell voltage slot 75 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_076 "Cell voltage slot 76 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_077 "Cell voltage slot 77 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_078 "Cell voltage slot 78 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_079 "Cell voltage slot 79 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_080 "Cell voltage slot 80 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_081 "Cell voltage slot 81 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_082 "Cell voltage slot 82 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_083 "Cell voltage slot 83 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_084 "Cell voltage slot 84 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_085 "Cell voltage slot 85 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_086 "Cell voltage slot 86 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_087 "Cell voltage slot 87 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_088 "Cell voltage slot 88 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_089 "Cell voltage slot 89 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_090 "Cell voltage slot 90 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_091 "Cell voltage slot 91 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_092 "Cell voltage slot 92 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_093 "Cell voltage slot 93 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_094 "Cell voltage slot 94 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_095 "Cell voltage slot 95 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_096 "Cell voltage slot 96 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_097 "Cell voltage slot 97 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_098 "Cell voltage slot 98 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_099 "Cell voltage slot 99 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_100 "Cell voltage slot 100 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_101 "Cell voltage slot 101 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_102 "Cell voltage slot 102 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_103 "Cell voltage slot 103 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_104 "Cell voltage slot 104 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_105 "Cell voltage slot 105 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_106 "Cell voltage slot 106 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_107 "Cell voltage slot 107 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_108 "Cell voltage slot 108 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_109 "Cell voltage slot 109 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_SLOT_110 "Cell voltage slot 110 (104 of 110 slots used; unused read 0 or 65.535). Request 748 22 B142, model years 2022+.";
+CM_ SG_ 1992 HVBAT_VOLTAGE "HV battery voltage. Request 748 22 B143, model years 2022+.";
+CM_ SG_ 1992 HVBAT_SOC_PRECISE "HV battery state of charge. Request 748 22 D117, model years 2022+.";
+CM_ SG_ 1992 HVBAT_SOH "HV battery state of health (labelled 'SOH??' in source). Request 748 22 E053, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_SOC "HV battery state of charge (BMS). Request 748 22 E095, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_SOC_RAW "HV battery raw state of charge (BMS). Request 748 22 E096, model years 2020-2021.";
+CM_ SG_ 1992 ODOMETER "Odometer (BMS). Request 748 22 E101, model years 2022+.";
+CM_ SG_ 1992 HVBAT_CELL_V_01 "Cell 1 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_02 "Cell 2 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_03 "Cell 3 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_04 "Cell 4 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_05 "Cell 5 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_06 "Cell 6 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_07 "Cell 7 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_08 "Cell 8 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_09 "Cell 9 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_10 "Cell 10 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_11 "Cell 11 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_12 "Cell 12 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_13 "Cell 13 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_14 "Cell 14 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_15 "Cell 15 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_16 "Cell 16 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_17 "Cell 17 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_18 "Cell 18 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_19 "Cell 19 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_20 "Cell 20 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_21 "Cell 21 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_22 "Cell 22 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_23 "Cell 23 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_24 "Cell 24 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_25 "Cell 25 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_26 "Cell 26 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_27 "Cell 27 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_28 "Cell 28 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_29 "Cell 29 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_30 "Cell 30 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_31 "Cell 31 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_32 "Cell 32 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_33 "Cell 33 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_34 "Cell 34 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_35 "Cell 35 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_36 "Cell 36 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_37 "Cell 37 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_38 "Cell 38 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_39 "Cell 39 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_40 "Cell 40 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_41 "Cell 41 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_42 "Cell 42 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_43 "Cell 43 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_44 "Cell 44 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_45 "Cell 45 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_46 "Cell 46 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_47 "Cell 47 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_48 "Cell 48 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_49 "Cell 49 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_50 "Cell 50 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_51 "Cell 51 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_52 "Cell 52 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_53 "Cell 53 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_54 "Cell 54 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_55 "Cell 55 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_56 "Cell 56 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_57 "Cell 57 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_58 "Cell 58 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_59 "Cell 59 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_60 "Cell 60 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_61 "Cell 61 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_62 "Cell 62 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_63 "Cell 63 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_64 "Cell 64 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_65 "Cell 65 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_66 "Cell 66 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_67 "Cell 67 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_68 "Cell 68 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_69 "Cell 69 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_70 "Cell 70 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_71 "Cell 71 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_72 "Cell 72 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_73 "Cell 73 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_74 "Cell 74 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_75 "Cell 75 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_76 "Cell 76 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_77 "Cell 77 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_78 "Cell 78 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_79 "Cell 79 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_80 "Cell 80 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_81 "Cell 81 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_82 "Cell 82 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_83 "Cell 83 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_84 "Cell 84 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_85 "Cell 85 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_86 "Cell 86 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_87 "Cell 87 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_88 "Cell 88 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_89 "Cell 89 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_90 "Cell 90 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_91 "Cell 91 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_92 "Cell 92 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_93 "Cell 93 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_94 "Cell 94 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_95 "Cell 95 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ SG_ 1992 HVBAT_CELL_V_96 "Cell 96 voltage. Request 748 22 E113, model years 2020-2021.";
+CM_ BO_ 2027 "UDS responses from VCU (request ID 7E3). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2027 HVBAT_VOLTAGE_VCU "HV pack voltage (VCU). Request 7E3 22 E019, model years 2020-2021.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3";
+BA_ "SignalIgnore" SG_ 1992 R 1;
+BA_ "SignalIgnore" SG_ 1992 S 1;
+BA_ "VFrameFormat" BO_ 1992 0;
+BA_ "TransportProtocolType" BO_ 1992 "ISOTP";
+BA_ "SignalIgnore" SG_ 2027 R 1;
+BA_ "SignalIgnore" SG_ 2027 S 1;
+BA_ "VFrameFormat" BO_ 2027 0;
+BA_ "TransportProtocolType" BO_ 2027 "ISOTP";
+SG_MUL_VAL_ 1992 R S 98-98;
+SG_MUL_VAL_ 1992 HVBAT_CURRENT R 45317-45317;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_001 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_002 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_003 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_004 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_005 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_006 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_007 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_008 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_009 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_010 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_011 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_012 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_013 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_014 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_015 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_016 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_017 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_018 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_019 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_020 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_021 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_022 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_023 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_024 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_025 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_026 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_027 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_028 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_029 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_030 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_031 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_032 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_033 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_034 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_035 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_036 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_037 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_038 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_039 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_040 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_041 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_042 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_043 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_044 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_045 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_046 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_047 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_048 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_049 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_050 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_051 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_052 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_053 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_054 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_055 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_056 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_057 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_058 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_059 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_060 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_061 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_062 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_063 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_064 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_065 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_066 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_067 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_068 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_069 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_070 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_071 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_072 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_073 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_074 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_075 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_076 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_077 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_078 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_079 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_080 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_081 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_082 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_083 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_084 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_085 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_086 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_087 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_088 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_089 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_090 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_091 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_092 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_093 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_094 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_095 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_096 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_097 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_098 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_099 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_100 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_101 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_102 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_103 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_104 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_105 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_106 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_107 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_108 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_109 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_SLOT_110 R 45378-45378;
+SG_MUL_VAL_ 1992 HVBAT_VOLTAGE R 45379-45379;
+SG_MUL_VAL_ 1992 HVBAT_SOC_PRECISE R 53527-53527;
+SG_MUL_VAL_ 1992 HVBAT_SOH R 57427-57427;
+SG_MUL_VAL_ 1992 HVBAT_SOC R 57493-57493;
+SG_MUL_VAL_ 1992 HVBAT_SOC_RAW R 57494-57494;
+SG_MUL_VAL_ 1992 ODOMETER R 57601-57601;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_01 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_02 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_03 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_04 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_05 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_06 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_07 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_08 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_09 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_10 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_11 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_12 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_13 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_14 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_15 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_16 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_17 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_18 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_19 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_20 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_21 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_22 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_23 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_24 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_25 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_26 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_27 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_28 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_29 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_30 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_31 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_32 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_33 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_34 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_35 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_36 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_37 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_38 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_39 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_40 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_41 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_42 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_43 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_44 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_45 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_46 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_47 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_48 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_49 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_50 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_51 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_52 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_53 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_54 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_55 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_56 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_57 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_58 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_59 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_60 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_61 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_62 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_63 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_64 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_65 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_66 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_67 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_68 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_69 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_70 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_71 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_72 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_73 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_74 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_75 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_76 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_77 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_78 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_79 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_80 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_81 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_82 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_83 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_84 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_85 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_86 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_87 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_88 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_89 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_90 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_91 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_92 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_93 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_94 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_95 R 57619-57619;
+SG_MUL_VAL_ 1992 HVBAT_CELL_V_96 R 57619-57619;
+SG_MUL_VAL_ 2027 R S 98-98;
+SG_MUL_VAL_ 2027 HVBAT_VOLTAGE_VCU R 57369-57369;

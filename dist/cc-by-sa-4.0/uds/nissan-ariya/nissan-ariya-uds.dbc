@@ -1,0 +1,1329 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1891 ECU_763: 12 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ODO_METER m1 : 79|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ ODO m3585 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ TP_FR m3621 : 31|8@0+ (1.7236894,0) [1.7236894|439.540797] "kPa" Vector__XXX
+ SG_ TP_FL m3622 : 31|8@0+ (1.7236894,0) [1.7236894|439.540797] "kPa" Vector__XXX
+ SG_ TP_RR m3623 : 31|8@0+ (1.7236894,0) [1.7236894|439.540797] "kPa" Vector__XXX
+ SG_ TP_RL m3624 : 31|8@0+ (1.7236894,0) [1.7236894|439.540797] "kPa" Vector__XXX
+
+BO_ 1892 ECU_764: 25 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HVAC_AAT m16 : 23|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ HVAC_CABIN_T m16 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ HVAC_EVAP_T m16 : 39|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ HVAC_SUNLOAD m16 : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HVAC_AC_ON m16 : 103|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HVAC_FAN_ON m16 : 111|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HVAC_BLOWER_V m16 : 110|7@0+ (1,0) [0|127] "V" Vector__XXX
+ SG_ AC_COMP_RPM m16 : 191|16@0+ (1,0) [0|65535] "rpm" Vector__XXX
+ SG_ AC_STATUS m16391 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ AAT m16392 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ ECT m62567 : 31|8@0+ (1,-40) [-40|214] "degC" Vector__XXX
+
+BO_ 2564485400 UDS_ECU_18DAF118: 33 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ATF_T m8560 : 263|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+
+BO_ 2564485421 UDS_ECU_18DAF12D: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ FL_WHL_SPD m19200 : 31|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ FR_WHL_SPD m19201 : 31|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ RL_WHL_SPD m19202 : 31|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ RR_WHL_SPD m19203 : 31|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+
+BO_ 2564485594 UDS_ECU_18DAF1DA: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ VSS m8195 : 31|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ DC_BAT_V m8446 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ DC_BAT_CURRENT m8652 : 31|16@0+ (-0.25,500) [-15883.75|500] "A" Vector__XXX
+ SG_ DC_BAT_ST_CHG m36866 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ DC_BAT_ST_HEALTH m36867 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ DC_BAT_CAP m37320 : 31|24@0+ (0.001,0) [0|16777.215] "kWh" Vector__XXX
+
+BO_ 2564485595 UDS_ECU_18DAF1DB: 35 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TRACTION_BAT_SOC m36865 : 31|16@0+ (0.01,-3) [-3|652.35] "%" Vector__XXX
+ SG_ OPEN_CIRCUIT_V m36869 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ HVBAT_V m36870 : 31|32@0- (0.0009765625,0) [-2097152|2097151.99902] "V" Vector__XXX
+ SG_ HIGHEST_CELL_V_LEVEL m36871 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ CELL_HIGHEST_V m36872 : 31|8@0+ (1,1) [1|256] "" Vector__XXX
+ SG_ LOWEST_CELL_V_LEVEL m36873 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ CELL_LOWEST_V m36874 : 31|8@0+ (1,1) [1|256] "" Vector__XXX
+ SG_ COMPUTER_POWER_SUP m36881 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ TRACTION_BAT_T m36882 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ TRACTION_BAT_MIN_T m36883 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ TRACTION_BAT_MAX_T m36884 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ HVBAT_CELL_1_V m36897 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_2_V m36898 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_3_V m36899 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_4_V m36900 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_5_V m36901 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_6_V m36902 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_7_V m36903 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_8_V m36904 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_9_V m36905 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_10_V m36906 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_11_V m36907 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_12_V m36908 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_13_V m36909 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_14_V m36910 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_15_V m36911 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_16_V m36912 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_17_V m36913 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_18_V m36914 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_19_V m36915 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_20_V m36916 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_21_V m36917 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_22_V m36918 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_23_V m36919 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_24_V m36920 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_25_V m36921 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_26_V m36922 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_27_V m36923 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_28_V m36924 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_29_V m36925 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_30_V m36926 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_31_V m36927 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_32_V m36929 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_33_V m36930 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_34_V m36931 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_35_V m36932 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_36_V m36933 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_37_V m36934 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_38_V m36935 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_39_V m36936 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_40_V m36937 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_41_V m36938 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_42_V m36939 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_43_V m36940 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_44_V m36941 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_45_V m36942 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_46_V m36943 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_47_V m36944 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_48_V m36945 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_49_V m36946 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_50_V m36947 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_51_V m36948 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_52_V m36949 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_53_V m36950 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_54_V m36951 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_55_V m36952 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_56_V m36953 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_57_V m36954 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_58_V m36955 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_59_V m36956 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_60_V m36957 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_61_V m36958 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_62_V m36959 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_63_V m36961 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_64_V m36962 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_65_V m36963 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_66_V m36964 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_67_V m36965 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_68_V m36966 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_69_V m36967 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_70_V m36968 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_71_V m36969 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_72_V m36970 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_73_V m36971 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_74_V m36972 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_75_V m36973 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_76_V m36974 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_77_V m36975 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_78_V m36976 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_79_V m36977 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_80_V m36978 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_81_V m36979 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_82_V m36980 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_83_V m36981 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_84_V m36982 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_85_V m36983 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_86_V m36984 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_87_V m36985 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_88_V m36986 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_89_V m36987 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_90_V m36988 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_91_V m36989 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_92_V m36990 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_93_V m36991 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_94_V m36993 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_95_V m36994 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ HVBAT_CELL_96_V m36995 : 31|16@0+ (0.000976563,0) [0|63.999056205] "V" Vector__XXX
+ SG_ SECONDARY_BMS_NO_12 m37161 : 43|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SECONDARY_BMS_NO_11 m37161 : 42|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SECONDARY_BMS_NO_10 m37161 : 41|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SECONDARY_BMS_NO_9 m37161 : 40|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SECONDARY_BMS_NO_8 m37161 : 55|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SECONDARY_BMS_NO_7 m37161 : 54|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SECONDARY_BMS_NO_6 m37161 : 53|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SECONDARY_BMS_NO_5 m37161 : 52|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SECONDARY_BMS_NO_4 m37161 : 51|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SECONDARY_BMS_NO_3 m37161 : 50|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SECONDARY_BMS_NO_2 m37161 : 49|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SECONDARY_BMS_NO_1 m37161 : 48|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ FAN_SPD m37166 : 31|8@0+ (32,0) [0|8160] "rpm" Vector__XXX
+ SG_ T_SENS_MODULE_N_12 m37167 : 43|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ T_SENS_MODULE_N_11 m37167 : 42|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ T_SENS_MODULE_N_10 m37167 : 41|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ T_SENS_MODULE_N_9 m37167 : 40|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ T_SENS_MODULE_N_8 m37167 : 55|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ T_SENS_MODULE_N_7 m37167 : 54|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ T_SENS_MODULE_N_6 m37167 : 53|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ T_SENS_MODULE_N_5 m37167 : 52|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ T_SENS_MODULE_N_4 m37167 : 51|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ T_SENS_MODULE_N_3 m37167 : 50|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ T_SENS_MODULE_N_2 m37167 : 49|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ T_SENS_MODULE_N_1 m37167 : 48|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ MODULE_T_NUMBER_1 m37169 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ MODULE_T_NUMBER_2 m37170 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ MODULE_T_NUMBER_3 m37171 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ MODULE_T_NUMBER_4 m37172 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ MODULE_T_NUMBER_5 m37173 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ MODULE_T_NUMBER_6 m37174 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ MODULE_T_NUMBER_7 m37175 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ MODULE_T_NUMBER_8 m37176 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ MODULE_T_NUMBER_9 m37177 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ MODULE_T_NUMBER_10 m37178 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ MODULE_T_NUMBER_11 m37179 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ MODULE_T_NUMBER_12 m37180 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ MOTOR_DRIVEN_FAN m37321 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ BUSBAR_NO_12 m37324 : 43|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BUSBAR_NO_11 m37324 : 42|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BUSBAR_NO_10 m37324 : 41|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BUSBAR_NO_9 m37324 : 40|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BUSBAR_NO_8 m37324 : 55|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BUSBAR_NO_7 m37324 : 54|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BUSBAR_NO_6 m37324 : 53|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BUSBAR_NO_5 m37324 : 52|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BUSBAR_NO_4 m37324 : 51|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BUSBAR_NO_3 m37324 : 50|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BUSBAR_NO_2 m37324 : 49|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BUSBAR_NO_1 m37324 : 48|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TRACTION_BAT_INPUT_T m37325 : 31|16@0+ (0.0625,-40) [-40|4055.9375] "degC" Vector__XXX
+ SG_ TRACTION_BAT_TOT m37327 : 31|32@0- (0.03125,67108864) [0|134217727.969] "km" Vector__XXX
+ SG_ FAN_UNIT m37359 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ FAN_SPD_DADB m37360 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TRACTION_BAT_SERVICE m37366 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TRACTION_BAT_INTERLOCK m37367 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TRACTION_BAT m37398 : 31|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELLS_OVERVOLAGE m37398 : 30|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TRACTION_BAT_OVERCURRENT m37398 : 29|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELLS_UNDERVOLTAGE m37398 : 28|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BUSBAR_V_NO_1 m37409 : 31|16@0- (0.000976563,0) [-32.000016384|31.999039821] "V" Vector__XXX
+ SG_ BUSBAR_V_NO_2 m37410 : 31|16@0- (0.000976563,0) [-32.000016384|31.999039821] "V" Vector__XXX
+ SG_ BUSBAR_V_NO_3 m37411 : 31|16@0- (0.000976563,0) [-32.000016384|31.999039821] "V" Vector__XXX
+ SG_ BUSBAR_V_NO_4 m37412 : 31|16@0- (0.000976563,0) [-32.000016384|31.999039821] "V" Vector__XXX
+ SG_ BUSBAR_V_NO_5 m37413 : 31|16@0- (0.000976563,0) [-32.000016384|31.999039821] "V" Vector__XXX
+ SG_ BUSBAR_V_NO_6 m37414 : 31|16@0- (0.000976563,0) [-32.000016384|31.999039821] "V" Vector__XXX
+ SG_ BUSBAR_V_NO_7 m37415 : 31|16@0- (0.000976563,0) [-32.000016384|31.999039821] "V" Vector__XXX
+ SG_ BUSBAR_V_NO_8 m37416 : 31|16@0- (0.000976563,0) [-32.000016384|31.999039821] "V" Vector__XXX
+ SG_ MODULE_MIN_T m37442 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CUM_ENERGY m37445 : 31|32@0- (0.001,0) [-2147483.648|2147483.647] "kWh" Vector__XXX
+ SG_ CELL_NUMBER_96 m37462 : 191|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_95 m37462 : 190|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_94 m37462 : 189|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_93 m37462 : 188|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_92 m37462 : 187|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_91 m37462 : 186|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_90 m37462 : 185|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_89 m37462 : 184|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_88 m37462 : 199|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_87 m37462 : 198|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_86 m37462 : 197|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_85 m37462 : 196|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_84 m37462 : 195|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_83 m37462 : 194|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_82 m37462 : 193|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_81 m37462 : 192|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_80 m37462 : 207|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_78 m37462 : 206|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_77 m37462 : 204|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_76 m37462 : 203|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_75 m37462 : 202|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_74 m37462 : 201|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_73 m37462 : 200|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_72 m37462 : 215|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_71 m37462 : 214|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_70 m37462 : 213|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_69 m37462 : 212|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_68 m37462 : 211|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_67 m37462 : 210|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_66 m37462 : 209|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_65 m37462 : 208|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_64 m37462 : 223|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_63 m37462 : 222|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_62 m37462 : 221|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_61 m37462 : 220|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_60 m37462 : 219|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_59 m37462 : 218|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_58 m37462 : 217|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_57 m37462 : 216|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_56 m37462 : 231|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_55 m37462 : 230|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_54 m37462 : 229|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_53 m37462 : 228|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_52 m37462 : 227|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_51 m37462 : 226|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_50 m37462 : 225|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_49 m37462 : 224|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_48 m37462 : 239|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_47 m37462 : 238|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_46 m37462 : 237|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_45 m37462 : 236|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_44 m37462 : 235|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_43 m37462 : 234|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_42 m37462 : 233|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_41 m37462 : 232|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_40 m37462 : 247|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_39 m37462 : 246|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_38 m37462 : 245|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_37 m37462 : 244|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_36 m37462 : 243|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_35 m37462 : 242|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_34 m37462 : 241|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_33 m37462 : 240|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_32 m37462 : 255|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_31 m37462 : 254|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_30 m37462 : 253|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_29 m37462 : 252|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_28 m37462 : 251|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_27 m37462 : 250|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_26 m37462 : 249|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_25 m37462 : 248|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_24 m37462 : 263|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_23 m37462 : 262|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_22 m37462 : 261|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_21 m37462 : 260|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_20 m37462 : 259|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_19 m37462 : 258|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_18 m37462 : 257|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_17 m37462 : 256|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_16 m37462 : 271|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_15 m37462 : 270|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_14 m37462 : 269|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_13 m37462 : 268|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_12 m37462 : 267|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_11 m37462 : 266|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_10 m37462 : 265|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_9 m37462 : 264|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_8 m37462 : 279|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_7 m37462 : 278|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_6 m37462 : 277|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_5 m37462 : 276|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_4 m37462 : 275|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_3 m37462 : 274|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_2 m37462 : 273|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CELL_NUMBER_1 m37462 : 272|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ FAN_UNIT_FEED m37466 : 31|8@0+ (4,0) [0|1020] "Hz" Vector__XXX
+ SG_ ABS_TIME_SINCE_FIRST m37473 : 31|24@0+ (1,0) [0|16777215] "min" Vector__XXX
+ SG_ SOH_CELL_96 m37498 : 191|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_95 m37498 : 190|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_94 m37498 : 189|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_93 m37498 : 188|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_92 m37498 : 187|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_91 m37498 : 186|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_90 m37498 : 185|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_89 m37498 : 184|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_88 m37498 : 199|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_87 m37498 : 198|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_86 m37498 : 197|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_85 m37498 : 196|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_84 m37498 : 195|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_83 m37498 : 194|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_82 m37498 : 193|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_81 m37498 : 192|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_80 m37498 : 207|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_79 m37498 : 206|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_78 m37498 : 205|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_77 m37498 : 204|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_76 m37498 : 203|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_75 m37498 : 202|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_74 m37498 : 201|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_73 m37498 : 200|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_72 m37498 : 215|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_71 m37498 : 214|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_70 m37498 : 213|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_69 m37498 : 212|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_68 m37498 : 211|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_67 m37498 : 210|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_66 m37498 : 209|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_65 m37498 : 208|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_64 m37498 : 223|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_63 m37498 : 222|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_62 m37498 : 221|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_61 m37498 : 220|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_60 m37498 : 219|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_59 m37498 : 218|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_58 m37498 : 217|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_57 m37498 : 216|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_56 m37498 : 231|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_55 m37498 : 230|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_54 m37498 : 229|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_53 m37498 : 228|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_52 m37498 : 227|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_51 m37498 : 226|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_50 m37498 : 225|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_49 m37498 : 224|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_48 m37498 : 239|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_47 m37498 : 238|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_46 m37498 : 237|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_45 m37498 : 236|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_44 m37498 : 235|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_43 m37498 : 234|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_42 m37498 : 233|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_41 m37498 : 232|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_40 m37498 : 247|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_39 m37498 : 246|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_38 m37498 : 245|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_37 m37498 : 244|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_36 m37498 : 243|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_35 m37498 : 242|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_34 m37498 : 241|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_33 m37498 : 240|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_32 m37498 : 255|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_31 m37498 : 254|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_30 m37498 : 253|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_29 m37498 : 252|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_28 m37498 : 251|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_27 m37498 : 250|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_26 m37498 : 249|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_25 m37498 : 248|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_24 m37498 : 263|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_23 m37498 : 262|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_22 m37498 : 261|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_21 m37498 : 260|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_20 m37498 : 259|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_19 m37498 : 258|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_18 m37498 : 257|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_17 m37498 : 256|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_16 m37498 : 271|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_15 m37498 : 270|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_14 m37498 : 269|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_13 m37498 : 268|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_12 m37498 : 267|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_11 m37498 : 266|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_10 m37498 : 265|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_9 m37498 : 264|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_8 m37498 : 279|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_7 m37498 : 278|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_6 m37498 : 277|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_5 m37498 : 276|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_4 m37498 : 275|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_3 m37498 : 274|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_2 m37498 : 273|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SOH_CELL_1 m37498 : 272|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TRACTION_BAT_CURRENT m37508 : 31|32@0- (-0.001,0) [-2147483.647|2147483.648] "A" Vector__XXX
+ SG_ FAULT_FINDING m61856 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+
+CM_ "UDS DBC for Nissan ARIYA. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Nissan-ARIYA (CC BY-SA 4.0).";
+CM_ BO_ 1891 "UDS responses from ECU (request ID 743). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1891 ODO_METER "Odometer, meter group 1. Request 743 21 01, unverified in source.";
+CM_ SG_ 1891 ODO "Odometer. Request 743 22 0E01.";
+CM_ SG_ 1891 TP_FR "Front right tire pressure. Request 743 22 0E25.";
+CM_ SG_ 1891 TP_FL "Front left tire pressure. Request 743 22 0E26.";
+CM_ SG_ 1891 TP_RR "Rear right tire pressure. Request 743 22 0E27.";
+CM_ SG_ 1891 TP_RL "Rear left tire pressure. Request 743 22 0E28.";
+CM_ BO_ 1892 "UDS responses from ECU (request ID 744). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1892 HVAC_AAT "Ambient air temperature, climate module. Request 744 21 10, unverified in source.";
+CM_ SG_ 1892 HVAC_CABIN_T "Cabin temperature. Request 744 21 10, unverified in source.";
+CM_ SG_ 1892 HVAC_EVAP_T "Evaporator temperature. Request 744 21 10, unverified in source.";
+CM_ SG_ 1892 HVAC_SUNLOAD "Sun load. Request 744 21 10, unverified in source.";
+CM_ SG_ 1892 HVAC_AC_ON "Air conditioning on. Request 744 21 10, unverified in source.";
+CM_ SG_ 1892 HVAC_FAN_ON "Blower on. Request 744 21 10, unverified in source.";
+CM_ SG_ 1892 HVAC_BLOWER_V "Blower voltage. Request 744 21 10, unverified in source.";
+CM_ SG_ 1892 AC_COMP_RPM "Air conditioning compressor speed. Request 744 21 10, unverified in source.";
+CM_ SG_ 1892 AC_STATUS "Air conditioning status. Request 744 22 4007.";
+CM_ SG_ 1892 AAT "Ambient air temperature. Request 744 22 4008.";
+CM_ SG_ 1892 ECT "Coolant temperature. Request 744 22 F467, unverified in source.";
+CM_ BO_ 2564485400 "UDS responses from ECU (request ID 18DA18F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485400 ATF_T "Transmission fluid temperature. Request 18DA18F1 22 2170, unverified in source.";
+CM_ BO_ 2564485421 "UDS responses from ECU (request ID 18DA2DF1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485421 FL_WHL_SPD "Front left wheel speed. Request 18DA2DF1 22 4B00.";
+CM_ SG_ 2564485421 FR_WHL_SPD "Front right wheel speed. Request 18DA2DF1 22 4B01.";
+CM_ SG_ 2564485421 RL_WHL_SPD "Rear left wheel speed. Request 18DA2DF1 22 4B02.";
+CM_ SG_ 2564485421 RR_WHL_SPD "Rear right wheel speed. Request 18DA2DF1 22 4B03.";
+CM_ BO_ 2564485594 "UDS responses from ECU (request ID 18DADADA). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485594 VSS "Vehicle speed. Request 18DADADA 22 2003.";
+CM_ SG_ 2564485594 DC_BAT_V "DC battery voltage. Request 18DADADA 22 20FE.";
+CM_ SG_ 2564485594 DC_BAT_CURRENT "DC battery current. Request 18DADADA 22 21CC.";
+CM_ SG_ 2564485594 DC_BAT_ST_CHG "DC battery state of charge. Request 18DADADA 22 9002, unverified in source.";
+CM_ SG_ 2564485594 DC_BAT_ST_HEALTH "DC battery state of health. Request 18DADADA 22 9003, unverified in source.";
+CM_ SG_ 2564485594 DC_BAT_CAP "DC battery capacity. Request 18DADADA 22 91C8, unverified in source.";
+CM_ BO_ 2564485595 "UDS responses from ECU (request ID 18DADBDB). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485595 TRACTION_BAT_SOC "Traction battery state of charge. Request 18DADBDB 22 9001.";
+CM_ SG_ 2564485595 OPEN_CIRCUIT_V "Open circuit voltage. Request 18DADBDB 22 9005.";
+CM_ SG_ 2564485595 HVBAT_V "Traction battery voltage. Request 18DADBDB 22 9006.";
+CM_ SG_ 2564485595 HIGHEST_CELL_V_LEVEL "Highest cell voltage level. Request 18DADBDB 22 9007.";
+CM_ SG_ 2564485595 CELL_HIGHEST_V "Cell with the highest voltage. Request 18DADBDB 22 9008.";
+CM_ SG_ 2564485595 LOWEST_CELL_V_LEVEL "Lowest cell voltage level. Request 18DADBDB 22 9009.";
+CM_ SG_ 2564485595 CELL_LOWEST_V "Cell with the lowest voltage. Request 18DADBDB 22 900A.";
+CM_ SG_ 2564485595 COMPUTER_POWER_SUP "Computer power supply. Request 18DADBDB 22 9011.";
+CM_ SG_ 2564485595 TRACTION_BAT_T "Traction battery compartment temperature. Request 18DADBDB 22 9012.";
+CM_ SG_ 2564485595 TRACTION_BAT_MIN_T "Traction battery minimum temperature. Request 18DADBDB 22 9013.";
+CM_ SG_ 2564485595 TRACTION_BAT_MAX_T "Traction battery maximum temperature. Request 18DADBDB 22 9014.";
+CM_ SG_ 2564485595 HVBAT_CELL_1_V "Cell 1 voltage. Request 18DADBDB 22 9021.";
+CM_ SG_ 2564485595 HVBAT_CELL_2_V "Cell 2 voltage. Request 18DADBDB 22 9022.";
+CM_ SG_ 2564485595 HVBAT_CELL_3_V "Cell 3 voltage. Request 18DADBDB 22 9023.";
+CM_ SG_ 2564485595 HVBAT_CELL_4_V "Cell 4 voltage. Request 18DADBDB 22 9024.";
+CM_ SG_ 2564485595 HVBAT_CELL_5_V "Cell 5 voltage. Request 18DADBDB 22 9025.";
+CM_ SG_ 2564485595 HVBAT_CELL_6_V "Cell 6 voltage. Request 18DADBDB 22 9026.";
+CM_ SG_ 2564485595 HVBAT_CELL_7_V "Cell 7 voltage. Request 18DADBDB 22 9027.";
+CM_ SG_ 2564485595 HVBAT_CELL_8_V "Cell 8 voltage. Request 18DADBDB 22 9028.";
+CM_ SG_ 2564485595 HVBAT_CELL_9_V "Cell 9 voltage. Request 18DADBDB 22 9029.";
+CM_ SG_ 2564485595 HVBAT_CELL_10_V "Cell 10 voltage. Request 18DADBDB 22 902A.";
+CM_ SG_ 2564485595 HVBAT_CELL_11_V "Cell 11 voltage. Request 18DADBDB 22 902B.";
+CM_ SG_ 2564485595 HVBAT_CELL_12_V "Cell 12 voltage. Request 18DADBDB 22 902C.";
+CM_ SG_ 2564485595 HVBAT_CELL_13_V "Cell 13 voltage. Request 18DADBDB 22 902D.";
+CM_ SG_ 2564485595 HVBAT_CELL_14_V "Cell 14 voltage. Request 18DADBDB 22 902E.";
+CM_ SG_ 2564485595 HVBAT_CELL_15_V "Cell 15 voltage. Request 18DADBDB 22 902F.";
+CM_ SG_ 2564485595 HVBAT_CELL_16_V "Cell 16 voltage. Request 18DADBDB 22 9030.";
+CM_ SG_ 2564485595 HVBAT_CELL_17_V "Cell 17 voltage. Request 18DADBDB 22 9031.";
+CM_ SG_ 2564485595 HVBAT_CELL_18_V "Cell 18 voltage. Request 18DADBDB 22 9032.";
+CM_ SG_ 2564485595 HVBAT_CELL_19_V "Cell 19 voltage. Request 18DADBDB 22 9033.";
+CM_ SG_ 2564485595 HVBAT_CELL_20_V "Cell 20 voltage. Request 18DADBDB 22 9034.";
+CM_ SG_ 2564485595 HVBAT_CELL_21_V "Cell 21 voltage. Request 18DADBDB 22 9035.";
+CM_ SG_ 2564485595 HVBAT_CELL_22_V "Cell 22 voltage. Request 18DADBDB 22 9036.";
+CM_ SG_ 2564485595 HVBAT_CELL_23_V "Cell 23 voltage. Request 18DADBDB 22 9037.";
+CM_ SG_ 2564485595 HVBAT_CELL_24_V "Cell 24 voltage. Request 18DADBDB 22 9038.";
+CM_ SG_ 2564485595 HVBAT_CELL_25_V "Cell 25 voltage. Request 18DADBDB 22 9039.";
+CM_ SG_ 2564485595 HVBAT_CELL_26_V "Cell 26 voltage. Request 18DADBDB 22 903A.";
+CM_ SG_ 2564485595 HVBAT_CELL_27_V "Cell 27 voltage. Request 18DADBDB 22 903B.";
+CM_ SG_ 2564485595 HVBAT_CELL_28_V "Cell 28 voltage. Request 18DADBDB 22 903C.";
+CM_ SG_ 2564485595 HVBAT_CELL_29_V "Cell 29 voltage. Request 18DADBDB 22 903D.";
+CM_ SG_ 2564485595 HVBAT_CELL_30_V "Cell 30 voltage. Request 18DADBDB 22 903E.";
+CM_ SG_ 2564485595 HVBAT_CELL_31_V "Cell 31 voltage. Request 18DADBDB 22 903F.";
+CM_ SG_ 2564485595 HVBAT_CELL_32_V "Cell 32 voltage. Request 18DADBDB 22 9041.";
+CM_ SG_ 2564485595 HVBAT_CELL_33_V "Cell 33 voltage. Request 18DADBDB 22 9042.";
+CM_ SG_ 2564485595 HVBAT_CELL_34_V "Cell 34 voltage. Request 18DADBDB 22 9043.";
+CM_ SG_ 2564485595 HVBAT_CELL_35_V "Cell 35 voltage. Request 18DADBDB 22 9044.";
+CM_ SG_ 2564485595 HVBAT_CELL_36_V "Cell 36 voltage. Request 18DADBDB 22 9045.";
+CM_ SG_ 2564485595 HVBAT_CELL_37_V "Cell 37 voltage. Request 18DADBDB 22 9046.";
+CM_ SG_ 2564485595 HVBAT_CELL_38_V "Cell 38 voltage. Request 18DADBDB 22 9047.";
+CM_ SG_ 2564485595 HVBAT_CELL_39_V "Cell 39 voltage. Request 18DADBDB 22 9048.";
+CM_ SG_ 2564485595 HVBAT_CELL_40_V "Cell 40 voltage. Request 18DADBDB 22 9049.";
+CM_ SG_ 2564485595 HVBAT_CELL_41_V "Cell 41 voltage. Request 18DADBDB 22 904A.";
+CM_ SG_ 2564485595 HVBAT_CELL_42_V "Cell 42 voltage. Request 18DADBDB 22 904B.";
+CM_ SG_ 2564485595 HVBAT_CELL_43_V "Cell 43 voltage. Request 18DADBDB 22 904C.";
+CM_ SG_ 2564485595 HVBAT_CELL_44_V "Cell 44 voltage. Request 18DADBDB 22 904D.";
+CM_ SG_ 2564485595 HVBAT_CELL_45_V "Cell 45 voltage. Request 18DADBDB 22 904E.";
+CM_ SG_ 2564485595 HVBAT_CELL_46_V "Cell 46 voltage. Request 18DADBDB 22 904F.";
+CM_ SG_ 2564485595 HVBAT_CELL_47_V "Cell 47 voltage. Request 18DADBDB 22 9050.";
+CM_ SG_ 2564485595 HVBAT_CELL_48_V "Cell 48 voltage. Request 18DADBDB 22 9051.";
+CM_ SG_ 2564485595 HVBAT_CELL_49_V "Cell 49 voltage. Request 18DADBDB 22 9052.";
+CM_ SG_ 2564485595 HVBAT_CELL_50_V "Cell 50 voltage. Request 18DADBDB 22 9053.";
+CM_ SG_ 2564485595 HVBAT_CELL_51_V "Cell 51 voltage. Request 18DADBDB 22 9054.";
+CM_ SG_ 2564485595 HVBAT_CELL_52_V "Cell 52 voltage. Request 18DADBDB 22 9055.";
+CM_ SG_ 2564485595 HVBAT_CELL_53_V "Cell 53 voltage. Request 18DADBDB 22 9056.";
+CM_ SG_ 2564485595 HVBAT_CELL_54_V "Cell 54 voltage. Request 18DADBDB 22 9057.";
+CM_ SG_ 2564485595 HVBAT_CELL_55_V "Cell 55 voltage. Request 18DADBDB 22 9058.";
+CM_ SG_ 2564485595 HVBAT_CELL_56_V "Cell 56 voltage. Request 18DADBDB 22 9059.";
+CM_ SG_ 2564485595 HVBAT_CELL_57_V "Cell 57 voltage. Request 18DADBDB 22 905A.";
+CM_ SG_ 2564485595 HVBAT_CELL_58_V "Cell 58 voltage. Request 18DADBDB 22 905B.";
+CM_ SG_ 2564485595 HVBAT_CELL_59_V "Cell 59 voltage. Request 18DADBDB 22 905C.";
+CM_ SG_ 2564485595 HVBAT_CELL_60_V "Cell 60 voltage. Request 18DADBDB 22 905D.";
+CM_ SG_ 2564485595 HVBAT_CELL_61_V "Cell 61 voltage. Request 18DADBDB 22 905E.";
+CM_ SG_ 2564485595 HVBAT_CELL_62_V "Cell 62 voltage. Request 18DADBDB 22 905F.";
+CM_ SG_ 2564485595 HVBAT_CELL_63_V "Cell 63 voltage. Request 18DADBDB 22 9061.";
+CM_ SG_ 2564485595 HVBAT_CELL_64_V "Cell 64 voltage. Request 18DADBDB 22 9062.";
+CM_ SG_ 2564485595 HVBAT_CELL_65_V "Cell 65 voltage. Request 18DADBDB 22 9063.";
+CM_ SG_ 2564485595 HVBAT_CELL_66_V "Cell 66 voltage. Request 18DADBDB 22 9064.";
+CM_ SG_ 2564485595 HVBAT_CELL_67_V "Cell 67 voltage. Request 18DADBDB 22 9065.";
+CM_ SG_ 2564485595 HVBAT_CELL_68_V "Cell 68 voltage. Request 18DADBDB 22 9066.";
+CM_ SG_ 2564485595 HVBAT_CELL_69_V "Cell 69 voltage. Request 18DADBDB 22 9067.";
+CM_ SG_ 2564485595 HVBAT_CELL_70_V "Cell 70 voltage. Request 18DADBDB 22 9068.";
+CM_ SG_ 2564485595 HVBAT_CELL_71_V "Cell 71 voltage. Request 18DADBDB 22 9069.";
+CM_ SG_ 2564485595 HVBAT_CELL_72_V "Cell 72 voltage. Request 18DADBDB 22 906A.";
+CM_ SG_ 2564485595 HVBAT_CELL_73_V "Cell 73 voltage. Request 18DADBDB 22 906B.";
+CM_ SG_ 2564485595 HVBAT_CELL_74_V "Cell 74 voltage. Request 18DADBDB 22 906C.";
+CM_ SG_ 2564485595 HVBAT_CELL_75_V "Cell 75 voltage. Request 18DADBDB 22 906D.";
+CM_ SG_ 2564485595 HVBAT_CELL_76_V "Cell 76 voltage. Request 18DADBDB 22 906E.";
+CM_ SG_ 2564485595 HVBAT_CELL_77_V "Cell 77 voltage. Request 18DADBDB 22 906F.";
+CM_ SG_ 2564485595 HVBAT_CELL_78_V "Cell 78 voltage. Request 18DADBDB 22 9070.";
+CM_ SG_ 2564485595 HVBAT_CELL_79_V "Cell 79 voltage. Request 18DADBDB 22 9071.";
+CM_ SG_ 2564485595 HVBAT_CELL_80_V "Cell 80 voltage. Request 18DADBDB 22 9072.";
+CM_ SG_ 2564485595 HVBAT_CELL_81_V "Cell 81 voltage. Request 18DADBDB 22 9073.";
+CM_ SG_ 2564485595 HVBAT_CELL_82_V "Cell 82 voltage. Request 18DADBDB 22 9074.";
+CM_ SG_ 2564485595 HVBAT_CELL_83_V "Cell 83 voltage. Request 18DADBDB 22 9075.";
+CM_ SG_ 2564485595 HVBAT_CELL_84_V "Cell 84 voltage. Request 18DADBDB 22 9076.";
+CM_ SG_ 2564485595 HVBAT_CELL_85_V "Cell 85 voltage. Request 18DADBDB 22 9077.";
+CM_ SG_ 2564485595 HVBAT_CELL_86_V "Cell 86 voltage. Request 18DADBDB 22 9078.";
+CM_ SG_ 2564485595 HVBAT_CELL_87_V "Cell 87 voltage. Request 18DADBDB 22 9079.";
+CM_ SG_ 2564485595 HVBAT_CELL_88_V "Cell 88 voltage. Request 18DADBDB 22 907A.";
+CM_ SG_ 2564485595 HVBAT_CELL_89_V "Cell 89 voltage. Request 18DADBDB 22 907B.";
+CM_ SG_ 2564485595 HVBAT_CELL_90_V "Cell 90 voltage. Request 18DADBDB 22 907C.";
+CM_ SG_ 2564485595 HVBAT_CELL_91_V "Cell 91 voltage. Request 18DADBDB 22 907D.";
+CM_ SG_ 2564485595 HVBAT_CELL_92_V "Cell 92 voltage. Request 18DADBDB 22 907E.";
+CM_ SG_ 2564485595 HVBAT_CELL_93_V "Cell 93 voltage. Request 18DADBDB 22 907F.";
+CM_ SG_ 2564485595 HVBAT_CELL_94_V "Cell 94 voltage. Request 18DADBDB 22 9081.";
+CM_ SG_ 2564485595 HVBAT_CELL_95_V "Cell 95 voltage. Request 18DADBDB 22 9082.";
+CM_ SG_ 2564485595 HVBAT_CELL_96_V "Cell 96 voltage. Request 18DADBDB 22 9083.";
+CM_ SG_ 2564485595 SECONDARY_BMS_NO_12 "Secondary battery management board 12. Request 18DADBDB 22 9129.";
+CM_ SG_ 2564485595 SECONDARY_BMS_NO_11 "Secondary battery management board 11. Request 18DADBDB 22 9129.";
+CM_ SG_ 2564485595 SECONDARY_BMS_NO_10 "Secondary battery management board 10. Request 18DADBDB 22 9129.";
+CM_ SG_ 2564485595 SECONDARY_BMS_NO_9 "Secondary battery management board 9. Request 18DADBDB 22 9129.";
+CM_ SG_ 2564485595 SECONDARY_BMS_NO_8 "Secondary battery management board 8. Request 18DADBDB 22 9129.";
+CM_ SG_ 2564485595 SECONDARY_BMS_NO_7 "Secondary battery management board 7. Request 18DADBDB 22 9129.";
+CM_ SG_ 2564485595 SECONDARY_BMS_NO_6 "Secondary battery management board 6. Request 18DADBDB 22 9129.";
+CM_ SG_ 2564485595 SECONDARY_BMS_NO_5 "Secondary battery management board 5. Request 18DADBDB 22 9129.";
+CM_ SG_ 2564485595 SECONDARY_BMS_NO_4 "Secondary battery management board 4. Request 18DADBDB 22 9129.";
+CM_ SG_ 2564485595 SECONDARY_BMS_NO_3 "Secondary battery management board 3. Request 18DADBDB 22 9129.";
+CM_ SG_ 2564485595 SECONDARY_BMS_NO_2 "Secondary battery management board 2. Request 18DADBDB 22 9129.";
+CM_ SG_ 2564485595 SECONDARY_BMS_NO_1 "Secondary battery management board 1. Request 18DADBDB 22 9129.";
+CM_ SG_ 2564485595 FAN_SPD "Fan speed. Request 18DADBDB 22 912E.";
+CM_ SG_ 2564485595 T_SENS_MODULE_N_12 "Module 12 temperature sensor flag. Request 18DADBDB 22 912F.";
+CM_ SG_ 2564485595 T_SENS_MODULE_N_11 "Module 11 temperature sensor flag. Request 18DADBDB 22 912F.";
+CM_ SG_ 2564485595 T_SENS_MODULE_N_10 "Module 10 temperature sensor flag. Request 18DADBDB 22 912F.";
+CM_ SG_ 2564485595 T_SENS_MODULE_N_9 "Module 9 temperature sensor flag. Request 18DADBDB 22 912F.";
+CM_ SG_ 2564485595 T_SENS_MODULE_N_8 "Module 8 temperature sensor flag. Request 18DADBDB 22 912F.";
+CM_ SG_ 2564485595 T_SENS_MODULE_N_7 "Module 7 temperature sensor flag. Request 18DADBDB 22 912F.";
+CM_ SG_ 2564485595 T_SENS_MODULE_N_6 "Module 6 temperature sensor flag. Request 18DADBDB 22 912F.";
+CM_ SG_ 2564485595 T_SENS_MODULE_N_5 "Module 5 temperature sensor flag. Request 18DADBDB 22 912F.";
+CM_ SG_ 2564485595 T_SENS_MODULE_N_4 "Module 4 temperature sensor flag. Request 18DADBDB 22 912F.";
+CM_ SG_ 2564485595 T_SENS_MODULE_N_3 "Module 3 temperature sensor flag. Request 18DADBDB 22 912F.";
+CM_ SG_ 2564485595 T_SENS_MODULE_N_2 "Module 2 temperature sensor flag. Request 18DADBDB 22 912F.";
+CM_ SG_ 2564485595 T_SENS_MODULE_N_1 "Module 1 temperature sensor flag. Request 18DADBDB 22 912F.";
+CM_ SG_ 2564485595 MODULE_T_NUMBER_1 "Module 1 temperature. Request 18DADBDB 22 9131.";
+CM_ SG_ 2564485595 MODULE_T_NUMBER_2 "Module 2 temperature. Request 18DADBDB 22 9132.";
+CM_ SG_ 2564485595 MODULE_T_NUMBER_3 "Module 3 temperature. Request 18DADBDB 22 9133.";
+CM_ SG_ 2564485595 MODULE_T_NUMBER_4 "Module 4 temperature. Request 18DADBDB 22 9134.";
+CM_ SG_ 2564485595 MODULE_T_NUMBER_5 "Module 5 temperature. Request 18DADBDB 22 9135.";
+CM_ SG_ 2564485595 MODULE_T_NUMBER_6 "Module 6 temperature. Request 18DADBDB 22 9136.";
+CM_ SG_ 2564485595 MODULE_T_NUMBER_7 "Module 7 temperature. Request 18DADBDB 22 9137.";
+CM_ SG_ 2564485595 MODULE_T_NUMBER_8 "Module 8 temperature. Request 18DADBDB 22 9138.";
+CM_ SG_ 2564485595 MODULE_T_NUMBER_9 "Module 9 temperature. Request 18DADBDB 22 9139.";
+CM_ SG_ 2564485595 MODULE_T_NUMBER_10 "Module 10 temperature. Request 18DADBDB 22 913A.";
+CM_ SG_ 2564485595 MODULE_T_NUMBER_11 "Module 11 temperature. Request 18DADBDB 22 913B.";
+CM_ SG_ 2564485595 MODULE_T_NUMBER_12 "Module 12 temperature. Request 18DADBDB 22 913C.";
+CM_ SG_ 2564485595 MOTOR_DRIVEN_FAN "Motor-driven fan unit request. Request 18DADBDB 22 91C9.";
+CM_ SG_ 2564485595 BUSBAR_NO_12 "Bus bar 12 flag. Request 18DADBDB 22 91CC.";
+CM_ SG_ 2564485595 BUSBAR_NO_11 "Bus bar 11 flag. Request 18DADBDB 22 91CC.";
+CM_ SG_ 2564485595 BUSBAR_NO_10 "Bus bar 10 flag. Request 18DADBDB 22 91CC.";
+CM_ SG_ 2564485595 BUSBAR_NO_9 "Bus bar 9 flag. Request 18DADBDB 22 91CC.";
+CM_ SG_ 2564485595 BUSBAR_NO_8 "Bus bar 8 flag. Request 18DADBDB 22 91CC.";
+CM_ SG_ 2564485595 BUSBAR_NO_7 "Bus bar 7 flag. Request 18DADBDB 22 91CC.";
+CM_ SG_ 2564485595 BUSBAR_NO_6 "Bus bar 6 flag. Request 18DADBDB 22 91CC.";
+CM_ SG_ 2564485595 BUSBAR_NO_5 "Bus bar 5 flag. Request 18DADBDB 22 91CC.";
+CM_ SG_ 2564485595 BUSBAR_NO_4 "Bus bar 4 flag. Request 18DADBDB 22 91CC.";
+CM_ SG_ 2564485595 BUSBAR_NO_3 "Bus bar 3 flag. Request 18DADBDB 22 91CC.";
+CM_ SG_ 2564485595 BUSBAR_NO_2 "Bus bar 2 flag. Request 18DADBDB 22 91CC.";
+CM_ SG_ 2564485595 BUSBAR_NO_1 "Bus bar 1 flag. Request 18DADBDB 22 91CC.";
+CM_ SG_ 2564485595 TRACTION_BAT_INPUT_T "Traction battery input water temperature. Request 18DADBDB 22 91CD.";
+CM_ SG_ 2564485595 TRACTION_BAT_TOT "Traction battery total mileage. Request 18DADBDB 22 91CF.";
+CM_ SG_ 2564485595 FAN_UNIT "Fan unit. Request 18DADBDB 22 91EF.";
+CM_ SG_ 2564485595 FAN_SPD_DADB "Fan speed. Request 18DADBDB 22 91F0.";
+CM_ SG_ 2564485595 TRACTION_BAT_SERVICE "Traction battery service plug interlock. Request 18DADBDB 22 91F6.";
+CM_ SG_ 2564485595 TRACTION_BAT_INTERLOCK "Traction battery interlock. Request 18DADBDB 22 91F7.";
+CM_ SG_ 2564485595 TRACTION_BAT "Traction battery overheating. Request 18DADBDB 22 9216.";
+CM_ SG_ 2564485595 CELLS_OVERVOLAGE "Cells overvoltage. Request 18DADBDB 22 9216.";
+CM_ SG_ 2564485595 TRACTION_BAT_OVERCURRENT "Traction battery overcurrent. Request 18DADBDB 22 9216.";
+CM_ SG_ 2564485595 CELLS_UNDERVOLTAGE "Cells undervoltage. Request 18DADBDB 22 9216.";
+CM_ SG_ 2564485595 BUSBAR_V_NO_1 "Bus bar 1 voltage. Request 18DADBDB 22 9221.";
+CM_ SG_ 2564485595 BUSBAR_V_NO_2 "Bus bar 2 voltage. Request 18DADBDB 22 9222.";
+CM_ SG_ 2564485595 BUSBAR_V_NO_3 "Bus bar 3 voltage. Request 18DADBDB 22 9223.";
+CM_ SG_ 2564485595 BUSBAR_V_NO_4 "Bus bar 4 voltage. Request 18DADBDB 22 9224.";
+CM_ SG_ 2564485595 BUSBAR_V_NO_5 "Bus bar 5 voltage. Request 18DADBDB 22 9225.";
+CM_ SG_ 2564485595 BUSBAR_V_NO_6 "Bus bar 6 voltage. Request 18DADBDB 22 9226.";
+CM_ SG_ 2564485595 BUSBAR_V_NO_7 "Bus bar 7 voltage. Request 18DADBDB 22 9227.";
+CM_ SG_ 2564485595 BUSBAR_V_NO_8 "Bus bar 8 voltage. Request 18DADBDB 22 9228.";
+CM_ SG_ 2564485595 MODULE_MIN_T "Module with the minimum temperature. Request 18DADBDB 22 9242.";
+CM_ SG_ 2564485595 CUM_ENERGY "Cumulative energy when discharging. Request 18DADBDB 22 9245.";
+CM_ SG_ 2564485595 CELL_NUMBER_96 "Cell 96 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_95 "Cell 95 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_94 "Cell 94 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_93 "Cell 93 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_92 "Cell 92 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_91 "Cell 91 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_90 "Cell 90 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_89 "Cell 89 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_88 "Cell 88 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_87 "Cell 87 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_86 "Cell 86 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_85 "Cell 85 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_84 "Cell 84 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_83 "Cell 83 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_82 "Cell 82 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_81 "Cell 81 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_80 "Cell 80 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_78 "Cell 78 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_77 "Cell 77 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_76 "Cell 76 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_75 "Cell 75 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_74 "Cell 74 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_73 "Cell 73 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_72 "Cell 72 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_71 "Cell 71 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_70 "Cell 70 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_69 "Cell 69 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_68 "Cell 68 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_67 "Cell 67 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_66 "Cell 66 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_65 "Cell 65 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_64 "Cell 64 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_63 "Cell 63 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_62 "Cell 62 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_61 "Cell 61 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_60 "Cell 60 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_59 "Cell 59 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_58 "Cell 58 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_57 "Cell 57 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_56 "Cell 56 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_55 "Cell 55 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_54 "Cell 54 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_53 "Cell 53 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_52 "Cell 52 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_51 "Cell 51 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_50 "Cell 50 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_49 "Cell 49 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_48 "Cell 48 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_47 "Cell 47 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_46 "Cell 46 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_45 "Cell 45 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_44 "Cell 44 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_43 "Cell 43 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_42 "Cell 42 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_41 "Cell 41 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_40 "Cell 40 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_39 "Cell 39 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_38 "Cell 38 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_37 "Cell 37 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_36 "Cell 36 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_35 "Cell 35 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_34 "Cell 34 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_33 "Cell 33 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_32 "Cell 32 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_31 "Cell 31 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_30 "Cell 30 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_29 "Cell 29 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_28 "Cell 28 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_27 "Cell 27 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_26 "Cell 26 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_25 "Cell 25 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_24 "Cell 24 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_23 "Cell 23 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_22 "Cell 22 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_21 "Cell 21 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_20 "Cell 20 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_19 "Cell 19 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_18 "Cell 18 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_17 "Cell 17 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_16 "Cell 16 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_15 "Cell 15 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_14 "Cell 14 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_13 "Cell 13 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_12 "Cell 12 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_11 "Cell 11 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_10 "Cell 10 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_9 "Cell 9 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_8 "Cell 8 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_7 "Cell 7 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_6 "Cell 6 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_5 "Cell 5 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_4 "Cell 4 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_3 "Cell 3 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_2 "Cell 2 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 CELL_NUMBER_1 "Cell 1 flag. Request 18DADBDB 22 9256.";
+CM_ SG_ 2564485595 FAN_UNIT_FEED "Fan unit feed. Request 18DADBDB 22 925A.";
+CM_ SG_ 2564485595 ABS_TIME_SINCE_FIRST "Absolute time since first ignition. Request 18DADBDB 22 9261.";
+CM_ SG_ 2564485595 SOH_CELL_96 "Cell 96 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_95 "Cell 95 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_94 "Cell 94 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_93 "Cell 93 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_92 "Cell 92 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_91 "Cell 91 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_90 "Cell 90 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_89 "Cell 89 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_88 "Cell 88 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_87 "Cell 87 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_86 "Cell 86 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_85 "Cell 85 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_84 "Cell 84 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_83 "Cell 83 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_82 "Cell 82 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_81 "Cell 81 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_80 "Cell 80 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_79 "Cell 79 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_78 "Cell 78 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_77 "Cell 77 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_76 "Cell 76 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_75 "Cell 75 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_74 "Cell 74 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_73 "Cell 73 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_72 "Cell 72 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_71 "Cell 71 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_70 "Cell 70 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_69 "Cell 69 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_68 "Cell 68 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_67 "Cell 67 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_66 "Cell 66 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_65 "Cell 65 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_64 "Cell 64 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_63 "Cell 63 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_62 "Cell 62 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_61 "Cell 61 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_60 "Cell 60 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_59 "Cell 59 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_58 "Cell 58 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_57 "Cell 57 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_56 "Cell 56 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_55 "Cell 55 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_54 "Cell 54 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_53 "Cell 53 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_52 "Cell 52 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_51 "Cell 51 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_50 "Cell 50 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_49 "Cell 49 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_48 "Cell 48 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_47 "Cell 47 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_46 "Cell 46 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_45 "Cell 45 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_44 "Cell 44 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_43 "Cell 43 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_42 "Cell 42 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_41 "Cell 41 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_40 "Cell 40 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_39 "Cell 39 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_38 "Cell 38 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_37 "Cell 37 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_36 "Cell 36 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_35 "Cell 35 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_34 "Cell 34 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_33 "Cell 33 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_32 "Cell 32 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_31 "Cell 31 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_30 "Cell 30 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_29 "Cell 29 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_28 "Cell 28 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_27 "Cell 27 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_26 "Cell 26 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_25 "Cell 25 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_24 "Cell 24 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_23 "Cell 23 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_22 "Cell 22 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_21 "Cell 21 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_20 "Cell 20 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_19 "Cell 19 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_18 "Cell 18 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_17 "Cell 17 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_16 "Cell 16 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_15 "Cell 15 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_14 "Cell 14 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_13 "Cell 13 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_12 "Cell 12 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_11 "Cell 11 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_10 "Cell 10 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_9 "Cell 9 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_8 "Cell 8 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_7 "Cell 7 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_6 "Cell 6 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_5 "Cell 5 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_4 "Cell 4 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_3 "Cell 3 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_2 "Cell 2 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 SOH_CELL_1 "Cell 1 state of health flag. Request 18DADBDB 22 927A.";
+CM_ SG_ 2564485595 TRACTION_BAT_CURRENT "Traction battery current. Request 18DADBDB 22 9284.";
+CM_ SG_ 2564485595 FAULT_FINDING "Fault finding version. Request 18DADBDB 22 F1A0.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Nissan-ARIYA";
+BA_ "SignalIgnore" SG_ 1891 R 1;
+BA_ "SignalIgnore" SG_ 1891 R21 1;
+BA_ "SignalIgnore" SG_ 1891 S 1;
+BA_ "VFrameFormat" BO_ 1891 0;
+BA_ "TransportProtocolType" BO_ 1891 "ISOTP";
+BA_ "SignalIgnore" SG_ 1892 R 1;
+BA_ "SignalIgnore" SG_ 1892 R21 1;
+BA_ "SignalIgnore" SG_ 1892 S 1;
+BA_ "VFrameFormat" BO_ 1892 0;
+BA_ "TransportProtocolType" BO_ 1892 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485400 R 1;
+BA_ "SignalIgnore" SG_ 2564485400 S 1;
+BA_ "VFrameFormat" BO_ 2564485400 1;
+BA_ "TransportProtocolType" BO_ 2564485400 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485421 R 1;
+BA_ "SignalIgnore" SG_ 2564485421 S 1;
+BA_ "VFrameFormat" BO_ 2564485421 1;
+BA_ "TransportProtocolType" BO_ 2564485421 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485594 R 1;
+BA_ "SignalIgnore" SG_ 2564485594 S 1;
+BA_ "VFrameFormat" BO_ 2564485594 1;
+BA_ "TransportProtocolType" BO_ 2564485594 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485595 R 1;
+BA_ "SignalIgnore" SG_ 2564485595 S 1;
+BA_ "VFrameFormat" BO_ 2564485595 1;
+BA_ "TransportProtocolType" BO_ 2564485595 "ISOTP";
+VAL_ 1892 HVAC_AC_ON 0 "Off" 1 "On" ;
+VAL_ 1892 HVAC_FAN_ON 0 "Off" 1 "On" ;
+VAL_ 2564485595 FAN_UNIT 0 "Off" 1 "On" ;
+SG_MUL_VAL_ 1891 R S 98-98;
+SG_MUL_VAL_ 1891 R21 S 97-97;
+SG_MUL_VAL_ 1891 ODO_METER R21 1-1;
+SG_MUL_VAL_ 1891 ODO R 3585-3585;
+SG_MUL_VAL_ 1891 TP_FR R 3621-3621;
+SG_MUL_VAL_ 1891 TP_FL R 3622-3622;
+SG_MUL_VAL_ 1891 TP_RR R 3623-3623;
+SG_MUL_VAL_ 1891 TP_RL R 3624-3624;
+SG_MUL_VAL_ 1892 R S 98-98;
+SG_MUL_VAL_ 1892 R21 S 97-97;
+SG_MUL_VAL_ 1892 HVAC_AAT R21 16-16;
+SG_MUL_VAL_ 1892 HVAC_CABIN_T R21 16-16;
+SG_MUL_VAL_ 1892 HVAC_EVAP_T R21 16-16;
+SG_MUL_VAL_ 1892 HVAC_SUNLOAD R21 16-16;
+SG_MUL_VAL_ 1892 HVAC_AC_ON R21 16-16;
+SG_MUL_VAL_ 1892 HVAC_FAN_ON R21 16-16;
+SG_MUL_VAL_ 1892 HVAC_BLOWER_V R21 16-16;
+SG_MUL_VAL_ 1892 AC_COMP_RPM R21 16-16;
+SG_MUL_VAL_ 1892 AC_STATUS R 16391-16391;
+SG_MUL_VAL_ 1892 AAT R 16392-16392;
+SG_MUL_VAL_ 1892 ECT R 62567-62567;
+SG_MUL_VAL_ 2564485400 R S 98-98;
+SG_MUL_VAL_ 2564485400 ATF_T R 8560-8560;
+SG_MUL_VAL_ 2564485421 R S 98-98;
+SG_MUL_VAL_ 2564485421 FL_WHL_SPD R 19200-19200;
+SG_MUL_VAL_ 2564485421 FR_WHL_SPD R 19201-19201;
+SG_MUL_VAL_ 2564485421 RL_WHL_SPD R 19202-19202;
+SG_MUL_VAL_ 2564485421 RR_WHL_SPD R 19203-19203;
+SG_MUL_VAL_ 2564485594 R S 98-98;
+SG_MUL_VAL_ 2564485594 VSS R 8195-8195;
+SG_MUL_VAL_ 2564485594 DC_BAT_V R 8446-8446;
+SG_MUL_VAL_ 2564485594 DC_BAT_CURRENT R 8652-8652;
+SG_MUL_VAL_ 2564485594 DC_BAT_ST_CHG R 36866-36866;
+SG_MUL_VAL_ 2564485594 DC_BAT_ST_HEALTH R 36867-36867;
+SG_MUL_VAL_ 2564485594 DC_BAT_CAP R 37320-37320;
+SG_MUL_VAL_ 2564485595 R S 98-98;
+SG_MUL_VAL_ 2564485595 TRACTION_BAT_SOC R 36865-36865;
+SG_MUL_VAL_ 2564485595 OPEN_CIRCUIT_V R 36869-36869;
+SG_MUL_VAL_ 2564485595 HVBAT_V R 36870-36870;
+SG_MUL_VAL_ 2564485595 HIGHEST_CELL_V_LEVEL R 36871-36871;
+SG_MUL_VAL_ 2564485595 CELL_HIGHEST_V R 36872-36872;
+SG_MUL_VAL_ 2564485595 LOWEST_CELL_V_LEVEL R 36873-36873;
+SG_MUL_VAL_ 2564485595 CELL_LOWEST_V R 36874-36874;
+SG_MUL_VAL_ 2564485595 COMPUTER_POWER_SUP R 36881-36881;
+SG_MUL_VAL_ 2564485595 TRACTION_BAT_T R 36882-36882;
+SG_MUL_VAL_ 2564485595 TRACTION_BAT_MIN_T R 36883-36883;
+SG_MUL_VAL_ 2564485595 TRACTION_BAT_MAX_T R 36884-36884;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_1_V R 36897-36897;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_2_V R 36898-36898;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_3_V R 36899-36899;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_4_V R 36900-36900;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_5_V R 36901-36901;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_6_V R 36902-36902;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_7_V R 36903-36903;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_8_V R 36904-36904;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_9_V R 36905-36905;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_10_V R 36906-36906;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_11_V R 36907-36907;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_12_V R 36908-36908;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_13_V R 36909-36909;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_14_V R 36910-36910;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_15_V R 36911-36911;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_16_V R 36912-36912;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_17_V R 36913-36913;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_18_V R 36914-36914;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_19_V R 36915-36915;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_20_V R 36916-36916;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_21_V R 36917-36917;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_22_V R 36918-36918;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_23_V R 36919-36919;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_24_V R 36920-36920;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_25_V R 36921-36921;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_26_V R 36922-36922;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_27_V R 36923-36923;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_28_V R 36924-36924;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_29_V R 36925-36925;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_30_V R 36926-36926;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_31_V R 36927-36927;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_32_V R 36929-36929;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_33_V R 36930-36930;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_34_V R 36931-36931;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_35_V R 36932-36932;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_36_V R 36933-36933;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_37_V R 36934-36934;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_38_V R 36935-36935;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_39_V R 36936-36936;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_40_V R 36937-36937;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_41_V R 36938-36938;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_42_V R 36939-36939;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_43_V R 36940-36940;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_44_V R 36941-36941;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_45_V R 36942-36942;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_46_V R 36943-36943;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_47_V R 36944-36944;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_48_V R 36945-36945;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_49_V R 36946-36946;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_50_V R 36947-36947;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_51_V R 36948-36948;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_52_V R 36949-36949;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_53_V R 36950-36950;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_54_V R 36951-36951;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_55_V R 36952-36952;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_56_V R 36953-36953;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_57_V R 36954-36954;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_58_V R 36955-36955;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_59_V R 36956-36956;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_60_V R 36957-36957;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_61_V R 36958-36958;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_62_V R 36959-36959;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_63_V R 36961-36961;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_64_V R 36962-36962;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_65_V R 36963-36963;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_66_V R 36964-36964;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_67_V R 36965-36965;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_68_V R 36966-36966;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_69_V R 36967-36967;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_70_V R 36968-36968;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_71_V R 36969-36969;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_72_V R 36970-36970;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_73_V R 36971-36971;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_74_V R 36972-36972;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_75_V R 36973-36973;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_76_V R 36974-36974;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_77_V R 36975-36975;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_78_V R 36976-36976;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_79_V R 36977-36977;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_80_V R 36978-36978;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_81_V R 36979-36979;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_82_V R 36980-36980;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_83_V R 36981-36981;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_84_V R 36982-36982;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_85_V R 36983-36983;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_86_V R 36984-36984;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_87_V R 36985-36985;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_88_V R 36986-36986;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_89_V R 36987-36987;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_90_V R 36988-36988;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_91_V R 36989-36989;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_92_V R 36990-36990;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_93_V R 36991-36991;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_94_V R 36993-36993;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_95_V R 36994-36994;
+SG_MUL_VAL_ 2564485595 HVBAT_CELL_96_V R 36995-36995;
+SG_MUL_VAL_ 2564485595 SECONDARY_BMS_NO_12 R 37161-37161;
+SG_MUL_VAL_ 2564485595 SECONDARY_BMS_NO_11 R 37161-37161;
+SG_MUL_VAL_ 2564485595 SECONDARY_BMS_NO_10 R 37161-37161;
+SG_MUL_VAL_ 2564485595 SECONDARY_BMS_NO_9 R 37161-37161;
+SG_MUL_VAL_ 2564485595 SECONDARY_BMS_NO_8 R 37161-37161;
+SG_MUL_VAL_ 2564485595 SECONDARY_BMS_NO_7 R 37161-37161;
+SG_MUL_VAL_ 2564485595 SECONDARY_BMS_NO_6 R 37161-37161;
+SG_MUL_VAL_ 2564485595 SECONDARY_BMS_NO_5 R 37161-37161;
+SG_MUL_VAL_ 2564485595 SECONDARY_BMS_NO_4 R 37161-37161;
+SG_MUL_VAL_ 2564485595 SECONDARY_BMS_NO_3 R 37161-37161;
+SG_MUL_VAL_ 2564485595 SECONDARY_BMS_NO_2 R 37161-37161;
+SG_MUL_VAL_ 2564485595 SECONDARY_BMS_NO_1 R 37161-37161;
+SG_MUL_VAL_ 2564485595 FAN_SPD R 37166-37166;
+SG_MUL_VAL_ 2564485595 T_SENS_MODULE_N_12 R 37167-37167;
+SG_MUL_VAL_ 2564485595 T_SENS_MODULE_N_11 R 37167-37167;
+SG_MUL_VAL_ 2564485595 T_SENS_MODULE_N_10 R 37167-37167;
+SG_MUL_VAL_ 2564485595 T_SENS_MODULE_N_9 R 37167-37167;
+SG_MUL_VAL_ 2564485595 T_SENS_MODULE_N_8 R 37167-37167;
+SG_MUL_VAL_ 2564485595 T_SENS_MODULE_N_7 R 37167-37167;
+SG_MUL_VAL_ 2564485595 T_SENS_MODULE_N_6 R 37167-37167;
+SG_MUL_VAL_ 2564485595 T_SENS_MODULE_N_5 R 37167-37167;
+SG_MUL_VAL_ 2564485595 T_SENS_MODULE_N_4 R 37167-37167;
+SG_MUL_VAL_ 2564485595 T_SENS_MODULE_N_3 R 37167-37167;
+SG_MUL_VAL_ 2564485595 T_SENS_MODULE_N_2 R 37167-37167;
+SG_MUL_VAL_ 2564485595 T_SENS_MODULE_N_1 R 37167-37167;
+SG_MUL_VAL_ 2564485595 MODULE_T_NUMBER_1 R 37169-37169;
+SG_MUL_VAL_ 2564485595 MODULE_T_NUMBER_2 R 37170-37170;
+SG_MUL_VAL_ 2564485595 MODULE_T_NUMBER_3 R 37171-37171;
+SG_MUL_VAL_ 2564485595 MODULE_T_NUMBER_4 R 37172-37172;
+SG_MUL_VAL_ 2564485595 MODULE_T_NUMBER_5 R 37173-37173;
+SG_MUL_VAL_ 2564485595 MODULE_T_NUMBER_6 R 37174-37174;
+SG_MUL_VAL_ 2564485595 MODULE_T_NUMBER_7 R 37175-37175;
+SG_MUL_VAL_ 2564485595 MODULE_T_NUMBER_8 R 37176-37176;
+SG_MUL_VAL_ 2564485595 MODULE_T_NUMBER_9 R 37177-37177;
+SG_MUL_VAL_ 2564485595 MODULE_T_NUMBER_10 R 37178-37178;
+SG_MUL_VAL_ 2564485595 MODULE_T_NUMBER_11 R 37179-37179;
+SG_MUL_VAL_ 2564485595 MODULE_T_NUMBER_12 R 37180-37180;
+SG_MUL_VAL_ 2564485595 MOTOR_DRIVEN_FAN R 37321-37321;
+SG_MUL_VAL_ 2564485595 BUSBAR_NO_12 R 37324-37324;
+SG_MUL_VAL_ 2564485595 BUSBAR_NO_11 R 37324-37324;
+SG_MUL_VAL_ 2564485595 BUSBAR_NO_10 R 37324-37324;
+SG_MUL_VAL_ 2564485595 BUSBAR_NO_9 R 37324-37324;
+SG_MUL_VAL_ 2564485595 BUSBAR_NO_8 R 37324-37324;
+SG_MUL_VAL_ 2564485595 BUSBAR_NO_7 R 37324-37324;
+SG_MUL_VAL_ 2564485595 BUSBAR_NO_6 R 37324-37324;
+SG_MUL_VAL_ 2564485595 BUSBAR_NO_5 R 37324-37324;
+SG_MUL_VAL_ 2564485595 BUSBAR_NO_4 R 37324-37324;
+SG_MUL_VAL_ 2564485595 BUSBAR_NO_3 R 37324-37324;
+SG_MUL_VAL_ 2564485595 BUSBAR_NO_2 R 37324-37324;
+SG_MUL_VAL_ 2564485595 BUSBAR_NO_1 R 37324-37324;
+SG_MUL_VAL_ 2564485595 TRACTION_BAT_INPUT_T R 37325-37325;
+SG_MUL_VAL_ 2564485595 TRACTION_BAT_TOT R 37327-37327;
+SG_MUL_VAL_ 2564485595 FAN_UNIT R 37359-37359;
+SG_MUL_VAL_ 2564485595 FAN_SPD_DADB R 37360-37360;
+SG_MUL_VAL_ 2564485595 TRACTION_BAT_SERVICE R 37366-37366;
+SG_MUL_VAL_ 2564485595 TRACTION_BAT_INTERLOCK R 37367-37367;
+SG_MUL_VAL_ 2564485595 TRACTION_BAT R 37398-37398;
+SG_MUL_VAL_ 2564485595 CELLS_OVERVOLAGE R 37398-37398;
+SG_MUL_VAL_ 2564485595 TRACTION_BAT_OVERCURRENT R 37398-37398;
+SG_MUL_VAL_ 2564485595 CELLS_UNDERVOLTAGE R 37398-37398;
+SG_MUL_VAL_ 2564485595 BUSBAR_V_NO_1 R 37409-37409;
+SG_MUL_VAL_ 2564485595 BUSBAR_V_NO_2 R 37410-37410;
+SG_MUL_VAL_ 2564485595 BUSBAR_V_NO_3 R 37411-37411;
+SG_MUL_VAL_ 2564485595 BUSBAR_V_NO_4 R 37412-37412;
+SG_MUL_VAL_ 2564485595 BUSBAR_V_NO_5 R 37413-37413;
+SG_MUL_VAL_ 2564485595 BUSBAR_V_NO_6 R 37414-37414;
+SG_MUL_VAL_ 2564485595 BUSBAR_V_NO_7 R 37415-37415;
+SG_MUL_VAL_ 2564485595 BUSBAR_V_NO_8 R 37416-37416;
+SG_MUL_VAL_ 2564485595 MODULE_MIN_T R 37442-37442;
+SG_MUL_VAL_ 2564485595 CUM_ENERGY R 37445-37445;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_96 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_95 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_94 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_93 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_92 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_91 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_90 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_89 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_88 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_87 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_86 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_85 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_84 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_83 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_82 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_81 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_80 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_78 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_77 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_76 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_75 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_74 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_73 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_72 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_71 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_70 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_69 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_68 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_67 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_66 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_65 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_64 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_63 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_62 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_61 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_60 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_59 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_58 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_57 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_56 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_55 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_54 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_53 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_52 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_51 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_50 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_49 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_48 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_47 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_46 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_45 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_44 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_43 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_42 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_41 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_40 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_39 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_38 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_37 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_36 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_35 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_34 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_33 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_32 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_31 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_30 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_29 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_28 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_27 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_26 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_25 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_24 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_23 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_22 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_21 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_20 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_19 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_18 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_17 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_16 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_15 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_14 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_13 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_12 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_11 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_10 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_9 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_8 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_7 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_6 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_5 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_4 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_3 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_2 R 37462-37462;
+SG_MUL_VAL_ 2564485595 CELL_NUMBER_1 R 37462-37462;
+SG_MUL_VAL_ 2564485595 FAN_UNIT_FEED R 37466-37466;
+SG_MUL_VAL_ 2564485595 ABS_TIME_SINCE_FIRST R 37473-37473;
+SG_MUL_VAL_ 2564485595 SOH_CELL_96 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_95 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_94 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_93 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_92 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_91 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_90 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_89 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_88 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_87 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_86 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_85 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_84 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_83 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_82 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_81 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_80 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_79 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_78 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_77 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_76 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_75 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_74 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_73 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_72 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_71 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_70 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_69 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_68 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_67 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_66 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_65 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_64 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_63 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_62 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_61 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_60 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_59 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_58 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_57 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_56 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_55 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_54 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_53 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_52 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_51 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_50 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_49 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_48 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_47 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_46 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_45 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_44 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_43 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_42 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_41 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_40 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_39 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_38 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_37 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_36 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_35 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_34 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_33 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_32 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_31 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_30 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_29 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_28 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_27 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_26 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_25 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_24 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_23 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_22 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_21 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_20 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_19 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_18 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_17 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_16 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_15 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_14 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_13 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_12 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_11 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_10 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_9 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_8 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_7 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_6 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_5 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_4 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_3 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_2 R 37498-37498;
+SG_MUL_VAL_ 2564485595 SOH_CELL_1 R 37498-37498;
+SG_MUL_VAL_ 2564485595 TRACTION_BAT_CURRENT R 37508-37508;
+SG_MUL_VAL_ 2564485595 FAULT_FINDING R 61856-61856;

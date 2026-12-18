@@ -1,0 +1,11 @@
+{
+"key":"volkswagen-id7-tourer",
+"make":"Volkswagen",
+"model":"ID.7 Tourer",
+"years":[2024,2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2024":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"],"2025":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"]},"request_ids_by_year":{"2024":["18DB33F1"],"2025":["18DB33F1"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/volkswagen-id7-tourer/volkswagen-id7-tourer-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/volkswagen-id7-tourer/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":1,"requests":10,"signals":31,"signals_obd2":0,"signals_verified":31,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Volkswagen-ID7-Tourer","commit":"fcf3c9311caf333c9786137be66715168a129bf9","license":"CC-BY-SA-4.0"}]
+}

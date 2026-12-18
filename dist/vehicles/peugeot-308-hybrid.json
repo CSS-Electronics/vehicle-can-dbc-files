@@ -1,0 +1,11 @@
+{
+"key":"peugeot-308-hybrid",
+"make":"Peugeot",
+"model":"308 Hybrid",
+"years":[2021],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2021":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","0123","012E","0130","0131","0133","013C","0141","0142","0144","0147","0149","014A","014C","014D","014E","014F","0150","015E","0165","019D"]},"request_ids_by_year":{"2021":["7DF"]}},
+"uds":null,
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Peugeot-308-Hybrid","commit":"872328354bb63b67b8e599b08ef0a22dd8ce65a5","license":"CC-BY-SA-4.0"}]
+}

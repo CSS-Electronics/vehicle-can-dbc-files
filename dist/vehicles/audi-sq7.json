@@ -1,0 +1,11 @@
+{
+"key":"audi-sq7",
+"make":"Audi",
+"model":"SQ7",
+"years":[2017,2023],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2017":["0101","0104","0105","010C","010D","010F","0111","0113","011C","011F","0121","0130","0131","0133","013C","013E","0141","0142","0146","0148","0149","014A","014F","0151","015C","015D","015E","0161","0162","0163"],"2023":["0101","0103","0104","0105","0106","0107","0108","0109","010C","010D","010E","0111","0113","0115","0119","011C","011F","0121","012E","012F","0130","0131","0133","0134","013C","013D","0141","0142","0143","0144","0146","0147","0149"]},"request_ids_by_year":{"2017":["7DF"],"2023":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/audi-sq7/audi-sq7-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/audi-sq7/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":10,"requests":60,"signals":65,"signals_obd2":6,"signals_verified":48,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Audi-SQ7","commit":"7843cdf99b27147d6696e87ad7306d83f7f0094e","license":"CC-BY-SA-4.0"}]
+}

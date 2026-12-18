@@ -1,0 +1,21 @@
+{
+"schema":"vehicle-can-dbc-files/uds-requests/1",
+"vehicle":"maxus-t90-ev",
+"make":"Maxus",
+"model":"T90 EV",
+"dbc_files":[{"file":"maxus-t90-ev-uds.dbc","years":null,"addressing":"normal"}],
+"license_tree":"mit",
+"sources":[{"source":"ovms","ref":"openvehicles/Open-Vehicle-Monitoring-System-3#curated/ovms/maxus-t90-ev.yaml","commit":"230e2de9956b74dfb92371a4ce6de0aeeabc70b2"}],
+"requests":[
+{"ecu":"BMS_7C8","tx_id":"748","rx_id":"7C8","service":"22","did":"B105","response_length":5,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_maxus_t90/src/vehicle_maxt90.cpp#L52","signals":[{"name":"HVBAT_CURRENT","unit":"A","description":"HV battery current, negative = charging"}]},
+{"ecu":"BMS_7C8","tx_id":"748","rx_id":"7C8","service":"22","did":"B110","fc_required":true,"response_length":9,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_maxus_t90/src/vehicle_maxt90.cpp#L54","signals":[{"name":"HVBAT_TEMP_MAX","unit":"degC","description":"Highest cell temperature"},{"name":"HVBAT_TEMP_MIN","unit":"degC","description":"Lowest cell temperature"},{"name":"HVBAT_TEMP_AVG","unit":"degC","description":"Average cell temperature"}]},
+{"ecu":"BMS_7C8","tx_id":"748","rx_id":"7C8","service":"22","did":"B11E","response_length":5,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_maxus_t90/src/vehicle_maxt90.cpp#L53","signals":[{"name":"HVBAT_VOLTAGE","unit":"V","description":"HV battery voltage"}]},
+{"ecu":"BMS_7C8","tx_id":"748","rx_id":"7C8","service":"22","did":"D117","response_length":5,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_maxus_t90/src/vehicle_maxt90.cpp#L51","signals":[{"name":"HVBAT_SOC","unit":"%","description":"HV battery state of charge (BMS)"}]},
+{"ecu":"UDS_VCU_7EB","tx_id":"7E3","rx_id":"7EB","service":"22","did":"E002","response_length":4,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_maxus_t90/src/vehicle_maxt90.cpp#L43","signals":[{"name":"HVBAT_SOC_VCU","unit":"%","description":"HV battery state of charge (VCU, integer)"}]},
+{"ecu":"UDS_VCU_7EB","tx_id":"7E3","rx_id":"7EB","service":"22","did":"E003","response_length":5,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_maxus_t90/src/vehicle_maxt90.cpp#L44","signals":[{"name":"HVBAT_SOH","unit":"%","description":"HV battery state of health"}]},
+{"ecu":"UDS_VCU_7EB","tx_id":"7E3","rx_id":"7EB","service":"22","did":"E010","response_length":5,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_maxus_t90/src/vehicle_maxt90.cpp#L47","signals":[{"name":"HVAC_TEMP","unit":"degC","description":"HVAC / coolant temperature"}]},
+{"ecu":"UDS_VCU_7EB","tx_id":"7E3","rx_id":"7EB","service":"22","did":"E015","response_length":4,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_maxus_t90/src/vehicle_maxt90.cpp#L45","signals":[{"name":"IGNITION_STATE","description":"Ignition state"}]},
+{"ecu":"UDS_VCU_7EB","tx_id":"7E3","rx_id":"7EB","service":"22","did":"E018","response_length":4,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_maxus_t90/src/vehicle_maxt90.cpp#L46","signals":[{"name":"HV_ACTIVE_STATE","description":"HV active state (2 = charging or driving, 0 = inactive)"}]},
+{"ecu":"UDS_VCU_7EB","tx_id":"7E3","rx_id":"7EB","service":"22","did":"E025","response_length":5,"source":"ovms","source_ref":"vehicle/OVMS.V3/components/vehicle_maxus_t90/src/vehicle_maxt90.cpp#L48","signals":[{"name":"AMBIENT_TEMP","unit":"degC","description":"Ambient temperature"}]}
+]
+}

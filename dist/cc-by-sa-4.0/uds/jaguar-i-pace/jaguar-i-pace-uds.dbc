@@ -1,0 +1,241 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1838 BCM_72E: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ SPEED m56585 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+
+BO_ 1850 ECU_73A: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ PARKED m55592 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1851 ECU_73B: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ AAT m39204 : 31|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ CABIN_T m56580 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+
+BO_ 1881 ECU_759: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TP_FL m8310 : 31|16@0+ (0.01373,0) [0|899.79555] "bar" Vector__XXX
+ SG_ TP_FR m8311 : 31|16@0+ (0.01373,0) [0|899.79555] "bar" Vector__XXX
+ SG_ TP_RR m8312 : 31|16@0+ (0.01373,0) [0|899.79555] "bar" Vector__XXX
+ SG_ TP_RL m8313 : 31|16@0+ (0.01373,0) [0|899.79555] "bar" Vector__XXX
+ SG_ SPARE_TIRE_P m8314 : 31|16@0+ (1.372549,0) [0|89949.998715] "kPa" Vector__XXX
+ SG_ TT_FL m10762 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ TT_FR m10763 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ TT_RR m10764 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ TT_RL m10765 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+
+BO_ 1884 ECU_75C: 13 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ GPS_SATS m41126 : 103|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ GPS_LONGITUDE m41126 : 31|32@0- (7.62939453125e-06,0) [-16384|16383.9999924] "deg" Vector__XXX
+ SG_ GPS_LATITUDE m41126 : 63|32@0- (7.62939453125e-06,0) [-16384|16383.9999924] "deg" Vector__XXX
+
+BO_ 2028 UDS_ECU_7EC: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVB_CELL_V_MAX m18691 : 31|16@0+ (1,0) [0|65535] "mV" Vector__XXX
+ SG_ HVB_CELL_V_MIN m18692 : 31|16@0+ (1,0) [0|65535] "mV" Vector__XXX
+ SG_ BATTERY_T_MAX m18693 : 31|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ BATTERY_T_MIN m18694 : 31|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVB_T m18695 : 31|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVB_CURR m18700 : 31|16@0- (0.025,0) [-819.2|819.175] "A" Vector__XXX
+ SG_ HVB_V m18703 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ SOC m18704 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ HVBAT_MAX_REGEN m18707 : 31|16@0+ (0.01,0) [0|655.35] "kW" Vector__XXX
+ SG_ HVBAT_SOH_POWER m18709 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ HVBAT_SOH_POWER_MIN m18710 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ HVBAT_SOH_POWER_MAX m18711 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ HVB_SOH m18712 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ HVBAT_SOH_CAPACITY_MIN m18713 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ HVBAT_SOH_CAPACITY_MAX m18714 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ ODOMETER m56577 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ CABIN_TEMP m56580 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ VSS m56585 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+
+BO_ 2029 UDS_ECU_7ED: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CHG_STATE m64823 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ VEHICLE_STATE m65036 : 31|4@0+ (1,0) [0|15] "" Vector__XXX
+
+
+CM_ "UDS DBC for Jaguar I-PACE. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Jaguar-I-PACE (CC BY-SA 4.0), https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3 (MIT).";
+CM_ BO_ 1838 "UDS responses from BCM (request ID 726). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1838 SPEED "Vehicle speed. Request 726 22 DD09.";
+CM_ BO_ 1850 "UDS responses from ECU (request ID 732). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1850 PARKED "Parked?. Request 732 22 D928.";
+CM_ BO_ 1851 "UDS responses from ECU (request ID 733). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1851 AAT "Outside Temperature. Request 733 22 9924.";
+CM_ SG_ 1851 CABIN_T "Cabin temperature. Request 733 22 DD04.";
+CM_ BO_ 1881 "UDS responses from ECU (request ID 751). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1881 TP_FL "Front left tire pressure. Request 751 22 2076.";
+CM_ SG_ 1881 TP_FR "Front right tire pressure. Request 751 22 2077.";
+CM_ SG_ 1881 TP_RR "Rear right tire pressure. Request 751 22 2078.";
+CM_ SG_ 1881 TP_RL "Rear left tire pressure. Request 751 22 2079.";
+CM_ SG_ 1881 SPARE_TIRE_P "Spare tire pressure. Request 751 22 207A, unverified in source.";
+CM_ SG_ 1881 TT_FL "Front left tire temperature. Request 751 22 2A0A.";
+CM_ SG_ 1881 TT_FR "Front right tire temperature. Request 751 22 2A0B.";
+CM_ SG_ 1881 TT_RR "Rear right tire temperature. Request 751 22 2A0C.";
+CM_ SG_ 1881 TT_RL "Rear left tire temperature. Request 751 22 2A0D.";
+CM_ BO_ 1884 "UDS responses from ECU (request ID 754). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1884 GPS_SATS "Satellites in view. Request 754 22 A0A6.";
+CM_ SG_ 1884 GPS_LONGITUDE "GPS longitude. Request 754 22 A0A6.";
+CM_ SG_ 1884 GPS_LATITUDE "GPS latitude. Request 754 22 A0A6.";
+CM_ BO_ 2028 "UDS responses from ECU (request ID 7E4). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2028 HVB_CELL_V_MAX "Maximum Cell Voltage. Request 7E4 22 4903.";
+CM_ SG_ 2028 HVB_CELL_V_MIN "Minimum Cell Voltage. Request 7E4 22 4904.";
+CM_ SG_ 2028 BATTERY_T_MAX "Battery temperature, maximum. Request 7E4 22 4905, unverified in source.";
+CM_ SG_ 2028 BATTERY_T_MIN "Battery temperature, minimum. Request 7E4 22 4906, unverified in source.";
+CM_ SG_ 2028 HVB_T "Battery temperature. Request 7E4 22 4907.";
+CM_ SG_ 2028 HVB_CURR "Current. Request 7E4 22 490C.";
+CM_ SG_ 2028 HVB_V "High voltage battery voltage. Request 7E4 22 490F.";
+CM_ SG_ 2028 SOC "State of charge. Request 7E4 22 4910.";
+CM_ SG_ 2028 HVBAT_MAX_REGEN "Maximum regeneration power. Request 7E4 22 4913.";
+CM_ SG_ 2028 HVBAT_SOH_POWER "HV battery state of health, power (average). Request 7E4 22 4915.";
+CM_ SG_ 2028 HVBAT_SOH_POWER_MIN "HV battery state of health, power (minimum). Request 7E4 22 4916.";
+CM_ SG_ 2028 HVBAT_SOH_POWER_MAX "HV battery state of health, power (maximum). Request 7E4 22 4917.";
+CM_ SG_ 2028 HVB_SOH "Battery state of health (average). Request 7E4 22 4918.";
+CM_ SG_ 2028 HVBAT_SOH_CAPACITY_MIN "HV battery state of health, capacity (minimum). Request 7E4 22 4919.";
+CM_ SG_ 2028 HVBAT_SOH_CAPACITY_MAX "HV battery state of health, capacity (maximum). Request 7E4 22 491A.";
+CM_ SG_ 2028 ODOMETER "Odometer. Request 7E4 22 DD01.";
+CM_ SG_ 2028 CABIN_TEMP "Cabin temperature. Request 7E4 22 DD04.";
+CM_ SG_ 2028 VSS "Vehicle Speed. Request 7E4 22 DD09.";
+CM_ BO_ 2029 "UDS responses from ECU (request ID 7E5). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2029 CHG_STATE "Charging state. Request 7E5 22 FD37.";
+CM_ SG_ 2029 VEHICLE_STATE "Charging state, vehicle. Request 7E5 22 FE0C.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Jaguar-I-PACE, https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3";
+BA_ "SignalIgnore" SG_ 1838 R 1;
+BA_ "SignalIgnore" SG_ 1838 S 1;
+BA_ "VFrameFormat" BO_ 1838 0;
+BA_ "TransportProtocolType" BO_ 1838 "ISOTP";
+BA_ "SignalIgnore" SG_ 1850 R 1;
+BA_ "SignalIgnore" SG_ 1850 S 1;
+BA_ "VFrameFormat" BO_ 1850 0;
+BA_ "TransportProtocolType" BO_ 1850 "ISOTP";
+BA_ "SignalIgnore" SG_ 1851 R 1;
+BA_ "SignalIgnore" SG_ 1851 S 1;
+BA_ "VFrameFormat" BO_ 1851 0;
+BA_ "TransportProtocolType" BO_ 1851 "ISOTP";
+BA_ "SignalIgnore" SG_ 1881 R 1;
+BA_ "SignalIgnore" SG_ 1881 S 1;
+BA_ "VFrameFormat" BO_ 1881 0;
+BA_ "TransportProtocolType" BO_ 1881 "ISOTP";
+BA_ "SignalIgnore" SG_ 1884 R 1;
+BA_ "SignalIgnore" SG_ 1884 S 1;
+BA_ "VFrameFormat" BO_ 1884 0;
+BA_ "TransportProtocolType" BO_ 1884 "ISOTP";
+BA_ "SignalIgnore" SG_ 2028 R 1;
+BA_ "SignalIgnore" SG_ 2028 S 1;
+BA_ "VFrameFormat" BO_ 2028 0;
+BA_ "TransportProtocolType" BO_ 2028 "ISOTP";
+BA_ "SignalIgnore" SG_ 2029 R 1;
+BA_ "SignalIgnore" SG_ 2029 S 1;
+BA_ "VFrameFormat" BO_ 2029 0;
+BA_ "TransportProtocolType" BO_ 2029 "ISOTP";
+VAL_ 1850 PARKED 0 "No" 1 "Yes" ;
+VAL_ 2029 CHG_STATE 29 "DC_CHARGING" 48 "AC_CHARGING" ;
+VAL_ 2029 VEHICLE_STATE 0 "NOT_CHARGING" 6 "CHARGING" 9 "INIT" 10 "WAITING" ;
+SG_MUL_VAL_ 1838 R S 98-98;
+SG_MUL_VAL_ 1838 SPEED R 56585-56585;
+SG_MUL_VAL_ 1850 R S 98-98;
+SG_MUL_VAL_ 1850 PARKED R 55592-55592;
+SG_MUL_VAL_ 1851 R S 98-98;
+SG_MUL_VAL_ 1851 AAT R 39204-39204;
+SG_MUL_VAL_ 1851 CABIN_T R 56580-56580;
+SG_MUL_VAL_ 1881 R S 98-98;
+SG_MUL_VAL_ 1881 TP_FL R 8310-8310;
+SG_MUL_VAL_ 1881 TP_FR R 8311-8311;
+SG_MUL_VAL_ 1881 TP_RR R 8312-8312;
+SG_MUL_VAL_ 1881 TP_RL R 8313-8313;
+SG_MUL_VAL_ 1881 SPARE_TIRE_P R 8314-8314;
+SG_MUL_VAL_ 1881 TT_FL R 10762-10762;
+SG_MUL_VAL_ 1881 TT_FR R 10763-10763;
+SG_MUL_VAL_ 1881 TT_RR R 10764-10764;
+SG_MUL_VAL_ 1881 TT_RL R 10765-10765;
+SG_MUL_VAL_ 1884 R S 98-98;
+SG_MUL_VAL_ 1884 GPS_SATS R 41126-41126;
+SG_MUL_VAL_ 1884 GPS_LONGITUDE R 41126-41126;
+SG_MUL_VAL_ 1884 GPS_LATITUDE R 41126-41126;
+SG_MUL_VAL_ 2028 R S 98-98;
+SG_MUL_VAL_ 2028 HVB_CELL_V_MAX R 18691-18691;
+SG_MUL_VAL_ 2028 HVB_CELL_V_MIN R 18692-18692;
+SG_MUL_VAL_ 2028 BATTERY_T_MAX R 18693-18693;
+SG_MUL_VAL_ 2028 BATTERY_T_MIN R 18694-18694;
+SG_MUL_VAL_ 2028 HVB_T R 18695-18695;
+SG_MUL_VAL_ 2028 HVB_CURR R 18700-18700;
+SG_MUL_VAL_ 2028 HVB_V R 18703-18703;
+SG_MUL_VAL_ 2028 SOC R 18704-18704;
+SG_MUL_VAL_ 2028 HVBAT_MAX_REGEN R 18707-18707;
+SG_MUL_VAL_ 2028 HVBAT_SOH_POWER R 18709-18709;
+SG_MUL_VAL_ 2028 HVBAT_SOH_POWER_MIN R 18710-18710;
+SG_MUL_VAL_ 2028 HVBAT_SOH_POWER_MAX R 18711-18711;
+SG_MUL_VAL_ 2028 HVB_SOH R 18712-18712;
+SG_MUL_VAL_ 2028 HVBAT_SOH_CAPACITY_MIN R 18713-18713;
+SG_MUL_VAL_ 2028 HVBAT_SOH_CAPACITY_MAX R 18714-18714;
+SG_MUL_VAL_ 2028 ODOMETER R 56577-56577;
+SG_MUL_VAL_ 2028 CABIN_TEMP R 56580-56580;
+SG_MUL_VAL_ 2028 VSS R 56585-56585;
+SG_MUL_VAL_ 2029 R S 98-98;
+SG_MUL_VAL_ 2029 CHG_STATE R 64823-64823;
+SG_MUL_VAL_ 2029 VEHICLE_STATE R 65036-65036;

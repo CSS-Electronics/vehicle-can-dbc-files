@@ -1,0 +1,23 @@
+{
+"schema":"vehicle-can-dbc-files/uds-requests/1",
+"vehicle":"mercedes-benz-sl-class",
+"make":"Mercedes-Benz",
+"model":"SL Class",
+"dbc_files":[{"file":"mercedes-benz-sl-class-uds.dbc","years":null,"addressing":"normal"}],
+"license_tree":"cc-by-sa-4.0",
+"sources":[{"source":"obdb","ref":"OBDb/Mercedes-Benz-SL-Class","commit":"1abdda339fdd7f3facd5a1c0e19c0dfbe2eaf82d"}],
+"requests":[
+{"ecu":"UDS_ECU_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"0163","fc_required":true,"response_length":20,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"BOOST_AIR_T","unit":"degC","description":"Boost air temperature","group":"Engine"},{"name":"BOOST_P","description":"Boost pressure","group":"Engine"}]},
+{"ecu":"UDS_ECU_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"0168","fc_required":true,"response_length":45,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"EXH_BACK_P","description":"Exhaust back pressure","group":"Engine"},{"name":"DPF_DIFF_P","description":"Diesel particulate filter differential pressure","group":"Engine"}]},
+{"ecu":"UDS_ECU_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"016B","fc_required":true,"response_length":41,"suggested_period_s":30,"unverified":true,"source":"obdb","signals":[{"name":"ODO","unit":"km","description":"Odometer","group":"Trips"}]},
+{"ecu":"UDS_ECU_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"016F","fc_required":true,"response_length":21,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"FUEL_T","unit":"degC","description":"Fuel temperature","group":"Fuel"}]},
+{"ecu":"UDS_ECU_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"2017","response_length":5,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"RADIATOR_T","unit":"degF","description":"Radiator temperature","group":"Engine"}]},
+{"ecu":"UDS_ECU_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"2030","response_length":5,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"FUEL_TANK_LEVEL","unit":"L","description":"Fuel tank level","group":"Fuel"}]},
+{"ecu":"UDS_ECU_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"2071","response_length":5,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"FUEL_RAIL_P","unit":"kPa","description":"Fuel rail pressure","group":"Fuel"}]},
+{"ecu":"UDS_ECU_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"2095","response_length":4,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"EOT","unit":"degF","description":"Engine oil temperature","group":"Engine"}]},
+{"ecu":"UDS_ECU_7E9","tx_id":"7E1","rx_id":"7E9","service":"21","did":"30","fc_required":true,"response_length":14,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"TQ_CONV_SLIP","unit":"rpm","description":"Torque converter slip","group":"Transmission"},{"name":"CURRENT_GEAR","description":"Current gear","group":"Transmission"},{"name":"ATF_T_VAR_1","unit":"degF","description":"Transmission fluid temperature, variant 1","group":"Transmission"}]},
+{"ecu":"UDS_ECU_7E9","tx_id":"7E1","rx_id":"7E9","service":"21","did":"34","fc_required":true,"response_length":13,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"ATF_T_VAR_3","unit":"degC","description":"Transmission fluid temperature, variant 3","group":"Transmission"}]},
+{"ecu":"UDS_ECU_7E9","tx_id":"7E1","rx_id":"7E9","service":"22","did":"0230","fc_required":true,"response_length":15,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"ATF_T_VAR_2","unit":"degF","description":"Transmission fluid temperature, variant 2","group":"Transmission"}]},
+{"ecu":"UDS_ECU_7E9","tx_id":"7E1","rx_id":"7E9","service":"22","did":"0234","response_length":7,"suggested_period_s":5,"unverified":true,"source":"obdb","signals":[{"name":"ATF_T_VAR_4","unit":"degC","description":"Transmission fluid temperature, variant 4","group":"Transmission"}]}
+]
+}

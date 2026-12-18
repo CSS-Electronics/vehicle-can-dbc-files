@@ -1,0 +1,242 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1816 ECU_718: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ GWM_ODO m47393 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ GWM_STATUS m53249 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2024 UDS_ECU_7E8: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ECM_B001_RAW m45057 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ECM_B003_RAW m45059 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ECM_B009_RAW m45065 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ECM_B010_RAW m45072 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ECM_B011_RAW m45073 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ECM_B019_RAW m45081 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ECM_B029_RAW m45097 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ EO_T m45108 : 31|8@0+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+ SG_ EOP m45110 : 31|16@0+ (0.0229,0) [0|1500.7515] "kPa" Vector__XXX
+ SG_ FUEL_TANK_LEVEL m45123 : 31|16@0+ (0.1,0) [0|6553.5] "L" Vector__XXX
+ SG_ ECM_B045_RAW m45125 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ECM_B061_RAW m45153 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ECM_B110_RAW m45328 : 31|16@0- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ ECM_B111_RAW m45329 : 31|16@0- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ KNOCK_SNS_V m45376 : 31|8@0+ (0.0196078431373,0) [0|5] "V" Vector__XXX
+ SG_ MISFIRES_C1 m45379 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRES_C2 m45380 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRES_C3 m45381 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRES_C4 m45382 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+
+BO_ 2028 UDS_ECU_7EC: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ EVCC_CURRENT m45057 : 31|16@0+ (0.2,-409.6) [-409.6|12697.4] "A" Vector__XXX
+ SG_ EVCC_MAX_CURRENT m45059 : 31|8@0+ (0.434782609,0) [0|110.869565295] "A" Vector__XXX
+ SG_ EVCC_CHARGING m45071 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EVCC_VOLTAGE m45072 : 31|16@0+ (0.0103092783505,0) [0|675.618556701] "V" Vector__XXX
+
+BO_ 2029 UDS_ECU_7ED: 9 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_CMU01_MINVOLT_V2 m45057 : 31|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU01_MAXVOLT_V2 m45057 : 47|16@0+ (0.0005,1) [1|33.7675] "V" Vector__XXX
+ SG_ HVBAT_CMU01_MINTEMP_V2 m45057 : 63|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_CMU01_MAXTEMP_V2 m45057 : 71|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ BMS_B009_RAW m45065 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BMS_B011_RAW m45073 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BMS_B019_RAW m45081 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BMS_B021_RAW m45089 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BMS_B029_RAW m45097 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_CURRENT m45123 : 31|16@0+ (0.025,-1000) [-1000|638.375] "A" Vector__XXX
+ SG_ HVBAT_RESISTANCE m45125 : 31|16@0+ (0.5,0) [0|32767.5] "" Vector__XXX
+ SG_ HVBAT_CHARGING m45128 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HVBAT_TEMP m45142 : 31|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ HVBAT_SOH m45153 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ BMS_B0B3_RAW m45235 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BMS_B0BB_RAW m45243 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BMS_B110_RAW m45328 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BMS_B111_RAW m45329 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BMS_B112_RAW m45330 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BMS_B113_RAW m45331 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BMS_B114_RAW m45332 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BMS_B115_RAW m45333 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+
+
+CM_ "UDS DBC for MG MG3. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/MG-MG3 (CC BY-SA 4.0).";
+CM_ BO_ 1816 "UDS responses from ECU (request ID 710). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1816 GWM_ODO "Odometer. Request 710 22 B921.";
+CM_ SG_ 1816 GWM_STATUS "Vehicle gateway status. Request 710 22 D001.";
+CM_ BO_ 2024 "UDS responses from ECU (request ID 7DF). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2024 ECM_B001_RAW "Engine module B001 raw value. Request 7DF 22 B001.";
+CM_ SG_ 2024 ECM_B003_RAW "Engine module B003 raw value. Request 7DF 22 B003.";
+CM_ SG_ 2024 ECM_B009_RAW "Engine module B009 raw value. Request 7DF 22 B009.";
+CM_ SG_ 2024 ECM_B010_RAW "Engine module B010 raw value. Request 7DF 22 B010.";
+CM_ SG_ 2024 ECM_B011_RAW "Engine module B011 raw value. Request 7DF 22 B011.";
+CM_ SG_ 2024 ECM_B019_RAW "Engine module B019 raw value. Request 7DF 22 B019.";
+CM_ SG_ 2024 ECM_B029_RAW "Engine module B029 raw value. Request 7DF 22 B029.";
+CM_ SG_ 2024 EO_T "Engine oil temperature. Request 7DF 22 B034, unverified in source.";
+CM_ SG_ 2024 EOP "Engine oil pressure. Request 7DF 22 B036, unverified in source.";
+CM_ SG_ 2024 FUEL_TANK_LEVEL "Fuel tank level. Request 7DF 22 B043.";
+CM_ SG_ 2024 ECM_B045_RAW "Engine module B045 raw value. Request 7DF 22 B045.";
+CM_ SG_ 2024 ECM_B061_RAW "Engine module B061 raw value. Request 7DF 22 B061.";
+CM_ SG_ 2024 ECM_B110_RAW "Engine module B110 raw value. Request 7DF 22 B110.";
+CM_ SG_ 2024 ECM_B111_RAW "Engine module B111 raw value. Request 7DF 22 B111.";
+CM_ SG_ 2024 KNOCK_SNS_V "Knock sensor voltage. Request 7DF 22 B140, unverified in source.";
+CM_ SG_ 2024 MISFIRES_C1 "Misfires, cylinder 1. Request 7DF 22 B143, unverified in source.";
+CM_ SG_ 2024 MISFIRES_C2 "Misfires, cylinder 2. Request 7DF 22 B144, unverified in source.";
+CM_ SG_ 2024 MISFIRES_C3 "Misfires, cylinder 3. Request 7DF 22 B145, unverified in source.";
+CM_ SG_ 2024 MISFIRES_C4 "Misfires, cylinder 4. Request 7DF 22 B146, unverified in source.";
+CM_ BO_ 2028 "UDS responses from ECU (request ID 7DF). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2028 EVCC_CURRENT "Current. Request 7DF 22 B001.";
+CM_ SG_ 2028 EVCC_MAX_CURRENT "Max current. Request 7DF 22 B003.";
+CM_ SG_ 2028 EVCC_CHARGING "Charging. Request 7DF 22 B00F.";
+CM_ SG_ 2028 EVCC_VOLTAGE "Voltage. Request 7DF 22 B010.";
+CM_ BO_ 2029 "UDS responses from ECU (request ID 7DF). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2029 HVBAT_CMU01_MINVOLT_V2 "HV battery module 01 min voltage. Request 7DF 22 B001.";
+CM_ SG_ 2029 HVBAT_CMU01_MAXVOLT_V2 "HV battery module 01 max voltage. Request 7DF 22 B001.";
+CM_ SG_ 2029 HVBAT_CMU01_MINTEMP_V2 "HV battery module 01 min temperature. Request 7DF 22 B001.";
+CM_ SG_ 2029 HVBAT_CMU01_MAXTEMP_V2 "HV battery module 01 max temperature. Request 7DF 22 B001.";
+CM_ SG_ 2029 BMS_B009_RAW "Battery module read B009, raw. Request 7DF 22 B009.";
+CM_ SG_ 2029 BMS_B011_RAW "Battery module read B011, raw. Request 7DF 22 B011.";
+CM_ SG_ 2029 BMS_B019_RAW "Battery module read B019, raw. Request 7DF 22 B019.";
+CM_ SG_ 2029 BMS_B021_RAW "Battery module read B021, raw. Request 7DF 22 B021.";
+CM_ SG_ 2029 BMS_B029_RAW "Battery module read B029, raw. Request 7DF 22 B029.";
+CM_ SG_ 2029 HVBAT_CURRENT "HV battery current. Request 7DF 22 B043.";
+CM_ SG_ 2029 HVBAT_RESISTANCE "HV battery internal resistance. Request 7DF 22 B045.";
+CM_ SG_ 2029 HVBAT_CHARGING "HV battery is charging?. Request 7DF 22 B048.";
+CM_ SG_ 2029 HVBAT_TEMP "HV battery temperature. Request 7DF 22 B056.";
+CM_ SG_ 2029 HVBAT_SOH "HV battery health. Request 7DF 22 B061.";
+CM_ SG_ 2029 BMS_B0B3_RAW "Battery module read B0B3, raw. Request 7DF 22 B0B3.";
+CM_ SG_ 2029 BMS_B0BB_RAW "Battery module read B0BB, raw. Request 7DF 22 B0BB.";
+CM_ SG_ 2029 BMS_B110_RAW "Battery module read B110, raw. Request 7DF 22 B110.";
+CM_ SG_ 2029 BMS_B111_RAW "Battery module read B111, raw. Request 7DF 22 B111.";
+CM_ SG_ 2029 BMS_B112_RAW "Battery module read B112, raw. Request 7DF 22 B112.";
+CM_ SG_ 2029 BMS_B113_RAW "Battery module read B113, raw. Request 7DF 22 B113.";
+CM_ SG_ 2029 BMS_B114_RAW "Battery module read B114, raw. Request 7DF 22 B114.";
+CM_ SG_ 2029 BMS_B115_RAW "Battery module read B115, raw. Request 7DF 22 B115.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/MG-MG3";
+BA_ "SignalIgnore" SG_ 1816 R 1;
+BA_ "SignalIgnore" SG_ 1816 S 1;
+BA_ "VFrameFormat" BO_ 1816 0;
+BA_ "TransportProtocolType" BO_ 1816 "ISOTP";
+BA_ "SignalIgnore" SG_ 2024 R 1;
+BA_ "SignalIgnore" SG_ 2024 S 1;
+BA_ "VFrameFormat" BO_ 2024 0;
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+BA_ "SignalIgnore" SG_ 2028 R 1;
+BA_ "SignalIgnore" SG_ 2028 S 1;
+BA_ "VFrameFormat" BO_ 2028 0;
+BA_ "TransportProtocolType" BO_ 2028 "ISOTP";
+BA_ "SignalIgnore" SG_ 2029 R 1;
+BA_ "SignalIgnore" SG_ 2029 S 1;
+BA_ "VFrameFormat" BO_ 2029 0;
+BA_ "TransportProtocolType" BO_ 2029 "ISOTP";
+VAL_ 2029 HVBAT_CHARGING 0 "Yes" 1 "No" ;
+SG_MUL_VAL_ 1816 R S 98-98;
+SG_MUL_VAL_ 1816 GWM_ODO R 47393-47393;
+SG_MUL_VAL_ 1816 GWM_STATUS R 53249-53249;
+SG_MUL_VAL_ 2024 R S 98-98;
+SG_MUL_VAL_ 2024 ECM_B001_RAW R 45057-45057;
+SG_MUL_VAL_ 2024 ECM_B003_RAW R 45059-45059;
+SG_MUL_VAL_ 2024 ECM_B009_RAW R 45065-45065;
+SG_MUL_VAL_ 2024 ECM_B010_RAW R 45072-45072;
+SG_MUL_VAL_ 2024 ECM_B011_RAW R 45073-45073;
+SG_MUL_VAL_ 2024 ECM_B019_RAW R 45081-45081;
+SG_MUL_VAL_ 2024 ECM_B029_RAW R 45097-45097;
+SG_MUL_VAL_ 2024 EO_T R 45108-45108;
+SG_MUL_VAL_ 2024 EOP R 45110-45110;
+SG_MUL_VAL_ 2024 FUEL_TANK_LEVEL R 45123-45123;
+SG_MUL_VAL_ 2024 ECM_B045_RAW R 45125-45125;
+SG_MUL_VAL_ 2024 ECM_B061_RAW R 45153-45153;
+SG_MUL_VAL_ 2024 ECM_B110_RAW R 45328-45328;
+SG_MUL_VAL_ 2024 ECM_B111_RAW R 45329-45329;
+SG_MUL_VAL_ 2024 KNOCK_SNS_V R 45376-45376;
+SG_MUL_VAL_ 2024 MISFIRES_C1 R 45379-45379;
+SG_MUL_VAL_ 2024 MISFIRES_C2 R 45380-45380;
+SG_MUL_VAL_ 2024 MISFIRES_C3 R 45381-45381;
+SG_MUL_VAL_ 2024 MISFIRES_C4 R 45382-45382;
+SG_MUL_VAL_ 2028 R S 98-98;
+SG_MUL_VAL_ 2028 EVCC_CURRENT R 45057-45057;
+SG_MUL_VAL_ 2028 EVCC_MAX_CURRENT R 45059-45059;
+SG_MUL_VAL_ 2028 EVCC_CHARGING R 45071-45071;
+SG_MUL_VAL_ 2028 EVCC_VOLTAGE R 45072-45072;
+SG_MUL_VAL_ 2029 R S 98-98;
+SG_MUL_VAL_ 2029 HVBAT_CMU01_MINVOLT_V2 R 45057-45057;
+SG_MUL_VAL_ 2029 HVBAT_CMU01_MAXVOLT_V2 R 45057-45057;
+SG_MUL_VAL_ 2029 HVBAT_CMU01_MINTEMP_V2 R 45057-45057;
+SG_MUL_VAL_ 2029 HVBAT_CMU01_MAXTEMP_V2 R 45057-45057;
+SG_MUL_VAL_ 2029 BMS_B009_RAW R 45065-45065;
+SG_MUL_VAL_ 2029 BMS_B011_RAW R 45073-45073;
+SG_MUL_VAL_ 2029 BMS_B019_RAW R 45081-45081;
+SG_MUL_VAL_ 2029 BMS_B021_RAW R 45089-45089;
+SG_MUL_VAL_ 2029 BMS_B029_RAW R 45097-45097;
+SG_MUL_VAL_ 2029 HVBAT_CURRENT R 45123-45123;
+SG_MUL_VAL_ 2029 HVBAT_RESISTANCE R 45125-45125;
+SG_MUL_VAL_ 2029 HVBAT_CHARGING R 45128-45128;
+SG_MUL_VAL_ 2029 HVBAT_TEMP R 45142-45142;
+SG_MUL_VAL_ 2029 HVBAT_SOH R 45153-45153;
+SG_MUL_VAL_ 2029 BMS_B0B3_RAW R 45235-45235;
+SG_MUL_VAL_ 2029 BMS_B0BB_RAW R 45243-45243;
+SG_MUL_VAL_ 2029 BMS_B110_RAW R 45328-45328;
+SG_MUL_VAL_ 2029 BMS_B111_RAW R 45329-45329;
+SG_MUL_VAL_ 2029 BMS_B112_RAW R 45330-45330;
+SG_MUL_VAL_ 2029 BMS_B113_RAW R 45331-45331;
+SG_MUL_VAL_ 2029 BMS_B114_RAW R 45332-45332;
+SG_MUL_VAL_ 2029 BMS_B115_RAW R 45333-45333;

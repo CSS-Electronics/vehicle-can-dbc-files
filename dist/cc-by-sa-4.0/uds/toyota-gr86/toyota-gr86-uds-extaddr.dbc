@@ -1,0 +1,127 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1880 ECU_758: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TP_2_FL m21 : 23|8@0+ (0.0172413793103,-0.5) [-0.5|3.896551724] "" Vector__XXX
+ SG_ TP_2_FR m21 : 31|8@0+ (0.0172413793103,-0.5) [-0.5|3.896551724] "" Vector__XXX
+ SG_ TP_2_RL m21 : 39|8@0+ (0.0172413793103,-0.5) [-0.5|3.896551724] "" Vector__XXX
+ SG_ TP_2_RR m21 : 47|8@0+ (0.0172413793103,-0.5) [-0.5|3.896551724] "" Vector__XXX
+ SG_ TP_2_SPARE m21 : 55|8@0+ (0.0172413793103,-0.5) [-0.5|3.896551724] "" Vector__XXX
+ SG_ TT_RL m22 : 23|8@0+ (1,-40) [-39|215] "degC" Vector__XXX
+ SG_ TT_FR m22 : 31|8@0+ (1,-40) [-39|215] "degC" Vector__XXX
+ SG_ TT_FL m22 : 39|8@0+ (1,-40) [-39|215] "degC" Vector__XXX
+ SG_ TT_RR m22 : 47|8@0+ (1,-40) [-39|215] "degC" Vector__XXX
+ SG_ TT_SPARE m22 : 55|8@0+ (1,-40) [-39|215] "degC" Vector__XXX
+ SG_ TP_FL m48 : 23|8@0+ (0.0172413793103,-0.5) [-0.5|3.896551724] "" Vector__XXX
+ SG_ TP_FR m48 : 31|8@0+ (0.0172413793103,-0.5) [-0.5|3.896551724] "" Vector__XXX
+ SG_ TP_RL m48 : 39|8@0+ (0.0172413793103,-0.5) [-0.5|3.896551724] "" Vector__XXX
+ SG_ TP_RR m48 : 47|8@0+ (0.0172413793103,-0.5) [-0.5|3.896551724] "" Vector__XXX
+ SG_ TP_SPARE m48 : 55|8@0+ (0.0172413793103,-0.5) [-0.5|3.896551724] "" Vector__XXX
+
+
+CM_ "UDS DBC for Toyota GR86. ISO-TP EXTENDED addressing (address byte in every CAN frame): decode with e.g. python-can + can-isotp; not supported by CSS MF4 decoders / webCAN yet. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Toyota-GR86 (CC BY-SA 4.0).";
+CM_ BO_ 1880 "Responses from ECU (request ID 750). ISO-TP EXTENDED addressing: every CAN frame starts with an address byte (requests: 2A, responses: 2A). Remove it from each frame, then reassemble: the payload is byte 0 = service, then DID, then data. CSS MF4 decoders and webCAN do not support this yet; use e.g. python-can + can-isotp (AddressingMode.Extended_11bits, txid=0X750, rxid=0X758, target_address=0X2A, source_address=0X2A).";
+CM_ SG_ 1880 TP_2_FL "Front left tire pressure. Request 750 21 15, unverified in source.";
+CM_ SG_ 1880 TP_2_FR "Front left tire pressure. Request 750 21 15, unverified in source.";
+CM_ SG_ 1880 TP_2_RL "Front left tire pressure. Request 750 21 15, unverified in source.";
+CM_ SG_ 1880 TP_2_RR "Front left tire pressure. Request 750 21 15, unverified in source.";
+CM_ SG_ 1880 TP_2_SPARE "Front left tire pressure. Request 750 21 15, unverified in source.";
+CM_ SG_ 1880 TT_RL "Rear left tire temperature. Request 750 21 16.";
+CM_ SG_ 1880 TT_FR "Front right tire temperature. Request 750 21 16.";
+CM_ SG_ 1880 TT_FL "Front left tire temperature. Request 750 21 16.";
+CM_ SG_ 1880 TT_RR "Rear right tire temperature. Request 750 21 16.";
+CM_ SG_ 1880 TT_SPARE "Spare tire temperature. Request 750 21 16.";
+CM_ SG_ 1880 TP_FL "Front left tire pressure. Request 750 21 30, unverified in source.";
+CM_ SG_ 1880 TP_FR "Front left tire pressure. Request 750 21 30, unverified in source.";
+CM_ SG_ 1880 TP_RL "Front left tire pressure. Request 750 21 30, unverified in source.";
+CM_ SG_ 1880 TP_RR "Front left tire pressure. Request 750 21 30, unverified in source.";
+CM_ SG_ 1880 TP_SPARE "Front left tire pressure. Request 750 21 30, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_ BO_  "IsoTpAddressing" ENUM  "Normal","Extended";
+BA_DEF_ BO_  "IsoTpTxId" INT 0 536870911;
+BA_DEF_ BO_  "IsoTpTxAddress" INT 0 255;
+BA_DEF_ BO_  "IsoTpRxAddress" INT 0 255;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_DEF_DEF_  "IsoTpAddressing" "Normal";
+BA_DEF_DEF_  "IsoTpTxId" 0;
+BA_DEF_DEF_  "IsoTpTxAddress" 0;
+BA_DEF_DEF_  "IsoTpRxAddress" 0;
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Toyota-GR86";
+BA_ "SignalIgnore" SG_ 1880 R21 1;
+BA_ "IsoTpAddressing" BO_ 1880 1;
+BA_ "IsoTpTxId" BO_ 1880 1872;
+BA_ "IsoTpTxAddress" BO_ 1880 42;
+BA_ "IsoTpRxAddress" BO_ 1880 42;
+BA_ "SignalIgnore" SG_ 1880 S 1;
+BA_ "VFrameFormat" BO_ 1880 0;
+BA_ "TransportProtocolType" BO_ 1880 "ISOTP";
+SG_MUL_VAL_ 1880 R21 S 97-97;
+SG_MUL_VAL_ 1880 TP_2_FL R21 21-21;
+SG_MUL_VAL_ 1880 TP_2_FR R21 21-21;
+SG_MUL_VAL_ 1880 TP_2_RL R21 21-21;
+SG_MUL_VAL_ 1880 TP_2_RR R21 21-21;
+SG_MUL_VAL_ 1880 TP_2_SPARE R21 21-21;
+SG_MUL_VAL_ 1880 TT_RL R21 22-22;
+SG_MUL_VAL_ 1880 TT_FR R21 22-22;
+SG_MUL_VAL_ 1880 TT_FL R21 22-22;
+SG_MUL_VAL_ 1880 TT_RR R21 22-22;
+SG_MUL_VAL_ 1880 TT_SPARE R21 22-22;
+SG_MUL_VAL_ 1880 TP_FL R21 48-48;
+SG_MUL_VAL_ 1880 TP_FR R21 48-48;
+SG_MUL_VAL_ 1880 TP_RL R21 48-48;
+SG_MUL_VAL_ 1880 TP_RR R21 48-48;
+SG_MUL_VAL_ 1880 TP_SPARE R21 48-48;

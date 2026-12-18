@@ -1,0 +1,11 @@
+{
+"key":"bmw-6-series-gran-coupe",
+"make":"BMW",
+"model":"6 Series Gran Coupe",
+"years":[2015],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2015":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","0123","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","0151","0156","0168"]},"request_ids_by_year":{"2015":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/bmw-6-series-gran-coupe/bmw-6-series-gran-coupe-uds-extaddr.dbc","years":null,"addressing":"extended"}],"requests_file":"cc-by-sa-4.0/uds/bmw-6-series-gran-coupe/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":12,"requests":403,"signals":482,"signals_obd2":0,"signals_verified":41,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/BMW-6-Series-Gran-Coupe","commit":"f24117d337c2502413c91ca46346241add98e227","license":"CC-BY-SA-4.0"}]
+}

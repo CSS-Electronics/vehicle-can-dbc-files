@@ -1,0 +1,11 @@
+{
+"key":"volkswagen-touran",
+"make":"Volkswagen",
+"model":"Touran",
+"years":[2000,2011,2016,2017,2018,2019,2020,2021,2022,2023],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2000":["0101","0104","0105","010B","010C","010D","010F","0110","0111","0113","011C","011F"],"2011":["0101","0104","0105","010B","010C","010D","010F","0110","0111","0113","011C","011F","0121","0123","0124","012C","012D","0130","0131","0133","0141","0142","0145","0146","0149","014A","014C","014F"],"2016":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0114","0115","011C","011F","0121","012E","012F","0130","0131","0133","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A"],"2018":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","012E","012F","0130","0131","0133","013C","0141","0142","0143","0144","0145","0146","0147"],"2020":["0101","0104","0105","010B","010C","010D","010F","0110","0111","0113","011C","011F","0121","0123","0130","0131","0133","0142","0145","0146","0149","014A","014C","014F","0167","0169"]},"request_ids_by_year":{"2000":["7DF"],"2011":["7DF"],"2016":["7DF"],"2018":["7DF"],"2020":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/volkswagen-touran/volkswagen-touran-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/volkswagen-touran/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":10,"requests":861,"signals":891,"signals_obd2":13,"signals_verified":112,"sources":["obdb"],"validation":"PASS"},
+"can":[{"source":"opendbc","name":"vw_mqb","bus":"pt","platforms":["VOLKSWAGEN_TOURAN_MK2"],"years":[2016,2017,2018,2019,2020,2021,2022,2023],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/vw_mqb.dbc","excluded":false,"modified":true,"fixes":["17 comments removed: Refers to a message or signal that is not in the file"],"messages":113,"signals":1348}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Volkswagen-Touran","commit":"2e6f5b3c759f675faf94db829bacf1066583a996","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

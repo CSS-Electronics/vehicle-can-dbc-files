@@ -1,0 +1,11 @@
+{
+"key":"cupra-tavascan",
+"make":"Cupra",
+"model":"Tavascan",
+"years":[2024,2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2024":["0101","0104","0105","010C","010D","011C","0141","0142","0149"],"2025":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"]},"request_ids_by_year":{"2024":["18DB33F1"],"2025":["18DB33F1"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/cupra-tavascan/cupra-tavascan-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/cupra-tavascan/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":7,"requests":221,"signals":254,"signals_obd2":2,"signals_verified":251,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Cupra-Tavascan","commit":"f4af427a33072e8b767ec0949cb87553171d908d","license":"CC-BY-SA-4.0"}]
+}

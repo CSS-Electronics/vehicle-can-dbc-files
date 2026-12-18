@@ -1,0 +1,11 @@
+{
+"key":"ford-transit-custom",
+"make":"Ford",
+"model":"Transit Custom",
+"years":[2025,2026],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2025":["0101","0104","0105","010B","010C","010D","010F","0110","011C","011F","0121","012F","0130","0131","0133","0141","0142","0143","0146","0149","014A","014D","014E","0151","0159","015C","015D","015E","0161","0162"],"2026":["0101","0103","0105","0107","010D","0113","011C","011F","0121","012F","0130","0131","0133","0141","0142","0144","0146","0149","014A","0151","0167","019A","019D","01A6","01AA"]},"request_ids_by_year":{"2025":["7DF"],"2026":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/ford-transit-custom/ford-transit-custom-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/ford-transit-custom/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":6,"requests":213,"signals":205,"signals_obd2":19,"signals_verified":62,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Ford-Transit-Custom","commit":"bfecb3dc781249eef935a42af815d02a91550837","license":"CC-BY-SA-4.0"}]
+}

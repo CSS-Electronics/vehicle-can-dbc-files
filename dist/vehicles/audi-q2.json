@@ -1,0 +1,11 @@
+{
+"key":"audi-q2",
+"make":"Audi",
+"model":"Q2",
+"years":[2017,2018,2020],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2017":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0114","0115","011C","011F","0121","0123","012E","012F","0130","0131","0133","013C","0141","0142","0143","0144","0145"],"2018":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0114","0115","011C","011F","0121","0123","012E","012F","0130","0131","0133","013C","0141","0142","0143","0144","0145"],"2020":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","0123","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146"]},"request_ids_by_year":{"2017":["7DF"],"2018":["7DF"],"2020":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/audi-q2/audi-q2-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/audi-q2/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":9,"requests":908,"signals":959,"signals_obd2":18,"signals_verified":224,"sources":["obdb"],"validation":"PASS"},
+"can":[{"source":"opendbc","name":"vw_mqb","bus":"pt","platforms":["AUDI_Q2_MK1"],"years":[2018],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/vw_mqb.dbc","excluded":false,"modified":true,"fixes":["17 comments removed: Refers to a message or signal that is not in the file"],"messages":113,"signals":1348}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Audi-Q2","commit":"569f0f7056076ae4f58fcdfbc91483a670aa0488","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

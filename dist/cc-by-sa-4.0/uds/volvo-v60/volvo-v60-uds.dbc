@@ -1,0 +1,1164 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1832 ECU_728: 10 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ODO_LAST_SERVICE_720 m25036 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ TOT_MONTHS_LAST m25036 : 55|16@0+ (6,0) [0|393210] "" Vector__XXX
+ SG_ TOT_ENG_RUNNING_TIME m25036 : 71|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DIM_FLI_2_2_EJECTOR m25040 : 31|16@0+ (0.1,0) [0|6553.5] "L" Vector__XXX
+ SG_ DIM_FLI_1_2 m25041 : 31|16@0+ (0.1,0) [0|6553.5] "L" Vector__XXX
+ SG_ DIST_SINCE_SERVICE_720 m25358 : 31|16@0+ (1,0) [0|65535] "km" Vector__XXX
+ SG_ MONTHS_SINCE_SERVICE m25358 : 47|16@0+ (0.00833333333333,0) [0|546.125] "" Vector__XXX
+ SG_ ENG_TIME_SINCE m25358 : 63|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TRIP_1 m55606 : 55|16@0+ (0.1,0) [0|6553.5] "km" Vector__XXX
+ SG_ TRIP_2 m55607 : 55|16@0+ (0.1,0) [0|6553.5] "km" Vector__XXX
+ SG_ ACC_SETSPEED m55824 : 47|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ ACC_TIMEGAP m55825 : 39|8@0+ (0.5,0.5) [0.5|128] "s" Vector__XXX
+ SG_ ACC_TARGETVEHICLE m55826 : 47|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ TSI_SPD m55832 : 39|16@0+ (5,0) [0|327675] "km/h" Vector__XXX
+ SG_ ODO_DIM m56577 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ CAR_T_720 m56580 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ DIM_FLI_DAMPED m60945 : 31|16@0+ (0.2,0) [0|13107] "L" Vector__XXX
+ SG_ FLI_DAMPED m60946 : 31|16@0+ (0.2,0) [0|13107] "L" Vector__XXX
+ SG_ DIST_EMPTY_MS_CAN m61181 : 31|16@0+ (1,0) [0|65535] "km" Vector__XXX
+
+BO_ 1838 ECU_72E: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ FRONT_AXLE_SENS m15217 : 31|8@0+ (0.025,0) [0|6.375] "V" Vector__XXX
+ SG_ REAR_AXLE_SENS m15219 : 31|8@0+ (0.025,0) [0|6.375] "V" Vector__XXX
+ SG_ QUIESCENT_CURRENT m16421 : 31|16@0+ (0.5,-1000) [-1000|31767.5] "mA" Vector__XXX
+ SG_ BAT_OPERATION_TIME m16423 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BAT_ST_CHG_726 m16424 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ BAT_T m16425 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ BAT_V_726 m16426 : 31|8@0+ (0.05,6) [6|18.75] "V" Vector__XXX
+ SG_ BAT_CHG_AMPS m16528 : 31|16@0+ (0.0625,-511.7) [-511.7|3584.2375] "A" Vector__XXX
+ SG_ ALTERNATOR_CTRL_MODE m16593 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ FLI_SENS m16663 : 31|16@0+ (0.00488782442935,0) [0|320.323573977] "V" Vector__XXX
+ SG_ FLI_SENS_EJECTOR m16664 : 31|16@0+ (0.00488782442935,0) [0|320.323573977] "V" Vector__XXX
+ SG_ ALTERNATOR_CHG_V_REQ m16669 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ TWILIGHT_SENS m16682 : 31|16@0+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ REMOTE_KEY m16685 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ SECONDARY_BAT_V m16766 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ SECONDARY_BAT_RELAY m16796 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ BAT_CHG_BALANCE_AH m16805 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BAT_MANAGEMENT_SENS m16807 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ DIPPED_BEAM m29009 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HIGH_BEAM m29009 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ PARKING_LIGHTS m29009 : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ BOOT_LID_SENS m49488 : 31|8@0+ (0.015625,0) [0|3.984375] "" Vector__XXX
+ SG_ BONNET_CLOSED m49492 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CENTRAL_LOCK m49753 : 31|8@0+ (0.5,0) [0|127.5] "" Vector__XXX
+ SG_ ODO_CEM m56577 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ CAR_T m56580 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ POWER_MODE m56582 : 31|8@0+ (1,-192) [-192|63] "" Vector__XXX
+ SG_ V_POWER_SENSITIVE m61090 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ SECONDARY_BAT_T_25_C m61138 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ SECONDARY_BAT_CHG m61139 : 31|16@0+ (1,0) [0|65535] "s" Vector__XXX
+ SG_ SECONDARY_BAT_V_LATEST m61140 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ SECONDARY_BAT_NEEDED m61141 : 31|16@0+ (1,0) [0|65535] "s" Vector__XXX
+ SG_ DOWNTIME m61142 : 31|8@0+ (0.1,0) [0|25.5] "" Vector__XXX
+ SG_ SECONDARY_BAT_V_AVG m61143 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+
+BO_ 1848 ECU_738: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ STEER_WHL_ANG m13057 : 31|8@0+ (4,0) [0|1020] "" Vector__XXX
+ SG_ STEER_SHFT_TQ m13068 : 31|8@0+ (0.1,-12.7) [-12.7|12.8] "Nm" Vector__XXX
+ SG_ SERVO_PMP_ENG_POWER m16697 : 31|8@0+ (0.5,0) [0|127.5] "A" Vector__XXX
+ SG_ SERVO_PMP_SPD_DES m16698 : 31|8@0+ (20,0) [0|5100] "rpm" Vector__XXX
+ SG_ SERVO_PMP_SPD m16700 : 31|8@0+ (20,0) [0|5100] "rpm" Vector__XXX
+ SG_ SERVO_SUP_V m16701 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ SERVO_CTRL_MODULE_T m53532 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ ODO_PSCM m56577 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+
+BO_ 1854 ECU_73E: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ RL_DIST m45330 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RR_DIST m45331 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RL_INNER_DIST m45332 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RR_INNER_DIST m45333 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ FL_DIST m45334 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ FR_DIST m45335 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ FL_INNER_DIST m45336 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ FR_INNER_DIST m45337 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ODO_PAM m56577 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+
+BO_ 1855 ECU_73F: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ SEAT_BUCKLE_DRIVER m23321 : 31|8@0+ (0.5,0) [0|127.5] "" Vector__XXX
+ SG_ SEAT_BUCKLE m23322 : 31|8@0+ (0.5,0) [0|127.5] "" Vector__XXX
+ SG_ PASSENGER_AIRBAG m23336 : 31|8@0+ (0.5,0) [0|127.5] "" Vector__XXX
+ SG_ PASSENGER_AIRBAG_ACTIVATED m23337 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ SEAT_BUCKLE_RL m23366 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ SEAT_BUCKLE_REAR m23367 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ SEAT_BUCKLE_RR m23368 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ PASSENGER_AIRBAG_OFF m24997 : 47|8@0+ (0.03125,0) [0|7.96875] "" Vector__XXX
+ SG_ V_SUP m55553 : 31|8@0+ (0.08,0) [0|20.4] "V" Vector__XXX
+ SG_ ODO_SRS m56577 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+
+BO_ 1886 ECU_75E: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ PARK_BRAKE_SWITCH m11028 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ LEFT_PARKING_BRAKE m11034 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RIGHT_PARKING_BRAKE m11034 : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ PARKING_BRAKE_CNT m11040 : 47|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ PARKING_BRAKE_CNT_DYNAMIC m11041 : 47|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ PARKING_BRAKE_NORMAL_0_32 m11044 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ODO_PBM m56577 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+
+BO_ 1896 ECU_768: 13 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BRAKE_LIGHT_SWITCH m11008 : 31|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ DTSC_SWITCH m11013 : 31|8@0+ (0.015625,-1) [-1|2.984375] "" Vector__XXX
+ SG_ FL_WHL_SPD_760 m11014 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ FR_WHL_SPD_760 m11015 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ RL_WHL_SPD_760 m11016 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ RR_WHL_SPD_760 m11017 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ YAW_RATE_SIG m11019 : 31|16@0- (0.2,0) [-6553.6|6553.4] "" Vector__XXX
+ SG_ LATERAL_ANG m11020 : 31|16@0- (1,0) [-32768|32767] "deg" Vector__XXX
+ SG_ BRAKE_P m11021 : 31|16@0+ (0.333333333333,0) [0|21845] "bar" Vector__XXX
+ SG_ PEDAL_POS_SENS m11061 : 31|16@0+ (0.04,0) [0|2621.4] "mm" Vector__XXX
+ SG_ STEER_ANG_ACT m13058 : 31|16@0- (0.1,0) [-3276.8|3276.7] "" Vector__XXX
+ SG_ ODO_BCM m56577 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ OUTDOOR_T_BCM m56581 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ SAS_STEER_WHL_ANG m60931 : 31|16@0- (0.0437573567056,0) [-1433.84106453|1433.79730717] "deg" Vector__XXX
+ SG_ BRAKE_P_SENS_OFFSET m60931 : 63|16@0+ (0.000625,0) [0|40.959375] "bar" Vector__XXX
+ SG_ LATERAL m60931 : 79|16@0+ (8.84955752212e-06,0) [0|0.579955752] "m/s^2" Vector__XXX
+ SG_ YAW_RATE_SENS_OFFSET m60931 : 95|16@0+ (0.000285714285714,0) [0|18.724285714] "" Vector__XXX
+ SG_ SAS_STEER_WHL_ANG_SENS m60932 : 31|16@0- (0.000684462696783,0) [-22.428473648|22.427789185] "deg" Vector__XXX
+ SG_ LATERAL_ACCELEROMETER m60932 : 79|16@0+ (8.98472596586e-07,0) [0|0.058881402] "m/s^2" Vector__XXX
+ SG_ FL_BRAKE_DISC_T_CALC m60935 : 31|8@0+ (3.6,0) [0|918] "degC" Vector__XXX
+ SG_ FR_BRAKE_DISC_T_CALC m60935 : 39|8@0+ (3.6,0) [0|918] "degC" Vector__XXX
+ SG_ RL_BRAKE_DISC_T_CALC m60935 : 47|8@0+ (3.6,0) [0|918] "degC" Vector__XXX
+ SG_ RR_BRAKE_DISC_T_CALC m60935 : 55|8@0+ (3.6,0) [0|918] "degC" Vector__XXX
+ SG_ ITPMS_LOW_SPD m64966 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ ITPMS_HIGH_SPD m64966 : 39|8@0+ (1,0) [0|255] "%" Vector__XXX
+
+BO_ 1947 ECU_79B: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ODO_CVM m56577 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+
+BO_ 1951 ECU_79F: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ODO_SAS m56577 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+
+BO_ 2024 UDS_Engine_7E8: 19 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BOOST_P_AFTER m830 : 31|16@0+ (0.00763358778626,-0.053435) [-0.053435|500.213740573] "kPa" Vector__XXX
+ SG_ BOOST_AIR_T_7E0 m833 : 31|8@0+ (0.625,-40) [-40|119.375] "degC" Vector__XXX
+ SG_ GRILL_SHUTTER_OPEN m1799 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ AC_P m55552 : 31|16@0+ (0.2,0) [0|13107] "kPa" Vector__XXX
+ SG_ AC_RELAY m55561 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ AIR_FLOW_CYCLE_MG_S m55574 : 31|16@0+ (0.1,0) [0|6553.5] "" Vector__XXX
+ SG_ M3_IAT_MAF m55580 : 31|16@0+ (0.001,0) [0|65.535] "degC" Vector__XXX
+ SG_ AIR_MASS_DES m55583 : 31|16@0+ (0.1,0) [0|6553.5] "" Vector__XXX
+ SG_ ALTERNATOR_AMPS m55588 : 31|16@0+ (0.01,0) [0|655.35] "A" Vector__XXX
+ SG_ BOOST_P m55617 : 31|16@0+ (0.1,0) [0|6553.5] "kPa" Vector__XXX
+ SG_ BRAKE_SWITCH m55619 : 31|8@0+ (0.392156862745,0) [0|100] "" Vector__XXX
+ SG_ SYSTEM_RELAY m55631 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ STARTER_RELAY m55632 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ BAT_RELAY m55635 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CLT_PMP_RELAY m55643 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ M3_EGR_DC m55660 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ EGR_VLV_CMD_POS_II m55661 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ FUEL_T m55708 : 31|16@0- (0.1,-273) [-3549.8|3003.7] "degC" Vector__XXX
+ SG_ GLOW_PLUGS m55712 : 47|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ ATF_T_VAR_3 m55713 : 31|8@0+ (1,-60) [-60|195] "degC" Vector__XXX
+ SG_ TMAP_IAT m55723 : 31|16@0- (0.1,-273.14) [-3549.94|3003.56] "degC" Vector__XXX
+ SG_ CTRL_MODULE_T m55736 : 31|8@0+ (0.625,-40) [-40|119.375] "degC" Vector__XXX
+ SG_ EOT m55772 : 31|16@0+ (0.1,-273.14) [-273.14|6280.36] "degC" Vector__XXX
+ SG_ BOOST_P_DES m55780 : 31|16@0+ (0.1,0) [0|6553.5] "kPa" Vector__XXX
+ SG_ FUEL_P_REGULATOR_VLV m55790 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ DPF_SOOT m55794 : 31|16@0+ (0.01,0) [0|655.35] "" Vector__XXX
+ SG_ M3_DPF_SOOT m55794 : 47|16@0+ (0.0001,0) [0|6.5535] "g" Vector__XXX
+ SG_ M3_DIFF_PRESS m55795 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DPF_T m55801 : 31|16@0+ (0.1,-273.14) [-273.14|6280.36] "degC" Vector__XXX
+ SG_ FUEL_P_NOMINAL m55807 : 31|16@0+ (100,0) [0|6553500] "" Vector__XXX
+ SG_ MIS_CATALYTIC_DAMAGE m55811 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_EMISSION_RELATED m55812 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ STARTER_RELAY_1 m55826 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ GEAR_POS m55872 : 31|8@0- (1,0) [-128|127] "" Vector__XXX
+ SG_ FRONT_OXYGEN_SENS m55897 : 31|16@0+ (0.1,0) [0|6553.5] "ms" Vector__XXX
+ SG_ EGR_VLV_POS_SENS m55981 : 31|16@0- (0.01,0) [-327.68|327.67] "%" Vector__XXX
+ SG_ MIS_AVG_1 m55990 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_AVG_2 m55990 : 47|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_AVG_3 m55990 : 63|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_AVG_4 m55990 : 79|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_AVG_5 m55990 : 95|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_AVG_6 m55990 : 111|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_AVG_7 m55990 : 127|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_AVG_8 m55990 : 143|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DPF_P m56008 : 31|16@0- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ EGR_COOLER_BYPASS m56018 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ FUEL_VOLUME_CTRL_VLV m56021 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ FUEL_FLT_HEATER_7E0 m56117 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ REAR_OXYGEN_SENS m56183 : 31|16@0+ (0.1,0) [0|6553.5] "ms" Vector__XXX
+ SG_ TURBO_CTRL_VLV m56320 : 31|16@0+ (0.012208521548,0) [0|800.085459651] "%" Vector__XXX
+ SG_ EGR_VLV_CMD_POS m56321 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ FAN m56322 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ TURBO_CTRL_VLV_WASTEGATE m56336 : 31|16@0+ (0.012208521548,0) [0|800.085459651] "%" Vector__XXX
+ SG_ FUEL_VOLUME_CTRL_VLV_7E0 m56339 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ FUEL_FLT_HEATER m56340 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MILEAGE_ODO m56577 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ EGR_BYPASS_VLV m61055 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ SUPERCHARGER_CLU_REQ m61060 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ STARTER_RELAY_2 m61163 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ START_STOP_BRAKE_P m61252 : 31|16@0- (0.1,0) [-3276.8|3276.7] "kPa" Vector__XXX
+ SG_ EOP m61262 : 31|16@0+ (0.1,0) [0|6553.5] "kPa" Vector__XXX
+ SG_ START_STOP_BAT_RELAY m61265 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ START_STOP_SECONDARY m61266 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ FUEL_PMP_LOW_P_SIDE m61273 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ S22F4PID04_CalcEngineLoad m62468 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F4PID0E_TimingAdvance m62478 : 31|8@0+ (0.5,-64) [-64|63.5] "deg before TDC" Vector__XXX
+ SG_ S22F4PID0F_IntakeAirTemperature m62479 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ S22F4PID11_ThrottlePosition m62481 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F4PID1F_TimeSinceEngStart m62495 : 31|16@0+ (1,0) [0|65535] "seconds" Vector__XXX
+ SG_ S22F4PID23_FUEL_P m62499 : 31|16@0+ (100,0) [0|6553500] "" Vector__XXX
+ SG_ S22F4PID2F_FuelTankLevel m62511 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F4PID43_AbsLoadValue m62531 : 31|16@0+ (0.392156862745,0) [0|25700] "%" Vector__XXX
+ SG_ S22F4PID49_AccelPedalPosD m62537 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F4PID4A_AccelPedalPosE m62538 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F6MIDA2_MIS_1 m63138 : 127|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ S22F6MIDA3_MIS_2 m63139 : 127|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ S22F6MIDA4_MIS_3 m63140 : 127|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ S22F6MIDA5_MIS_4 m63141 : 127|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2025 UDS_Transmission_7E9: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ T_CONV m7700 : 31|16@0- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ ACT_GEAR_RAT m7702 : 31|16@0+ (0.000244140625,0) [0|15.999755859] "" Vector__XXX
+ SG_ EXPECTED_GEAR_RAT m7705 : 31|16@0+ (0.001,0) [0|65.535] "" Vector__XXX
+ SG_ SLAVE_T m7707 : 31|16@0+ (1,0) [0|65535] "rpm" Vector__XXX
+ SG_ LINEAR_P_SOLENOID m7710 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ FIXED_LOCK_UP m7716 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ LEADING_T m7727 : 31|16@0+ (1,0) [0|65535] "rpm" Vector__XXX
+ SG_ ATF_T_7E1 m7743 : 31|16@0- (0.25,0) [-8192|8191.75] "degC" Vector__XXX
+ SG_ LINEAR_P_SOLENOID_SLT m7744 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ LOCK_UP_SOLENOID_SLU m7745 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ LINEAR_P_SOLENOID_SLC1_REQ m7746 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ LINEAR_P_SOLENOID_SLC2_REQ m7747 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ LINEAR_P_SOLENOID_SLC3_REQ m7748 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ LINEAR_P_SOLENOID_SLB1_REQ m7749 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ LOCK_UP_SOLENOID_SLU_CURRENT m7751 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ LINEAR_P_SOLENOID_SLC1 m7752 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ LINEAR_P_SOLENOID_SLC2 m7753 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ LINEAR_P_SOLENOID_SLC3 m7754 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ GEAR_SELECTOR_P_0_R_1_N_2_D_3 m25360 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ATF_T_VAR_2 m55556 : 31|16@0- (1,0) [-32768|32767] "degC" Vector__XXX
+ SG_ SLC1_CURRENT m55564 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ SLC2_CURRENT m55567 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ SLC3_CURRENT m55568 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ GEAR_RAT_ACT_7E1 m55860 : 31|16@0+ (0.000244140625,0) [0|15.999755859] "" Vector__XXX
+ SG_ ATF_T_VAR_2_7E1 m55867 : 31|16@0- (1,0) [-32768|32767] "degC" Vector__XXX
+ SG_ LOCK_UP_FUNCTION m55868 : 31|8@0+ (0.333333333333,-0.333333) [-0.333333|84.666667] "" Vector__XXX
+ SG_ GEAR_RAT_EXPECTED m55879 : 31|16@0+ (0.001,0) [0|65.535] "" Vector__XXX
+ SG_ LINEAR_P_SOLENOID_SLT_REQ m55881 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ LINEAR_P_SOLENOID_SLT_CURRENT m55882 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ LOCK_UP_SOLENOID_SLU_REQ m55883 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ LOCK_UP_SOLENOID_SLU_7E1 m55884 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ LINEAR_P_SOLENOID_SL1_REQ m55885 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ LINEAR_P_SOLENOID_SL1 m55886 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ LINEAR_P_SOLENOID_SL2_REQ m55887 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ LINEAR_P_SOLENOID_SL2 m55888 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ LINEAR_P_SOLENOID_SL3_REQ m55889 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ LINEAR_P_SOLENOID_SL3 m55890 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ KICKDOWN m56548 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ SELECTOR m56554 : 31|8@0+ (0.5,0) [0|127.5] "" Vector__XXX
+ SG_ TQ_LIMITING m56560 : 31|16@0+ (0.1,0) [0|6553.5] "Nm" Vector__XXX
+ SG_ ODO_TCM m56577 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ MECU_SUP_V m56578 : 31|8@0+ (0.25,0) [0|63.75] "V" Vector__XXX
+ SG_ GEAR_7E1 m56705 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ SOLENOID_S1_STAT m56713 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ SOLENOID_S2_STAT m56714 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TQ m56717 : 31|16@0- (0.1,0) [-3276.8|3276.7] "Nm" Vector__XXX
+ SG_ ACCEL_PEDAL_POS m56718 : 31|16@0+ (0.1,0) [0|6553.5] "%" Vector__XXX
+ SG_ START_LOCK_START m57096 : 31|8@0+ (0.00392156862745,0) [0|1] "" Vector__XXX
+ SG_ BRAKE_PEDAL_POS m58628 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2663779968 ECU_1EC60E80: 9 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BOOST_AIR_P_AFTER m830 : 31|16@0+ (0.01,0) [0|655.35] "kPa" Vector__XXX
+ SG_ BOOST_AIR_T m833 : 31|8@0+ (0.625,-40) [-40|119.375] "degC" Vector__XXX
+ SG_ TURBO_BYPASS_VLV m55790 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ WASTEGATE_POS m56448 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ AC_P_D016 m60980 : 31|16@0- (2,0) [-65536|65534] "kPa" Vector__XXX
+ SG_ EOP_D016 m60983 : 31|16@0- (1,0) [-32768|32767] "kPa" Vector__XXX
+ SG_ CHG_AIR_P m60990 : 31|16@0+ (0.007812,0) [0|511.95942] "kPa" Vector__XXX
+ SG_ FUEL_HIGH_P m61007 : 31|16@0+ (0.0005,0) [0|32.7675] "" Vector__XXX
+ SG_ FUEL_LOW_P m61015 : 31|16@0- (0.1,0) [-3276.8|3276.7] "kPa" Vector__XXX
+ SG_ EOT_D016 m61016 : 31|16@0+ (0.1,-273.14) [-273.14|6280.36] "degC" Vector__XXX
+ SG_ ENG_CLT_FAN m61039 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ HIGH_V_MOTOR_CLT_PMP m61297 : 31|8@0- (1,0) [-128|127] "rpm" Vector__XXX
+ SG_ MIS_3_D016 m61297 : 47|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_2_D016 m61297 : 63|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HIGH_V_ED_ECT_2 m61299 : 31|16@0- (1,0) [-32768|32767] "degC" Vector__XXX
+
+BO_ 2663788160 ECU_1EC62E80: 11 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ FL_WHL_SPD m11014 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ FR_WHL_SPD m11015 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ RL_WHL_SPD m11016 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ RR_WHL_SPD m11017 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ FL_BRAKE_DISC_T m65255 : 31|16@0+ (0.1,0) [0|6553.5] "degC" Vector__XXX
+ SG_ FR_BRAKE_DISC_T m65255 : 47|16@0+ (0.1,0) [0|6553.5] "degC" Vector__XXX
+ SG_ RL_BRAKE_DISC_T m65255 : 63|16@0+ (0.1,0) [0|6553.5] "degC" Vector__XXX
+ SG_ RR_BRAKE_DISC_T m65255 : 79|16@0+ (0.1,0) [0|6553.5] "degC" Vector__XXX
+
+BO_ 2663796352 ECU_1EC64E80: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ATF_T_D016 m55552 : 31|16@0- (1000,0) [-32768000|32767000] "degC" Vector__XXX
+ SG_ ATF_T_D016_D016 m55565 : 31|16@0+ (0.01,0) [0|655.35] "degC" Vector__XXX
+ SG_ CLU_1_T m55590 : 31|16@0- (1,0) [-32768|32767] "degC" Vector__XXX
+ SG_ CLU_2_T m55616 : 31|16@0- (1,0) [-32768|32767] "degC" Vector__XXX
+ SG_ CLU_ACTUATOR_1_T m55659 : 31|16@0- (1,0) [-32768|32767] "degC" Vector__XXX
+ SG_ CLU_ACTUATOR_2_T m55668 : 31|16@0- (1,0) [-32768|32767] "degC" Vector__XXX
+ SG_ GEAR_RAT_ACT m55860 : 31|16@0+ (0.000244,0) [0|15.99054] "" Vector__XXX
+ SG_ DRIVEN_SHFT_SPD m55864 : 31|16@0+ (1,0) [0|65535] "rpm" Vector__XXX
+ SG_ ATF_T m55867 : 31|16@0- (1,0) [-32768|32767] "degC" Vector__XXX
+ SG_ TQ_CONV_LOCK m55868 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ GEAR_RAT_REQ m55879 : 31|16@0+ (0.001,0) [0|65.535] "" Vector__XXX
+ SG_ GEAR m55941 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ENG_TQ m55945 : 31|16@0+ (0.1,-512) [-512|6041.5] "Nm" Vector__XXX
+ SG_ ODO m56577 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+
+BO_ 2663812736 ECU_1EC68E80: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MAIN_CHARGER_CURRENT m60949 : 31|16@0+ (0.1,0) [0|6553.5] "A" Vector__XXX
+ SG_ DC_CHARGER_CURRENT m60950 : 31|16@0+ (0.01,0) [0|655.35] "A" Vector__XXX
+ SG_ DC_CHARGER_V m60951 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ OBC_T m60953 : 31|8@0- (1,0) [-128|127] "degC" Vector__XXX
+ SG_ MAIN_CHARGER_V m60956 : 31|16@0+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ CHG_ST m60957 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CHG_SOCKET_LOCKED m61068 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CHARGER_CABLE m61069 : 31|16@0+ (0.1,-410) [-410|6143.5] "A" Vector__XXX
+ SG_ AVG_CHG_TIME_LEFT m61110 : 31|16@0+ (1,0) [0|65535] "min" Vector__XXX
+
+BO_ 2663820928 ECU_1EC6AE80: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_ST_CHG m18433 : 31|16@0+ (0.002,0) [0|131.07] "%" Vector__XXX
+ SG_ HVBAT_CURRENT m18434 : 31|16@0- (0.02,0) [-655.36|655.34] "A" Vector__XXX
+ SG_ HVBAT_V m18435 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ HVBAT_INLET_ECT m18436 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_IEM_FUSE_V m18440 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ HVBAT_IGM_FUSE_V m18441 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ HVBAT_HVCH_FUSE_V m18442 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ HVBAT_OBC_FUSE_V m18443 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ HVBAT_CLT_PMP_SPD m18534 : 31|8@0+ (24,0) [0|6120] "rpm" Vector__XXX
+ SG_ HVBAT_CLT_PMP_SPD_ACT m18535 : 31|8@0+ (24,0) [0|6120] "rpm" Vector__XXX
+ SG_ HVBAT_AVG_T m18715 : 31|16@0+ (0.01,-50) [-50|605.35] "degC" Vector__XXX
+ SG_ HVBAT_MAX_T m18757 : 39|16@0+ (0.01,-50) [-50|605.35] "degC" Vector__XXX
+ SG_ S_12V_BAT_ST_CHG m18758 : 31|16@0+ (0.065536,0) [0|4294.90176] "%" Vector__XXX
+
+BO_ 2663837312 ECU_1EC6EE80: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ERAD_CALC_TQ_D016 m60937 : 31|16@0+ (4,-8188) [-8188|253952] "Nm" Vector__XXX
+ SG_ ERAD_CALC_TQ m61202 : 31|16@0+ (4,-8188) [-8188|253952] "Nm" Vector__XXX
+ SG_ HIGH_V_SYSTEM m61203 : 31|8@0+ (2,-250) [-250|260] "A" Vector__XXX
+
+BO_ 2663845504 ECU_1EC70E80: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MODULE_CURRENT m6470 : 31|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ MODULE_V m53521 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ CLU_PMP_DUTY m55584 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ DEM_ODO m56577 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+
+
+CM_ "UDS DBC for Volvo V60. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Volvo-V60 (CC BY-SA 4.0).";
+CM_ BO_ 1832 "UDS responses from ECU (request ID 720). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1832 ODO_LAST_SERVICE_720 "Odometer at last service. Request 720 22 61CC.";
+CM_ SG_ 1832 TOT_MONTHS_LAST "Total months at last service. Request 720 22 61CC.";
+CM_ SG_ 1832 TOT_ENG_RUNNING_TIME "Total engine running time at last service. Request 720 22 61CC.";
+CM_ SG_ 1832 DIM_FLI_2_2_EJECTOR "Fuel level 2 of 2 ejector side saddle tank. Request 720 22 61D0.";
+CM_ SG_ 1832 DIM_FLI_1_2 "Fuel level 1 of 2. Request 720 22 61D1.";
+CM_ SG_ 1832 DIST_SINCE_SERVICE_720 "Distance since last service. Request 720 22 630E.";
+CM_ SG_ 1832 MONTHS_SINCE_SERVICE "Months since last service. Request 720 22 630E.";
+CM_ SG_ 1832 ENG_TIME_SINCE "Engine time since last service. Request 720 22 630E.";
+CM_ SG_ 1832 TRIP_1 "Trip 1. Request 720 22 D936.";
+CM_ SG_ 1832 TRIP_2 "Trip 2. Request 720 22 D937.";
+CM_ SG_ 1832 ACC_SETSPEED "Adaptive cruise set speed. Request 720 22 DA10.";
+CM_ SG_ 1832 ACC_TIMEGAP "Adaptive cruise time gap. Request 720 22 DA11.";
+CM_ SG_ 1832 ACC_TARGETVEHICLE "Adaptive cruise target vehicle. Request 720 22 DA12.";
+CM_ SG_ 1832 TSI_SPD "Traffic sign speed limit. Request 720 22 DA18.";
+CM_ SG_ 1832 ODO_DIM "Odometer. Request 720 22 DD01.";
+CM_ SG_ 1832 CAR_T_720 "In-car temperature. Request 720 22 DD04.";
+CM_ SG_ 1832 DIM_FLI_DAMPED "Fuel level damped. Request 720 22 EE11.";
+CM_ SG_ 1832 FLI_DAMPED "Fuel level damped. Request 720 22 EE12.";
+CM_ SG_ 1832 DIST_EMPTY_MS_CAN "Distance to empty. Request 720 22 EEFD.";
+CM_ BO_ 1838 "UDS responses from ECU (request ID 726). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1838 FRONT_AXLE_SENS "Front axle sensor. Request 726 22 3B71.";
+CM_ SG_ 1838 REAR_AXLE_SENS "Rear axle sensor. Request 726 22 3B73.";
+CM_ SG_ 1838 QUIESCENT_CURRENT "Quiescent current average. Request 726 22 4025.";
+CM_ SG_ 1838 BAT_OPERATION_TIME "Battery operation time since battery monitoring sensor reset, days. Request 726 22 4027.";
+CM_ SG_ 1838 BAT_ST_CHG_726 "Battery state of charge. Request 726 22 4028.";
+CM_ SG_ 1838 BAT_T "Battery temperature. Request 726 22 4029.";
+CM_ SG_ 1838 BAT_V_726 "Battery voltage. Request 726 22 402A.";
+CM_ SG_ 1838 BAT_CHG_AMPS "Battery charge, amps. Request 726 22 4090.";
+CM_ SG_ 1838 ALTERNATOR_CTRL_MODE "Alternator control mode. Request 726 22 40D1.";
+CM_ SG_ 1838 FLI_SENS "Fuel level sensor. Request 726 22 4117.";
+CM_ SG_ 1838 FLI_SENS_EJECTOR "Fuel level sensor ejector side saddle tank. Request 726 22 4118.";
+CM_ SG_ 1838 ALTERNATOR_CHG_V_REQ "Alternator charge voltage request. Request 726 22 411D.";
+CM_ SG_ 1838 TWILIGHT_SENS "Twilight sensor. Request 726 22 412A.";
+CM_ SG_ 1838 REMOTE_KEY "Remote key. Request 726 22 412D.";
+CM_ SG_ 1838 SECONDARY_BAT_V "Secondary battery voltage. Request 726 22 417E.";
+CM_ SG_ 1838 SECONDARY_BAT_RELAY "Secondary battery relay. Request 726 22 419C.";
+CM_ SG_ 1838 BAT_CHG_BALANCE_AH "Battery charge balance, ah. Request 726 22 41A5.";
+CM_ SG_ 1838 BAT_MANAGEMENT_SENS "Battery management sensor reliable. Request 726 22 41A7.";
+CM_ SG_ 1838 DIPPED_BEAM "Dipped beam. Request 726 22 7151.";
+CM_ SG_ 1838 HIGH_BEAM "High beam. Request 726 22 7151.";
+CM_ SG_ 1838 PARKING_LIGHTS "Parking lights. Request 726 22 7151.";
+CM_ SG_ 1838 BOOT_LID_SENS "Boot lid sensor. Request 726 22 C150.";
+CM_ SG_ 1838 BONNET_CLOSED "Bonnet closed. Request 726 22 C154.";
+CM_ SG_ 1838 CENTRAL_LOCK "Central lock. Request 726 22 C259.";
+CM_ SG_ 1838 ODO_CEM "Odometer. Request 726 22 DD01.";
+CM_ SG_ 1838 CAR_T "In car temperature. Request 726 22 DD04.";
+CM_ SG_ 1838 POWER_MODE "Power mode. Request 726 22 DD06.";
+CM_ SG_ 1838 V_POWER_SENSITIVE "Voltage/power sensitive loads connected. Request 726 22 EEA2.";
+CM_ SG_ 1838 SECONDARY_BAT_T_25_C "Secondary battery temperature. Request 726 22 EED2.";
+CM_ SG_ 1838 SECONDARY_BAT_CHG "Secondary battery charge time. Request 726 22 EED3.";
+CM_ SG_ 1838 SECONDARY_BAT_V_LATEST "Secondary battery voltage latest stored. Request 726 22 EED4.";
+CM_ SG_ 1838 SECONDARY_BAT_NEEDED "Secondary battery needed charge time. Request 726 22 EED5.";
+CM_ SG_ 1838 DOWNTIME "Downtime. Request 726 22 EED6.";
+CM_ SG_ 1838 SECONDARY_BAT_V_AVG "Secondary battery voltage average value. Request 726 22 EED7.";
+CM_ BO_ 1848 "UDS responses from ECU (request ID 730). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1848 STEER_WHL_ANG "Steering wheel angle velocity. Request 730 22 3301.";
+CM_ SG_ 1848 STEER_SHFT_TQ "Steering shaft torque. Request 730 22 330C.";
+CM_ SG_ 1848 SERVO_PMP_ENG_POWER "Servo pump engine power consumption. Request 730 22 4139.";
+CM_ SG_ 1848 SERVO_PMP_SPD_DES "Servo pump speed, desired value. Request 730 22 413A.";
+CM_ SG_ 1848 SERVO_PMP_SPD "Servo pump speed. Request 730 22 413C.";
+CM_ SG_ 1848 SERVO_SUP_V "Servo supply voltage. Request 730 22 413D.";
+CM_ SG_ 1848 SERVO_CTRL_MODULE_T "Servo control module temperature. Request 730 22 D11C.";
+CM_ SG_ 1848 ODO_PSCM "Odometer. Request 730 22 DD01.";
+CM_ BO_ 1854 "UDS responses from ECU (request ID 736). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1854 RL_DIST "Rear left distance. Request 736 22 B112.";
+CM_ SG_ 1854 RR_DIST "Rear right distance. Request 736 22 B113.";
+CM_ SG_ 1854 RL_INNER_DIST "Rear left inner distance. Request 736 22 B114.";
+CM_ SG_ 1854 RR_INNER_DIST "Rear right inner distance. Request 736 22 B115.";
+CM_ SG_ 1854 FL_DIST "Front left distance. Request 736 22 B116.";
+CM_ SG_ 1854 FR_DIST "Front right distance. Request 736 22 B117.";
+CM_ SG_ 1854 FL_INNER_DIST "Front left inner distance. Request 736 22 B118.";
+CM_ SG_ 1854 FR_INNER_DIST "Front right inner distance. Request 736 22 B119.";
+CM_ SG_ 1854 ODO_PAM "Odometer. Request 736 22 DD01.";
+CM_ BO_ 1855 "UDS responses from ECU (request ID 737). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1855 SEAT_BUCKLE_DRIVER "Seat buckle driver locked. Request 737 22 5B19.";
+CM_ SG_ 1855 SEAT_BUCKLE "Seat buckle passenger locked. Request 737 22 5B1A.";
+CM_ SG_ 1855 PASSENGER_AIRBAG "Passenger airbag cutoff switch. Request 737 22 5B28.";
+CM_ SG_ 1855 PASSENGER_AIRBAG_ACTIVATED "Passenger airbag activated. Request 737 22 5B29.";
+CM_ SG_ 1855 SEAT_BUCKLE_RL "Seat buckle rear left locked. Request 737 22 5B46.";
+CM_ SG_ 1855 SEAT_BUCKLE_REAR "Seat buckle rear center locked. Request 737 22 5B47.";
+CM_ SG_ 1855 SEAT_BUCKLE_RR "Seat buckle rear right locked. Request 737 22 5B48.";
+CM_ SG_ 1855 PASSENGER_AIRBAG_OFF "Passenger airbag OFF lamp. Request 737 22 61A5, unverified in source.";
+CM_ SG_ 1855 V_SUP "Voltage supply. Request 737 22 D901.";
+CM_ SG_ 1855 ODO_SRS "Odometer. Request 737 22 DD01.";
+CM_ BO_ 1886 "UDS responses from ECU (request ID 756). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1886 PARK_BRAKE_SWITCH "Park brake switch. Request 756 22 2B14.";
+CM_ SG_ 1886 LEFT_PARKING_BRAKE "Left parking brake pad. Request 756 22 2B1A.";
+CM_ SG_ 1886 RIGHT_PARKING_BRAKE "Right parking brake pad. Request 756 22 2B1A.";
+CM_ SG_ 1886 PARKING_BRAKE_CNT "Parking brake static use count. Request 756 22 2B20.";
+CM_ SG_ 1886 PARKING_BRAKE_CNT_DYNAMIC "Parking brake dynamic use count. Request 756 22 2B21.";
+CM_ SG_ 1886 PARKING_BRAKE_NORMAL_0_32 "Parking brake normal 0 /maintenance 32. Request 756 22 2B24.";
+CM_ SG_ 1886 ODO_PBM "Odometer. Request 756 22 DD01.";
+CM_ BO_ 1896 "UDS responses from ECU (request ID 760). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1896 BRAKE_LIGHT_SWITCH "Brake light switch. Request 760 22 2B00.";
+CM_ SG_ 1896 DTSC_SWITCH "Traction control switch indicator. Request 760 22 2B05.";
+CM_ SG_ 1896 FL_WHL_SPD_760 "Front left wheel speed. Request 760 22 2B06.";
+CM_ SG_ 1896 FR_WHL_SPD_760 "Front right wheel speed. Request 760 22 2B07.";
+CM_ SG_ 1896 RL_WHL_SPD_760 "Rear left wheel speed. Request 760 22 2B08.";
+CM_ SG_ 1896 RR_WHL_SPD_760 "Rear right wheel speed. Request 760 22 2B09.";
+CM_ SG_ 1896 YAW_RATE_SIG "Yaw rate signal. Request 760 22 2B0B.";
+CM_ SG_ 1896 LATERAL_ANG "Lateral angle. Request 760 22 2B0C.";
+CM_ SG_ 1896 BRAKE_P "Brake pressure. Request 760 22 2B0D.";
+CM_ SG_ 1896 PEDAL_POS_SENS "- pedal position sensor. Request 760 22 2B35.";
+CM_ SG_ 1896 STEER_ANG_ACT "Steering angle, actual value. Request 760 22 3302.";
+CM_ SG_ 1896 ODO_BCM "Odometer. Request 760 22 DD01.";
+CM_ SG_ 1896 OUTDOOR_T_BCM "Outdoor temperature, BCM. Request 760 22 DD05.";
+CM_ SG_ 1896 SAS_STEER_WHL_ANG "Steering wheel angle sensor offset. Request 760 22 EE03.";
+CM_ SG_ 1896 BRAKE_P_SENS_OFFSET "Brake pressure sensor offset. Request 760 22 EE03.";
+CM_ SG_ 1896 LATERAL "Lateral acceleration sensor offset. Request 760 22 EE03.";
+CM_ SG_ 1896 YAW_RATE_SENS_OFFSET "Yaw rate sensor offset. Request 760 22 EE03.";
+CM_ SG_ 1896 SAS_STEER_WHL_ANG_SENS "Steering wheel angle sensor stored offset. Request 760 22 EE04.";
+CM_ SG_ 1896 LATERAL_ACCELEROMETER "Lateral acceleration sensor stored offset. Request 760 22 EE04.";
+CM_ SG_ 1896 FL_BRAKE_DISC_T_CALC "Front left brake disc temperature, calculated. Request 760 22 EE07.";
+CM_ SG_ 1896 FR_BRAKE_DISC_T_CALC "Front right brake disc temperature, calculated. Request 760 22 EE07.";
+CM_ SG_ 1896 RL_BRAKE_DISC_T_CALC "Rear left brake disc temperature, calculated. Request 760 22 EE07.";
+CM_ SG_ 1896 RR_BRAKE_DISC_T_CALC "Rear right brake disc temperature, calculated. Request 760 22 EE07.";
+CM_ SG_ 1896 ITPMS_LOW_SPD "Indirect tire pressure monitoring low speed calibration. Request 760 22 FDC6, unverified in source.";
+CM_ SG_ 1896 ITPMS_HIGH_SPD "Indirect tire pressure monitoring high speed calibration. Request 760 22 FDC6, unverified in source.";
+CM_ BO_ 1947 "UDS responses from ECU (request ID 793). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1947 ODO_CVM "Odometer. Request 793 22 DD01.";
+CM_ BO_ 1951 "UDS responses from ECU (request ID 797). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1951 ODO_SAS "Odometer. Request 797 22 DD01.";
+CM_ BO_ 2024 "UDS responses from Engine (request ID 7E0). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2024 BOOST_P_AFTER "Boost pressure after turbocharger. Request 7E0 22 033E.";
+CM_ SG_ 2024 BOOST_AIR_T_7E0 "Boost air temperature. Request 7E0 22 0341.";
+CM_ SG_ 2024 GRILL_SHUTTER_OPEN "Grill shutter open. Request 7E0 22 0707.";
+CM_ SG_ 2024 AC_P "Air conditioning pressure. Request 7E0 22 D900.";
+CM_ SG_ 2024 AC_RELAY "Air conditioning relay. Request 7E0 22 D909.";
+CM_ SG_ 2024 AIR_FLOW_CYCLE_MG_S "Air flow/cycle, mg/s. Request 7E0 22 D916.";
+CM_ SG_ 2024 M3_IAT_MAF "M3 IAT, MAF. Request 7E0 22 D91C.";
+CM_ SG_ 2024 AIR_MASS_DES "Air mass, desired. Request 7E0 22 D91F.";
+CM_ SG_ 2024 ALTERNATOR_AMPS "Alternator, amps. Request 7E0 22 D924.";
+CM_ SG_ 2024 BOOST_P "Boost pressure. Request 7E0 22 D941.";
+CM_ SG_ 2024 BRAKE_SWITCH "Brake switch. Request 7E0 22 D943.";
+CM_ SG_ 2024 SYSTEM_RELAY "System relay. Request 7E0 22 D94F.";
+CM_ SG_ 2024 STARTER_RELAY "Starter relay. Request 7E0 22 D950.";
+CM_ SG_ 2024 BAT_RELAY "Battery relay. Request 7E0 22 D953.";
+CM_ SG_ 2024 CLT_PMP_RELAY "Coolant pump relay. Request 7E0 22 D95B, unverified in source.";
+CM_ SG_ 2024 M3_EGR_DC "M3 EGR DC. Request 7E0 22 D96C, unverified in source.";
+CM_ SG_ 2024 EGR_VLV_CMD_POS_II "Exhaust gas recirculation valve, commanded position II. Request 7E0 22 D96D.";
+CM_ SG_ 2024 FUEL_T "Fuel temperature. Request 7E0 22 D99C.";
+CM_ SG_ 2024 GLOW_PLUGS "Glow plugs. Request 7E0 22 D9A0.";
+CM_ SG_ 2024 ATF_T_VAR_3 "Transmission fluid temperature, variant 3. Request 7E0 22 D9A1.";
+CM_ SG_ 2024 TMAP_IAT "Intake air temperature, manifold sensor. Request 7E0 22 D9AB.";
+CM_ SG_ 2024 CTRL_MODULE_T "Control module temperature. Request 7E0 22 D9B8.";
+CM_ SG_ 2024 EOT "Engine oil temperature. Request 7E0 22 D9DC.";
+CM_ SG_ 2024 BOOST_P_DES "Boost pressure, desired value. Request 7E0 22 D9E4.";
+CM_ SG_ 2024 FUEL_P_REGULATOR_VLV "Fuel pressure regulator valve current. Request 7E0 22 D9EE.";
+CM_ SG_ 2024 DPF_SOOT "Diesel particulate filter soot. Request 7E0 22 D9F2.";
+CM_ SG_ 2024 M3_DPF_SOOT "M3 DPF soot. Request 7E0 22 D9F2.";
+CM_ SG_ 2024 M3_DIFF_PRESS "M3 diff.press. Request 7E0 22 D9F3.";
+CM_ SG_ 2024 DPF_T "Diesel particulate filter temperature. Request 7E0 22 D9F9.";
+CM_ SG_ 2024 FUEL_P_NOMINAL "Fuel pressure nominal value. Request 7E0 22 D9FF.";
+CM_ SG_ 2024 MIS_CATALYTIC_DAMAGE "Misfire catalytic damage total - petrol. Request 7E0 22 DA03.";
+CM_ SG_ 2024 MIS_EMISSION_RELATED "Misfire emission related total - petrol. Request 7E0 22 DA04.";
+CM_ SG_ 2024 STARTER_RELAY_1 "Starter relay 1. Request 7E0 22 DA12.";
+CM_ SG_ 2024 GEAR_POS "Gear, AT position. Request 7E0 22 DA40.";
+CM_ SG_ 2024 FRONT_OXYGEN_SENS "Front oxygen sensor heating. Request 7E0 22 DA59.";
+CM_ SG_ 2024 EGR_VLV_POS_SENS "Exhaust gas recirculation valve position sensor. Request 7E0 22 DAAD.";
+CM_ SG_ 2024 MIS_AVG_1 "Cylinder 1 misfire average. Request 7E0 22 DAB6.";
+CM_ SG_ 2024 MIS_AVG_2 "Cylinder 2 misfire average. Request 7E0 22 DAB6.";
+CM_ SG_ 2024 MIS_AVG_3 "Cylinder 3 misfire average. Request 7E0 22 DAB6.";
+CM_ SG_ 2024 MIS_AVG_4 "Cylinder 4 misfire average. Request 7E0 22 DAB6.";
+CM_ SG_ 2024 MIS_AVG_5 "Cylinder 5 misfire average. Request 7E0 22 DAB6.";
+CM_ SG_ 2024 MIS_AVG_6 "Cylinder 6 misfire average. Request 7E0 22 DAB6.";
+CM_ SG_ 2024 MIS_AVG_7 "Cylinder 7 misfire average. Request 7E0 22 DAB6.";
+CM_ SG_ 2024 MIS_AVG_8 "Cylinder 8 misfire average. Request 7E0 22 DAB6.";
+CM_ SG_ 2024 DPF_P "Diesel particulate filter pressure. Request 7E0 22 DAC8.";
+CM_ SG_ 2024 EGR_COOLER_BYPASS "Exhaust gas recirculation cooler bypass actuator position. Request 7E0 22 DAD2.";
+CM_ SG_ 2024 FUEL_VOLUME_CTRL_VLV "Fuel volume control valve. Request 7E0 22 DAD5.";
+CM_ SG_ 2024 FUEL_FLT_HEATER_7E0 "Fuel filter heater. Request 7E0 22 DB35, unverified in source.";
+CM_ SG_ 2024 REAR_OXYGEN_SENS "Rear oxygen sensor heating. Request 7E0 22 DB77, unverified in source.";
+CM_ SG_ 2024 TURBO_CTRL_VLV "Turbo control valve, bypass or variable nozzle. Request 7E0 22 DC00.";
+CM_ SG_ 2024 EGR_VLV_CMD_POS "Exhaust gas recirculation valve, commanded position. Request 7E0 22 DC01.";
+CM_ SG_ 2024 FAN "Fan. Request 7E0 22 DC02.";
+CM_ SG_ 2024 TURBO_CTRL_VLV_WASTEGATE "Turbo control valve wastegate. Request 7E0 22 DC10.";
+CM_ SG_ 2024 FUEL_VOLUME_CTRL_VLV_7E0 "Fuel volume control valve. Request 7E0 22 DC13.";
+CM_ SG_ 2024 FUEL_FLT_HEATER "Fuel filter heater. Request 7E0 22 DC14.";
+CM_ SG_ 2024 MILEAGE_ODO "Odometer. Request 7E0 22 DD01.";
+CM_ SG_ 2024 EGR_BYPASS_VLV "Exhaust gas recirculation bypass valve. Request 7E0 22 EE7F, unverified in source.";
+CM_ SG_ 2024 SUPERCHARGER_CLU_REQ "Supercharger clutch, requested position. Request 7E0 22 EE84.";
+CM_ SG_ 2024 STARTER_RELAY_2 "Starter relay 2. Request 7E0 22 EEEB.";
+CM_ SG_ 2024 START_STOP_BRAKE_P "Start/stop brake booster pressure. Request 7E0 22 EF44.";
+CM_ SG_ 2024 EOP "Engine oil pressure. Request 7E0 22 EF4E.";
+CM_ SG_ 2024 START_STOP_BAT_RELAY "Start/stop battery relay. Request 7E0 22 EF51.";
+CM_ SG_ 2024 START_STOP_SECONDARY "Start/stop secondary battery relay. Request 7E0 22 EF52.";
+CM_ SG_ 2024 FUEL_PMP_LOW_P_SIDE "Fuel pump low pressure side duty cycle. Request 7E0 22 EF59.";
+CM_ SG_ 2024 S22F4PID04_CalcEngineLoad "Calculated load. Standard OBD2 PID 04 over UDS, source name CALC_LOAD. Request 7E0 22 F404.";
+CM_ SG_ 2024 S22F4PID0E_TimingAdvance "Ignition angle before top dead center. Standard OBD2 PID 0E over UDS, source name IGN_ANG_BTDC. Request 7E0 22 F40E.";
+CM_ SG_ 2024 S22F4PID0F_IntakeAirTemperature "M3 IAT, butterfly. Standard OBD2 PID 0F over UDS, source name M3_IAT_BUTTERFLY. Request 7E0 22 F40F.";
+CM_ SG_ 2024 S22F4PID11_ThrottlePosition "Throttle absolute position. Standard OBD2 PID 11 over UDS, source name THROTTLE_ABS_POS. Request 7E0 22 F411.";
+CM_ SG_ 2024 S22F4PID1F_TimeSinceEngStart "Time since engine start. Standard OBD2 PID 1F over UDS, source name TIME_SINCE_ENG_START. Request 7E0 22 F41F.";
+CM_ SG_ 2024 S22F4PID23_FUEL_P "Fuel pressure. Standard OBD2 PID 23 over UDS, source name FUEL_P. Request 7E0 22 F423.";
+CM_ SG_ 2024 S22F4PID2F_FuelTankLevel "Fuel level input. Standard OBD2 PID 2F over UDS, source name FLI_INPUT. Request 7E0 22 F42F.";
+CM_ SG_ 2024 S22F4PID43_AbsLoadValue "Load. Standard OBD2 PID 43 over UDS, source name LOAD. Request 7E0 22 F443.";
+CM_ SG_ 2024 S22F4PID49_AccelPedalPosD "Accelerator pedal position. Standard OBD2 PID 49 over UDS, source name M3_APP_ECM. Request 7E0 22 F449.";
+CM_ SG_ 2024 S22F4PID4A_AccelPedalPosE "M3 APP, CAN. Standard OBD2 PID 4A over UDS, source name M3_APP_CAN. Request 7E0 22 F44A.";
+CM_ SG_ 2024 S22F6MIDA2_MIS_1 "Cylinder 1 misfire. Standard OBD2 monitor A2 over UDS, source name MIS_1. Request 7E0 22 F6A2.";
+CM_ SG_ 2024 S22F6MIDA3_MIS_2 "Cylinder 2 misfire. Standard OBD2 monitor A3 over UDS, source name MIS_2. Request 7E0 22 F6A3.";
+CM_ SG_ 2024 S22F6MIDA4_MIS_3 "Cylinder 3 misfire. Standard OBD2 monitor A4 over UDS, source name MIS_3. Request 7E0 22 F6A4.";
+CM_ SG_ 2024 S22F6MIDA5_MIS_4 "Cylinder 4 misfire. Standard OBD2 monitor A5 over UDS, source name MIS_4. Request 7E0 22 F6A5.";
+CM_ BO_ 2025 "UDS responses from Transmission (request ID 7E1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2025 T_CONV "A/T converter, raw signed count. Request 7E1 22 1E14.";
+CM_ SG_ 2025 ACT_GEAR_RAT "AT, actual gear ratio. Request 7E1 22 1E16.";
+CM_ SG_ 2025 EXPECTED_GEAR_RAT "Transmission expected gear ratio. Request 7E1 22 1E19.";
+CM_ SG_ 2025 SLAVE_T "Slave A/T. Request 7E1 22 1E1B.";
+CM_ SG_ 2025 LINEAR_P_SOLENOID "Transmission line pressure solenoid current, requested. Request 7E1 22 1E1E.";
+CM_ SG_ 2025 FIXED_LOCK_UP "Transmission fixed lock-up. Request 7E1 22 1E24.";
+CM_ SG_ 2025 LEADING_T "Leading A/T. Request 7E1 22 1E2F.";
+CM_ SG_ 2025 ATF_T_7E1 "Transmission fluid temperature. Request 7E1 22 1E3F.";
+CM_ SG_ 2025 LINEAR_P_SOLENOID_SLT "Transmission line pressure solenoid current. Request 7E1 22 1E40.";
+CM_ SG_ 2025 LOCK_UP_SOLENOID_SLU "Torque converter lock-up solenoid current, requested. Request 7E1 22 1E41.";
+CM_ SG_ 2025 LINEAR_P_SOLENOID_SLC1_REQ "Transmission linear pressure solenoid SLC1, requested, current. Request 7E1 22 1E42.";
+CM_ SG_ 2025 LINEAR_P_SOLENOID_SLC2_REQ "Transmission linear pressure solenoid SLC2, requested, current. Request 7E1 22 1E43.";
+CM_ SG_ 2025 LINEAR_P_SOLENOID_SLC3_REQ "Transmission linear pressure solenoid SLC3, requested, current. Request 7E1 22 1E44.";
+CM_ SG_ 2025 LINEAR_P_SOLENOID_SLB1_REQ "Transmission linear pressure solenoid SLB1, requested, current. Request 7E1 22 1E45.";
+CM_ SG_ 2025 LOCK_UP_SOLENOID_SLU_CURRENT "Torque converter lock-up solenoid current. Request 7E1 22 1E47.";
+CM_ SG_ 2025 LINEAR_P_SOLENOID_SLC1 "Transmission linear pressure solenoid SLC1 current. Request 7E1 22 1E48.";
+CM_ SG_ 2025 LINEAR_P_SOLENOID_SLC2 "Transmission linear pressure solenoid SLC2 current. Request 7E1 22 1E49.";
+CM_ SG_ 2025 LINEAR_P_SOLENOID_SLC3 "Transmission linear pressure solenoid SLC3 current. Request 7E1 22 1E4A.";
+CM_ SG_ 2025 GEAR_SELECTOR_P_0_R_1_N_2_D_3 "Transmission gear selector p, 0 r, 1 n, 2 d, 3. Request 7E1 22 6310.";
+CM_ SG_ 2025 ATF_T_VAR_2 "Transmission fluid temperature, variant 2. Request 7E1 22 D904.";
+CM_ SG_ 2025 SLC1_CURRENT "SLC1 current. Request 7E1 22 D90C, unverified in source.";
+CM_ SG_ 2025 SLC2_CURRENT "SLC2 current. Request 7E1 22 D90F, unverified in source.";
+CM_ SG_ 2025 SLC3_CURRENT "SLC3 current. Request 7E1 22 D910.";
+CM_ SG_ 2025 GEAR_RAT_ACT_7E1 "Gear ratio, actual. Request 7E1 22 DA34.";
+CM_ SG_ 2025 ATF_T_VAR_2_7E1 "Transmission fluid temperature, variant 2. Request 7E1 22 DA3B.";
+CM_ SG_ 2025 LOCK_UP_FUNCTION "Transmission lock-up function. Request 7E1 22 DA3C.";
+CM_ SG_ 2025 GEAR_RAT_EXPECTED "Gear ratio expected. Request 7E1 22 DA47.";
+CM_ SG_ 2025 LINEAR_P_SOLENOID_SLT_REQ "Transmission line pressure solenoid current, requested. Request 7E1 22 DA49.";
+CM_ SG_ 2025 LINEAR_P_SOLENOID_SLT_CURRENT "Transmission line pressure solenoid current. Request 7E1 22 DA4A.";
+CM_ SG_ 2025 LOCK_UP_SOLENOID_SLU_REQ "Torque converter lock-up solenoid, requested. Request 7E1 22 DA4B.";
+CM_ SG_ 2025 LOCK_UP_SOLENOID_SLU_7E1 "Torque converter lock-up solenoid. Request 7E1 22 DA4C.";
+CM_ SG_ 2025 LINEAR_P_SOLENOID_SL1_REQ "Transmission linear pressure solenoid SL1, requested, current. Request 7E1 22 DA4D.";
+CM_ SG_ 2025 LINEAR_P_SOLENOID_SL1 "Transmission linear pressure solenoid SL1 current. Request 7E1 22 DA4E.";
+CM_ SG_ 2025 LINEAR_P_SOLENOID_SL2_REQ "Transmission linear pressure solenoid SL2, requested, current. Request 7E1 22 DA4F.";
+CM_ SG_ 2025 LINEAR_P_SOLENOID_SL2 "Transmission linear pressure solenoid SL2 current. Request 7E1 22 DA50.";
+CM_ SG_ 2025 LINEAR_P_SOLENOID_SL3_REQ "Transmission linear pressure solenoid SL3, requested, current. Request 7E1 22 DA51.";
+CM_ SG_ 2025 LINEAR_P_SOLENOID_SL3 "Transmission linear pressure solenoid SL3 current. Request 7E1 22 DA52.";
+CM_ SG_ 2025 KICKDOWN "Transmission kickdown. Request 7E1 22 DCE4.";
+CM_ SG_ 2025 SELECTOR "Transmission selector. Request 7E1 22 DCEA.";
+CM_ SG_ 2025 TQ_LIMITING "Transmission torque limiting. Request 7E1 22 DCF0.";
+CM_ SG_ 2025 ODO_TCM "Odometer. Request 7E1 22 DD01.";
+CM_ SG_ 2025 MECU_SUP_V "Transmission control module supply voltage. Request 7E1 22 DD02.";
+CM_ SG_ 2025 GEAR_7E1 "Transmission gear. Request 7E1 22 DD81.";
+CM_ SG_ 2025 SOLENOID_S1_STAT "Transmission solenoid S1 status. Request 7E1 22 DD89.";
+CM_ SG_ 2025 SOLENOID_S2_STAT "Transmission solenoid S2 status. Request 7E1 22 DD8A.";
+CM_ SG_ 2025 TQ "Transmission torque. Request 7E1 22 DD8D.";
+CM_ SG_ 2025 ACCEL_PEDAL_POS "Accelerator pedal position. Request 7E1 22 DD8E.";
+CM_ SG_ 2025 START_LOCK_START "Transmission start lock - start approved. Request 7E1 22 DF08.";
+CM_ SG_ 2025 BRAKE_PEDAL_POS "Brake pedal position. Request 7E1 22 E504.";
+CM_ BO_ 2663779968 "UDS responses from ECU (request ID 1DD01630). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 2663779968 BOOST_AIR_P_AFTER "Boost air pressure after turbocharger. Request 1DD01630 22 033E.";
+CM_ SG_ 2663779968 BOOST_AIR_T "Boost air temperature. Request 1DD01630 22 0341.";
+CM_ SG_ 2663779968 TURBO_BYPASS_VLV "Turbo bypass valve opened. Request 1DD01630 22 D9EE.";
+CM_ SG_ 2663779968 WASTEGATE_POS "Wastegate position. Request 1DD01630 22 DC80.";
+CM_ SG_ 2663779968 AC_P_D016 "Air conditioning pressure. Request 1DD01630 22 EE34, unverified in source.";
+CM_ SG_ 2663779968 EOP_D016 "Engine oil pressure. Request 1DD01630 22 EE37, unverified in source.";
+CM_ SG_ 2663779968 CHG_AIR_P "Charge air pressure. Request 1DD01630 22 EE3E, unverified in source.";
+CM_ SG_ 2663779968 FUEL_HIGH_P "Fuel high pressure. Request 1DD01630 22 EE4F, unverified in source.";
+CM_ SG_ 2663779968 FUEL_LOW_P "Fuel low pressure. Request 1DD01630 22 EE57, unverified in source.";
+CM_ SG_ 2663779968 EOT_D016 "Engine oil temperature. Request 1DD01630 22 EE58, unverified in source.";
+CM_ SG_ 2663779968 ENG_CLT_FAN "Engine coolant fan. Request 1DD01630 22 EE6F.";
+CM_ SG_ 2663779968 HIGH_V_MOTOR_CLT_PMP "High voltage motor coolant pump. Request 1DD01630 22 EF71, unverified in source.";
+CM_ SG_ 2663779968 MIS_3_D016 "Misfires, cylinder 3. Request 1DD01630 22 EF71, unverified in source.";
+CM_ SG_ 2663779968 MIS_2_D016 "Misfires, cylinder 2. Request 1DD01630 22 EF71, unverified in source.";
+CM_ SG_ 2663779968 HIGH_V_ED_ECT_2 "High voltage ED coolant temperature 2. Request 1DD01630 22 EF73, unverified in source.";
+CM_ BO_ 2663788160 "UDS responses from ECU (request ID 1DD01631). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 2663788160 FL_WHL_SPD "Front left wheel speed. Request 1DD01631 22 2B06.";
+CM_ SG_ 2663788160 FR_WHL_SPD "Front right wheel speed. Request 1DD01631 22 2B07.";
+CM_ SG_ 2663788160 RL_WHL_SPD "Rear left wheel speed. Request 1DD01631 22 2B08.";
+CM_ SG_ 2663788160 RR_WHL_SPD "Rear right wheel speed. Request 1DD01631 22 2B09.";
+CM_ SG_ 2663788160 FL_BRAKE_DISC_T "Front left brake disc temperature. Request 1DD01631 22 FEE7.";
+CM_ SG_ 2663788160 FR_BRAKE_DISC_T "Front right brake disc temperature. Request 1DD01631 22 FEE7.";
+CM_ SG_ 2663788160 RL_BRAKE_DISC_T "Rear left brake disc temperature. Request 1DD01631 22 FEE7.";
+CM_ SG_ 2663788160 RR_BRAKE_DISC_T "Rear right brake disc temperature. Request 1DD01631 22 FEE7.";
+CM_ BO_ 2663796352 "UDS responses from ECU (request ID 1DD01632). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 2663796352 ATF_T_D016 "Transmission fluid temperature. Request 1DD01632 22 D900, unverified in source.";
+CM_ SG_ 2663796352 ATF_T_D016_D016 "Transmission fluid temperature. Request 1DD01632 22 D90D, unverified in source.";
+CM_ SG_ 2663796352 CLU_1_T "Clutch 1 temperature. Request 1DD01632 22 D926, unverified in source.";
+CM_ SG_ 2663796352 CLU_2_T "Clutch 2 temperature. Request 1DD01632 22 D940.";
+CM_ SG_ 2663796352 CLU_ACTUATOR_1_T "Clutch actuator 1 temperature. Request 1DD01632 22 D96B, unverified in source.";
+CM_ SG_ 2663796352 CLU_ACTUATOR_2_T "Clutch actuator 2 temperature. Request 1DD01632 22 D974, unverified in source.";
+CM_ SG_ 2663796352 GEAR_RAT_ACT "Gear ratio, actual. Request 1DD01632 22 DA34.";
+CM_ SG_ 2663796352 DRIVEN_SHFT_SPD "Driven shaft speed. Request 1DD01632 22 DA38.";
+CM_ SG_ 2663796352 ATF_T "Transmission fluid temperature. Request 1DD01632 22 DA3B.";
+CM_ SG_ 2663796352 TQ_CONV_LOCK "Torque converter lock. Request 1DD01632 22 DA3C.";
+CM_ SG_ 2663796352 GEAR_RAT_REQ "Gear ratio, requested. Request 1DD01632 22 DA47.";
+CM_ SG_ 2663796352 GEAR "Gear. Request 1DD01632 22 DA85.";
+CM_ SG_ 2663796352 ENG_TQ "Engine torque. Request 1DD01632 22 DA89.";
+CM_ SG_ 2663796352 ODO "Odometer. Request 1DD01632 22 DD01.";
+CM_ BO_ 2663812736 "UDS responses from ECU (request ID 1DD01634). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 2663812736 MAIN_CHARGER_CURRENT "Main charger current. Request 1DD01634 22 EE15, unverified in source.";
+CM_ SG_ 2663812736 DC_CHARGER_CURRENT "DC charger current. Request 1DD01634 22 EE16, unverified in source.";
+CM_ SG_ 2663812736 DC_CHARGER_V "DC charger voltage. Request 1DD01634 22 EE17, unverified in source.";
+CM_ SG_ 2663812736 OBC_T "On-board charger module temperature. Request 1DD01634 22 EE19, unverified in source.";
+CM_ SG_ 2663812736 MAIN_CHARGER_V "Main charger voltage. Request 1DD01634 22 EE1C, unverified in source.";
+CM_ SG_ 2663812736 CHG_ST "Charging state. Request 1DD01634 22 EE1D, unverified in source.";
+CM_ SG_ 2663812736 CHG_SOCKET_LOCKED "Charging socket lock. Request 1DD01634 22 EE8C, unverified in source.";
+CM_ SG_ 2663812736 CHARGER_CABLE "Charger cable current. Request 1DD01634 22 EE8D, unverified in source.";
+CM_ SG_ 2663812736 AVG_CHG_TIME_LEFT "Average charging time left. Request 1DD01634 22 EEB6, unverified in source.";
+CM_ BO_ 2663820928 "UDS responses from ECU (request ID 1DD01635). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 2663820928 HVBAT_ST_CHG "High voltage battery state of charge. Request 1DD01635 22 4801, unverified in source.";
+CM_ SG_ 2663820928 HVBAT_CURRENT "High voltage battery current. Request 1DD01635 22 4802, unverified in source.";
+CM_ SG_ 2663820928 HVBAT_V "High voltage battery voltage. Request 1DD01635 22 4803, unverified in source.";
+CM_ SG_ 2663820928 HVBAT_INLET_ECT "High voltage battery, inlet coolant temperature. Request 1DD01635 22 4804, unverified in source.";
+CM_ SG_ 2663820928 HVBAT_IEM_FUSE_V "High voltage battery, IEM fuse voltage. Request 1DD01635 22 4808, unverified in source.";
+CM_ SG_ 2663820928 HVBAT_IGM_FUSE_V "High voltage battery, IGM fuse voltage. Request 1DD01635 22 4809, unverified in source.";
+CM_ SG_ 2663820928 HVBAT_HVCH_FUSE_V "High voltage battery, high-voltage coolant heater fuse voltage. Request 1DD01635 22 480A, unverified in source.";
+CM_ SG_ 2663820928 HVBAT_OBC_FUSE_V "High voltage battery, OBC fuse voltage. Request 1DD01635 22 480B, unverified in source.";
+CM_ SG_ 2663820928 HVBAT_CLT_PMP_SPD "High voltage battery, coolant pump speed, requested. Request 1DD01635 22 4866, unverified in source.";
+CM_ SG_ 2663820928 HVBAT_CLT_PMP_SPD_ACT "High voltage battery, coolant pump speed, actual. Request 1DD01635 22 4867, unverified in source.";
+CM_ SG_ 2663820928 HVBAT_AVG_T "High voltage battery, average temperature. Request 1DD01635 22 491B, unverified in source.";
+CM_ SG_ 2663820928 HVBAT_MAX_T "High voltage battery, max temperature. Request 1DD01635 22 4945, unverified in source.";
+CM_ SG_ 2663820928 S_12V_BAT_ST_CHG "12V battery state of charge. Request 1DD01635 22 4946, unverified in source.";
+CM_ BO_ 2663837312 "UDS responses from ECU (request ID 1DD01637). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 2663837312 ERAD_CALC_TQ_D016 "Electric rear axle drive calculated torque. Request 1DD01637 22 EE09, unverified in source.";
+CM_ SG_ 2663837312 ERAD_CALC_TQ "Electric rear axle drive calculated torque. Request 1DD01637 22 EF12, unverified in source.";
+CM_ SG_ 2663837312 HIGH_V_SYSTEM "High voltage system current. Request 1DD01637 22 EF13, unverified in source.";
+CM_ BO_ 2663845504 "UDS responses from ECU (request ID 1DD01638). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 2663845504 MODULE_CURRENT "Module current. Request 1DD01638 22 1946.";
+CM_ SG_ 2663845504 MODULE_V "Module voltage. Request 1DD01638 22 D111.";
+CM_ SG_ 2663845504 CLU_PMP_DUTY "Clutch pump duty. Request 1DD01638 22 D920.";
+CM_ SG_ 2663845504 DEM_ODO "Total distance. Request 1DD01638 22 DD01.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Volvo-V60";
+BA_ "SignalIgnore" SG_ 1832 R 1;
+BA_ "SignalIgnore" SG_ 1832 S 1;
+BA_ "VFrameFormat" BO_ 1832 0;
+BA_ "TransportProtocolType" BO_ 1832 "ISOTP";
+BA_ "SignalIgnore" SG_ 1838 R 1;
+BA_ "SignalIgnore" SG_ 1838 S 1;
+BA_ "VFrameFormat" BO_ 1838 0;
+BA_ "TransportProtocolType" BO_ 1838 "ISOTP";
+BA_ "SignalIgnore" SG_ 1848 R 1;
+BA_ "SignalIgnore" SG_ 1848 S 1;
+BA_ "VFrameFormat" BO_ 1848 0;
+BA_ "TransportProtocolType" BO_ 1848 "ISOTP";
+BA_ "SignalIgnore" SG_ 1854 R 1;
+BA_ "SignalIgnore" SG_ 1854 S 1;
+BA_ "VFrameFormat" BO_ 1854 0;
+BA_ "TransportProtocolType" BO_ 1854 "ISOTP";
+BA_ "SignalIgnore" SG_ 1855 R 1;
+BA_ "SignalIgnore" SG_ 1855 S 1;
+BA_ "VFrameFormat" BO_ 1855 0;
+BA_ "TransportProtocolType" BO_ 1855 "ISOTP";
+BA_ "SignalIgnore" SG_ 1886 R 1;
+BA_ "SignalIgnore" SG_ 1886 S 1;
+BA_ "VFrameFormat" BO_ 1886 0;
+BA_ "TransportProtocolType" BO_ 1886 "ISOTP";
+BA_ "SignalIgnore" SG_ 1896 R 1;
+BA_ "SignalIgnore" SG_ 1896 S 1;
+BA_ "VFrameFormat" BO_ 1896 0;
+BA_ "TransportProtocolType" BO_ 1896 "ISOTP";
+BA_ "SignalIgnore" SG_ 1947 R 1;
+BA_ "SignalIgnore" SG_ 1947 S 1;
+BA_ "VFrameFormat" BO_ 1947 0;
+BA_ "TransportProtocolType" BO_ 1947 "ISOTP";
+BA_ "SignalIgnore" SG_ 1951 R 1;
+BA_ "SignalIgnore" SG_ 1951 S 1;
+BA_ "VFrameFormat" BO_ 1951 0;
+BA_ "TransportProtocolType" BO_ 1951 "ISOTP";
+BA_ "SignalIgnore" SG_ 2024 R 1;
+BA_ "SignalIgnore" SG_ 2024 S 1;
+BA_ "VFrameFormat" BO_ 2024 0;
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+BA_ "SignalIgnore" SG_ 2025 R 1;
+BA_ "SignalIgnore" SG_ 2025 S 1;
+BA_ "VFrameFormat" BO_ 2025 0;
+BA_ "TransportProtocolType" BO_ 2025 "ISOTP";
+BA_ "SignalIgnore" SG_ 2663779968 R 1;
+BA_ "SignalIgnore" SG_ 2663779968 S 1;
+BA_ "VFrameFormat" BO_ 2663779968 1;
+BA_ "TransportProtocolType" BO_ 2663779968 "ISOTP";
+BA_ "SignalIgnore" SG_ 2663788160 R 1;
+BA_ "SignalIgnore" SG_ 2663788160 S 1;
+BA_ "VFrameFormat" BO_ 2663788160 1;
+BA_ "TransportProtocolType" BO_ 2663788160 "ISOTP";
+BA_ "SignalIgnore" SG_ 2663796352 R 1;
+BA_ "SignalIgnore" SG_ 2663796352 S 1;
+BA_ "VFrameFormat" BO_ 2663796352 1;
+BA_ "TransportProtocolType" BO_ 2663796352 "ISOTP";
+BA_ "SignalIgnore" SG_ 2663812736 R 1;
+BA_ "SignalIgnore" SG_ 2663812736 S 1;
+BA_ "VFrameFormat" BO_ 2663812736 1;
+BA_ "TransportProtocolType" BO_ 2663812736 "ISOTP";
+BA_ "SignalIgnore" SG_ 2663820928 R 1;
+BA_ "SignalIgnore" SG_ 2663820928 S 1;
+BA_ "VFrameFormat" BO_ 2663820928 1;
+BA_ "TransportProtocolType" BO_ 2663820928 "ISOTP";
+BA_ "SignalIgnore" SG_ 2663837312 R 1;
+BA_ "SignalIgnore" SG_ 2663837312 S 1;
+BA_ "VFrameFormat" BO_ 2663837312 1;
+BA_ "TransportProtocolType" BO_ 2663837312 "ISOTP";
+BA_ "SignalIgnore" SG_ 2663845504 R 1;
+BA_ "SignalIgnore" SG_ 2663845504 S 1;
+BA_ "VFrameFormat" BO_ 2663845504 1;
+BA_ "TransportProtocolType" BO_ 2663845504 "ISOTP";
+VAL_ 1896 BRAKE_LIGHT_SWITCH 0 "Off" 1 "On" ;
+VAL_ 2663779968 TURBO_BYPASS_VLV 0 "Off" 1 "On" ;
+VAL_ 2663812736 CHG_SOCKET_LOCKED 1 "UNLOCKED" 2 "LOCKED" ;
+SG_MUL_VAL_ 1832 R S 98-98;
+SG_MUL_VAL_ 1832 ODO_LAST_SERVICE_720 R 25036-25036;
+SG_MUL_VAL_ 1832 TOT_MONTHS_LAST R 25036-25036;
+SG_MUL_VAL_ 1832 TOT_ENG_RUNNING_TIME R 25036-25036;
+SG_MUL_VAL_ 1832 DIM_FLI_2_2_EJECTOR R 25040-25040;
+SG_MUL_VAL_ 1832 DIM_FLI_1_2 R 25041-25041;
+SG_MUL_VAL_ 1832 DIST_SINCE_SERVICE_720 R 25358-25358;
+SG_MUL_VAL_ 1832 MONTHS_SINCE_SERVICE R 25358-25358;
+SG_MUL_VAL_ 1832 ENG_TIME_SINCE R 25358-25358;
+SG_MUL_VAL_ 1832 TRIP_1 R 55606-55606;
+SG_MUL_VAL_ 1832 TRIP_2 R 55607-55607;
+SG_MUL_VAL_ 1832 ACC_SETSPEED R 55824-55824;
+SG_MUL_VAL_ 1832 ACC_TIMEGAP R 55825-55825;
+SG_MUL_VAL_ 1832 ACC_TARGETVEHICLE R 55826-55826;
+SG_MUL_VAL_ 1832 TSI_SPD R 55832-55832;
+SG_MUL_VAL_ 1832 ODO_DIM R 56577-56577;
+SG_MUL_VAL_ 1832 CAR_T_720 R 56580-56580;
+SG_MUL_VAL_ 1832 DIM_FLI_DAMPED R 60945-60945;
+SG_MUL_VAL_ 1832 FLI_DAMPED R 60946-60946;
+SG_MUL_VAL_ 1832 DIST_EMPTY_MS_CAN R 61181-61181;
+SG_MUL_VAL_ 1838 R S 98-98;
+SG_MUL_VAL_ 1838 FRONT_AXLE_SENS R 15217-15217;
+SG_MUL_VAL_ 1838 REAR_AXLE_SENS R 15219-15219;
+SG_MUL_VAL_ 1838 QUIESCENT_CURRENT R 16421-16421;
+SG_MUL_VAL_ 1838 BAT_OPERATION_TIME R 16423-16423;
+SG_MUL_VAL_ 1838 BAT_ST_CHG_726 R 16424-16424;
+SG_MUL_VAL_ 1838 BAT_T R 16425-16425;
+SG_MUL_VAL_ 1838 BAT_V_726 R 16426-16426;
+SG_MUL_VAL_ 1838 BAT_CHG_AMPS R 16528-16528;
+SG_MUL_VAL_ 1838 ALTERNATOR_CTRL_MODE R 16593-16593;
+SG_MUL_VAL_ 1838 FLI_SENS R 16663-16663;
+SG_MUL_VAL_ 1838 FLI_SENS_EJECTOR R 16664-16664;
+SG_MUL_VAL_ 1838 ALTERNATOR_CHG_V_REQ R 16669-16669;
+SG_MUL_VAL_ 1838 TWILIGHT_SENS R 16682-16682;
+SG_MUL_VAL_ 1838 REMOTE_KEY R 16685-16685;
+SG_MUL_VAL_ 1838 SECONDARY_BAT_V R 16766-16766;
+SG_MUL_VAL_ 1838 SECONDARY_BAT_RELAY R 16796-16796;
+SG_MUL_VAL_ 1838 BAT_CHG_BALANCE_AH R 16805-16805;
+SG_MUL_VAL_ 1838 BAT_MANAGEMENT_SENS R 16807-16807;
+SG_MUL_VAL_ 1838 DIPPED_BEAM R 29009-29009;
+SG_MUL_VAL_ 1838 HIGH_BEAM R 29009-29009;
+SG_MUL_VAL_ 1838 PARKING_LIGHTS R 29009-29009;
+SG_MUL_VAL_ 1838 BOOT_LID_SENS R 49488-49488;
+SG_MUL_VAL_ 1838 BONNET_CLOSED R 49492-49492;
+SG_MUL_VAL_ 1838 CENTRAL_LOCK R 49753-49753;
+SG_MUL_VAL_ 1838 ODO_CEM R 56577-56577;
+SG_MUL_VAL_ 1838 CAR_T R 56580-56580;
+SG_MUL_VAL_ 1838 POWER_MODE R 56582-56582;
+SG_MUL_VAL_ 1838 V_POWER_SENSITIVE R 61090-61090;
+SG_MUL_VAL_ 1838 SECONDARY_BAT_T_25_C R 61138-61138;
+SG_MUL_VAL_ 1838 SECONDARY_BAT_CHG R 61139-61139;
+SG_MUL_VAL_ 1838 SECONDARY_BAT_V_LATEST R 61140-61140;
+SG_MUL_VAL_ 1838 SECONDARY_BAT_NEEDED R 61141-61141;
+SG_MUL_VAL_ 1838 DOWNTIME R 61142-61142;
+SG_MUL_VAL_ 1838 SECONDARY_BAT_V_AVG R 61143-61143;
+SG_MUL_VAL_ 1848 R S 98-98;
+SG_MUL_VAL_ 1848 STEER_WHL_ANG R 13057-13057;
+SG_MUL_VAL_ 1848 STEER_SHFT_TQ R 13068-13068;
+SG_MUL_VAL_ 1848 SERVO_PMP_ENG_POWER R 16697-16697;
+SG_MUL_VAL_ 1848 SERVO_PMP_SPD_DES R 16698-16698;
+SG_MUL_VAL_ 1848 SERVO_PMP_SPD R 16700-16700;
+SG_MUL_VAL_ 1848 SERVO_SUP_V R 16701-16701;
+SG_MUL_VAL_ 1848 SERVO_CTRL_MODULE_T R 53532-53532;
+SG_MUL_VAL_ 1848 ODO_PSCM R 56577-56577;
+SG_MUL_VAL_ 1854 R S 98-98;
+SG_MUL_VAL_ 1854 RL_DIST R 45330-45330;
+SG_MUL_VAL_ 1854 RR_DIST R 45331-45331;
+SG_MUL_VAL_ 1854 RL_INNER_DIST R 45332-45332;
+SG_MUL_VAL_ 1854 RR_INNER_DIST R 45333-45333;
+SG_MUL_VAL_ 1854 FL_DIST R 45334-45334;
+SG_MUL_VAL_ 1854 FR_DIST R 45335-45335;
+SG_MUL_VAL_ 1854 FL_INNER_DIST R 45336-45336;
+SG_MUL_VAL_ 1854 FR_INNER_DIST R 45337-45337;
+SG_MUL_VAL_ 1854 ODO_PAM R 56577-56577;
+SG_MUL_VAL_ 1855 R S 98-98;
+SG_MUL_VAL_ 1855 SEAT_BUCKLE_DRIVER R 23321-23321;
+SG_MUL_VAL_ 1855 SEAT_BUCKLE R 23322-23322;
+SG_MUL_VAL_ 1855 PASSENGER_AIRBAG R 23336-23336;
+SG_MUL_VAL_ 1855 PASSENGER_AIRBAG_ACTIVATED R 23337-23337;
+SG_MUL_VAL_ 1855 SEAT_BUCKLE_RL R 23366-23366;
+SG_MUL_VAL_ 1855 SEAT_BUCKLE_REAR R 23367-23367;
+SG_MUL_VAL_ 1855 SEAT_BUCKLE_RR R 23368-23368;
+SG_MUL_VAL_ 1855 PASSENGER_AIRBAG_OFF R 24997-24997;
+SG_MUL_VAL_ 1855 V_SUP R 55553-55553;
+SG_MUL_VAL_ 1855 ODO_SRS R 56577-56577;
+SG_MUL_VAL_ 1886 R S 98-98;
+SG_MUL_VAL_ 1886 PARK_BRAKE_SWITCH R 11028-11028;
+SG_MUL_VAL_ 1886 LEFT_PARKING_BRAKE R 11034-11034;
+SG_MUL_VAL_ 1886 RIGHT_PARKING_BRAKE R 11034-11034;
+SG_MUL_VAL_ 1886 PARKING_BRAKE_CNT R 11040-11040;
+SG_MUL_VAL_ 1886 PARKING_BRAKE_CNT_DYNAMIC R 11041-11041;
+SG_MUL_VAL_ 1886 PARKING_BRAKE_NORMAL_0_32 R 11044-11044;
+SG_MUL_VAL_ 1886 ODO_PBM R 56577-56577;
+SG_MUL_VAL_ 1896 R S 98-98;
+SG_MUL_VAL_ 1896 BRAKE_LIGHT_SWITCH R 11008-11008;
+SG_MUL_VAL_ 1896 DTSC_SWITCH R 11013-11013;
+SG_MUL_VAL_ 1896 FL_WHL_SPD_760 R 11014-11014;
+SG_MUL_VAL_ 1896 FR_WHL_SPD_760 R 11015-11015;
+SG_MUL_VAL_ 1896 RL_WHL_SPD_760 R 11016-11016;
+SG_MUL_VAL_ 1896 RR_WHL_SPD_760 R 11017-11017;
+SG_MUL_VAL_ 1896 YAW_RATE_SIG R 11019-11019;
+SG_MUL_VAL_ 1896 LATERAL_ANG R 11020-11020;
+SG_MUL_VAL_ 1896 BRAKE_P R 11021-11021;
+SG_MUL_VAL_ 1896 PEDAL_POS_SENS R 11061-11061;
+SG_MUL_VAL_ 1896 STEER_ANG_ACT R 13058-13058;
+SG_MUL_VAL_ 1896 ODO_BCM R 56577-56577;
+SG_MUL_VAL_ 1896 OUTDOOR_T_BCM R 56581-56581;
+SG_MUL_VAL_ 1896 SAS_STEER_WHL_ANG R 60931-60931;
+SG_MUL_VAL_ 1896 BRAKE_P_SENS_OFFSET R 60931-60931;
+SG_MUL_VAL_ 1896 LATERAL R 60931-60931;
+SG_MUL_VAL_ 1896 YAW_RATE_SENS_OFFSET R 60931-60931;
+SG_MUL_VAL_ 1896 SAS_STEER_WHL_ANG_SENS R 60932-60932;
+SG_MUL_VAL_ 1896 LATERAL_ACCELEROMETER R 60932-60932;
+SG_MUL_VAL_ 1896 FL_BRAKE_DISC_T_CALC R 60935-60935;
+SG_MUL_VAL_ 1896 FR_BRAKE_DISC_T_CALC R 60935-60935;
+SG_MUL_VAL_ 1896 RL_BRAKE_DISC_T_CALC R 60935-60935;
+SG_MUL_VAL_ 1896 RR_BRAKE_DISC_T_CALC R 60935-60935;
+SG_MUL_VAL_ 1896 ITPMS_LOW_SPD R 64966-64966;
+SG_MUL_VAL_ 1896 ITPMS_HIGH_SPD R 64966-64966;
+SG_MUL_VAL_ 1947 R S 98-98;
+SG_MUL_VAL_ 1947 ODO_CVM R 56577-56577;
+SG_MUL_VAL_ 1951 R S 98-98;
+SG_MUL_VAL_ 1951 ODO_SAS R 56577-56577;
+SG_MUL_VAL_ 2024 R S 98-98;
+SG_MUL_VAL_ 2024 BOOST_P_AFTER R 830-830;
+SG_MUL_VAL_ 2024 BOOST_AIR_T_7E0 R 833-833;
+SG_MUL_VAL_ 2024 GRILL_SHUTTER_OPEN R 1799-1799;
+SG_MUL_VAL_ 2024 AC_P R 55552-55552;
+SG_MUL_VAL_ 2024 AC_RELAY R 55561-55561;
+SG_MUL_VAL_ 2024 AIR_FLOW_CYCLE_MG_S R 55574-55574;
+SG_MUL_VAL_ 2024 M3_IAT_MAF R 55580-55580;
+SG_MUL_VAL_ 2024 AIR_MASS_DES R 55583-55583;
+SG_MUL_VAL_ 2024 ALTERNATOR_AMPS R 55588-55588;
+SG_MUL_VAL_ 2024 BOOST_P R 55617-55617;
+SG_MUL_VAL_ 2024 BRAKE_SWITCH R 55619-55619;
+SG_MUL_VAL_ 2024 SYSTEM_RELAY R 55631-55631;
+SG_MUL_VAL_ 2024 STARTER_RELAY R 55632-55632;
+SG_MUL_VAL_ 2024 BAT_RELAY R 55635-55635;
+SG_MUL_VAL_ 2024 CLT_PMP_RELAY R 55643-55643;
+SG_MUL_VAL_ 2024 M3_EGR_DC R 55660-55660;
+SG_MUL_VAL_ 2024 EGR_VLV_CMD_POS_II R 55661-55661;
+SG_MUL_VAL_ 2024 FUEL_T R 55708-55708;
+SG_MUL_VAL_ 2024 GLOW_PLUGS R 55712-55712;
+SG_MUL_VAL_ 2024 ATF_T_VAR_3 R 55713-55713;
+SG_MUL_VAL_ 2024 TMAP_IAT R 55723-55723;
+SG_MUL_VAL_ 2024 CTRL_MODULE_T R 55736-55736;
+SG_MUL_VAL_ 2024 EOT R 55772-55772;
+SG_MUL_VAL_ 2024 BOOST_P_DES R 55780-55780;
+SG_MUL_VAL_ 2024 FUEL_P_REGULATOR_VLV R 55790-55790;
+SG_MUL_VAL_ 2024 DPF_SOOT R 55794-55794;
+SG_MUL_VAL_ 2024 M3_DPF_SOOT R 55794-55794;
+SG_MUL_VAL_ 2024 M3_DIFF_PRESS R 55795-55795;
+SG_MUL_VAL_ 2024 DPF_T R 55801-55801;
+SG_MUL_VAL_ 2024 FUEL_P_NOMINAL R 55807-55807;
+SG_MUL_VAL_ 2024 MIS_CATALYTIC_DAMAGE R 55811-55811;
+SG_MUL_VAL_ 2024 MIS_EMISSION_RELATED R 55812-55812;
+SG_MUL_VAL_ 2024 STARTER_RELAY_1 R 55826-55826;
+SG_MUL_VAL_ 2024 GEAR_POS R 55872-55872;
+SG_MUL_VAL_ 2024 FRONT_OXYGEN_SENS R 55897-55897;
+SG_MUL_VAL_ 2024 EGR_VLV_POS_SENS R 55981-55981;
+SG_MUL_VAL_ 2024 MIS_AVG_1 R 55990-55990;
+SG_MUL_VAL_ 2024 MIS_AVG_2 R 55990-55990;
+SG_MUL_VAL_ 2024 MIS_AVG_3 R 55990-55990;
+SG_MUL_VAL_ 2024 MIS_AVG_4 R 55990-55990;
+SG_MUL_VAL_ 2024 MIS_AVG_5 R 55990-55990;
+SG_MUL_VAL_ 2024 MIS_AVG_6 R 55990-55990;
+SG_MUL_VAL_ 2024 MIS_AVG_7 R 55990-55990;
+SG_MUL_VAL_ 2024 MIS_AVG_8 R 55990-55990;
+SG_MUL_VAL_ 2024 DPF_P R 56008-56008;
+SG_MUL_VAL_ 2024 EGR_COOLER_BYPASS R 56018-56018;
+SG_MUL_VAL_ 2024 FUEL_VOLUME_CTRL_VLV R 56021-56021;
+SG_MUL_VAL_ 2024 FUEL_FLT_HEATER_7E0 R 56117-56117;
+SG_MUL_VAL_ 2024 REAR_OXYGEN_SENS R 56183-56183;
+SG_MUL_VAL_ 2024 TURBO_CTRL_VLV R 56320-56320;
+SG_MUL_VAL_ 2024 EGR_VLV_CMD_POS R 56321-56321;
+SG_MUL_VAL_ 2024 FAN R 56322-56322;
+SG_MUL_VAL_ 2024 TURBO_CTRL_VLV_WASTEGATE R 56336-56336;
+SG_MUL_VAL_ 2024 FUEL_VOLUME_CTRL_VLV_7E0 R 56339-56339;
+SG_MUL_VAL_ 2024 FUEL_FLT_HEATER R 56340-56340;
+SG_MUL_VAL_ 2024 MILEAGE_ODO R 56577-56577;
+SG_MUL_VAL_ 2024 EGR_BYPASS_VLV R 61055-61055;
+SG_MUL_VAL_ 2024 SUPERCHARGER_CLU_REQ R 61060-61060;
+SG_MUL_VAL_ 2024 STARTER_RELAY_2 R 61163-61163;
+SG_MUL_VAL_ 2024 START_STOP_BRAKE_P R 61252-61252;
+SG_MUL_VAL_ 2024 EOP R 61262-61262;
+SG_MUL_VAL_ 2024 START_STOP_BAT_RELAY R 61265-61265;
+SG_MUL_VAL_ 2024 START_STOP_SECONDARY R 61266-61266;
+SG_MUL_VAL_ 2024 FUEL_PMP_LOW_P_SIDE R 61273-61273;
+SG_MUL_VAL_ 2024 S22F4PID04_CalcEngineLoad R 62468-62468;
+SG_MUL_VAL_ 2024 S22F4PID0E_TimingAdvance R 62478-62478;
+SG_MUL_VAL_ 2024 S22F4PID0F_IntakeAirTemperature R 62479-62479;
+SG_MUL_VAL_ 2024 S22F4PID11_ThrottlePosition R 62481-62481;
+SG_MUL_VAL_ 2024 S22F4PID1F_TimeSinceEngStart R 62495-62495;
+SG_MUL_VAL_ 2024 S22F4PID23_FUEL_P R 62499-62499;
+SG_MUL_VAL_ 2024 S22F4PID2F_FuelTankLevel R 62511-62511;
+SG_MUL_VAL_ 2024 S22F4PID43_AbsLoadValue R 62531-62531;
+SG_MUL_VAL_ 2024 S22F4PID49_AccelPedalPosD R 62537-62537;
+SG_MUL_VAL_ 2024 S22F4PID4A_AccelPedalPosE R 62538-62538;
+SG_MUL_VAL_ 2024 S22F6MIDA2_MIS_1 R 63138-63138;
+SG_MUL_VAL_ 2024 S22F6MIDA3_MIS_2 R 63139-63139;
+SG_MUL_VAL_ 2024 S22F6MIDA4_MIS_3 R 63140-63140;
+SG_MUL_VAL_ 2024 S22F6MIDA5_MIS_4 R 63141-63141;
+SG_MUL_VAL_ 2025 R S 98-98;
+SG_MUL_VAL_ 2025 T_CONV R 7700-7700;
+SG_MUL_VAL_ 2025 ACT_GEAR_RAT R 7702-7702;
+SG_MUL_VAL_ 2025 EXPECTED_GEAR_RAT R 7705-7705;
+SG_MUL_VAL_ 2025 SLAVE_T R 7707-7707;
+SG_MUL_VAL_ 2025 LINEAR_P_SOLENOID R 7710-7710;
+SG_MUL_VAL_ 2025 FIXED_LOCK_UP R 7716-7716;
+SG_MUL_VAL_ 2025 LEADING_T R 7727-7727;
+SG_MUL_VAL_ 2025 ATF_T_7E1 R 7743-7743;
+SG_MUL_VAL_ 2025 LINEAR_P_SOLENOID_SLT R 7744-7744;
+SG_MUL_VAL_ 2025 LOCK_UP_SOLENOID_SLU R 7745-7745;
+SG_MUL_VAL_ 2025 LINEAR_P_SOLENOID_SLC1_REQ R 7746-7746;
+SG_MUL_VAL_ 2025 LINEAR_P_SOLENOID_SLC2_REQ R 7747-7747;
+SG_MUL_VAL_ 2025 LINEAR_P_SOLENOID_SLC3_REQ R 7748-7748;
+SG_MUL_VAL_ 2025 LINEAR_P_SOLENOID_SLB1_REQ R 7749-7749;
+SG_MUL_VAL_ 2025 LOCK_UP_SOLENOID_SLU_CURRENT R 7751-7751;
+SG_MUL_VAL_ 2025 LINEAR_P_SOLENOID_SLC1 R 7752-7752;
+SG_MUL_VAL_ 2025 LINEAR_P_SOLENOID_SLC2 R 7753-7753;
+SG_MUL_VAL_ 2025 LINEAR_P_SOLENOID_SLC3 R 7754-7754;
+SG_MUL_VAL_ 2025 GEAR_SELECTOR_P_0_R_1_N_2_D_3 R 25360-25360;
+SG_MUL_VAL_ 2025 ATF_T_VAR_2 R 55556-55556;
+SG_MUL_VAL_ 2025 SLC1_CURRENT R 55564-55564;
+SG_MUL_VAL_ 2025 SLC2_CURRENT R 55567-55567;
+SG_MUL_VAL_ 2025 SLC3_CURRENT R 55568-55568;
+SG_MUL_VAL_ 2025 GEAR_RAT_ACT_7E1 R 55860-55860;
+SG_MUL_VAL_ 2025 ATF_T_VAR_2_7E1 R 55867-55867;
+SG_MUL_VAL_ 2025 LOCK_UP_FUNCTION R 55868-55868;
+SG_MUL_VAL_ 2025 GEAR_RAT_EXPECTED R 55879-55879;
+SG_MUL_VAL_ 2025 LINEAR_P_SOLENOID_SLT_REQ R 55881-55881;
+SG_MUL_VAL_ 2025 LINEAR_P_SOLENOID_SLT_CURRENT R 55882-55882;
+SG_MUL_VAL_ 2025 LOCK_UP_SOLENOID_SLU_REQ R 55883-55883;
+SG_MUL_VAL_ 2025 LOCK_UP_SOLENOID_SLU_7E1 R 55884-55884;
+SG_MUL_VAL_ 2025 LINEAR_P_SOLENOID_SL1_REQ R 55885-55885;
+SG_MUL_VAL_ 2025 LINEAR_P_SOLENOID_SL1 R 55886-55886;
+SG_MUL_VAL_ 2025 LINEAR_P_SOLENOID_SL2_REQ R 55887-55887;
+SG_MUL_VAL_ 2025 LINEAR_P_SOLENOID_SL2 R 55888-55888;
+SG_MUL_VAL_ 2025 LINEAR_P_SOLENOID_SL3_REQ R 55889-55889;
+SG_MUL_VAL_ 2025 LINEAR_P_SOLENOID_SL3 R 55890-55890;
+SG_MUL_VAL_ 2025 KICKDOWN R 56548-56548;
+SG_MUL_VAL_ 2025 SELECTOR R 56554-56554;
+SG_MUL_VAL_ 2025 TQ_LIMITING R 56560-56560;
+SG_MUL_VAL_ 2025 ODO_TCM R 56577-56577;
+SG_MUL_VAL_ 2025 MECU_SUP_V R 56578-56578;
+SG_MUL_VAL_ 2025 GEAR_7E1 R 56705-56705;
+SG_MUL_VAL_ 2025 SOLENOID_S1_STAT R 56713-56713;
+SG_MUL_VAL_ 2025 SOLENOID_S2_STAT R 56714-56714;
+SG_MUL_VAL_ 2025 TQ R 56717-56717;
+SG_MUL_VAL_ 2025 ACCEL_PEDAL_POS R 56718-56718;
+SG_MUL_VAL_ 2025 START_LOCK_START R 57096-57096;
+SG_MUL_VAL_ 2025 BRAKE_PEDAL_POS R 58628-58628;
+SG_MUL_VAL_ 2663779968 R S 98-98;
+SG_MUL_VAL_ 2663779968 BOOST_AIR_P_AFTER R 830-830;
+SG_MUL_VAL_ 2663779968 BOOST_AIR_T R 833-833;
+SG_MUL_VAL_ 2663779968 TURBO_BYPASS_VLV R 55790-55790;
+SG_MUL_VAL_ 2663779968 WASTEGATE_POS R 56448-56448;
+SG_MUL_VAL_ 2663779968 AC_P_D016 R 60980-60980;
+SG_MUL_VAL_ 2663779968 EOP_D016 R 60983-60983;
+SG_MUL_VAL_ 2663779968 CHG_AIR_P R 60990-60990;
+SG_MUL_VAL_ 2663779968 FUEL_HIGH_P R 61007-61007;
+SG_MUL_VAL_ 2663779968 FUEL_LOW_P R 61015-61015;
+SG_MUL_VAL_ 2663779968 EOT_D016 R 61016-61016;
+SG_MUL_VAL_ 2663779968 ENG_CLT_FAN R 61039-61039;
+SG_MUL_VAL_ 2663779968 HIGH_V_MOTOR_CLT_PMP R 61297-61297;
+SG_MUL_VAL_ 2663779968 MIS_3_D016 R 61297-61297;
+SG_MUL_VAL_ 2663779968 MIS_2_D016 R 61297-61297;
+SG_MUL_VAL_ 2663779968 HIGH_V_ED_ECT_2 R 61299-61299;
+SG_MUL_VAL_ 2663788160 R S 98-98;
+SG_MUL_VAL_ 2663788160 FL_WHL_SPD R 11014-11014;
+SG_MUL_VAL_ 2663788160 FR_WHL_SPD R 11015-11015;
+SG_MUL_VAL_ 2663788160 RL_WHL_SPD R 11016-11016;
+SG_MUL_VAL_ 2663788160 RR_WHL_SPD R 11017-11017;
+SG_MUL_VAL_ 2663788160 FL_BRAKE_DISC_T R 65255-65255;
+SG_MUL_VAL_ 2663788160 FR_BRAKE_DISC_T R 65255-65255;
+SG_MUL_VAL_ 2663788160 RL_BRAKE_DISC_T R 65255-65255;
+SG_MUL_VAL_ 2663788160 RR_BRAKE_DISC_T R 65255-65255;
+SG_MUL_VAL_ 2663796352 R S 98-98;
+SG_MUL_VAL_ 2663796352 ATF_T_D016 R 55552-55552;
+SG_MUL_VAL_ 2663796352 ATF_T_D016_D016 R 55565-55565;
+SG_MUL_VAL_ 2663796352 CLU_1_T R 55590-55590;
+SG_MUL_VAL_ 2663796352 CLU_2_T R 55616-55616;
+SG_MUL_VAL_ 2663796352 CLU_ACTUATOR_1_T R 55659-55659;
+SG_MUL_VAL_ 2663796352 CLU_ACTUATOR_2_T R 55668-55668;
+SG_MUL_VAL_ 2663796352 GEAR_RAT_ACT R 55860-55860;
+SG_MUL_VAL_ 2663796352 DRIVEN_SHFT_SPD R 55864-55864;
+SG_MUL_VAL_ 2663796352 ATF_T R 55867-55867;
+SG_MUL_VAL_ 2663796352 TQ_CONV_LOCK R 55868-55868;
+SG_MUL_VAL_ 2663796352 GEAR_RAT_REQ R 55879-55879;
+SG_MUL_VAL_ 2663796352 GEAR R 55941-55941;
+SG_MUL_VAL_ 2663796352 ENG_TQ R 55945-55945;
+SG_MUL_VAL_ 2663796352 ODO R 56577-56577;
+SG_MUL_VAL_ 2663812736 R S 98-98;
+SG_MUL_VAL_ 2663812736 MAIN_CHARGER_CURRENT R 60949-60949;
+SG_MUL_VAL_ 2663812736 DC_CHARGER_CURRENT R 60950-60950;
+SG_MUL_VAL_ 2663812736 DC_CHARGER_V R 60951-60951;
+SG_MUL_VAL_ 2663812736 OBC_T R 60953-60953;
+SG_MUL_VAL_ 2663812736 MAIN_CHARGER_V R 60956-60956;
+SG_MUL_VAL_ 2663812736 CHG_ST R 60957-60957;
+SG_MUL_VAL_ 2663812736 CHG_SOCKET_LOCKED R 61068-61068;
+SG_MUL_VAL_ 2663812736 CHARGER_CABLE R 61069-61069;
+SG_MUL_VAL_ 2663812736 AVG_CHG_TIME_LEFT R 61110-61110;
+SG_MUL_VAL_ 2663820928 R S 98-98;
+SG_MUL_VAL_ 2663820928 HVBAT_ST_CHG R 18433-18433;
+SG_MUL_VAL_ 2663820928 HVBAT_CURRENT R 18434-18434;
+SG_MUL_VAL_ 2663820928 HVBAT_V R 18435-18435;
+SG_MUL_VAL_ 2663820928 HVBAT_INLET_ECT R 18436-18436;
+SG_MUL_VAL_ 2663820928 HVBAT_IEM_FUSE_V R 18440-18440;
+SG_MUL_VAL_ 2663820928 HVBAT_IGM_FUSE_V R 18441-18441;
+SG_MUL_VAL_ 2663820928 HVBAT_HVCH_FUSE_V R 18442-18442;
+SG_MUL_VAL_ 2663820928 HVBAT_OBC_FUSE_V R 18443-18443;
+SG_MUL_VAL_ 2663820928 HVBAT_CLT_PMP_SPD R 18534-18534;
+SG_MUL_VAL_ 2663820928 HVBAT_CLT_PMP_SPD_ACT R 18535-18535;
+SG_MUL_VAL_ 2663820928 HVBAT_AVG_T R 18715-18715;
+SG_MUL_VAL_ 2663820928 HVBAT_MAX_T R 18757-18757;
+SG_MUL_VAL_ 2663820928 S_12V_BAT_ST_CHG R 18758-18758;
+SG_MUL_VAL_ 2663837312 R S 98-98;
+SG_MUL_VAL_ 2663837312 ERAD_CALC_TQ_D016 R 60937-60937;
+SG_MUL_VAL_ 2663837312 ERAD_CALC_TQ R 61202-61202;
+SG_MUL_VAL_ 2663837312 HIGH_V_SYSTEM R 61203-61203;
+SG_MUL_VAL_ 2663845504 R S 98-98;
+SG_MUL_VAL_ 2663845504 MODULE_CURRENT R 6470-6470;
+SG_MUL_VAL_ 2663845504 MODULE_V R 53521-53521;
+SG_MUL_VAL_ 2663845504 CLU_PMP_DUTY R 55584-55584;
+SG_MUL_VAL_ 2663845504 DEM_ODO R 56577-56577;

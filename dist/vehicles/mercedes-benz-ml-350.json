@@ -1,0 +1,11 @@
+{
+"key":"mercedes-benz-ml-350",
+"make":"Mercedes-Benz",
+"model":"ML-350",
+"years":[2006,2013],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2006":["0101","0103","0104","0105","0106","0107","0108","0109","010B","010C","010D","010E","010F","0110","0111","0112","0113","0115","0119","011C","011F","0121","012E","012F","0130","0131","0132","0133","0134","013C"],"2013":["0101","0104","0105","010B","010C","010D","0110","0111","0113","011C","011F","0121","0123","0124","012F","0130","0131","0133","0142","0145","0146","0149","014A","014C","0151","015C","0166","0167","0168","016C"]},"request_ids_by_year":{"2006":["7DF"],"2013":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mercedes-benz-ml-350/mercedes-benz-ml-350-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/mercedes-benz-ml-350/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":2,"requests":12,"signals":16,"signals_obd2":0,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Mercedes-Benz-ML-350","commit":"f2c6fe5133769a1a1ab4ea8682e5adb2c3fb734d","license":"CC-BY-SA-4.0"}]
+}

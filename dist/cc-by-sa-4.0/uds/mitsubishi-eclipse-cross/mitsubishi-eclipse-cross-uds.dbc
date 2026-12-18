@@ -1,0 +1,1027 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1280 ECU_500: 12 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CROSS_TP_FL m35 : 87|8@0+ (0.2,0) [0|51] "psi" Vector__XXX
+ SG_ CROSS_TT_FL m35 : 95|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ CROSS_TP_RL m36 : 87|8@0+ (0.2,0) [0|51] "psi" Vector__XXX
+ SG_ CROSS_TT_RL m36 : 95|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ CROSS_TP_RR m37 : 87|8@0+ (0.2,0) [0|51] "psi" Vector__XXX
+ SG_ CROSS_TT_RR m37 : 95|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ CROSS_TP_FR m38 : 87|8@0+ (0.2,0) [0|51] "psi" Vector__XXX
+ SG_ CROSS_TT_FR m38 : 95|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ CROSS_TP_SPARE m39 : 87|8@0+ (0.2,0) [0|51] "psi" Vector__XXX
+ SG_ CROSS_TT_SPARE m39 : 95|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+
+BO_ 1297 ECU_511: 26 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CROSS_AC_INTERIOR_T m16 : 23|8@0+ (0.25,-16) [-16|47.75] "degC" Vector__XXX
+ SG_ CROSS_AC_AIR_THERMO_SNS m16 : 31|8@0+ (0.25,-16) [-16|47.75] "degC" Vector__XXX
+ SG_ CROSS_AC_PRES m16 : 39|8@0+ (0.0129411764706,0) [0|3.3] "" Vector__XXX
+ SG_ CROSS_AC_SOLAR_SNS m16 : 47|8@0+ (0.021568627451,0) [0|5.5] "" Vector__XXX
+ SG_ CROSS_AC_ECT m16 : 55|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CROSS_AC_AAT m17 : 23|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ CROSS_AC_RPM m19 : 31|16@0+ (1,0) [0|65535] "rpm" Vector__XXX
+ SG_ CROSS_AC_VSS m19 : 47|16@0+ (1,0) [0|65535] "km/h" Vector__XXX
+ SG_ CROSS_AC_OUTPUT_VSS_DR m34 : 23|8@0+ (0.5,0) [0|127.5] "" Vector__XXX
+ SG_ CROSS_AC_OUTPUT_VSS_AS m34 : 31|8@0+ (0.5,0) [0|127.5] "" Vector__XXX
+ SG_ CROSS_AC_OUTPUT_MODE m34 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CROSS_AC_SWITCH m35 : 17|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_AC_A_C_COMPRESSOR_DRIVE_RE m35 : 16|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_AC_IDLE_UP_REQUEST m35 : 31|8@0+ (1,0) [0|255] "rpm" Vector__XXX
+ SG_ CROSS_AC_LEAK_INDICATOR_20 m50 : 18|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_AC_LEAK_INDICATOR m50 : 16|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_AC_DRIVER_T m52 : 23|8@0+ (0.5,0) [0|127.5] "degC" Vector__XXX
+ SG_ CROSS_AC_PASSENGER_T m52 : 31|8@0+ (0.5,0) [0|127.5] "degC" Vector__XXX
+ SG_ CROSS_AC_DRIVER_T_CORR m52 : 39|8@0+ (0.5,0) [0|127.5] "degC" Vector__XXX
+ SG_ CROSS_AC_PASSENGER_T_CORR m52 : 47|8@0+ (0.5,0) [0|127.5] "degC" Vector__XXX
+ SG_ CROSS_AC_A_C_COMPRESSOR_DRIVE_FL m112 : 16|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_AC_SYSTEM_WORK_TIME m128 : 23|24@0+ (5,0) [0|83886075] "" Vector__XXX
+ SG_ CROSS_AC_COMPRESSOR_ON_OFF_COUNT m128 : 47|24@0+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ CROSS_AC_REAR_DEFOGGER_ON_OFF_CO m128 : 71|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CROSS_AC_MAX_PRES m129 : 119|8@0+ (0.0129411764706,0) [0|3.3] "" Vector__XXX
+ SG_ CROSS_AC_CONDITIONER_WORK_TIME m129 : 127|24@0+ (5,0) [0|83886075] "" Vector__XXX
+ SG_ CROSS_AC_COMPRESSOR_WORK_TIME m129 : 151|24@0+ (5,0) [0|83886075] "" Vector__XXX
+ SG_ CROSS_AC_RECIRCULATION_TIME m129 : 199|16@0+ (5,0) [0|327675] "min" Vector__XXX
+ SG_ CROSS_AC_FAN_M1_WORK_TIME m131 : 63|24@0+ (5,0) [0|83886075] "" Vector__XXX
+ SG_ CROSS_AC_FAN_M2_WORK_TIME m131 : 87|24@0+ (5,0) [0|83886075] "" Vector__XXX
+
+BO_ 1300 ECU_514: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CROSS_FLI m163 : 39|8@0+ (1,-16) [-16|239] "%" Vector__XXX
+ SG_ CROSS_ODO m173 : 16|24@1+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ CROSS_DASHBOARD_V m175 : 23|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ CROSS_MILEAGE_BEFORE_SERVICING m188 : 23|8@0+ (100,0) [0|25500] "km" Vector__XXX
+ SG_ CROSS_PERIOD_BEFORE_SERVICING_MO m188 : 55|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1890 ECU_762: 22 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ DBCAM1_RAW_CNT m20 : 23|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DBCAM2_RAW_CNT m20 : 39|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DBCAM3_RAW_CNT m20 : 55|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DBCAM4_RAW_CNT m20 : 71|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DBCAM5_RAW_CNT m20 : 87|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DBCAM6_RAW_CNT m20 : 103|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DBCAM7_RAW_CNT m20 : 119|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DBCAM8_RAW_CNT m20 : 135|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DBCAM9_RAW_CNT m20 : 151|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DBCAM10_RAW_CNT m20 : 167|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DBCAM1_ODO_RAW_CNT m21 : 23|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DBCAM2_ODO_RAW_CNT m21 : 39|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DBCAM3_ODO_RAW_CNT m21 : 55|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DBCAM4_ODO_RAW_CNT m21 : 71|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DBCAM5_ODO_RAW_CNT m21 : 87|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DBCAM6_ODO_RAW_CNT m21 : 103|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DBCAM7_ODO_RAW_CNT m21 : 119|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DBCAM8_ODO_RAW_CNT m21 : 135|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DBCAM9_ODO_RAW_CNT m21 : 151|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ DBCAM10_ODO_RAW_CNT m21 : 167|16@0+ (1,0) [0|65535] "" Vector__XXX
+
+BO_ 1891 ECU_763: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CROSS_BCM_TP_FR m3621 : 31|8@0+ (0.25,0) [0|63.75] "psi" Vector__XXX
+ SG_ CROSS_BCM_TP_FL m3622 : 31|8@0+ (0.25,0) [0|63.75] "psi" Vector__XXX
+ SG_ CROSS_BCM_TP_RR m3623 : 31|8@0+ (0.25,0) [0|63.75] "psi" Vector__XXX
+ SG_ CROSS_BCM_TP_RL m3624 : 31|8@0+ (0.25,0) [0|63.75] "psi" Vector__XXX
+
+BO_ 1908 ECU_774: 26 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CROSS_TPMS_TP_FL m161 : 87|8@0+ (0.2,0) [0|51] "psi" Vector__XXX
+ SG_ CROSS_TPMS_TT_FL m161 : 95|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ CROSS_TPMS_TP_RR m162 : 87|8@0+ (0.2,0) [0|51] "psi" Vector__XXX
+ SG_ CROSS_TPMS_TT_RR m162 : 95|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ CROSS_TPMS_TP_RL m163 : 87|8@0+ (0.2,0) [0|51] "psi" Vector__XXX
+ SG_ CROSS_TPMS_TT_RL m163 : 95|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ CROSS_TPMS_TP_SPARE m164 : 87|8@0+ (0.2,0) [0|51] "psi" Vector__XXX
+ SG_ CROSS_TPMS_TT_SPARE m164 : 95|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ CROSS_TPMS_TP_FR m165 : 87|8@0+ (0.2,0) [0|51] "psi" Vector__XXX
+ SG_ CROSS_TPMS_TT_FR m165 : 95|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ CROSS_TPMS_TP_1 m168 : 143|8@0+ (0.2,0) [0|51] "psi" Vector__XXX
+ SG_ CROSS_TPMS_TP_2 m168 : 151|8@0+ (0.2,0) [0|51] "psi" Vector__XXX
+ SG_ CROSS_TPMS_TP_3 m168 : 159|8@0+ (0.2,0) [0|51] "psi" Vector__XXX
+ SG_ CROSS_TPMS_TP_4 m168 : 167|8@0+ (0.2,0) [0|51] "psi" Vector__XXX
+ SG_ CROSS_TPMS_TT_1 m168 : 183|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ CROSS_TPMS_TT_2 m168 : 191|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ CROSS_TPMS_TT_3 m168 : 199|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ CROSS_TPMS_TT_4 m168 : 207|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+
+BO_ 1925 ECU_785: 10 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CROSS_ABS_FL_VSS m1 : 23|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ CROSS_ABS_FR_VSS m1 : 39|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ CROSS_ABS_RL_VSS m1 : 55|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ CROSS_ABS_RR_VSS m1 : 71|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ ODO_784 m84 : 47|16@0+ (25.6,0) [0|1677696] "km" Vector__XXX
+
+BO_ 1943 ECU_797: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ POWER_STEER_MOTOR m32 : 23|8@0+ (1,-128) [-128|127] "A" Vector__XXX
+ SG_ POWER_STEER_MOTOR_TGT m32 : 31|8@0+ (1,-128) [-128|127] "A" Vector__XXX
+ SG_ POWER_STEER_MOTOR_CURRENT_TGT m32 : 39|8@0+ (1,-128) [-128|127] "A" Vector__XXX
+
+BO_ 1975 ECU_7B7: 18 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CROSS_AWC_4WD_MODE m1 : 23|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CROSS_AWC_CENTER_COUPLING_CUR_AM m1 : 63|8@0+ (0.012,0) [0|3.06] "" Vector__XXX
+ SG_ CROSS_AWC_STEERING_ANGLE m4 : 23|16@0+ (0.5,-2048) [-2048|30719.5] "deg" Vector__XXX
+ SG_ CROSS_AWC_STEERING_VSS_DEGREES_S m4 : 39|16@0+ (0.5,-2048) [-2048|30719.5] "" Vector__XXX
+ SG_ CROSS_AWC_STEERING_STS m4 : 55|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CROSS_AWC_ACCELERATOR_POSITION m5 : 23|8@0+ (0.390625,0) [0|99.609375] "%" Vector__XXX
+ SG_ CROSS_AWC_RPM m5 : 31|16@0+ (1,0) [0|65535] "rpm" Vector__XXX
+ SG_ CROSS_AWC_FL_ROT m7 : 23|16@0+ (0.5,0) [0|32767.5] "rpm" Vector__XXX
+ SG_ CROSS_AWC_FR_ROT m7 : 39|16@0+ (0.5,0) [0|32767.5] "rpm" Vector__XXX
+ SG_ CROSS_AWC_RL_ROT m7 : 55|16@0+ (0.5,0) [0|32767.5] "rpm" Vector__XXX
+ SG_ CROSS_AWC_RR_ROT m7 : 71|16@0+ (0.5,0) [0|32767.5] "rpm" Vector__XXX
+ SG_ CROSS_AWC_FL_VSS m7 : 87|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ CROSS_AWC_FR_VSS m7 : 103|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ CROSS_AWC_RL_VSS m7 : 119|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ CROSS_AWC_RR_VSS m7 : 135|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ CROSS_AWC_YAW_RATE_DEGREES_SEC m10 : 23|16@0+ (0.01,-327.68) [-327.68|327.67] "" Vector__XXX
+ SG_ CROSS_AWC_LATERAL_G m10 : 39|8@0+ (0.1,-12.8) [-12.8|12.7] "m/s^2" Vector__XXX
+ SG_ CROSS_AWC_LONGITUDINAL_G m10 : 47|8@0+ (0.1,-12.8) [-12.8|12.7] "m/s^2" Vector__XXX
+ SG_ CROSS_AWC_BRAKE_STS m13 : 16|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_AWC_PARKING_BRAKE m13 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_AWC_IGN_STS m13 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CROSS_AWC_ACC_V m13 : 47|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ CROSS_AWC_IOD_FUSE m13 : 48|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_AWC_ODO m13 : 63|24@0+ (0.1,0) [0|1677721.5] "km" Vector__XXX
+ SG_ CROSS_AWC_AAT m13 : 87|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ CROSS_AWC_IGN_OFF_TIME m13 : 95|8@0+ (1,0) [0|255] "min" Vector__XXX
+ SG_ CROSS_AWC_IG1 m19 : 16|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_AWC_ECU_V m19 : 31|16@0+ (0.015625,0) [0|1023.984375] "V" Vector__XXX
+ SG_ CROSS_AWC_EXT_V m19 : 47|16@0+ (0.015625,0) [0|1023.984375] "V" Vector__XXX
+ SG_ CROSS_AWC_SAS m22 : 31|8@0+ (0.125,-16) [-16|15.875] "deg" Vector__XXX
+ SG_ CROSS_AWC_MILEAGE m48 : 39|24@0+ (0.1,0) [0|1677721.5] "km" Vector__XXX
+
+BO_ 2024 UDS_ECU_7E8: 14 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CROSS_MPI_BATTERY_V m1 : 23|8@0+ (0.0705882352941,0) [0|18] "V" Vector__XXX
+ SG_ CROSS_MPI_VSS m1 : 31|8@0+ (2,0) [0|510] "km/h" Vector__XXX
+ SG_ CROSS_MPI_CRANK_ANGLE_SNS m1 : 39|16@0+ (0.125,0) [0|8191.875] "rpm" Vector__XXX
+ SG_ CROSS_MPI_TGT_IDLE_RPM m1 : 55|8@0+ (7.8431372549,0) [0|2000] "rpm" Vector__XXX
+ SG_ CROSS_MPI_IAT m2 : 23|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CROSS_MPI_ECT m2 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CROSS_BP m2 : 39|8@0+ (0.19285,0) [0|49.17675] "psi" Vector__XXX
+ SG_ CROSS_MPI_MANIFOLD_PRES m3 : 23|16@0+ (0.001953125,0) [0|127.998046875] "kPa" Vector__XXX
+ SG_ CROSS_MPI_AIR_FLOW_SNS_V m3 : 39|8@0+ (0.0196078431373,0) [0|5] "V" Vector__XXX
+ SG_ CROSS_MPI_ENGINE_LOAD m3 : 55|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ CROSS_MPI_THROTTLE_POSITION_MAIN m4 : 23|8@0+ (0.0196078431373,0) [0|5] "V" Vector__XXX
+ SG_ CROSS_MPI_THROTTLE_POSITION_SUB m4 : 31|8@0+ (0.0196078431373,0) [0|5] "V" Vector__XXX
+ SG_ CROSS_MPI_TGT_THROTTLE_POSITION m4 : 39|8@0+ (0.0196078431373,0) [0|5] "V" Vector__XXX
+ SG_ CROSS_MPI_ACCELERATOR_POSITION_M m4 : 47|8@0+ (0.0196078431373,0) [0|5] "V" Vector__XXX
+ SG_ CROSS_MPI_ACCELERATOR_POSITION_S m4 : 55|8@0+ (0.0196078431373,0) [0|5] "V" Vector__XXX
+ SG_ CROSS_MPI_IGN_ADVANCE m5 : 23|8@0+ (1,-20) [-20|235] "" Vector__XXX
+ SG_ CROSS_MPI_INJECTOR_DRIVE_TIME m5 : 31|8@0+ (0.25,0) [0|63.75] "ms" Vector__XXX
+ SG_ CROSS_MPI_SHORT_TERM_FUEL_CORREC m7 : 31|8@0+ (0.392156862745,-50.196078) [-50.196078|49.803922] "%" Vector__XXX
+ SG_ CROSS_MPI_LONG_TERM_FUEL_CORRECT m7 : 39|8@0+ (0.392156862745,-50.196078) [-50.196078|49.803922] "%" Vector__XXX
+ SG_ CROSS_MPI_DETONATION_RETARD m8 : 31|8@0+ (0.352941176471,0) [0|90] "" Vector__XXX
+ SG_ CROSS_MPI_DETONATION_CTRL_LEARNE m8 : 39|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ APS_CLOSED_LEARN m9 : 23|16@0+ (0.0007629394,-2.5) [-2.5|47.499233579] "V" Vector__XXX
+ SG_ CROSS_MPI_VVT_PHASE_ANGLE m10 : 39|8@0+ (0.625,-80) [-80|79.375] "deg" Vector__XXX
+ SG_ CROSS_MPI_COOLING_FAN_DUTY m14 : 23|8@0+ (0.3922,0) [0|100.011] "%" Vector__XXX
+ SG_ CROSS_MPI_PURGE_VALVE_CTRL m15 : 23|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ EXH_GAS_T m16 : 23|8@0+ (5,-200) [-200|1075] "degC" Vector__XXX
+ SG_ CAT_T m16 : 31|8@0+ (5,-200) [-195|1075] "degC" Vector__XXX
+ SG_ DPF_T m16 : 39|8@0+ (5,-200) [-200|1075] "degC" Vector__XXX
+ SG_ DPF_DIFF_P_7E0 m16 : 47|8@0+ (0.5,-10) [-10|117.5] "kPa" Vector__XXX
+ SG_ NTC_T m16 : 63|8@0+ (5,-200) [-200|1075] "degC" Vector__XXX
+ SG_ CROSS_MPI_TGT_THROTTLE_CTRL m18 : 23|16@0+ (0.001953125,0) [0|127.998046875] "V" Vector__XXX
+ SG_ CROSS_MPI_THROTTLE_CTRL_SERVO m18 : 39|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ CROSS_MPI_CALCULATED_LOAD m26 : 23|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ CROSS_MPI_ABSOLUTE_LOAD m26 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ CROSS_MPI_IDLE_STS m29 : 23|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_MPI_CRANKING_SIG_ST m29 : 22|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_MPI_OFF_COND m29 : 19|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_MPI_NEUTRAL_STS m29 : 17|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_MPI_IGN_SWITCH m29 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_MPI_NORMAL_BRAKE_CLOSED_ST m29 : 41|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_MPI_BRAKE_SWITCH m29 : 40|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_MPI_ENGINE_CTRL_RELAY m30 : 21|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_MPI_THROTTLE_CTRL_RELAY m30 : 18|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_MPI_FUEL_PUMP_RELAY m30 : 17|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_MPI_A_C_COMPRESSOR_RELAY m30 : 16|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ SMALL_INJ_LEARN m66 : 55|8@0+ (1,1) [1|256] "" Vector__XXX
+ SG_ O_E_P_C_O_O_P_1 m67 : 23|8@0+ (0.1,0) [0|25.5] "" Vector__XXX
+ SG_ O_E_P_C_O_O_P_2 m67 : 31|8@0+ (0.1,0) [0|25.5] "" Vector__XXX
+ SG_ O_E_P_C_O_O_P_3 m67 : 39|8@0+ (0.1,0) [0|25.5] "" Vector__XXX
+ SG_ BAT_T m70 : 39|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CROSS_EGR_VALVE_DUTY m71 : 31|8@0+ (0.392199999993,0) [0|100.010999998] "%" Vector__XXX
+ SG_ CROSS_FUEL_T m73 : 55|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CYCLE_CONS m74 : 23|8@0+ (0.5,0) [0|127.5] "" Vector__XXX
+ SG_ OE_PE_P_C m75 : 23|8@0+ (1,-128) [-128|127] "" Vector__XXX
+ SG_ EP_P_C_O m75 : 31|8@0+ (0.1,0) [0|25.5] "ms" Vector__XXX
+ SG_ CROSS_FUEL_RAIL_PRES m76 : 31|8@0+ (145.04,0) [0|36985.2] "psi" Vector__XXX
+ SG_ CROSS_AC_COMPRESSOR m78 : 47|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_INJECTION_QTY m81 : 23|8@0+ (0.5,0) [0|127.5] "L" Vector__XXX
+ SG_ CROSS_COOLING_FAN_DUTY m168 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ CROSS_FUEL_RAIL_PRES_7E0_C2 m194 : 47|8@0+ (113.754872,0) [0|29007.49236] "psi" Vector__XXX
+ SG_ CROSS_FUEL_RAIL_VALVE_DUTY m194 : 55|8@0+ (0.392199999993,0) [0|100.010999998] "%" Vector__XXX
+ SG_ CROSS_INJECTION_QTY_7E0_C2 m194 : 71|8@0+ (0.392199999993,0) [0|100.010999998] "" Vector__XXX
+ SG_ CROSS_FUEL_T_7E0_C2 m194 : 111|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CROSS_EGR_VALVE_DUTY_7E0_C3 m195 : 95|8@0+ (0.392199999993,0) [0|100.010999998] "%" Vector__XXX
+ SG_ CROSS_BP_7E0_C4 m196 : 47|8@0+ (0.170636,0) [0|43.51218] "psi" Vector__XXX
+
+BO_ 2025 UDS_ECU_7E9: 32 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CROSS_PRIMARY_PRES_7E1_01 m1 : 47|8@0+ (1.332854,-85.26) [-85.26|254.61777] "psi" Vector__XXX
+ SG_ CROSS_INPUT_VSS m2 : 31|16@0+ (0.5,0) [0|32767.5] "rpm" Vector__XXX
+ SG_ CROSS_OUTPUT_VSS m2 : 47|16@0+ (0.5,0) [0|32767.5] "rpm" Vector__XXX
+ SG_ CROSS_ATF_T m2 : 63|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CROSS_SLIP_AT_VSS_7E1_02 m2 : 87|8@0+ (1,-51) [-51|204] "rpm" Vector__XXX
+ SG_ CROSS_CVT_PRIMARY_VSS m3 : 23|8@0+ (32,-64) [-64|8096] "rpm" Vector__XXX
+ SG_ CROSS_CVT_SECONDARY_VSS m3 : 31|8@0+ (64,-128) [-128|16192] "rpm" Vector__XXX
+ SG_ CROSS_AT_SLEEP_REVOLUTION m3 : 39|8@0- (1,0) [-128|127] "rpm" Vector__XXX
+ SG_ CROSS_SLIP_AT_VSS m3 : 47|8@0- (1,0) [-128|127] "rpm" Vector__XXX
+ SG_ CROSS_CURRENT_GEAR_AT_RATIO m3 : 55|8@0+ (0.01,0) [0|2.55] "" Vector__XXX
+ SG_ CROSS_AT_REAL_ENGINE_TORQUE m3 : 63|8@0- (6.4,0) [-819.2|812.8] "Nm" Vector__XXX
+ SG_ CROSS_AT_INPUT_TORQUE m3 : 79|8@0- (6.4,0) [-819.2|812.8] "Nm" Vector__XXX
+ SG_ CROSS_AT_TORQUE_RATIO m3 : 87|8@0+ (0.0156078431373,0) [0|3.98] "" Vector__XXX
+ SG_ CROSS_AT_ATF_T m3 : 95|8@0+ (1,-55) [-55|200] "degC" Vector__XXX
+ SG_ CROSS_SECONDARY_PRES m3 : 111|8@0+ (3.627392,0) [0|924.98496] "psi" Vector__XXX
+ SG_ CROSS_PRIMARY_PRES m3 : 119|8@0+ (3.627392,0) [0|924.98496] "psi" Vector__XXX
+ SG_ CROSS_CVT_T_RAW m3 : 127|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CROSS_AT_CUR_GEAR m4 : 23|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CROSS_TARGET_GEAR_AT_RATIO m4 : 31|8@0+ (0.01,0) [0|2.55] "" Vector__XXX
+ SG_ CROSS_AT_LINE_PRES m4 : 47|8@0+ (0.0247058823529,0) [0|6.3] "" Vector__XXX
+ SG_ CROSS_CVT_LU_SOLENOID_OUTPUT_MA m5 : 23|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ CROSS_CVT_LU_SOLENOID_MONITOR_MA m5 : 71|16@0+ (1,0) [0|65535] "mA" Vector__XXX
+ SG_ CROSS_CVT_LU_SEL_CHANGEOVER_SOL m5 : 124|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_CVT_LU_SEL_CHANGEOVER_661e m5 : 132|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_CVT_SELECTOR_DS m6 : 20|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_CVT_SELECTOR_DS_7E1_06 m6 : 27|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_CVT_GEAR_AT_NUMBER m6 : 39|8@0+ (1,1) [1|256] "" Vector__XXX
+ SG_ CROSS_CVT_SELECTOR_D m7 : 23|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_CVT_SELECTOR_N m7 : 22|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_CVT_SELECTOR_R m7 : 21|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_CVT_SELECTOR_P m7 : 20|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_CVT_BRAKE m7 : 19|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_CVT_SELECTOR_L m7 : 18|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_CVT_ACCELERATOR m7 : 16|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_CVT_ASC_ACTUATOR_SIG m7 : 38|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_CVT_TCL_ACTUATOR_SIG m7 : 36|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_CVT_ABS_ACTUATOR_SIG m7 : 32|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CROSS_CVT_TOTAL_TIME m16 : 55|16@0+ (0.166666666667,0) [0|10922.5] "" Vector__XXX
+ SG_ CROSS_CVT_OUT3_OIL_DEGRADATION m16 : 215|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CROSS_CVT_OIL_DEGRADATION m16 : 247|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CROSS_T_M_T m51 : 23|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ CROSS_CLUTCH_1_T m165 : 23|16@0+ (1,-50) [-50|65485] "degC" Vector__XXX
+ SG_ CROSS_CLUTCH_2_T m165 : 39|16@0+ (1,-50) [-50|65485] "degC" Vector__XXX
+ SG_ CROSS_CLUTCH_1_SLIP_AT_VSS m166 : 23|16@0+ (1,0) [0|65535] "rpm" Vector__XXX
+
+BO_ 2564485397 UDS_ECU_18DAF115: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CROSS_ECM_EGR_T_V m4357 : 31|8@0+ (0.02,0) [0|5.1] "V" Vector__XXX
+ SG_ CROSS_ECM_FUEL_T m4369 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ CROSS_ECM_FLI_V m4372 : 31|8@0+ (0.04,0) [0|10.2] "V" Vector__XXX
+ SG_ CROSS_ECM_EVAP_PRES_V m4373 : 31|8@0+ (0.02,0) [0|5.1] "V" Vector__XXX
+ SG_ CROSS_ECM_EOT m4383 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ CROSS_ECM_INJ_TIMING m4615 : 31|16@0+ (0.00048828125,0) [0|31.999511719] "ms" Vector__XXX
+ SG_ CROSS_ECM_FUEL_PRES_V m4620 : 31|16@0+ (0.000305180437934,0) [0|20] "V" Vector__XXX
+ SG_ CROSS_ECM_APP1_V m4621 : 31|16@0+ (0.005,0) [0|327.675] "V" Vector__XXX
+ SG_ CROSS_ECM_APP2_V m4622 : 31|16@0+ (0.005,0) [0|327.675] "V" Vector__XXX
+ SG_ CROSS_ECM_TPS1_V m4623 : 31|16@0+ (0.005,0) [0|327.675] "V" Vector__XXX
+ SG_ CROSS_ECM_TPS2_V m4624 : 31|16@0+ (0.005,0) [0|327.675] "V" Vector__XXX
+ SG_ CROSS_ECM_ROLLOVER_V m4639 : 31|16@0+ (0.005,0) [0|327.675] "V" Vector__XXX
+
+BO_ 2564485400 UDS_ECU_18DAF118: 33 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CROSS_EGR_T_SNS_V m4357 : 31|8@0+ (0.02,0) [0|5.1] "V" Vector__XXX
+ SG_ CROSS_FUEL_T_DA18_1111 m4369 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ CROSS_FLI_INPUT_DA18_1114 m4372 : 31|8@0+ (0.04,0) [0|10.2] "V" Vector__XXX
+ SG_ CROSS_EVAP_PRES_SNS_V m4373 : 31|8@0+ (0.02,0) [0|5.1] "V" Vector__XXX
+ SG_ CROSS_EOT m4383 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ CROSS_BASE_INJECTION_TIMING m4615 : 31|16@0+ (0.00048828125,0) [0|31.999511719] "ms" Vector__XXX
+ SG_ CROSS_FUEL_PRES_SNS_V m4620 : 31|16@0+ (0.000305180437934,0) [0|20] "V" Vector__XXX
+ SG_ CROSS_ACCELERATOR_PEDAL_POSITION m4621 : 31|16@0+ (0.005,0) [0|327.675] "V" Vector__XXX
+ SG_ CROSS_ACCELERATOR_PEDAL_POS_6afc m4622 : 31|16@0+ (0.005,0) [0|327.675] "V" Vector__XXX
+ SG_ CROSS_THROTTLE_POSITION_SNS_1_VO m4623 : 31|16@0+ (0.005,0) [0|327.675] "V" Vector__XXX
+ SG_ CROSS_THROTTLE_POSITION_SNS_2_VO m4624 : 31|16@0+ (0.005,0) [0|327.675] "V" Vector__XXX
+ SG_ CROSS_ROLL_OVER_SNS_V m4639 : 31|16@0+ (0.005,0) [0|327.675] "V" Vector__XXX
+ SG_ CROSS_ATF_T_DA18_2170 m8560 : 263|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+
+BO_ 2564485421 UDS_ECU_18DAF12D: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CROSS_FL_VSS m19200 : 31|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ CROSS_FR_VSS m19201 : 31|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ CROSS_RL_VSS m19202 : 31|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+ SG_ CROSS_RR_VSS m19203 : 31|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+
+
+CM_ "UDS DBC for Mitsubishi Eclipse Cross. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Mitsubishi-Eclipse-Cross (CC BY-SA 4.0).";
+CM_ BO_ 1280 "UDS responses from ECU (request ID 600). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1280 CROSS_TP_FL "Pressure front left. Request 600 21 23, unverified in source.";
+CM_ SG_ 1280 CROSS_TT_FL "Temperature front left. Request 600 21 23, unverified in source.";
+CM_ SG_ 1280 CROSS_TP_RL "Pressure rear left. Request 600 21 24, unverified in source.";
+CM_ SG_ 1280 CROSS_TT_RL "Temperature rear left. Request 600 21 24, unverified in source.";
+CM_ SG_ 1280 CROSS_TP_RR "Pressure rear right. Request 600 21 25, unverified in source.";
+CM_ SG_ 1280 CROSS_TT_RR "Temperature rear right. Request 600 21 25, unverified in source.";
+CM_ SG_ 1280 CROSS_TP_FR "Pressure front right. Request 600 21 26, unverified in source.";
+CM_ SG_ 1280 CROSS_TT_FR "Temperature front right. Request 600 21 26, unverified in source.";
+CM_ SG_ 1280 CROSS_TP_SPARE "Pressure spare tire. Request 600 21 27, unverified in source.";
+CM_ SG_ 1280 CROSS_TT_SPARE "Temperature spare tire. Request 600 21 27, unverified in source.";
+CM_ BO_ 1297 "UDS responses from ECU (request ID 688). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1297 CROSS_AC_INTERIOR_T "Interior temperature. Request 688 21 10, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_AIR_THERMO_SNS "Air temperature sensor. Request 688 21 10, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_PRES "Pressure. Request 688 21 10, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_SOLAR_SNS "Solar sensor. Request 688 21 10, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_ECT "Engine coolant temperature. Request 688 21 10, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_AAT "Ambient air temperature. Request 688 21 11, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_RPM "Engine RPM. Request 688 21 13, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_VSS "Vehicle speed. Request 688 21 13, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_OUTPUT_VSS_DR "Driver side output speed. Request 688 21 22, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_OUTPUT_VSS_AS "Passenger side output speed. Request 688 21 22, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_OUTPUT_MODE "Output mode. Request 688 21 22, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_SWITCH "Air conditioning switch. Request 688 21 23, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_A_C_COMPRESSOR_DRIVE_RE "A/C compressor drive request. Request 688 21 23, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_IDLE_UP_REQUEST "Idle up request. Request 688 21 23, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_LEAK_INDICATOR_20 "Leak indicator at 20%. Request 688 21 32, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_LEAK_INDICATOR "Leak indicator. Request 688 21 32, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_DRIVER_T "Driver temperature setting. Request 688 21 34, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_PASSENGER_T "Passenger temperature setting. Request 688 21 34, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_DRIVER_T_CORR "Corrected driver temperature setting. Request 688 21 34, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_PASSENGER_T_CORR "Corrected passenger temperature setting. Request 688 21 34, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_A_C_COMPRESSOR_DRIVE_FL "A/C compressor drive flag. Request 688 21 70, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_SYSTEM_WORK_TIME "System work time. Request 688 21 80, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_COMPRESSOR_ON_OFF_COUNT "Compressor ON/OFF count. Request 688 21 80, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_REAR_DEFOGGER_ON_OFF_CO "Rear defogger ON/OFF count. Request 688 21 80, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_MAX_PRES "Max pressure. Request 688 21 81, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_CONDITIONER_WORK_TIME "Conditioner work time. Request 688 21 81, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_COMPRESSOR_WORK_TIME "Compressor work time. Request 688 21 81, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_RECIRCULATION_TIME "Recirculation time. Request 688 21 81, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_FAN_M1_WORK_TIME "Fan M1 work time. Request 688 21 83, unverified in source.";
+CM_ SG_ 1297 CROSS_AC_FAN_M2_WORK_TIME "Fan M2 work time. Request 688 21 83, unverified in source.";
+CM_ BO_ 1300 "UDS responses from ECU (request ID 6A0). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1300 CROSS_FLI "Fuel level. Request 6A0 21 A3, unverified in source.";
+CM_ SG_ 1300 CROSS_ODO "Odometer. Request 6A0 21 AD, unverified in source.";
+CM_ SG_ 1300 CROSS_DASHBOARD_V "Dashboard voltage. Request 6A0 21 AF, unverified in source.";
+CM_ SG_ 1300 CROSS_MILEAGE_BEFORE_SERVICING "Mileage before servicing. Request 6A0 21 BC, unverified in source.";
+CM_ SG_ 1300 CROSS_PERIOD_BEFORE_SERVICING_MO "Months before servicing. Request 6A0 21 BC, unverified in source.";
+CM_ BO_ 1890 "UDS responses from ECU (request ID 761). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1890 DBCAM1_RAW_CNT "DBCAM1 value, raw count. Request 761 21 14, unverified in source.";
+CM_ SG_ 1890 DBCAM2_RAW_CNT "DBCAM2 value, raw count. Request 761 21 14, unverified in source.";
+CM_ SG_ 1890 DBCAM3_RAW_CNT "DBCAM3 value, raw count. Request 761 21 14, unverified in source.";
+CM_ SG_ 1890 DBCAM4_RAW_CNT "DBCAM4 value, raw count. Request 761 21 14, unverified in source.";
+CM_ SG_ 1890 DBCAM5_RAW_CNT "DBCAM5 value, raw count. Request 761 21 14, unverified in source.";
+CM_ SG_ 1890 DBCAM6_RAW_CNT "DBCAM6 value, raw count. Request 761 21 14, unverified in source.";
+CM_ SG_ 1890 DBCAM7_RAW_CNT "DBCAM7 value, raw count. Request 761 21 14, unverified in source.";
+CM_ SG_ 1890 DBCAM8_RAW_CNT "DBCAM8 value, raw count. Request 761 21 14, unverified in source.";
+CM_ SG_ 1890 DBCAM9_RAW_CNT "DBCAM9 value, raw count. Request 761 21 14, unverified in source.";
+CM_ SG_ 1890 DBCAM10_RAW_CNT "DBCAM10 value, raw count. Request 761 21 14, unverified in source.";
+CM_ SG_ 1890 DBCAM1_ODO_RAW_CNT "DBCAM1 odometer, raw count. Request 761 21 15, unverified in source.";
+CM_ SG_ 1890 DBCAM2_ODO_RAW_CNT "DBCAM2 odometer, raw count. Request 761 21 15, unverified in source.";
+CM_ SG_ 1890 DBCAM3_ODO_RAW_CNT "DBCAM3 odometer, raw count. Request 761 21 15, unverified in source.";
+CM_ SG_ 1890 DBCAM4_ODO_RAW_CNT "DBCAM4 odometer, raw count. Request 761 21 15, unverified in source.";
+CM_ SG_ 1890 DBCAM5_ODO_RAW_CNT "DBCAM5 odometer, raw count. Request 761 21 15, unverified in source.";
+CM_ SG_ 1890 DBCAM6_ODO_RAW_CNT "DBCAM6 odometer, raw count. Request 761 21 15, unverified in source.";
+CM_ SG_ 1890 DBCAM7_ODO_RAW_CNT "DBCAM7 odometer, raw count. Request 761 21 15, unverified in source.";
+CM_ SG_ 1890 DBCAM8_ODO_RAW_CNT "DBCAM8 odometer, raw count. Request 761 21 15, unverified in source.";
+CM_ SG_ 1890 DBCAM9_ODO_RAW_CNT "DBCAM9 odometer, raw count. Request 761 21 15, unverified in source.";
+CM_ SG_ 1890 DBCAM10_ODO_RAW_CNT "DBCAM10 odometer, raw count. Request 761 21 15, unverified in source.";
+CM_ BO_ 1891 "UDS responses from ECU (request ID 743). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1891 CROSS_BCM_TP_FR "Front right tire pressure. Request 743 22 0E25, unverified in source.";
+CM_ SG_ 1891 CROSS_BCM_TP_FL "Front left tire pressure. Request 743 22 0E26, unverified in source.";
+CM_ SG_ 1891 CROSS_BCM_TP_RR "Rear right tire pressure. Request 743 22 0E27, unverified in source.";
+CM_ SG_ 1891 CROSS_BCM_TP_RL "Rear left tire pressure. Request 743 22 0E28, unverified in source.";
+CM_ BO_ 1908 "UDS responses from ECU (request ID 773). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1908 CROSS_TPMS_TP_FL "Front left tire pressure. Request 773 21 A1, unverified in source.";
+CM_ SG_ 1908 CROSS_TPMS_TT_FL "Front left tire temperature. Request 773 21 A1, unverified in source.";
+CM_ SG_ 1908 CROSS_TPMS_TP_RR "Rear right tire pressure. Request 773 21 A2, unverified in source.";
+CM_ SG_ 1908 CROSS_TPMS_TT_RR "Rear right tire temperature. Request 773 21 A2, unverified in source.";
+CM_ SG_ 1908 CROSS_TPMS_TP_RL "Rear left tire pressure. Request 773 21 A3, unverified in source.";
+CM_ SG_ 1908 CROSS_TPMS_TT_RL "Rear left tire temperature. Request 773 21 A3, unverified in source.";
+CM_ SG_ 1908 CROSS_TPMS_TP_SPARE "Spare tire pressure. Request 773 21 A4, unverified in source.";
+CM_ SG_ 1908 CROSS_TPMS_TT_SPARE "Spare tire temperature. Request 773 21 A4, unverified in source.";
+CM_ SG_ 1908 CROSS_TPMS_TP_FR "Front right tire pressure. Request 773 21 A5, unverified in source.";
+CM_ SG_ 1908 CROSS_TPMS_TT_FR "Front right tire temperature. Request 773 21 A5, unverified in source.";
+CM_ SG_ 1908 CROSS_TPMS_TP_1 "Tire #1 pressure. Request 773 21 A8, unverified in source.";
+CM_ SG_ 1908 CROSS_TPMS_TP_2 "Tire #2 pressure. Request 773 21 A8, unverified in source.";
+CM_ SG_ 1908 CROSS_TPMS_TP_3 "Tire #3 pressure. Request 773 21 A8, unverified in source.";
+CM_ SG_ 1908 CROSS_TPMS_TP_4 "Tire #4 pressure. Request 773 21 A8, unverified in source.";
+CM_ SG_ 1908 CROSS_TPMS_TT_1 "Tire #1 temperature. Request 773 21 A8, unverified in source.";
+CM_ SG_ 1908 CROSS_TPMS_TT_2 "Tire #2 temperature. Request 773 21 A8, unverified in source.";
+CM_ SG_ 1908 CROSS_TPMS_TT_3 "Tire #3 temperature. Request 773 21 A8, unverified in source.";
+CM_ SG_ 1908 CROSS_TPMS_TT_4 "Tire #4 temperature. Request 773 21 A8, unverified in source.";
+CM_ BO_ 1925 "UDS responses from ECU (request ID 784). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1925 CROSS_ABS_FL_VSS "Front left wheel speed sensor. Request 784 21 01, unverified in source.";
+CM_ SG_ 1925 CROSS_ABS_FR_VSS "Front right wheel speed sensor. Request 784 21 01, unverified in source.";
+CM_ SG_ 1925 CROSS_ABS_RL_VSS "Rear left wheel speed sensor. Request 784 21 01, unverified in source.";
+CM_ SG_ 1925 CROSS_ABS_RR_VSS "Rear right wheel speed sensor. Request 784 21 01, unverified in source.";
+CM_ SG_ 1925 ODO_784 "Odometer. Request 784 21 54, unverified in source.";
+CM_ BO_ 1943 "UDS responses from ECU (request ID 796). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1943 POWER_STEER_MOTOR "Power steering, motor, current. Request 796 21 20, unverified in source.";
+CM_ SG_ 1943 POWER_STEER_MOTOR_TGT "Power steering, motor, current, unlimited, target. Request 796 21 20, unverified in source.";
+CM_ SG_ 1943 POWER_STEER_MOTOR_CURRENT_TGT "Power steering, motor, current, target. Request 796 21 20, unverified in source.";
+CM_ BO_ 1975 "UDS responses from ECU (request ID 7B6). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1975 CROSS_AWC_4WD_MODE "4WD mode. Request 7B6 21 01, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_CENTER_COUPLING_CUR_AM "Center coupling current. Request 7B6 21 01, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_STEERING_ANGLE "Steering angle. Request 7B6 21 04, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_STEERING_VSS_DEGREES_S "Steering speed. Request 7B6 21 04, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_STEERING_STS "Steering status. Request 7B6 21 04, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_ACCELERATOR_POSITION "Accelerator position. Request 7B6 21 05, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_RPM "Engine RPM. Request 7B6 21 05, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_FL_ROT "Front left wheel rotation. Request 7B6 21 07, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_FR_ROT "Front right wheel rotation. Request 7B6 21 07, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_RL_ROT "Rear left wheel rotation. Request 7B6 21 07, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_RR_ROT "Rear right wheel rotation. Request 7B6 21 07, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_FL_VSS "Front left wheel speed. Request 7B6 21 07, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_FR_VSS "Front right wheel speed. Request 7B6 21 07, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_RL_VSS "Rear left wheel speed. Request 7B6 21 07, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_RR_VSS "Rear right wheel speed. Request 7B6 21 07, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_YAW_RATE_DEGREES_SEC "Yaw rate. Request 7B6 21 0A, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_LATERAL_G "Lateral acceleration. Request 7B6 21 0A, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_LONGITUDINAL_G "Longitudinal acceleration. Request 7B6 21 0A, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_BRAKE_STS "Brake status. Request 7B6 21 0D, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_PARKING_BRAKE "Parking brake. Request 7B6 21 0D, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_IGN_STS "Ignition status. Request 7B6 21 0D, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_ACC_V "Accessory voltage. Request 7B6 21 0D, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_IOD_FUSE "Ignition-off draw fuse. Request 7B6 21 0D, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_ODO "Odometer. Request 7B6 21 0D, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_AAT "Ambient air temperature. Request 7B6 21 0D, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_IGN_OFF_TIME "Ignition off time. Request 7B6 21 0D, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_IG1 "Ignition 1. Request 7B6 21 13, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_ECU_V "Module voltage. Request 7B6 21 13, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_EXT_V "External voltage. Request 7B6 21 13, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_SAS "Steering angle sensor. Request 7B6 21 16, unverified in source.";
+CM_ SG_ 1975 CROSS_AWC_MILEAGE "Mileage. Request 7B6 21 30, unverified in source.";
+CM_ BO_ 2024 "UDS responses from ECU (request ID 7E0). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2024 CROSS_MPI_BATTERY_V "Battery voltage. Request 7E0 21 01, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_VSS "Vehicle speed. Request 7E0 21 01, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_CRANK_ANGLE_SNS "Crank angle sensor. Request 7E0 21 01, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_TGT_IDLE_RPM "Target idle RPM. Request 7E0 21 01, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_IAT "Intake air temperature. Request 7E0 21 02, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_ECT "Engine coolant temperature. Request 7E0 21 02, unverified in source.";
+CM_ SG_ 2024 CROSS_BP "Boost pressure. Request 7E0 21 02, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_MANIFOLD_PRES "Manifold pressure. Request 7E0 21 03, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_AIR_FLOW_SNS_V "Air flow sensor voltage. Request 7E0 21 03, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_ENGINE_LOAD "Engine load. Request 7E0 21 03, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_THROTTLE_POSITION_MAIN "Main throttle position. Request 7E0 21 04, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_THROTTLE_POSITION_SUB "Sub throttle position. Request 7E0 21 04, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_TGT_THROTTLE_POSITION "Target main throttle position. Request 7E0 21 04, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_ACCELERATOR_POSITION_M "Main accelerator position. Request 7E0 21 04, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_ACCELERATOR_POSITION_S "Sub accelerator position. Request 7E0 21 04, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_IGN_ADVANCE "Ignition advance. Request 7E0 21 05, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_INJECTOR_DRIVE_TIME "Injector drive time. Request 7E0 21 05, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_SHORT_TERM_FUEL_CORREC "Short term fuel correction. Request 7E0 21 07, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_LONG_TERM_FUEL_CORRECT "Long term fuel correction. Request 7E0 21 07, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_DETONATION_RETARD "Detonation retard. Request 7E0 21 08, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_DETONATION_CTRL_LEARNE "Detonation control learned. Request 7E0 21 08, unverified in source.";
+CM_ SG_ 2024 APS_CLOSED_LEARN "Accelerator pedal closed position learning, main. Request 7E0 21 09, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_VVT_PHASE_ANGLE "Variable valve timing phase angle. Request 7E0 21 0A, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_COOLING_FAN_DUTY "Cooling fan duty. Request 7E0 21 0E, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_PURGE_VALVE_CTRL "Purge valve control. Request 7E0 21 0F, unverified in source.";
+CM_ SG_ 2024 EXH_GAS_T "Exhaust gas temperature. Request 7E0 21 10, unverified in source.";
+CM_ SG_ 2024 CAT_T "Catalyst temperature. Request 7E0 21 10, unverified in source.";
+CM_ SG_ 2024 DPF_T "Diesel particulate filter temperature. Request 7E0 21 10, unverified in source.";
+CM_ SG_ 2024 DPF_DIFF_P_7E0 "Diesel particulate filter differential pressure. Request 7E0 21 10, unverified in source.";
+CM_ SG_ 2024 NTC_T "Exhaust thermistor temperature. Request 7E0 21 10, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_TGT_THROTTLE_CTRL "Target throttle control. Request 7E0 21 12, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_THROTTLE_CTRL_SERVO "Throttle control servo. Request 7E0 21 12, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_CALCULATED_LOAD "Calculated load. Request 7E0 21 1A, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_ABSOLUTE_LOAD "Absolute load. Request 7E0 21 1A, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_IDLE_STS "Idle status. Request 7E0 21 1D, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_CRANKING_SIG_ST "Cranking signal. Request 7E0 21 1D, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_OFF_COND "Off condition. Request 7E0 21 1D, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_NEUTRAL_STS "Neutral status. Request 7E0 21 1D, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_IGN_SWITCH "Ignition switch. Request 7E0 21 1D, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_NORMAL_BRAKE_CLOSED_ST "Normal brake closed status. Request 7E0 21 1D, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_BRAKE_SWITCH "Brake switch. Request 7E0 21 1D, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_ENGINE_CTRL_RELAY "Engine control relay. Request 7E0 21 1E, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_THROTTLE_CTRL_RELAY "Throttle control relay. Request 7E0 21 1E, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_FUEL_PUMP_RELAY "Fuel pump relay. Request 7E0 21 1E, unverified in source.";
+CM_ SG_ 2024 CROSS_MPI_A_C_COMPRESSOR_RELAY "A/C compressor relay. Request 7E0 21 1E, unverified in source.";
+CM_ SG_ 2024 SMALL_INJ_LEARN "Small injection quantity learning. Request 7E0 21 42, unverified in source.";
+CM_ SG_ 2024 O_E_P_C_O_O_P_1 "Fuel injection volume control, cylinder 1. Request 7E0 21 43, unverified in source.";
+CM_ SG_ 2024 O_E_P_C_O_O_P_2 "Fuel injection volume control, cylinder 2. Request 7E0 21 43, unverified in source.";
+CM_ SG_ 2024 O_E_P_C_O_O_P_3 "Fuel injection volume control, cylinder 3. Request 7E0 21 43, unverified in source.";
+CM_ SG_ 2024 BAT_T "Battery temperature. Request 7E0 21 46, unverified in source.";
+CM_ SG_ 2024 CROSS_EGR_VALVE_DUTY "Exhaust gas recirculation valve duty. Request 7E0 21 47, unverified in source.";
+CM_ SG_ 2024 CROSS_FUEL_T "Fuel temperature. Request 7E0 21 49, unverified in source.";
+CM_ SG_ 2024 CYCLE_CONS "Cycle consumption. Request 7E0 21 4A, unverified in source.";
+CM_ SG_ 2024 OE_PE_P_C "Main injection timing. Request 7E0 21 4B, unverified in source.";
+CM_ SG_ 2024 EP_P_C_O "Fuel injection interval. Request 7E0 21 4B, unverified in source.";
+CM_ SG_ 2024 CROSS_FUEL_RAIL_PRES "Fuel rail pressure. Request 7E0 21 4C, unverified in source.";
+CM_ SG_ 2024 CROSS_AC_COMPRESSOR "A/C compressor. Request 7E0 21 4E, unverified in source.";
+CM_ SG_ 2024 CROSS_INJECTION_QTY "Injection qty. Request 7E0 21 51, unverified in source.";
+CM_ SG_ 2024 CROSS_COOLING_FAN_DUTY "Cooling fan duty. Request 7E0 21 A8, unverified in source.";
+CM_ SG_ 2024 CROSS_FUEL_RAIL_PRES_7E0_C2 "Fuel rail pressure. Request 7E0 21 C2, unverified in source.";
+CM_ SG_ 2024 CROSS_FUEL_RAIL_VALVE_DUTY "Fuel rail valve duty. Request 7E0 21 C2, unverified in source.";
+CM_ SG_ 2024 CROSS_INJECTION_QTY_7E0_C2 "Injection qty. Request 7E0 21 C2, unverified in source.";
+CM_ SG_ 2024 CROSS_FUEL_T_7E0_C2 "Fuel temperature. Request 7E0 21 C2, unverified in source.";
+CM_ SG_ 2024 CROSS_EGR_VALVE_DUTY_7E0_C3 "Exhaust gas recirculation valve duty. Request 7E0 21 C3, unverified in source.";
+CM_ SG_ 2024 CROSS_BP_7E0_C4 "Boost pressure. Request 7E0 21 C4, unverified in source.";
+CM_ BO_ 2025 "UDS responses from ECU (request ID 7E1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2025 CROSS_PRIMARY_PRES_7E1_01 "Primary pressure. Request 7E1 21 01, unverified in source.";
+CM_ SG_ 2025 CROSS_INPUT_VSS "Input speed. Request 7E1 21 02, unverified in source.";
+CM_ SG_ 2025 CROSS_OUTPUT_VSS "Output speed. Request 7E1 21 02, unverified in source.";
+CM_ SG_ 2025 CROSS_ATF_T "Transmission fluid temperature. Request 7E1 21 02, unverified in source.";
+CM_ SG_ 2025 CROSS_SLIP_AT_VSS_7E1_02 "Slip speed. Request 7E1 21 02, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_PRIMARY_VSS "Primary pulley speed. Request 7E1 21 03, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_SECONDARY_VSS "Secondary pulley speed. Request 7E1 21 03, unverified in source.";
+CM_ SG_ 2025 CROSS_AT_SLEEP_REVOLUTION "Sleep revolution. Request 7E1 21 03, unverified in source.";
+CM_ SG_ 2025 CROSS_SLIP_AT_VSS "Slip speed. Request 7E1 21 03, unverified in source.";
+CM_ SG_ 2025 CROSS_CURRENT_GEAR_AT_RATIO "Current gear ratio. Request 7E1 21 03, unverified in source.";
+CM_ SG_ 2025 CROSS_AT_REAL_ENGINE_TORQUE "Real engine torque. Request 7E1 21 03, unverified in source.";
+CM_ SG_ 2025 CROSS_AT_INPUT_TORQUE "Input torque. Request 7E1 21 03, unverified in source.";
+CM_ SG_ 2025 CROSS_AT_TORQUE_RATIO "Torque ratio. Request 7E1 21 03, unverified in source.";
+CM_ SG_ 2025 CROSS_AT_ATF_T "Transmission fluid temperature. Request 7E1 21 03, unverified in source.";
+CM_ SG_ 2025 CROSS_SECONDARY_PRES "Secondary pressure. Request 7E1 21 03, unverified in source.";
+CM_ SG_ 2025 CROSS_PRIMARY_PRES "Primary pressure. Request 7E1 21 03, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_T_RAW "Transmission temperature sensor count. Request 7E1 21 03, unverified in source.";
+CM_ SG_ 2025 CROSS_AT_CUR_GEAR "Current gear. Request 7E1 21 04, unverified in source.";
+CM_ SG_ 2025 CROSS_TARGET_GEAR_AT_RATIO "Target gear ratio. Request 7E1 21 04, unverified in source.";
+CM_ SG_ 2025 CROSS_AT_LINE_PRES "Line pressure. Request 7E1 21 04, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_LU_SOLENOID_OUTPUT_MA "Lock-up solenoid output current. Request 7E1 21 05, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_LU_SOLENOID_MONITOR_MA "Lock-up solenoid monitor current. Request 7E1 21 05, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_LU_SEL_CHANGEOVER_SOL "Lock-up/select changeover solenoid output. Request 7E1 21 05, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_LU_SEL_CHANGEOVER_661e "Lock-up/select changeover solenoid monitor. Request 7E1 21 05, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_SELECTOR_DS "Sport mode selected. Request 7E1 21 06, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_SELECTOR_DS_7E1_06 "Paddle shift mode. Request 7E1 21 06, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_GEAR_AT_NUMBER "Gear number. Request 7E1 21 06, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_SELECTOR_D "Drive selected. Request 7E1 21 07, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_SELECTOR_N "Neutral selected. Request 7E1 21 07, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_SELECTOR_R "Reverse selected. Request 7E1 21 07, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_SELECTOR_P "Park selected. Request 7E1 21 07, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_BRAKE "Brake pedal. Request 7E1 21 07, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_SELECTOR_L "Low selected. Request 7E1 21 07, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_ACCELERATOR "Accelerator pedal. Request 7E1 21 07, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_ASC_ACTUATOR_SIG "Stability control actuator signal. Request 7E1 21 07, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_TCL_ACTUATOR_SIG "Traction control actuator signal. Request 7E1 21 07, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_ABS_ACTUATOR_SIG "Anti-lock brake actuator signal. Request 7E1 21 07, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_TOTAL_TIME "Operating time. Request 7E1 21 10, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_OUT3_OIL_DEGRADATION "Fluid degradation, output 3. Request 7E1 21 10, unverified in source.";
+CM_ SG_ 2025 CROSS_CVT_OIL_DEGRADATION "Fluid degradation. Request 7E1 21 10, unverified in source.";
+CM_ SG_ 2025 CROSS_T_M_T "Transmission temperature. Request 7E1 21 33, unverified in source.";
+CM_ SG_ 2025 CROSS_CLUTCH_1_T "Clutch 1 temperature. Request 7E1 21 A5, unverified in source.";
+CM_ SG_ 2025 CROSS_CLUTCH_2_T "Clutch 2 temperature. Request 7E1 21 A5, unverified in source.";
+CM_ SG_ 2025 CROSS_CLUTCH_1_SLIP_AT_VSS "Clutch 1 slip speed. Request 7E1 21 A6, unverified in source.";
+CM_ BO_ 2564485397 "UDS responses from ECU (request ID 18DA15F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485397 CROSS_ECM_EGR_T_V "Exhaust gas recirculation temperature sensor voltage. Request 18DA15F1 22 1105, unverified in source.";
+CM_ SG_ 2564485397 CROSS_ECM_FUEL_T "Fuel temperature. Request 18DA15F1 22 1111, unverified in source.";
+CM_ SG_ 2564485397 CROSS_ECM_FLI_V "Fuel level input. Request 18DA15F1 22 1114, unverified in source.";
+CM_ SG_ 2564485397 CROSS_ECM_EVAP_PRES_V "EVAP pressure sensor voltage. Request 18DA15F1 22 1115, unverified in source.";
+CM_ SG_ 2564485397 CROSS_ECM_EOT "Engine oil temperature. Request 18DA15F1 22 111F, unverified in source.";
+CM_ SG_ 2564485397 CROSS_ECM_INJ_TIMING "Base injection timing. Request 18DA15F1 22 1207, unverified in source.";
+CM_ SG_ 2564485397 CROSS_ECM_FUEL_PRES_V "Fuel pressure sensor voltage. Request 18DA15F1 22 120C, unverified in source.";
+CM_ SG_ 2564485397 CROSS_ECM_APP1_V "Accelerator pedal position sensor 1 voltage. Request 18DA15F1 22 120D, unverified in source.";
+CM_ SG_ 2564485397 CROSS_ECM_APP2_V "Accelerator pedal position sensor 2 voltage. Request 18DA15F1 22 120E, unverified in source.";
+CM_ SG_ 2564485397 CROSS_ECM_TPS1_V "Throttle position sensor 1 voltage. Request 18DA15F1 22 120F, unverified in source.";
+CM_ SG_ 2564485397 CROSS_ECM_TPS2_V "Throttle position sensor 2 voltage. Request 18DA15F1 22 1210, unverified in source.";
+CM_ SG_ 2564485397 CROSS_ECM_ROLLOVER_V "Roll-over sensor voltage. Request 18DA15F1 22 121F, unverified in source.";
+CM_ BO_ 2564485400 "UDS responses from ECU (request ID 18DA18F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485400 CROSS_EGR_T_SNS_V "Exhaust gas recirculation temperature sensor voltage. Request 18DA18F1 22 1105, unverified in source.";
+CM_ SG_ 2564485400 CROSS_FUEL_T_DA18_1111 "Fuel temperature. Request 18DA18F1 22 1111, unverified in source.";
+CM_ SG_ 2564485400 CROSS_FLI_INPUT_DA18_1114 "Fuel level input. Request 18DA18F1 22 1114, unverified in source.";
+CM_ SG_ 2564485400 CROSS_EVAP_PRES_SNS_V "EVAP pressure sensor voltage. Request 18DA18F1 22 1115, unverified in source.";
+CM_ SG_ 2564485400 CROSS_EOT "Engine oil temperature. Request 18DA18F1 22 111F, unverified in source.";
+CM_ SG_ 2564485400 CROSS_BASE_INJECTION_TIMING "Base injection timing. Request 18DA18F1 22 1207, unverified in source.";
+CM_ SG_ 2564485400 CROSS_FUEL_PRES_SNS_V "Fuel pressure sensor voltage. Request 18DA18F1 22 120C, unverified in source.";
+CM_ SG_ 2564485400 CROSS_ACCELERATOR_PEDAL_POSITION "Accelerator pedal position sensor 1 voltage. Request 18DA18F1 22 120D, unverified in source.";
+CM_ SG_ 2564485400 CROSS_ACCELERATOR_PEDAL_POS_6afc "Accelerator pedal position sensor 2 voltage. Request 18DA18F1 22 120E, unverified in source.";
+CM_ SG_ 2564485400 CROSS_THROTTLE_POSITION_SNS_1_VO "Throttle position sensor 1 voltage. Request 18DA18F1 22 120F, unverified in source.";
+CM_ SG_ 2564485400 CROSS_THROTTLE_POSITION_SNS_2_VO "Throttle position sensor 2 voltage. Request 18DA18F1 22 1210, unverified in source.";
+CM_ SG_ 2564485400 CROSS_ROLL_OVER_SNS_V "Roll-over sensor voltage. Request 18DA18F1 22 121F, unverified in source.";
+CM_ SG_ 2564485400 CROSS_ATF_T_DA18_2170 "Transmission fluid temperature. Request 18DA18F1 22 2170, unverified in source.";
+CM_ BO_ 2564485421 "UDS responses from ECU (request ID 18DA2DF1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485421 CROSS_FL_VSS "Front left wheel speed. Request 18DA2DF1 22 4B00, unverified in source.";
+CM_ SG_ 2564485421 CROSS_FR_VSS "Front right wheel speed. Request 18DA2DF1 22 4B01, unverified in source.";
+CM_ SG_ 2564485421 CROSS_RL_VSS "Rear left wheel speed. Request 18DA2DF1 22 4B02, unverified in source.";
+CM_ SG_ 2564485421 CROSS_RR_VSS "Rear right wheel speed. Request 18DA2DF1 22 4B03, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Mitsubishi-Eclipse-Cross";
+BA_ "SignalIgnore" SG_ 1280 R21 1;
+BA_ "SignalIgnore" SG_ 1280 S 1;
+BA_ "VFrameFormat" BO_ 1280 0;
+BA_ "TransportProtocolType" BO_ 1280 "ISOTP";
+BA_ "SignalIgnore" SG_ 1297 R21 1;
+BA_ "SignalIgnore" SG_ 1297 S 1;
+BA_ "VFrameFormat" BO_ 1297 0;
+BA_ "TransportProtocolType" BO_ 1297 "ISOTP";
+BA_ "SignalIgnore" SG_ 1300 R21 1;
+BA_ "SignalIgnore" SG_ 1300 S 1;
+BA_ "VFrameFormat" BO_ 1300 0;
+BA_ "TransportProtocolType" BO_ 1300 "ISOTP";
+BA_ "SignalIgnore" SG_ 1890 R21 1;
+BA_ "SignalIgnore" SG_ 1890 S 1;
+BA_ "VFrameFormat" BO_ 1890 0;
+BA_ "TransportProtocolType" BO_ 1890 "ISOTP";
+BA_ "SignalIgnore" SG_ 1891 R 1;
+BA_ "SignalIgnore" SG_ 1891 S 1;
+BA_ "VFrameFormat" BO_ 1891 0;
+BA_ "TransportProtocolType" BO_ 1891 "ISOTP";
+BA_ "SignalIgnore" SG_ 1908 R21 1;
+BA_ "SignalIgnore" SG_ 1908 S 1;
+BA_ "VFrameFormat" BO_ 1908 0;
+BA_ "TransportProtocolType" BO_ 1908 "ISOTP";
+BA_ "SignalIgnore" SG_ 1925 R21 1;
+BA_ "SignalIgnore" SG_ 1925 S 1;
+BA_ "VFrameFormat" BO_ 1925 0;
+BA_ "TransportProtocolType" BO_ 1925 "ISOTP";
+BA_ "SignalIgnore" SG_ 1943 R21 1;
+BA_ "SignalIgnore" SG_ 1943 S 1;
+BA_ "VFrameFormat" BO_ 1943 0;
+BA_ "TransportProtocolType" BO_ 1943 "ISOTP";
+BA_ "SignalIgnore" SG_ 1975 R21 1;
+BA_ "SignalIgnore" SG_ 1975 S 1;
+BA_ "VFrameFormat" BO_ 1975 0;
+BA_ "TransportProtocolType" BO_ 1975 "ISOTP";
+BA_ "SignalIgnore" SG_ 2024 R21 1;
+BA_ "SignalIgnore" SG_ 2024 S 1;
+BA_ "VFrameFormat" BO_ 2024 0;
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+BA_ "SignalIgnore" SG_ 2025 R21 1;
+BA_ "SignalIgnore" SG_ 2025 S 1;
+BA_ "VFrameFormat" BO_ 2025 0;
+BA_ "TransportProtocolType" BO_ 2025 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485397 R 1;
+BA_ "SignalIgnore" SG_ 2564485397 S 1;
+BA_ "VFrameFormat" BO_ 2564485397 1;
+BA_ "TransportProtocolType" BO_ 2564485397 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485400 R 1;
+BA_ "SignalIgnore" SG_ 2564485400 S 1;
+BA_ "VFrameFormat" BO_ 2564485400 1;
+BA_ "TransportProtocolType" BO_ 2564485400 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485421 R 1;
+BA_ "SignalIgnore" SG_ 2564485421 S 1;
+BA_ "VFrameFormat" BO_ 2564485421 1;
+BA_ "TransportProtocolType" BO_ 2564485421 "ISOTP";
+VAL_ 1297 CROSS_AC_SWITCH 0 "Off" 1 "On" ;
+VAL_ 1297 CROSS_AC_A_C_COMPRESSOR_DRIVE_RE 0 "Off" 1 "On" ;
+VAL_ 1297 CROSS_AC_LEAK_INDICATOR_20 0 "Off" 1 "On" ;
+VAL_ 1297 CROSS_AC_LEAK_INDICATOR 0 "Off" 1 "On" ;
+VAL_ 1297 CROSS_AC_A_C_COMPRESSOR_DRIVE_FL 0 "Off" 1 "On" ;
+VAL_ 1975 CROSS_AWC_BRAKE_STS 0 "Off" 1 "On" ;
+VAL_ 1975 CROSS_AWC_PARKING_BRAKE 0 "Off" 1 "On" ;
+VAL_ 1975 CROSS_AWC_IOD_FUSE 0 "Off" 1 "On" ;
+VAL_ 1975 CROSS_AWC_IG1 0 "Off" 1 "On" ;
+VAL_ 2024 CROSS_MPI_IDLE_STS 0 "Off" 1 "On" ;
+VAL_ 2024 CROSS_MPI_CRANKING_SIG_ST 0 "Off" 1 "On" ;
+VAL_ 2024 CROSS_MPI_OFF_COND 0 "Off" 1 "On" ;
+VAL_ 2024 CROSS_MPI_NEUTRAL_STS 0 "Off" 1 "On" ;
+VAL_ 2024 CROSS_MPI_IGN_SWITCH 0 "Off" 1 "On" ;
+VAL_ 2024 CROSS_MPI_NORMAL_BRAKE_CLOSED_ST 0 "Off" 1 "On" ;
+VAL_ 2024 CROSS_MPI_BRAKE_SWITCH 0 "Off" 1 "On" ;
+VAL_ 2024 CROSS_MPI_ENGINE_CTRL_RELAY 0 "Off" 1 "On" ;
+VAL_ 2024 CROSS_MPI_THROTTLE_CTRL_RELAY 0 "Off" 1 "On" ;
+VAL_ 2024 CROSS_MPI_FUEL_PUMP_RELAY 0 "Off" 1 "On" ;
+VAL_ 2024 CROSS_MPI_A_C_COMPRESSOR_RELAY 0 "Off" 1 "On" ;
+VAL_ 2024 CROSS_AC_COMPRESSOR 0 "Off" 1 "On" ;
+VAL_ 2025 CROSS_CVT_LU_SEL_CHANGEOVER_SOL 0 "Off" 1 "On" ;
+VAL_ 2025 CROSS_CVT_LU_SEL_CHANGEOVER_661e 0 "Off" 1 "On" ;
+VAL_ 2025 CROSS_CVT_SELECTOR_DS 0 "Off" 1 "On" ;
+VAL_ 2025 CROSS_CVT_SELECTOR_DS_7E1_06 0 "Off" 1 "On" ;
+VAL_ 2025 CROSS_CVT_SELECTOR_D 0 "Off" 1 "On" ;
+VAL_ 2025 CROSS_CVT_SELECTOR_N 0 "Off" 1 "On" ;
+VAL_ 2025 CROSS_CVT_SELECTOR_R 0 "Off" 1 "On" ;
+VAL_ 2025 CROSS_CVT_SELECTOR_P 0 "Off" 1 "On" ;
+VAL_ 2025 CROSS_CVT_BRAKE 0 "Off" 1 "On" ;
+VAL_ 2025 CROSS_CVT_SELECTOR_L 0 "Off" 1 "On" ;
+VAL_ 2025 CROSS_CVT_ACCELERATOR 0 "Off" 1 "On" ;
+VAL_ 2025 CROSS_CVT_ASC_ACTUATOR_SIG 0 "Off" 1 "On" ;
+VAL_ 2025 CROSS_CVT_TCL_ACTUATOR_SIG 0 "Off" 1 "On" ;
+VAL_ 2025 CROSS_CVT_ABS_ACTUATOR_SIG 0 "Off" 1 "On" ;
+SG_MUL_VAL_ 1280 R21 S 97-97;
+SG_MUL_VAL_ 1280 CROSS_TP_FL R21 35-35;
+SG_MUL_VAL_ 1280 CROSS_TT_FL R21 35-35;
+SG_MUL_VAL_ 1280 CROSS_TP_RL R21 36-36;
+SG_MUL_VAL_ 1280 CROSS_TT_RL R21 36-36;
+SG_MUL_VAL_ 1280 CROSS_TP_RR R21 37-37;
+SG_MUL_VAL_ 1280 CROSS_TT_RR R21 37-37;
+SG_MUL_VAL_ 1280 CROSS_TP_FR R21 38-38;
+SG_MUL_VAL_ 1280 CROSS_TT_FR R21 38-38;
+SG_MUL_VAL_ 1280 CROSS_TP_SPARE R21 39-39;
+SG_MUL_VAL_ 1280 CROSS_TT_SPARE R21 39-39;
+SG_MUL_VAL_ 1297 R21 S 97-97;
+SG_MUL_VAL_ 1297 CROSS_AC_INTERIOR_T R21 16-16;
+SG_MUL_VAL_ 1297 CROSS_AC_AIR_THERMO_SNS R21 16-16;
+SG_MUL_VAL_ 1297 CROSS_AC_PRES R21 16-16;
+SG_MUL_VAL_ 1297 CROSS_AC_SOLAR_SNS R21 16-16;
+SG_MUL_VAL_ 1297 CROSS_AC_ECT R21 16-16;
+SG_MUL_VAL_ 1297 CROSS_AC_AAT R21 17-17;
+SG_MUL_VAL_ 1297 CROSS_AC_RPM R21 19-19;
+SG_MUL_VAL_ 1297 CROSS_AC_VSS R21 19-19;
+SG_MUL_VAL_ 1297 CROSS_AC_OUTPUT_VSS_DR R21 34-34;
+SG_MUL_VAL_ 1297 CROSS_AC_OUTPUT_VSS_AS R21 34-34;
+SG_MUL_VAL_ 1297 CROSS_AC_OUTPUT_MODE R21 34-34;
+SG_MUL_VAL_ 1297 CROSS_AC_SWITCH R21 35-35;
+SG_MUL_VAL_ 1297 CROSS_AC_A_C_COMPRESSOR_DRIVE_RE R21 35-35;
+SG_MUL_VAL_ 1297 CROSS_AC_IDLE_UP_REQUEST R21 35-35;
+SG_MUL_VAL_ 1297 CROSS_AC_LEAK_INDICATOR_20 R21 50-50;
+SG_MUL_VAL_ 1297 CROSS_AC_LEAK_INDICATOR R21 50-50;
+SG_MUL_VAL_ 1297 CROSS_AC_DRIVER_T R21 52-52;
+SG_MUL_VAL_ 1297 CROSS_AC_PASSENGER_T R21 52-52;
+SG_MUL_VAL_ 1297 CROSS_AC_DRIVER_T_CORR R21 52-52;
+SG_MUL_VAL_ 1297 CROSS_AC_PASSENGER_T_CORR R21 52-52;
+SG_MUL_VAL_ 1297 CROSS_AC_A_C_COMPRESSOR_DRIVE_FL R21 112-112;
+SG_MUL_VAL_ 1297 CROSS_AC_SYSTEM_WORK_TIME R21 128-128;
+SG_MUL_VAL_ 1297 CROSS_AC_COMPRESSOR_ON_OFF_COUNT R21 128-128;
+SG_MUL_VAL_ 1297 CROSS_AC_REAR_DEFOGGER_ON_OFF_CO R21 128-128;
+SG_MUL_VAL_ 1297 CROSS_AC_MAX_PRES R21 129-129;
+SG_MUL_VAL_ 1297 CROSS_AC_CONDITIONER_WORK_TIME R21 129-129;
+SG_MUL_VAL_ 1297 CROSS_AC_COMPRESSOR_WORK_TIME R21 129-129;
+SG_MUL_VAL_ 1297 CROSS_AC_RECIRCULATION_TIME R21 129-129;
+SG_MUL_VAL_ 1297 CROSS_AC_FAN_M1_WORK_TIME R21 131-131;
+SG_MUL_VAL_ 1297 CROSS_AC_FAN_M2_WORK_TIME R21 131-131;
+SG_MUL_VAL_ 1300 R21 S 97-97;
+SG_MUL_VAL_ 1300 CROSS_FLI R21 163-163;
+SG_MUL_VAL_ 1300 CROSS_ODO R21 173-173;
+SG_MUL_VAL_ 1300 CROSS_DASHBOARD_V R21 175-175;
+SG_MUL_VAL_ 1300 CROSS_MILEAGE_BEFORE_SERVICING R21 188-188;
+SG_MUL_VAL_ 1300 CROSS_PERIOD_BEFORE_SERVICING_MO R21 188-188;
+SG_MUL_VAL_ 1890 R21 S 97-97;
+SG_MUL_VAL_ 1890 DBCAM1_RAW_CNT R21 20-20;
+SG_MUL_VAL_ 1890 DBCAM2_RAW_CNT R21 20-20;
+SG_MUL_VAL_ 1890 DBCAM3_RAW_CNT R21 20-20;
+SG_MUL_VAL_ 1890 DBCAM4_RAW_CNT R21 20-20;
+SG_MUL_VAL_ 1890 DBCAM5_RAW_CNT R21 20-20;
+SG_MUL_VAL_ 1890 DBCAM6_RAW_CNT R21 20-20;
+SG_MUL_VAL_ 1890 DBCAM7_RAW_CNT R21 20-20;
+SG_MUL_VAL_ 1890 DBCAM8_RAW_CNT R21 20-20;
+SG_MUL_VAL_ 1890 DBCAM9_RAW_CNT R21 20-20;
+SG_MUL_VAL_ 1890 DBCAM10_RAW_CNT R21 20-20;
+SG_MUL_VAL_ 1890 DBCAM1_ODO_RAW_CNT R21 21-21;
+SG_MUL_VAL_ 1890 DBCAM2_ODO_RAW_CNT R21 21-21;
+SG_MUL_VAL_ 1890 DBCAM3_ODO_RAW_CNT R21 21-21;
+SG_MUL_VAL_ 1890 DBCAM4_ODO_RAW_CNT R21 21-21;
+SG_MUL_VAL_ 1890 DBCAM5_ODO_RAW_CNT R21 21-21;
+SG_MUL_VAL_ 1890 DBCAM6_ODO_RAW_CNT R21 21-21;
+SG_MUL_VAL_ 1890 DBCAM7_ODO_RAW_CNT R21 21-21;
+SG_MUL_VAL_ 1890 DBCAM8_ODO_RAW_CNT R21 21-21;
+SG_MUL_VAL_ 1890 DBCAM9_ODO_RAW_CNT R21 21-21;
+SG_MUL_VAL_ 1890 DBCAM10_ODO_RAW_CNT R21 21-21;
+SG_MUL_VAL_ 1891 R S 98-98;
+SG_MUL_VAL_ 1891 CROSS_BCM_TP_FR R 3621-3621;
+SG_MUL_VAL_ 1891 CROSS_BCM_TP_FL R 3622-3622;
+SG_MUL_VAL_ 1891 CROSS_BCM_TP_RR R 3623-3623;
+SG_MUL_VAL_ 1891 CROSS_BCM_TP_RL R 3624-3624;
+SG_MUL_VAL_ 1908 R21 S 97-97;
+SG_MUL_VAL_ 1908 CROSS_TPMS_TP_FL R21 161-161;
+SG_MUL_VAL_ 1908 CROSS_TPMS_TT_FL R21 161-161;
+SG_MUL_VAL_ 1908 CROSS_TPMS_TP_RR R21 162-162;
+SG_MUL_VAL_ 1908 CROSS_TPMS_TT_RR R21 162-162;
+SG_MUL_VAL_ 1908 CROSS_TPMS_TP_RL R21 163-163;
+SG_MUL_VAL_ 1908 CROSS_TPMS_TT_RL R21 163-163;
+SG_MUL_VAL_ 1908 CROSS_TPMS_TP_SPARE R21 164-164;
+SG_MUL_VAL_ 1908 CROSS_TPMS_TT_SPARE R21 164-164;
+SG_MUL_VAL_ 1908 CROSS_TPMS_TP_FR R21 165-165;
+SG_MUL_VAL_ 1908 CROSS_TPMS_TT_FR R21 165-165;
+SG_MUL_VAL_ 1908 CROSS_TPMS_TP_1 R21 168-168;
+SG_MUL_VAL_ 1908 CROSS_TPMS_TP_2 R21 168-168;
+SG_MUL_VAL_ 1908 CROSS_TPMS_TP_3 R21 168-168;
+SG_MUL_VAL_ 1908 CROSS_TPMS_TP_4 R21 168-168;
+SG_MUL_VAL_ 1908 CROSS_TPMS_TT_1 R21 168-168;
+SG_MUL_VAL_ 1908 CROSS_TPMS_TT_2 R21 168-168;
+SG_MUL_VAL_ 1908 CROSS_TPMS_TT_3 R21 168-168;
+SG_MUL_VAL_ 1908 CROSS_TPMS_TT_4 R21 168-168;
+SG_MUL_VAL_ 1925 R21 S 97-97;
+SG_MUL_VAL_ 1925 CROSS_ABS_FL_VSS R21 1-1;
+SG_MUL_VAL_ 1925 CROSS_ABS_FR_VSS R21 1-1;
+SG_MUL_VAL_ 1925 CROSS_ABS_RL_VSS R21 1-1;
+SG_MUL_VAL_ 1925 CROSS_ABS_RR_VSS R21 1-1;
+SG_MUL_VAL_ 1925 ODO_784 R21 84-84;
+SG_MUL_VAL_ 1943 R21 S 97-97;
+SG_MUL_VAL_ 1943 POWER_STEER_MOTOR R21 32-32;
+SG_MUL_VAL_ 1943 POWER_STEER_MOTOR_TGT R21 32-32;
+SG_MUL_VAL_ 1943 POWER_STEER_MOTOR_CURRENT_TGT R21 32-32;
+SG_MUL_VAL_ 1975 R21 S 97-97;
+SG_MUL_VAL_ 1975 CROSS_AWC_4WD_MODE R21 1-1;
+SG_MUL_VAL_ 1975 CROSS_AWC_CENTER_COUPLING_CUR_AM R21 1-1;
+SG_MUL_VAL_ 1975 CROSS_AWC_STEERING_ANGLE R21 4-4;
+SG_MUL_VAL_ 1975 CROSS_AWC_STEERING_VSS_DEGREES_S R21 4-4;
+SG_MUL_VAL_ 1975 CROSS_AWC_STEERING_STS R21 4-4;
+SG_MUL_VAL_ 1975 CROSS_AWC_ACCELERATOR_POSITION R21 5-5;
+SG_MUL_VAL_ 1975 CROSS_AWC_RPM R21 5-5;
+SG_MUL_VAL_ 1975 CROSS_AWC_FL_ROT R21 7-7;
+SG_MUL_VAL_ 1975 CROSS_AWC_FR_ROT R21 7-7;
+SG_MUL_VAL_ 1975 CROSS_AWC_RL_ROT R21 7-7;
+SG_MUL_VAL_ 1975 CROSS_AWC_RR_ROT R21 7-7;
+SG_MUL_VAL_ 1975 CROSS_AWC_FL_VSS R21 7-7;
+SG_MUL_VAL_ 1975 CROSS_AWC_FR_VSS R21 7-7;
+SG_MUL_VAL_ 1975 CROSS_AWC_RL_VSS R21 7-7;
+SG_MUL_VAL_ 1975 CROSS_AWC_RR_VSS R21 7-7;
+SG_MUL_VAL_ 1975 CROSS_AWC_YAW_RATE_DEGREES_SEC R21 10-10;
+SG_MUL_VAL_ 1975 CROSS_AWC_LATERAL_G R21 10-10;
+SG_MUL_VAL_ 1975 CROSS_AWC_LONGITUDINAL_G R21 10-10;
+SG_MUL_VAL_ 1975 CROSS_AWC_BRAKE_STS R21 13-13;
+SG_MUL_VAL_ 1975 CROSS_AWC_PARKING_BRAKE R21 13-13;
+SG_MUL_VAL_ 1975 CROSS_AWC_IGN_STS R21 13-13;
+SG_MUL_VAL_ 1975 CROSS_AWC_ACC_V R21 13-13;
+SG_MUL_VAL_ 1975 CROSS_AWC_IOD_FUSE R21 13-13;
+SG_MUL_VAL_ 1975 CROSS_AWC_ODO R21 13-13;
+SG_MUL_VAL_ 1975 CROSS_AWC_AAT R21 13-13;
+SG_MUL_VAL_ 1975 CROSS_AWC_IGN_OFF_TIME R21 13-13;
+SG_MUL_VAL_ 1975 CROSS_AWC_IG1 R21 19-19;
+SG_MUL_VAL_ 1975 CROSS_AWC_ECU_V R21 19-19;
+SG_MUL_VAL_ 1975 CROSS_AWC_EXT_V R21 19-19;
+SG_MUL_VAL_ 1975 CROSS_AWC_SAS R21 22-22;
+SG_MUL_VAL_ 1975 CROSS_AWC_MILEAGE R21 48-48;
+SG_MUL_VAL_ 2024 R21 S 97-97;
+SG_MUL_VAL_ 2024 CROSS_MPI_BATTERY_V R21 1-1;
+SG_MUL_VAL_ 2024 CROSS_MPI_VSS R21 1-1;
+SG_MUL_VAL_ 2024 CROSS_MPI_CRANK_ANGLE_SNS R21 1-1;
+SG_MUL_VAL_ 2024 CROSS_MPI_TGT_IDLE_RPM R21 1-1;
+SG_MUL_VAL_ 2024 CROSS_MPI_IAT R21 2-2;
+SG_MUL_VAL_ 2024 CROSS_MPI_ECT R21 2-2;
+SG_MUL_VAL_ 2024 CROSS_BP R21 2-2;
+SG_MUL_VAL_ 2024 CROSS_MPI_MANIFOLD_PRES R21 3-3;
+SG_MUL_VAL_ 2024 CROSS_MPI_AIR_FLOW_SNS_V R21 3-3;
+SG_MUL_VAL_ 2024 CROSS_MPI_ENGINE_LOAD R21 3-3;
+SG_MUL_VAL_ 2024 CROSS_MPI_THROTTLE_POSITION_MAIN R21 4-4;
+SG_MUL_VAL_ 2024 CROSS_MPI_THROTTLE_POSITION_SUB R21 4-4;
+SG_MUL_VAL_ 2024 CROSS_MPI_TGT_THROTTLE_POSITION R21 4-4;
+SG_MUL_VAL_ 2024 CROSS_MPI_ACCELERATOR_POSITION_M R21 4-4;
+SG_MUL_VAL_ 2024 CROSS_MPI_ACCELERATOR_POSITION_S R21 4-4;
+SG_MUL_VAL_ 2024 CROSS_MPI_IGN_ADVANCE R21 5-5;
+SG_MUL_VAL_ 2024 CROSS_MPI_INJECTOR_DRIVE_TIME R21 5-5;
+SG_MUL_VAL_ 2024 CROSS_MPI_SHORT_TERM_FUEL_CORREC R21 7-7;
+SG_MUL_VAL_ 2024 CROSS_MPI_LONG_TERM_FUEL_CORRECT R21 7-7;
+SG_MUL_VAL_ 2024 CROSS_MPI_DETONATION_RETARD R21 8-8;
+SG_MUL_VAL_ 2024 CROSS_MPI_DETONATION_CTRL_LEARNE R21 8-8;
+SG_MUL_VAL_ 2024 APS_CLOSED_LEARN R21 9-9;
+SG_MUL_VAL_ 2024 CROSS_MPI_VVT_PHASE_ANGLE R21 10-10;
+SG_MUL_VAL_ 2024 CROSS_MPI_COOLING_FAN_DUTY R21 14-14;
+SG_MUL_VAL_ 2024 CROSS_MPI_PURGE_VALVE_CTRL R21 15-15;
+SG_MUL_VAL_ 2024 EXH_GAS_T R21 16-16;
+SG_MUL_VAL_ 2024 CAT_T R21 16-16;
+SG_MUL_VAL_ 2024 DPF_T R21 16-16;
+SG_MUL_VAL_ 2024 DPF_DIFF_P_7E0 R21 16-16;
+SG_MUL_VAL_ 2024 NTC_T R21 16-16;
+SG_MUL_VAL_ 2024 CROSS_MPI_TGT_THROTTLE_CTRL R21 18-18;
+SG_MUL_VAL_ 2024 CROSS_MPI_THROTTLE_CTRL_SERVO R21 18-18;
+SG_MUL_VAL_ 2024 CROSS_MPI_CALCULATED_LOAD R21 26-26;
+SG_MUL_VAL_ 2024 CROSS_MPI_ABSOLUTE_LOAD R21 26-26;
+SG_MUL_VAL_ 2024 CROSS_MPI_IDLE_STS R21 29-29;
+SG_MUL_VAL_ 2024 CROSS_MPI_CRANKING_SIG_ST R21 29-29;
+SG_MUL_VAL_ 2024 CROSS_MPI_OFF_COND R21 29-29;
+SG_MUL_VAL_ 2024 CROSS_MPI_NEUTRAL_STS R21 29-29;
+SG_MUL_VAL_ 2024 CROSS_MPI_IGN_SWITCH R21 29-29;
+SG_MUL_VAL_ 2024 CROSS_MPI_NORMAL_BRAKE_CLOSED_ST R21 29-29;
+SG_MUL_VAL_ 2024 CROSS_MPI_BRAKE_SWITCH R21 29-29;
+SG_MUL_VAL_ 2024 CROSS_MPI_ENGINE_CTRL_RELAY R21 30-30;
+SG_MUL_VAL_ 2024 CROSS_MPI_THROTTLE_CTRL_RELAY R21 30-30;
+SG_MUL_VAL_ 2024 CROSS_MPI_FUEL_PUMP_RELAY R21 30-30;
+SG_MUL_VAL_ 2024 CROSS_MPI_A_C_COMPRESSOR_RELAY R21 30-30;
+SG_MUL_VAL_ 2024 SMALL_INJ_LEARN R21 66-66;
+SG_MUL_VAL_ 2024 O_E_P_C_O_O_P_1 R21 67-67;
+SG_MUL_VAL_ 2024 O_E_P_C_O_O_P_2 R21 67-67;
+SG_MUL_VAL_ 2024 O_E_P_C_O_O_P_3 R21 67-67;
+SG_MUL_VAL_ 2024 BAT_T R21 70-70;
+SG_MUL_VAL_ 2024 CROSS_EGR_VALVE_DUTY R21 71-71;
+SG_MUL_VAL_ 2024 CROSS_FUEL_T R21 73-73;
+SG_MUL_VAL_ 2024 CYCLE_CONS R21 74-74;
+SG_MUL_VAL_ 2024 OE_PE_P_C R21 75-75;
+SG_MUL_VAL_ 2024 EP_P_C_O R21 75-75;
+SG_MUL_VAL_ 2024 CROSS_FUEL_RAIL_PRES R21 76-76;
+SG_MUL_VAL_ 2024 CROSS_AC_COMPRESSOR R21 78-78;
+SG_MUL_VAL_ 2024 CROSS_INJECTION_QTY R21 81-81;
+SG_MUL_VAL_ 2024 CROSS_COOLING_FAN_DUTY R21 168-168;
+SG_MUL_VAL_ 2024 CROSS_FUEL_RAIL_PRES_7E0_C2 R21 194-194;
+SG_MUL_VAL_ 2024 CROSS_FUEL_RAIL_VALVE_DUTY R21 194-194;
+SG_MUL_VAL_ 2024 CROSS_INJECTION_QTY_7E0_C2 R21 194-194;
+SG_MUL_VAL_ 2024 CROSS_FUEL_T_7E0_C2 R21 194-194;
+SG_MUL_VAL_ 2024 CROSS_EGR_VALVE_DUTY_7E0_C3 R21 195-195;
+SG_MUL_VAL_ 2024 CROSS_BP_7E0_C4 R21 196-196;
+SG_MUL_VAL_ 2025 R21 S 97-97;
+SG_MUL_VAL_ 2025 CROSS_PRIMARY_PRES_7E1_01 R21 1-1;
+SG_MUL_VAL_ 2025 CROSS_INPUT_VSS R21 2-2;
+SG_MUL_VAL_ 2025 CROSS_OUTPUT_VSS R21 2-2;
+SG_MUL_VAL_ 2025 CROSS_ATF_T R21 2-2;
+SG_MUL_VAL_ 2025 CROSS_SLIP_AT_VSS_7E1_02 R21 2-2;
+SG_MUL_VAL_ 2025 CROSS_CVT_PRIMARY_VSS R21 3-3;
+SG_MUL_VAL_ 2025 CROSS_CVT_SECONDARY_VSS R21 3-3;
+SG_MUL_VAL_ 2025 CROSS_AT_SLEEP_REVOLUTION R21 3-3;
+SG_MUL_VAL_ 2025 CROSS_SLIP_AT_VSS R21 3-3;
+SG_MUL_VAL_ 2025 CROSS_CURRENT_GEAR_AT_RATIO R21 3-3;
+SG_MUL_VAL_ 2025 CROSS_AT_REAL_ENGINE_TORQUE R21 3-3;
+SG_MUL_VAL_ 2025 CROSS_AT_INPUT_TORQUE R21 3-3;
+SG_MUL_VAL_ 2025 CROSS_AT_TORQUE_RATIO R21 3-3;
+SG_MUL_VAL_ 2025 CROSS_AT_ATF_T R21 3-3;
+SG_MUL_VAL_ 2025 CROSS_SECONDARY_PRES R21 3-3;
+SG_MUL_VAL_ 2025 CROSS_PRIMARY_PRES R21 3-3;
+SG_MUL_VAL_ 2025 CROSS_CVT_T_RAW R21 3-3;
+SG_MUL_VAL_ 2025 CROSS_AT_CUR_GEAR R21 4-4;
+SG_MUL_VAL_ 2025 CROSS_TARGET_GEAR_AT_RATIO R21 4-4;
+SG_MUL_VAL_ 2025 CROSS_AT_LINE_PRES R21 4-4;
+SG_MUL_VAL_ 2025 CROSS_CVT_LU_SOLENOID_OUTPUT_MA R21 5-5;
+SG_MUL_VAL_ 2025 CROSS_CVT_LU_SOLENOID_MONITOR_MA R21 5-5;
+SG_MUL_VAL_ 2025 CROSS_CVT_LU_SEL_CHANGEOVER_SOL R21 5-5;
+SG_MUL_VAL_ 2025 CROSS_CVT_LU_SEL_CHANGEOVER_661e R21 5-5;
+SG_MUL_VAL_ 2025 CROSS_CVT_SELECTOR_DS R21 6-6;
+SG_MUL_VAL_ 2025 CROSS_CVT_SELECTOR_DS_7E1_06 R21 6-6;
+SG_MUL_VAL_ 2025 CROSS_CVT_GEAR_AT_NUMBER R21 6-6;
+SG_MUL_VAL_ 2025 CROSS_CVT_SELECTOR_D R21 7-7;
+SG_MUL_VAL_ 2025 CROSS_CVT_SELECTOR_N R21 7-7;
+SG_MUL_VAL_ 2025 CROSS_CVT_SELECTOR_R R21 7-7;
+SG_MUL_VAL_ 2025 CROSS_CVT_SELECTOR_P R21 7-7;
+SG_MUL_VAL_ 2025 CROSS_CVT_BRAKE R21 7-7;
+SG_MUL_VAL_ 2025 CROSS_CVT_SELECTOR_L R21 7-7;
+SG_MUL_VAL_ 2025 CROSS_CVT_ACCELERATOR R21 7-7;
+SG_MUL_VAL_ 2025 CROSS_CVT_ASC_ACTUATOR_SIG R21 7-7;
+SG_MUL_VAL_ 2025 CROSS_CVT_TCL_ACTUATOR_SIG R21 7-7;
+SG_MUL_VAL_ 2025 CROSS_CVT_ABS_ACTUATOR_SIG R21 7-7;
+SG_MUL_VAL_ 2025 CROSS_CVT_TOTAL_TIME R21 16-16;
+SG_MUL_VAL_ 2025 CROSS_CVT_OUT3_OIL_DEGRADATION R21 16-16;
+SG_MUL_VAL_ 2025 CROSS_CVT_OIL_DEGRADATION R21 16-16;
+SG_MUL_VAL_ 2025 CROSS_T_M_T R21 51-51;
+SG_MUL_VAL_ 2025 CROSS_CLUTCH_1_T R21 165-165;
+SG_MUL_VAL_ 2025 CROSS_CLUTCH_2_T R21 165-165;
+SG_MUL_VAL_ 2025 CROSS_CLUTCH_1_SLIP_AT_VSS R21 166-166;
+SG_MUL_VAL_ 2564485397 R S 98-98;
+SG_MUL_VAL_ 2564485397 CROSS_ECM_EGR_T_V R 4357-4357;
+SG_MUL_VAL_ 2564485397 CROSS_ECM_FUEL_T R 4369-4369;
+SG_MUL_VAL_ 2564485397 CROSS_ECM_FLI_V R 4372-4372;
+SG_MUL_VAL_ 2564485397 CROSS_ECM_EVAP_PRES_V R 4373-4373;
+SG_MUL_VAL_ 2564485397 CROSS_ECM_EOT R 4383-4383;
+SG_MUL_VAL_ 2564485397 CROSS_ECM_INJ_TIMING R 4615-4615;
+SG_MUL_VAL_ 2564485397 CROSS_ECM_FUEL_PRES_V R 4620-4620;
+SG_MUL_VAL_ 2564485397 CROSS_ECM_APP1_V R 4621-4621;
+SG_MUL_VAL_ 2564485397 CROSS_ECM_APP2_V R 4622-4622;
+SG_MUL_VAL_ 2564485397 CROSS_ECM_TPS1_V R 4623-4623;
+SG_MUL_VAL_ 2564485397 CROSS_ECM_TPS2_V R 4624-4624;
+SG_MUL_VAL_ 2564485397 CROSS_ECM_ROLLOVER_V R 4639-4639;
+SG_MUL_VAL_ 2564485400 R S 98-98;
+SG_MUL_VAL_ 2564485400 CROSS_EGR_T_SNS_V R 4357-4357;
+SG_MUL_VAL_ 2564485400 CROSS_FUEL_T_DA18_1111 R 4369-4369;
+SG_MUL_VAL_ 2564485400 CROSS_FLI_INPUT_DA18_1114 R 4372-4372;
+SG_MUL_VAL_ 2564485400 CROSS_EVAP_PRES_SNS_V R 4373-4373;
+SG_MUL_VAL_ 2564485400 CROSS_EOT R 4383-4383;
+SG_MUL_VAL_ 2564485400 CROSS_BASE_INJECTION_TIMING R 4615-4615;
+SG_MUL_VAL_ 2564485400 CROSS_FUEL_PRES_SNS_V R 4620-4620;
+SG_MUL_VAL_ 2564485400 CROSS_ACCELERATOR_PEDAL_POSITION R 4621-4621;
+SG_MUL_VAL_ 2564485400 CROSS_ACCELERATOR_PEDAL_POS_6afc R 4622-4622;
+SG_MUL_VAL_ 2564485400 CROSS_THROTTLE_POSITION_SNS_1_VO R 4623-4623;
+SG_MUL_VAL_ 2564485400 CROSS_THROTTLE_POSITION_SNS_2_VO R 4624-4624;
+SG_MUL_VAL_ 2564485400 CROSS_ROLL_OVER_SNS_V R 4639-4639;
+SG_MUL_VAL_ 2564485400 CROSS_ATF_T_DA18_2170 R 8560-8560;
+SG_MUL_VAL_ 2564485421 R S 98-98;
+SG_MUL_VAL_ 2564485421 CROSS_FL_VSS R 19200-19200;
+SG_MUL_VAL_ 2564485421 CROSS_FR_VSS R 19201-19201;
+SG_MUL_VAL_ 2564485421 CROSS_RL_VSS R 19202-19202;
+SG_MUL_VAL_ 2564485421 CROSS_RR_VSS R 19203-19203;

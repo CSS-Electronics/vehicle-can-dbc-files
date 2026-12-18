@@ -1,0 +1,246 @@
+# Names for standard OBD2 data read over UDS (vcdb/obd2.py). Reviewed case by case in December 2026: every combination of
+# request, bits, scaling, unit and description was judged twice, independently, against the captured responses.
+# A description that is not listed gets the prefix + its source name and shows up in reports/build-report.md for review.
+
+# Name in the CSS Electronics OBD2 DBC -> descriptions in the sources that mean the same thing
+names:
+  S22F4PID03_FuelSystem1Status:
+    - "Fuel system 1 status"
+    - "Fuel system status B1"
+  S22F4PID03_FuelSystem2Status:
+    - "Fuel system status B2. Bank 2 fuel system status. Has mirrored bank 1 on every sample so far."
+    - "Fuel system status B2. Bank 2 fuel system status. Has mirrored bank 1 on every sample so far. Layout and readings from the Rover Range Rover Velar."
+  S22F4PID04_CalcEngineLoad:
+    - "Calculated load"
+    - "Engine load"
+  S22F4PID05_EngineCoolantTemp:
+    - "Coolant temp"
+    - "Coolant temperature"
+    - "Engine coolant temperature"
+  S22F4PID06_ShortFuelTrimBank1:
+    - "Fuel trim, short term"
+    - "Short term fuel trim B1"
+    - "Short term fuel trim bank 1"
+  S22F4PID07_LongFuelTrimBank1:
+    - "Fuel trim, long term"
+    - "Long term fuel trim B1"
+    - "Long term fuel trim bank 1"
+  S22F4PID08_ShortFuelTrimBank2:
+    - "Short term fuel trim B2"
+  S22F4PID09_LongFuelTrimBank2:
+    - "Long term fuel trim B2. Bank 2. There is no long-term fuel trim metric slot, so this does not surface as a connectable."
+    - "Long term fuel trim B2. Bank 2. There is no long-term fuel trim metric slot, so this does not surface as a connectable. Layout and readings from the Rover Range Rover."
+    - "Long term fuel trim B2. Bank 2. There is no long-term fuel trim metric slot, so this does not surface as a connectable. Layout and readings from the XK."
+  S22F4PID0B_IntakeManiAbsPress:
+    - "Manifold pressure"
+  S22F4PID0C_EngineRPM:
+    - "Engine RPM"
+    - "Engine speed"
+  S22F4PID0D_VehicleSpeed:
+    - "Vehicle speed"
+    - "Vehicle speed sensor"
+    - "Vehicle speed, mirrored read"
+    - "Vehicle speed. Current vehicle speed."
+  S22F4PID0E_TimingAdvance:
+    - "Ignition angle before top dead center"
+    - "Ignition timing advance"
+    - "Timing advance"
+  S22F4PID0F_IntakeAirTemperature:
+    - "Intake air temp"
+    - "Intake temperature, alternate"
+    - "M3 IAT, butterfly"
+  S22F4PID10_MAFAirFlowRate:
+    - "Mass air flow"
+  S22F4PID11_ThrottlePosition:
+    - "Absolute throttle position"
+    - "Intake shutter valve position"
+    - "Throttle absolute position"
+    - "Throttle position"
+  S22F4PID15_OxySensor2_Volt:
+    - "O2 voltage B1S2"
+  S22F4PID1C_OBDStandard:
+    - "Emissions standard raw. SAE J1979 PID 1C, which OBD standard this ECM claims. Supported per the bitmask, never requested. Static."
+    - "Emissions standard raw. SAE J1979 PID 1C, which OBD standard this ECM claims. Supported per the bitmask, never requested. Static. Layout and readings from the Rover Range Rover Velar."
+  S22F4PID1F_TimeSinceEngStart:
+    - "Engine run time"
+    - "Run time since engine start"
+    - "Time since engine start"
+    - "Time since engine start. How long it's been since the engine started."
+  S22F4PID21_DistanceMILOn:
+    - "Distance traveled while MIL was activated"
+    - "Distance with MIL"
+    - "Distance with MIL on"
+  S22F4PID23_FuelRailGaug:
+    - "Fuel rail gauge pressure"
+    - "Fuel rail gauge pressure. SAE J1979 PID 23, ranging 29 to 197 bar, the right shape for this engine's direct injection rail. It is not the same measurement as the proprietary DID 033E: across 157 paired samples the ratio between them drifts from 0.41 to 0.56 rather than holding constant, and in one stretch this PID sat pinned near 197 bar while 033E climbed from 79 to 110 bar. A fixed scaling error would give a fixed ratio, so these are two different quantities - plausibly a commanded rail target against a measured one. Worth sampling hard under load to separate them."
+    - "Fuel rail gauge pressure. SAE J1979 PID 23, ranging 29 to 197 bar, the right shape for this engine's direct injection rail. It is not the same measurement as the proprietary DID 033E: across 157 paired samples the ratio between them drifts from 0.41 to 0.56 rather than holding constant, and in one stretch this PID sat pinned near 197 bar while 033E climbed from 79 to 110 bar. A fixed scaling error would give a fixed ratio, so these are two different quantities - plausibly a commanded rail target against a measured one. Worth sampling hard under load to separate them. Layout and readings from the Rover Range Rover Velar."
+  S22F4PID2C_CmdEGR:
+    - "Exhaust gas recirculation"
+  S22F4PID2E_CmdEvapPurge:
+    - "Commanded evap purge"
+  S22F4PID2F_FuelTankLevel:
+    - "Fuel level"
+    - "Fuel level input"
+    - "Fuel level input %"
+    - "Fuel level, mirrored read"
+  S22F4PID30_WaUpsSinceCodeClear:
+    - "Number of warm-ups since DTCs cleared"
+    - "Number of warm-ups since diagnostic trouble codes cleared"
+    - "Warm-ups since DTC clear"
+    - "Warm-ups since codes cleared. Saturated. The PID is a single byte and has been pinned at 255 for as long as it has been logged, so it says only that codes were cleared more than 255 warm-up cycles ago."
+    - "Warm-ups since codes cleared. Saturated. The PID is a single byte and has been pinned at 255 for as long as it has been logged, so it says only that codes were cleared more than 255 warm-up cycles ago. Layout and readings from the Rover Range Rover Velar."
+  S22F4PID31_DistSinceCodeClear:
+    - "Distance since DTC clear"
+    - "Distance since codes cleared"
+    - "Distance traveled since DTCs cleared"
+    - "Distance traveled since diagnostic trouble codes cleared"
+  S22F4PID32_EvapSysVaporPres:
+    - "Tank pressure"
+  S22F4PID33_AbsBaroPres:
+    - "Barometric pressure"
+  S22F4PID34_OxySensor1_Crnt:
+    - "O2 pump current B1S1. The second word of SAE J1979 PID 34 is sensor current, not voltage; the voltage variants are PIDs 24 to 2B, which this ECM does not support. Read as voltage it sat at a meaningless flat 4.0 across 28,432 samples. Read as current it spans -0.95 to +1.36 mA with a mean of +0.16, which is what a wideband pump cell should do."
+    - "O2 pump current B1S1. The second word of SAE J1979 PID 34 is sensor current, not voltage; the voltage variants are PIDs 24 to 2B, which this ECM does not support. Read as voltage it sat at a meaningless flat 4.0 across 28,432 samples. Read as current it spans -0.95 to +1.36 mA with a mean of +0.16, which is what a wideband pump cell should do. Layout and readings from the Rover Range Rover Velar."
+  S22F4PID38_OxySensor5_Crnt:
+    - "O2 pump current B2S1. Bank 2 counterpart. See O2 Pump Current B1S1 - PID 38 reports current, not voltage."
+    - "O2 pump current B2S1. Bank 2 counterpart. See O2 Pump Current B1S1 - PID 38 reports current, not voltage. Layout and readings from the Rover Range Rover."
+    - "O2 pump current B2S1. Bank 2 counterpart. See O2 Pump Current B1S1 - PID 38 reports current, not voltage. Layout and readings from the XK."
+  S22F4PID3C_CatTempBank1Sens1:
+    - "Catalyst temp B1S1"
+    - "Catalyst temperature"
+  S22F4PID3D_CatTempBank2Sens1:
+    - "Catalyst temp B2S1"
+  S22F4PID42_ControlModuleVolt:
+    - "Battery voltage"
+    - "Control module supply voltage"
+    - "Control module voltage"
+    - "Terminal 30 voltage"
+  S22F4PID43_AbsLoadValue:
+    - "Absolute load"
+    - "Engine load, actual"
+    - "Load"
+  S22F4PID45_RelThrottlePos:
+    - "Relative throttle position"
+  S22F4PID46_AmbientAirTemp:
+    - "Ambient air temp"
+    - "Ambient air temperature"
+  S22F4PID47_AbsThrottlePosB:
+    - "Absolute throttle position B"
+  S22F4PID49_AccelPedalPosD:
+    - "Accelerator pedal d"
+    - "Accelerator pedal position"
+    - "Accelerator pedal position 1"
+    - "Accelerator pedal position D"
+    - "Accelerator position 1"
+  S22F4PID4A_AccelPedalPosE:
+    - "Accelerator pedal e"
+    - "Accelerator pedal position 2"
+    - "Accelerator pedal position E"
+    - "Accelerator position 2"
+    - "M3 APP, CAN"
+  S22F4PID4C_CmdThrottleAct:
+    - "Commanded throttle"
+  S22F4PID51_FuelType:
+    - "Fuel type raw. SAE J1979 PID 51. Supported per the ECM bitmask, never requested. Static, one sample settles it."
+    - "Fuel type raw. SAE J1979 PID 51. Supported per the ECM bitmask, never requested. Static, one sample settles it. Layout and readings from the Rover Range Rover Velar."
+  S22F4PID56_LongSecOxyTrimBank1:
+    - "Long term secondary O2 trim B1"
+  S22F4PID58_LongSecOxyTrimBank2:
+    - "Long term secondary O2 trim B2. SAE J1979 PID 58, the bank 2 counterpart to PID 56. Previously carried as an undecoded raw byte and briefly deleted on the mistaken reading that its single logged reply was a negative response; 62F458 7F is a positive reply meaning -0.78%."
+    - "Long term secondary O2 trim B2. SAE J1979 PID 58, the bank 2 counterpart to PID 56. Previously carried as an undecoded raw byte and briefly deleted on the mistaken reading that its single logged reply was a negative response; 62F458 7F is a positive reply meaning -0.78%. Layout and readings from the Rover Range Rover."
+    - "Long term secondary O2 trim B2. SAE J1979 PID 58, the bank 2 counterpart to PID 56. Previously carried as an undecoded raw byte and briefly deleted on the mistaken reading that its single logged reply was a negative response; 62F458 7F is a positive reply meaning -0.78%. Layout and readings from the XK."
+  S22F4PID5C_EngineOilTemp:
+    - "Engine oil temperature"
+    - "Engine oil temperature, alternate"
+  S22F4PID5E_EngineFuelRate:
+    - "Engine fuel rate"
+  S22F4PID62_ActualEngTorqPct:
+    - "Actual engine percent torque"
+  S22F4PID63_EngRefTorq:
+    - "Engine reference torque"
+  S22F4PID66_MAFSensorA:
+    - "Mass air flow A. One of two intake tract sensors. Across 1,474 samples A and B sum to 0.88 of the single MAF PID by least squares, but the scatter between individual pairs is large enough that the split between the two is not trustworthy at this polling rate. Use the single MAF PID for anything quantitative."
+    - "Mass air flow a. One of two intake tract sensors. Across 1,474 samples A and B sum to 0.88 of the single MAF PID by least squares, but the scatter between individual pairs is large enough that the split between the two is not trustworthy at this polling rate. Use the single MAF PID for anything quantitative. Layout and readings from the Rover Range Rover Velar."
+  S22F4PID66_MAFSensorB:
+    - "Mass air flow B. One of two intake tract sensors. See Mass Air Flow A."
+    - "Mass air flow b. One of two intake tract sensors. See Mass Air Flow A. Layout and readings from the Rover Range Rover Velar."
+  S22F4PID68_IntakeAirTempB1S1:
+    - "Intake air temp sensor 1. Pre-supercharger inlet air, measured 9.2 C above ambient over 135 samples."
+    - "Intake air temp sensor 1. Pre-supercharger inlet air, measured 9.2 C above ambient over 135 samples. Layout and readings from the Rover Range Rover Velar."
+  S22F4PID68_IntakeAirTempB1S2:
+    - "Intake air temp sensor 2. Post-supercharger charge air. Tracks the proprietary charge air temperature DID to within 2.7 C on average, so it is close to redundant with it."
+    - "Intake air temp sensor 2. Post-supercharger charge air. Tracks the proprietary charge air temperature DID to within 2.7 C on average, so it is close to redundant with it. Layout and readings from the Rover Range Rover Velar."
+  S22F4PIDA6_Odometer:
+    - "Vehicle odometer"
+
+# Left out on purpose, although bits, scaling and unit match:
+# - 22 F449 "Absolute pedal position, drive" (7B0, climate ECU): runs from 00 to FF in the captures. The pedal sensor of
+#   PID 49 starts at about 26 (15 %), as on 7E8, 7E9 and 7EE.
+# - 22 F467 "Charge cooler coolant temp": not the engine coolant.
+
+# Response IDs where a name is only used for the listed cars. Gearbox ECUs (7E9) send the speed on F40D as 1 byte or as
+# 2 bytes in another format: only cars with a captured 1-byte response are listed.
+only_for:
+  - name: S22F4PID0D_VehicleSpeed
+    rx_id: "7E9"
+    cars: [audi-a5, audi-a7, audi-q5, audi-q7, audi-q8, audi-rs-6, audi-s4, audi-s5, audi-s8, porsche-911, porsche-macan,
+           porsche-panamera, volkswagen-atlas, volkswagen-nivus, volkswagen-polo]
+
+# Electric cars (or cars that also exist as electric): only names that make sense without a combustion engine
+electric_cars: [audi-e-tron, audi-e-tron-gt, audi-q4-e-tron, audi-q6-e-tron, audi-q8-e-tron, audi-rs-e-tron, cupra-born,
+                cupra-tavascan, ford-f-150-lightning, ford-focus-electric, ford-mustang-mach-e, mazda-mx-30, nissan-ariya,
+                polestar-2, porsche-macan, porsche-taycan, seat-mii-electric, skoda-citigo-e-iv, skoda-enyaq,
+                volkswagen-e-golf, volkswagen-e-up, volkswagen-id-buzz, volkswagen-id3, volkswagen-id4, volkswagen-id5,
+                volvo-xc40-recharge]
+electric_names: [S22F4PID0D_VehicleSpeed, S22F4PID21_DistanceMILOn, S22F4PID31_DistSinceCodeClear, S22F4PID33_AbsBaroPres,
+                 S22F4PID42_ControlModuleVolt, S22F4PID46_AmbientAirTemp, S22F4PID49_AccelPedalPosD,
+                 S22F4PID4A_AccelPedalPosE, S22F4PIDA6_Odometer]
+
+# The manufacturer uses the DID for something else: a normal car-specific signal, without prefix or OBD2 mark
+not_obd2:
+  - did: F405
+    descriptions: ["Water temperature"]
+    why: "not the engine ECU (7EB, heater)"
+  - did: F40D
+    descriptions: ["Speedometer speed", "Speed meter"]
+    why: "instrument cluster, 16 bit"
+  - did: F41B
+    descriptions: ["Distance to detected pedestrian"]
+    why: "driver assistance ECU; PID 1B is an oxygen sensor"
+  - did: F467
+    descriptions: ["Coolant temperature", "Engine coolant temperature"]
+    why: "climate ECU, 1 byte; PID 67 has 3 bytes"
+
+# Captured responses show that the source decodes these wrongly: left out, and listed in reports/build-report.md.
+# Optional limits: rx_id, cars
+wrong:
+  - did: F432
+    descriptions: ["Fuel tank pressure", "Evaporation system pressure"]
+    why: "read as unsigned, but PID 32 is signed: a slight vacuum shows as a large positive pressure"
+  - did: F404
+    descriptions: ["HV battery charge, normalized"]
+    cars: [volkswagen-e-golf]
+    why: "always FF (100 %) while the battery was at 56 to 82 %"
+  - did: F40D
+    descriptions: ["Vehicle speed"]
+    rx_id: "7E9"
+    cars: [audi-a3, cupra-formentor, cupra-leon, seat-ateca, seat-leon, volkswagen-arteon, volkswagen-jetta, volkswagen-t-roc]
+    why: "gearbox ECU sends 2 bytes (low byte first, 0.01 km/h); the source reads only the low byte"
+  - did: F42C
+    descriptions: ["Exhaust gas recirculation"]
+    why: "raw values up to B5 (181) read as percent; PID 2C is 100/255 per bit"
+  - did: F42C
+    descriptions: ["High press EGR closing v2", "High pressure exhaust gas recirculation closing, variant 2"]
+    why: "signed and 1 % per bit: D8 gives -40 %; PID 2C is 100/255 per bit"
+  - did: F469
+    descriptions: ["High press EGR closing v1", "High pressure exhaust gas recirculation closing, variant 1"]
+    why: "signed and 1 % per bit: FF gives -1 %; PID 69 is 100/255 per bit"
+  - did: F46B
+    descriptions: ["Exhaust gas recirculation temperature"]
+    why: "first byte is the list of supported sensors (40, 30), not part of the temperature"
+  - did: F478
+    descriptions: ["Exhaust gas temperature, bank 1"]
+    why: "first byte is the list of supported sensors (01, 03, 07, 0F), not part of the temperature"
+  - did: F48B
+    descriptions: ["Diesel particulate filter regeneration status"]
+    why: "first bytes are support and status bits (73 02), not one number"

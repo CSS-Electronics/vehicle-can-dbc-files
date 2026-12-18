@@ -1,0 +1,11 @@
+{
+"key":"volkswagen-crafter",
+"make":"Volkswagen",
+"model":"Crafter",
+"years":[2017,2018,2019,2020,2021,2022,2023,2024],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2024":["0101","0104","0105","010B","010C","010D","010F","0110","0111","0113","011C","011F","0121","0123","0124","012C","012D","012F","0130","0131","0133","0141","0142","0145","0146","0149","014A","014C","014F","0151","015C","015D","015E","0161","0162","0163","0165"]},"request_ids_by_year":{"2024":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/volkswagen-crafter/volkswagen-crafter-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/volkswagen-crafter/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":4,"requests":604,"signals":598,"signals_obd2":15,"signals_verified":17,"sources":["obdb"],"validation":"PASS"},
+"can":[{"source":"opendbc","name":"vw_mqb","bus":"pt","platforms":["VOLKSWAGEN_CRAFTER_MK2"],"years":[2017,2018,2019,2020,2021,2022,2023,2024],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/vw_mqb.dbc","excluded":false,"modified":true,"fixes":["17 comments removed: Refers to a message or signal that is not in the file"],"messages":113,"signals":1348}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Volkswagen-Crafter","commit":"0ee7a0300b3bf6d61ad3e2f654ec26f7ace765ce","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

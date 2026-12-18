@@ -1,0 +1,11 @@
+{
+"key":"mazda-bt50",
+"make":"Mazda",
+"model":"BT50",
+"years":[2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2025":["0101","0102","0104","0105","010B","010C","010D","010F","0110","0111","011C","011F","0121","0123","012C","012D","0130","0131","0133","0141","0142","0145","0146","0149","014A","014C","014D","014E","0151","015A"]},"request_ids_by_year":{"2025":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mazda-bt50/mazda-bt50-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/mazda-bt50/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":3,"requests":19,"signals":19,"signals_obd2":0,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Mazda-BT50","commit":"c4d30fddd34a1a262c7967d0c8187684a78fec7a","license":"CC-BY-SA-4.0"}]
+}

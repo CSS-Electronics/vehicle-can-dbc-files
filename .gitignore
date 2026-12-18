@@ -1,0 +1,13 @@
+vendor/
+__pycache__/
+*.pyc
+.venv/
+reports/tmp/
+.cache/
+reports/tmp-*
+# changes on every build; build-report.md has the summary
+reports/build-log.json
+# crosscheck reports compare against internal CSS data (EV data pack); keep them local
+reports/crosscheck*
+# internal notes for the next agent
+HANDOVER.md

@@ -1,0 +1,258 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1992 ECU_7C8: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ FLI_VOL m41 : 23|8@0+ (0.5,0) [0|127.5] "L" Vector__XXX
+
+BO_ 2024 UDS_ECU_7E8: 31 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EOT m1 : 247|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CC_SPD m33 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ PREV_TRIP_DST m81 : 63|16@0+ (0.01,0) [0|655.35] "km" Vector__XXX
+ SG_ VVTOT m81 : 79|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ EOT_7E0 m81 : 95|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ ECT_7E0 m5 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ FLI m47 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ TRIP_CNT m4126 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ FUEL_INJ_1_WIDTH m4259 : 31|8@0+ (0.256,0) [0|65.28] "ms" Vector__XXX
+ SG_ PRIMARY_BOOST_CTRL_7E0 m4268 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ TUMBLE_GEN_VLV_POS m4271 : 31|8@0+ (0.02,0) [0|5.1] "V" Vector__XXX
+ SG_ TUMBLE_GEN_VLV_POS_SENS m4272 : 31|8@0+ (0.02,0) [0|5.1] "V" Vector__XXX
+ SG_ ODO m4325 : 31|16@0+ (2,0) [0|131070] "km" Vector__XXX
+ SG_ EOT_V2 m4327 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ EXH_VVT_RETARD_ANG m4332 : 31|8@0+ (1,-50) [-50|205] "deg" Vector__XXX
+ SG_ EXH_VVT_RETARD_ANG_LEFT m4333 : 31|8@0+ (1,-50) [-50|205] "deg" Vector__XXX
+ SG_ CUM_ASH_RAT_7E0 m4425 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ ESTIMATED_DIST_OIL_CHANGE m4437 : 31|8@0+ (100,0) [0|25500] "km" Vector__XXX
+ SG_ INT_VVT_CLEANING m4542 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ EXH_VVT_CLEANING m4543 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CLUTCH_PRESSED m4655 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ BRAKE_PRESSED m4659 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ THROTTLE_MOTOR_V m4725 : 31|8@0+ (0.08,0) [0|20.4] "V" Vector__XXX
+ SG_ SUB_THROTTLE_SENS m4726 : 31|8@0+ (0.02,0) [0|5.1] "V" Vector__XXX
+ SG_ MAIN_THROTTLE_SENS m4727 : 31|8@0+ (0.02,0) [0|5.1] "V" Vector__XXX
+ SG_ SUB_ACCEL_SENS m4728 : 31|8@0+ (0.02,0) [0|5.1] "V" Vector__XXX
+ SG_ MAIN_ACCEL_SENS m4729 : 31|8@0+ (0.02,0) [0|5.1] "V" Vector__XXX
+ SG_ IDLE_MAF m4745 : 31|16@0+ (0.01,0) [0|655.35] "g/s" Vector__XXX
+ SG_ IDLE_MAF_FEEDBACK m4746 : 31|16@0+ (0.01,-300) [-300|355.35] "g/s" Vector__XXX
+ SG_ IDLE_SPD_CTRL m4747 : 31|16@0+ (0.01,-300) [-300|355.35] "g/s" Vector__XXX
+ SG_ IDLE_AC_LOAD_CORR m4748 : 31|8@0+ (0.01,0) [0|2.55] "g/s" Vector__XXX
+ SG_ ELEC_LOAD_FEEDBACK m4749 : 31|8@0+ (0.01,0) [0|2.55] "g/s" Vector__XXX
+ SG_ IDLE_DIRTY_THROTTLE m4750 : 31|16@0+ (0.01,-300) [-300|355.35] "g/s" Vector__XXX
+ SG_ INT_VVT_ADVANCE_TGT m4751 : 31|8@0+ (1,-50) [-50|205] "deg" Vector__XXX
+ SG_ INT_VVT_ADVANCE_TGT_ANG m4752 : 31|8@0+ (1,-50) [-50|205] "deg" Vector__XXX
+ SG_ EXH_VVT_RETARD_TGT m4753 : 31|8@0+ (1,-50) [-50|205] "deg" Vector__XXX
+ SG_ EXH_VVT_RETARD_TGT_ANG m4754 : 31|8@0+ (1,-50) [-50|205] "deg" Vector__XXX
+ SG_ PURGE_DENSITY_LEARN m4757 : 31|8@0+ (0.781176470588,-100) [-100|99.2] "%" Vector__XXX
+ SG_ TRANS_TURBINE_SPD m4760 : 31|16@0+ (1,0) [0|65535] "rpm" Vector__XXX
+ SG_ TRANS_LOCK_UP m4761 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ AMBIENT_T_SENS_SIG m4814 : 31|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ AMBIENT_T_CTRL m4817 : 31|8@0+ (0.5,-40) [-40|87.5] "degC" Vector__XXX
+ SG_ SPLIT_RAT_FUEL_INJ_1 m4946 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ SPLIT_RAT_FUEL_INJ_2 m4947 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ SPLIT_RAT_FUEL_INJ_3 m4948 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ SPLIT_RAT_FUEL_INJ_4 m4949 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ DIRECT_FUEL_INJ_TIME_1 m4951 : 31|16@0+ (0.004,0) [0|262.14] "ms" Vector__XXX
+ SG_ DIRECT_FUEL_INJ_TIME_2 m4952 : 31|16@0+ (0.004,0) [0|262.14] "ms" Vector__XXX
+ SG_ DIRECT_FUEL_INJ_TIME_3 m4953 : 31|16@0+ (0.004,0) [0|262.14] "ms" Vector__XXX
+ SG_ DIRECT_FUEL_INJ_TIME_4 m4954 : 31|16@0+ (0.004,0) [0|262.14] "ms" Vector__XXX
+
+BO_ 2025 UDS_ECU_7E9: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CVT_LOCKUP_DUTY m4165 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ AWD_TRANSFER_DUTY m4197 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ CVT_TURBINE_RPM m4199 : 31|8@0+ (32,0) [0|8160] "rpm" Vector__XXX
+ SG_ TURBINE_REVOLUTION m4555 : 31|16@0+ (32,0) [0|2097120] "rpm" Vector__XXX
+
+
+CM_ "UDS DBC for Subaru Tribeca. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Subaru-Tribeca (CC BY-SA 4.0).";
+CM_ BO_ 1992 "UDS responses from ECU (request ID 7C0). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1992 FLI_VOL "Fuel level, volume. Request 7C0 21 29, unverified in source.";
+CM_ BO_ 2024 "UDS responses from ECU (request ID 7E0). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2024 EOT "Engine oil temperature. Request 7E0 21 01, unverified in source.";
+CM_ SG_ 2024 CC_SPD "Cruise control speed. Request 7E0 21 21, unverified in source.";
+CM_ SG_ 2024 PREV_TRIP_DST "Previous trip distance. Request 7E0 21 51, unverified in source.";
+CM_ SG_ 2024 VVTOT "Variable valve timing oil temperature. Request 7E0 21 51, unverified in source.";
+CM_ SG_ 2024 EOT_7E0 "Engine oil temperature. Request 7E0 21 51, unverified in source.";
+CM_ SG_ 2024 ECT_7E0 "Coolant temperature. Request 7E0 22 0005, unverified in source.";
+CM_ SG_ 2024 FLI "Fuel level. Request 7E0 22 002F, unverified in source.";
+CM_ SG_ 2024 TRIP_CNT "Trip counter. Request 7E0 22 101E, unverified in source.";
+CM_ SG_ 2024 FUEL_INJ_1_WIDTH "Fuel injection 1 pulse width. Request 7E0 22 10A3, unverified in source.";
+CM_ SG_ 2024 PRIMARY_BOOST_CTRL_7E0 "Primary boost control. Request 7E0 22 10AC, unverified in source.";
+CM_ SG_ 2024 TUMBLE_GEN_VLV_POS "Tumble generator valve position sensor right. Request 7E0 22 10AF, unverified in source.";
+CM_ SG_ 2024 TUMBLE_GEN_VLV_POS_SENS "Tumble generator valve position sensor left. Request 7E0 22 10B0, unverified in source.";
+CM_ SG_ 2024 ODO "Odometer. Request 7E0 22 10E5, unverified in source.";
+CM_ SG_ 2024 EOT_V2 "Engine oil temperature. Request 7E0 22 10E7, unverified in source.";
+CM_ SG_ 2024 EXH_VVT_RETARD_ANG "Exhaust VVT retard angle right. Request 7E0 22 10EC, unverified in source.";
+CM_ SG_ 2024 EXH_VVT_RETARD_ANG_LEFT "Exhaust VVT retard angle left. Request 7E0 22 10ED, unverified in source.";
+CM_ SG_ 2024 CUM_ASH_RAT_7E0 "Cumulative ash ratio. Request 7E0 22 1149, unverified in source.";
+CM_ SG_ 2024 ESTIMATED_DIST_OIL_CHANGE "Estimated distance to oil change. Request 7E0 22 1155, unverified in source.";
+CM_ SG_ 2024 INT_VVT_CLEANING "Intake VVT cleaning self-recovery counter. Request 7E0 22 11BE, unverified in source.";
+CM_ SG_ 2024 EXH_VVT_CLEANING "Exhaust VVT cleaning self-recovery counter. Request 7E0 22 11BF, unverified in source.";
+CM_ SG_ 2024 CLUTCH_PRESSED "Clutch pedal position. Request 7E0 22 122F, unverified in source.";
+CM_ SG_ 2024 BRAKE_PRESSED "Brake pedal position. Request 7E0 22 1233, unverified in source.";
+CM_ SG_ 2024 THROTTLE_MOTOR_V "Throttle motor voltage. Request 7E0 22 1275, unverified in source.";
+CM_ SG_ 2024 SUB_THROTTLE_SENS "Sub throttle sensor. Request 7E0 22 1276, unverified in source.";
+CM_ SG_ 2024 MAIN_THROTTLE_SENS "Main throttle sensor. Request 7E0 22 1277, unverified in source.";
+CM_ SG_ 2024 SUB_ACCEL_SENS "Sub accelerator sensor. Request 7E0 22 1278, unverified in source.";
+CM_ SG_ 2024 MAIN_ACCEL_SENS "Main accelerator sensor. Request 7E0 22 1279, unverified in source.";
+CM_ SG_ 2024 IDLE_MAF "Idle mass air flow. Request 7E0 22 1289, unverified in source.";
+CM_ SG_ 2024 IDLE_MAF_FEEDBACK "Idle mass air flow feedback correction. Request 7E0 22 128A, unverified in source.";
+CM_ SG_ 2024 IDLE_SPD_CTRL "Idle speed control learning value. Request 7E0 22 128B, unverified in source.";
+CM_ SG_ 2024 IDLE_AC_LOAD_CORR "Idle A/C load correction. Request 7E0 22 128C, unverified in source.";
+CM_ SG_ 2024 ELEC_LOAD_FEEDBACK "Electric load feedback value. Request 7E0 22 128D, unverified in source.";
+CM_ SG_ 2024 IDLE_DIRTY_THROTTLE "Idle dirty throttle correction. Request 7E0 22 128E, unverified in source.";
+CM_ SG_ 2024 INT_VVT_ADVANCE_TGT "Intake VVT advance, target angle right. Request 7E0 22 128F, unverified in source.";
+CM_ SG_ 2024 INT_VVT_ADVANCE_TGT_ANG "Intake VVT advance, target angle left. Request 7E0 22 1290, unverified in source.";
+CM_ SG_ 2024 EXH_VVT_RETARD_TGT "Exhaust VVT retard, target angle right. Request 7E0 22 1291, unverified in source.";
+CM_ SG_ 2024 EXH_VVT_RETARD_TGT_ANG "Exhaust VVT retard, target angle left. Request 7E0 22 1292, unverified in source.";
+CM_ SG_ 2024 PURGE_DENSITY_LEARN "Purge density learn value. Request 7E0 22 1295, unverified in source.";
+CM_ SG_ 2024 TRANS_TURBINE_SPD "Transmission turbine speed. Request 7E0 22 1298, unverified in source.";
+CM_ SG_ 2024 TRANS_LOCK_UP "Transmission lock-up. Request 7E0 22 1299, unverified in source.";
+CM_ SG_ 2024 AMBIENT_T_SENS_SIG "Ambient temperature for sensor signal. Request 7E0 22 12CE, unverified in source.";
+CM_ SG_ 2024 AMBIENT_T_CTRL "Ambient temperature for control. Request 7E0 22 12D1, unverified in source.";
+CM_ SG_ 2024 SPLIT_RAT_FUEL_INJ_1 "Split ratio of fuel injection 1. Request 7E0 22 1352, unverified in source.";
+CM_ SG_ 2024 SPLIT_RAT_FUEL_INJ_2 "Split ratio of fuel injection 2. Request 7E0 22 1353, unverified in source.";
+CM_ SG_ 2024 SPLIT_RAT_FUEL_INJ_3 "Split ratio of fuel injection 3. Request 7E0 22 1354, unverified in source.";
+CM_ SG_ 2024 SPLIT_RAT_FUEL_INJ_4 "Split ratio of fuel injection 4. Request 7E0 22 1355, unverified in source.";
+CM_ SG_ 2024 DIRECT_FUEL_INJ_TIME_1 "Direct fuel injection time 1. Request 7E0 22 1357, unverified in source.";
+CM_ SG_ 2024 DIRECT_FUEL_INJ_TIME_2 "Direct fuel injection time 2. Request 7E0 22 1358, unverified in source.";
+CM_ SG_ 2024 DIRECT_FUEL_INJ_TIME_3 "Direct fuel injection time 3. Request 7E0 22 1359, unverified in source.";
+CM_ SG_ 2024 DIRECT_FUEL_INJ_TIME_4 "Direct fuel injection time 4. Request 7E0 22 135A, unverified in source.";
+CM_ BO_ 2025 "UDS responses from ECU (request ID 7E1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2025 CVT_LOCKUP_DUTY "Torque converter lock-up duty. Request 7E1 22 1045, unverified in source.";
+CM_ SG_ 2025 AWD_TRANSFER_DUTY "All-wheel-drive transfer clutch duty. Request 7E1 22 1065, unverified in source.";
+CM_ SG_ 2025 CVT_TURBINE_RPM "Turbine speed. Request 7E1 22 1067, unverified in source.";
+CM_ SG_ 2025 TURBINE_REVOLUTION "Turbine revolution speed. Request 7E1 22 11CB, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Subaru-Tribeca";
+BA_ "SignalIgnore" SG_ 1992 R21 1;
+BA_ "SignalIgnore" SG_ 1992 S 1;
+BA_ "VFrameFormat" BO_ 1992 0;
+BA_ "TransportProtocolType" BO_ 1992 "ISOTP";
+BA_ "SignalIgnore" SG_ 2024 R 1;
+BA_ "SignalIgnore" SG_ 2024 R21 1;
+BA_ "SignalIgnore" SG_ 2024 S 1;
+BA_ "VFrameFormat" BO_ 2024 0;
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+BA_ "SignalIgnore" SG_ 2025 R 1;
+BA_ "SignalIgnore" SG_ 2025 S 1;
+BA_ "VFrameFormat" BO_ 2025 0;
+BA_ "TransportProtocolType" BO_ 2025 "ISOTP";
+SG_MUL_VAL_ 1992 R21 S 97-97;
+SG_MUL_VAL_ 1992 FLI_VOL R21 41-41;
+SG_MUL_VAL_ 2024 R S 98-98;
+SG_MUL_VAL_ 2024 R21 S 97-97;
+SG_MUL_VAL_ 2024 EOT R21 1-1;
+SG_MUL_VAL_ 2024 CC_SPD R21 33-33;
+SG_MUL_VAL_ 2024 PREV_TRIP_DST R21 81-81;
+SG_MUL_VAL_ 2024 VVTOT R21 81-81;
+SG_MUL_VAL_ 2024 EOT_7E0 R21 81-81;
+SG_MUL_VAL_ 2024 ECT_7E0 R 5-5;
+SG_MUL_VAL_ 2024 FLI R 47-47;
+SG_MUL_VAL_ 2024 TRIP_CNT R 4126-4126;
+SG_MUL_VAL_ 2024 FUEL_INJ_1_WIDTH R 4259-4259;
+SG_MUL_VAL_ 2024 PRIMARY_BOOST_CTRL_7E0 R 4268-4268;
+SG_MUL_VAL_ 2024 TUMBLE_GEN_VLV_POS R 4271-4271;
+SG_MUL_VAL_ 2024 TUMBLE_GEN_VLV_POS_SENS R 4272-4272;
+SG_MUL_VAL_ 2024 ODO R 4325-4325;
+SG_MUL_VAL_ 2024 EOT_V2 R 4327-4327;
+SG_MUL_VAL_ 2024 EXH_VVT_RETARD_ANG R 4332-4332;
+SG_MUL_VAL_ 2024 EXH_VVT_RETARD_ANG_LEFT R 4333-4333;
+SG_MUL_VAL_ 2024 CUM_ASH_RAT_7E0 R 4425-4425;
+SG_MUL_VAL_ 2024 ESTIMATED_DIST_OIL_CHANGE R 4437-4437;
+SG_MUL_VAL_ 2024 INT_VVT_CLEANING R 4542-4542;
+SG_MUL_VAL_ 2024 EXH_VVT_CLEANING R 4543-4543;
+SG_MUL_VAL_ 2024 CLUTCH_PRESSED R 4655-4655;
+SG_MUL_VAL_ 2024 BRAKE_PRESSED R 4659-4659;
+SG_MUL_VAL_ 2024 THROTTLE_MOTOR_V R 4725-4725;
+SG_MUL_VAL_ 2024 SUB_THROTTLE_SENS R 4726-4726;
+SG_MUL_VAL_ 2024 MAIN_THROTTLE_SENS R 4727-4727;
+SG_MUL_VAL_ 2024 SUB_ACCEL_SENS R 4728-4728;
+SG_MUL_VAL_ 2024 MAIN_ACCEL_SENS R 4729-4729;
+SG_MUL_VAL_ 2024 IDLE_MAF R 4745-4745;
+SG_MUL_VAL_ 2024 IDLE_MAF_FEEDBACK R 4746-4746;
+SG_MUL_VAL_ 2024 IDLE_SPD_CTRL R 4747-4747;
+SG_MUL_VAL_ 2024 IDLE_AC_LOAD_CORR R 4748-4748;
+SG_MUL_VAL_ 2024 ELEC_LOAD_FEEDBACK R 4749-4749;
+SG_MUL_VAL_ 2024 IDLE_DIRTY_THROTTLE R 4750-4750;
+SG_MUL_VAL_ 2024 INT_VVT_ADVANCE_TGT R 4751-4751;
+SG_MUL_VAL_ 2024 INT_VVT_ADVANCE_TGT_ANG R 4752-4752;
+SG_MUL_VAL_ 2024 EXH_VVT_RETARD_TGT R 4753-4753;
+SG_MUL_VAL_ 2024 EXH_VVT_RETARD_TGT_ANG R 4754-4754;
+SG_MUL_VAL_ 2024 PURGE_DENSITY_LEARN R 4757-4757;
+SG_MUL_VAL_ 2024 TRANS_TURBINE_SPD R 4760-4760;
+SG_MUL_VAL_ 2024 TRANS_LOCK_UP R 4761-4761;
+SG_MUL_VAL_ 2024 AMBIENT_T_SENS_SIG R 4814-4814;
+SG_MUL_VAL_ 2024 AMBIENT_T_CTRL R 4817-4817;
+SG_MUL_VAL_ 2024 SPLIT_RAT_FUEL_INJ_1 R 4946-4946;
+SG_MUL_VAL_ 2024 SPLIT_RAT_FUEL_INJ_2 R 4947-4947;
+SG_MUL_VAL_ 2024 SPLIT_RAT_FUEL_INJ_3 R 4948-4948;
+SG_MUL_VAL_ 2024 SPLIT_RAT_FUEL_INJ_4 R 4949-4949;
+SG_MUL_VAL_ 2024 DIRECT_FUEL_INJ_TIME_1 R 4951-4951;
+SG_MUL_VAL_ 2024 DIRECT_FUEL_INJ_TIME_2 R 4952-4952;
+SG_MUL_VAL_ 2024 DIRECT_FUEL_INJ_TIME_3 R 4953-4953;
+SG_MUL_VAL_ 2024 DIRECT_FUEL_INJ_TIME_4 R 4954-4954;
+SG_MUL_VAL_ 2025 R S 98-98;
+SG_MUL_VAL_ 2025 CVT_LOCKUP_DUTY R 4165-4165;
+SG_MUL_VAL_ 2025 AWD_TRANSFER_DUTY R 4197-4197;
+SG_MUL_VAL_ 2025 CVT_TURBINE_RPM R 4199-4199;
+SG_MUL_VAL_ 2025 TURBINE_REVOLUTION R 4555-4555;

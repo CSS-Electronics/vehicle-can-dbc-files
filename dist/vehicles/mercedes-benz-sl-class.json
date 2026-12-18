@@ -1,0 +1,11 @@
+{
+"key":"mercedes-benz-sl-class",
+"make":"Mercedes-Benz",
+"model":"SL Class",
+"years":[2006,2011],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2011":["0101","0103","0104","0105","0106","0107","0108","0109","010B","010C","010D","010E","010F","0110","0111","0112","0113","0115","011C","011F","0121","012E","012F","0130","0131","0132","0133","013C","013D","0141","0142"]},"request_ids_by_year":{"2011":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mercedes-benz-sl-class/mercedes-benz-sl-class-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/mercedes-benz-sl-class/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":2,"requests":12,"signals":16,"signals_obd2":0,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Mercedes-Benz-SL-Class","commit":"1abdda339fdd7f3facd5a1c0e19c0dfbe2eaf82d","license":"CC-BY-SA-4.0"}]
+}

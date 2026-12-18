@@ -1,0 +1,11 @@
+{
+"key":"bentley-bentayga",
+"make":"Bentley",
+"model":"Bentayga",
+"years":[2023],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2023":["0101","0103","0104","0105","0106","0107","010C","010D","010E","0111","0113","0115","011C","011F","0121","012E","012F","0130","0131","0133","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A"]},"request_ids_by_year":{"2023":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/bentley-bentayga/bentley-bentayga-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/bentley-bentayga/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":9,"requests":451,"signals":481,"signals_obd2":18,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Bentley-Bentayga","commit":"01c5bab1d89869d68a96124ab3fda56e75cf628a","license":"CC-BY-SA-4.0"}]
+}

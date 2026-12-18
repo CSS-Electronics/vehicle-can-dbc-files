@@ -1,0 +1,11 @@
+{
+"key":"bmw-i4",
+"make":"BMW",
+"model":"i4",
+"years":[2023],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/bmw-i4/bmw-i4-uds-extaddr.dbc","years":null,"addressing":"extended"}],"requests_file":"cc-by-sa-4.0/uds/bmw-i4/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":10,"requests":44,"signals":123,"signals_obd2":0,"signals_verified":55,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/BMW-i4","commit":"c868f312a72b0e353f6ba99914cd86c2de0742d6","license":"CC-BY-SA-4.0"}]
+}

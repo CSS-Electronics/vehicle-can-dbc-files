@@ -1,0 +1,234 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1914 ECU_77A: 26 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TRON_12V_BAT_CAP m10758 : 47|8@0+ (1,0) [0|255] "Ah" Vector__XXX
+ SG_ BAT_CURRENT_FILTERED m10760 : 31|24@0+ (0.001,-3000) [-3000|13777.215] "A" Vector__XXX
+ SG_ BAT_COND_DISPLAY m10765 : 31|8@0+ (10,0) [0|2550] "%" Vector__XXX
+ SG_ TRON_GEN_CURRENT m10780 : 31|16@0+ (0.1,9) [9|6562.5] "A" Vector__XXX
+ SG_ BAT_ACID m10781 : 31|8@0+ (10,9) [9|2559] "%" Vector__XXX
+ SG_ TRON_BAT_INTERNAL_RES_RAW m10789 : 31|8@0+ (0.2,0) [0|51] "" Vector__XXX
+ SG_ DCDC_V_LOW m10835 : 31|8@0+ (0.1,0) [0|25.5] "V" Vector__XXX
+ SG_ DCDC_I m10835 : 39|16@0+ (1,-511) [-511|65024] "A" Vector__XXX
+ SG_ DCDC_I_RSV m10835 : 55|16@0+ (1,-511) [-511|65024] "A" Vector__XXX
+ SG_ HVBAT_CAP m10930 : 31|16@0+ (0.05,0) [0|3276.75] "kWh" Vector__XXX
+ SG_ RANGE_RESERVE_EST m10932 : 47|16@0+ (1,0) [0|65535] "km" Vector__XXX
+ SG_ HVBAT_CSMP_AVG_INT m10932 : 103|8@0+ (1,0) [0|255] "A" Vector__XXX
+ SG_ RANGE_EST_CAN m10933 : 63|16@0+ (1,0) [0|65535] "km" Vector__XXX
+ SG_ RANGE m10934 : 31|16@0+ (1,0) [0|65535] "mi" Vector__XXX
+ SG_ AVG_CSMP_CAT0 m10935 : 31|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ AVG_CSMP_CAT1 m10935 : 47|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ AVG_CSMP_CAT2 m10935 : 63|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ AVG_CSMP_CAT3 m10935 : 79|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ AVG_CSMP_CAT4 m10935 : 95|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ AVG_CSMP_CAT5 m10935 : 111|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ AVG_CSMP_CAT6 m10935 : 127|16@0+ (0.1,0) [0|6553.5] "kWh" Vector__XXX
+ SG_ HVBAT_KWH m10936 : 47|16@0+ (0.025,0) [0|1638.375] "kWh" Vector__XXX
+ SG_ AUX_BAT_V m10999 : 31|16@0+ (0.001,4) [4|69.535] "V" Vector__XXX
+ SG_ AUX_BAT_C m10999 : 47|32@0- (0.001,0) [-2147483.648|2147483.647] "A" Vector__XXX
+ SG_ AUX_BAT_SOC m10999 : 87|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ AUX_BAT_T m10999 : 95|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ AUX_BAT_T_S m10999 : 103|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ AUX_BAT_CHRG_TOT m10999 : 127|32@0+ (0.1,0) [0|429496729.5] "Ah" Vector__XXX
+ SG_ AUX_BAT_DSCH_TOT m10999 : 159|32@0+ (0.1,0) [0|429496729.5] "Ah" Vector__XXX
+ SG_ AUX_BAT_AGE_CAP m10999 : 191|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ AUX_BAT_AGE_POW m10999 : 199|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ AUX_BAT_CAP m10999 : 207|8@0+ (1,0) [0|255] "Ah" Vector__XXX
+ SG_ TRON_GEN_V_ACT m20224 : 31|8@0+ (0.1,10.6) [10.6|36.1] "V" Vector__XXX
+ SG_ TRON_STEER_WHL_T m21765 : 31|8@0+ (1,0) [0|255] "degC" Vector__XXX
+
+BO_ 2001 ECU_7D1: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ GPS_SATS_VISIBLE m9265 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ GPS_SATS_TRACKED m9265 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2550005883 ECU_17FE007B: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_T_MAX m7694 : 31|16@0+ (0.00390625,-100) [-100|155.99609375] "degC" Vector__XXX
+ SG_ HVBAT_T_MAX_ID m7694 : 47|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_T_MIN m7695 : 31|16@0+ (0.00390625,-100) [-100|155.99609375] "degC" Vector__XXX
+ SG_ HVBAT_T_MIN_ID m7695 : 47|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_CELL_SOC_MAX m7724 : 31|16@0+ (0.00390625,0) [0|255.99609375] "%" Vector__XXX
+ SG_ HVBAT_CELL_SOC_MAX_ID m7724 : 47|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_CELL_SOC_MIN m7725 : 31|16@0+ (0.00390625,0) [0|255.99609375] "%" Vector__XXX
+ SG_ HVBAT_CELL_SOC_MIN_ID m7725 : 47|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_V m7739 : 31|16@0+ (0.0625,0) [0|4095.9375] "V" Vector__XXX
+ SG_ MINIMUM_DISCHARGE_V m20848 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ MAXIMUM_CHARGE_V m20849 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ S22F4PID0D_VehicleSpeed m62477 : 31|8@0+ (1,0) [0|254] "km/h" Vector__XXX
+
+
+CM_ "UDS DBC for Audi Q6 e-tron. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Audi-Q6-e-tron (CC BY-SA 4.0).";
+CM_ BO_ 1914 "UDS responses from ECU (request ID 710). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1914 TRON_12V_BAT_CAP "12V battery capacity. Request 710 22 2A06, unverified in source.";
+CM_ SG_ 1914 BAT_CURRENT_FILTERED "Battery current filtered. Request 710 22 2A08, unverified in source.";
+CM_ SG_ 1914 BAT_COND_DISPLAY "Battery condition for display. Request 710 22 2A0D, unverified in source.";
+CM_ SG_ 1914 TRON_GEN_CURRENT "Generator current. Request 710 22 2A1C, unverified in source.";
+CM_ SG_ 1914 BAT_ACID "Battery acid stratification. Request 710 22 2A1D, unverified in source.";
+CM_ SG_ 1914 TRON_BAT_INTERNAL_RES_RAW "Battery internal resistance, raw. Request 710 22 2A25, unverified in source.";
+CM_ SG_ 1914 DCDC_V_LOW "DC-DC converter, low voltage. Request 710 22 2A53.";
+CM_ SG_ 1914 DCDC_I "DC-DC converter, current. Request 710 22 2A53.";
+CM_ SG_ 1914 DCDC_I_RSV "DC-DC converter, reserved current. Request 710 22 2A53.";
+CM_ SG_ 1914 HVBAT_CAP "HV battery, max energy. Request 710 22 2AB2.";
+CM_ SG_ 1914 RANGE_RESERVE_EST "Estimated electric power reserve. Request 710 22 2AB4.";
+CM_ SG_ 1914 HVBAT_CSMP_AVG_INT "Average battery consumption. Request 710 22 2AB4.";
+CM_ SG_ 1914 RANGE_EST_CAN "Estimated reserve range. Request 710 22 2AB5.";
+CM_ SG_ 1914 RANGE "Range remaining, displayed. Request 710 22 2AB6.";
+CM_ SG_ 1914 AVG_CSMP_CAT0 "Average consumption, category 0. Request 710 22 2AB7.";
+CM_ SG_ 1914 AVG_CSMP_CAT1 "Average consumption, category 1. Request 710 22 2AB7.";
+CM_ SG_ 1914 AVG_CSMP_CAT2 "Average consumption, category 2. Request 710 22 2AB7.";
+CM_ SG_ 1914 AVG_CSMP_CAT3 "Average consumption, category 3. Request 710 22 2AB7.";
+CM_ SG_ 1914 AVG_CSMP_CAT4 "Average consumption, category 4. Request 710 22 2AB7.";
+CM_ SG_ 1914 AVG_CSMP_CAT5 "Average consumption, category 5. Request 710 22 2AB7.";
+CM_ SG_ 1914 AVG_CSMP_CAT6 "Average consumption, category 6. Request 710 22 2AB7.";
+CM_ SG_ 1914 HVBAT_KWH "HV battery energy. Energy stored in the high voltage battery. Request 710 22 2AB8.";
+CM_ SG_ 1914 AUX_BAT_V "12V battery voltage. Request 710 22 2AF7.";
+CM_ SG_ 1914 AUX_BAT_C "12V battery current. Request 710 22 2AF7.";
+CM_ SG_ 1914 AUX_BAT_SOC "12V battery soc. Request 710 22 2AF7.";
+CM_ SG_ 1914 AUX_BAT_T "Temperature, 12V battery. Request 710 22 2AF7.";
+CM_ SG_ 1914 AUX_BAT_T_S "Temperature, 12V battery sensor. Request 710 22 2AF7.";
+CM_ SG_ 1914 AUX_BAT_CHRG_TOT "12V battery total charge. Request 710 22 2AF7.";
+CM_ SG_ 1914 AUX_BAT_DSCH_TOT "12V battery total discharge. Request 710 22 2AF7.";
+CM_ SG_ 1914 AUX_BAT_AGE_CAP "12V battery aging by capacity. Request 710 22 2AF7.";
+CM_ SG_ 1914 AUX_BAT_AGE_POW "12V battery aging by power. Request 710 22 2AF7.";
+CM_ SG_ 1914 AUX_BAT_CAP "12V battery adapted capacity. Request 710 22 2AF7.";
+CM_ SG_ 1914 TRON_GEN_V_ACT "Generator voltage, actual. Request 710 22 4F00, unverified in source.";
+CM_ SG_ 1914 TRON_STEER_WHL_T "Steering wheel temperature. Request 710 22 5505, unverified in source.";
+CM_ BO_ 2001 "UDS responses from ECU (request ID 767). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 2001 GPS_SATS_VISIBLE "Satellites, visible. Request 767 22 2431.";
+CM_ SG_ 2001 GPS_SATS_TRACKED "Satellites, tracked. Request 767 22 2431.";
+CM_ BO_ 2550005883 "UDS responses from ECU (request ID 17FC007B). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 2550005883 HVBAT_T_MAX "Battery temperature, max. Request 17FC007B 22 1E0E.";
+CM_ SG_ 2550005883 HVBAT_T_MAX_ID "Battery temperature, max sensor ID. Request 17FC007B 22 1E0E.";
+CM_ SG_ 2550005883 HVBAT_T_MIN "Battery temperature, min. Request 17FC007B 22 1E0F.";
+CM_ SG_ 2550005883 HVBAT_T_MIN_ID "Battery temperature, min sensor ID. Request 17FC007B 22 1E0F.";
+CM_ SG_ 2550005883 HVBAT_CELL_SOC_MAX "Battery cell soc, maximum. Request 17FC007B 22 1E2C.";
+CM_ SG_ 2550005883 HVBAT_CELL_SOC_MAX_ID "Battery cell soc max, ID. Request 17FC007B 22 1E2C.";
+CM_ SG_ 2550005883 HVBAT_CELL_SOC_MIN "Battery cell soc, minimum. Request 17FC007B 22 1E2D.";
+CM_ SG_ 2550005883 HVBAT_CELL_SOC_MIN_ID "Battery cell soc min, ID. Request 17FC007B 22 1E2D.";
+CM_ SG_ 2550005883 HVBAT_V "HV battery voltage. Request 17FC007B 22 1E3B.";
+CM_ SG_ 2550005883 MINIMUM_DISCHARGE_V "Discharge voltage, min. Request 17FC007B 22 5170.";
+CM_ SG_ 2550005883 MAXIMUM_CHARGE_V "Charge voltage, max. Request 17FC007B 22 5171.";
+CM_ SG_ 2550005883 S22F4PID0D_VehicleSpeed "Vehicle speed. Standard OBD2 PID 0D over UDS, source name VSS. Request 17FC007B 22 F40D.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Audi-Q6-e-tron";
+BA_ "SignalIgnore" SG_ 1914 R 1;
+BA_ "SignalIgnore" SG_ 1914 S 1;
+BA_ "VFrameFormat" BO_ 1914 0;
+BA_ "TransportProtocolType" BO_ 1914 "ISOTP";
+BA_ "SignalIgnore" SG_ 2001 R 1;
+BA_ "SignalIgnore" SG_ 2001 S 1;
+BA_ "VFrameFormat" BO_ 2001 0;
+BA_ "TransportProtocolType" BO_ 2001 "ISOTP";
+BA_ "SignalIgnore" SG_ 2550005883 R 1;
+BA_ "SignalIgnore" SG_ 2550005883 S 1;
+BA_ "VFrameFormat" BO_ 2550005883 1;
+BA_ "TransportProtocolType" BO_ 2550005883 "ISOTP";
+SG_MUL_VAL_ 1914 R S 98-98;
+SG_MUL_VAL_ 1914 TRON_12V_BAT_CAP R 10758-10758;
+SG_MUL_VAL_ 1914 BAT_CURRENT_FILTERED R 10760-10760;
+SG_MUL_VAL_ 1914 BAT_COND_DISPLAY R 10765-10765;
+SG_MUL_VAL_ 1914 TRON_GEN_CURRENT R 10780-10780;
+SG_MUL_VAL_ 1914 BAT_ACID R 10781-10781;
+SG_MUL_VAL_ 1914 TRON_BAT_INTERNAL_RES_RAW R 10789-10789;
+SG_MUL_VAL_ 1914 DCDC_V_LOW R 10835-10835;
+SG_MUL_VAL_ 1914 DCDC_I R 10835-10835;
+SG_MUL_VAL_ 1914 DCDC_I_RSV R 10835-10835;
+SG_MUL_VAL_ 1914 HVBAT_CAP R 10930-10930;
+SG_MUL_VAL_ 1914 RANGE_RESERVE_EST R 10932-10932;
+SG_MUL_VAL_ 1914 HVBAT_CSMP_AVG_INT R 10932-10932;
+SG_MUL_VAL_ 1914 RANGE_EST_CAN R 10933-10933;
+SG_MUL_VAL_ 1914 RANGE R 10934-10934;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT0 R 10935-10935;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT1 R 10935-10935;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT2 R 10935-10935;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT3 R 10935-10935;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT4 R 10935-10935;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT5 R 10935-10935;
+SG_MUL_VAL_ 1914 AVG_CSMP_CAT6 R 10935-10935;
+SG_MUL_VAL_ 1914 HVBAT_KWH R 10936-10936;
+SG_MUL_VAL_ 1914 AUX_BAT_V R 10999-10999;
+SG_MUL_VAL_ 1914 AUX_BAT_C R 10999-10999;
+SG_MUL_VAL_ 1914 AUX_BAT_SOC R 10999-10999;
+SG_MUL_VAL_ 1914 AUX_BAT_T R 10999-10999;
+SG_MUL_VAL_ 1914 AUX_BAT_T_S R 10999-10999;
+SG_MUL_VAL_ 1914 AUX_BAT_CHRG_TOT R 10999-10999;
+SG_MUL_VAL_ 1914 AUX_BAT_DSCH_TOT R 10999-10999;
+SG_MUL_VAL_ 1914 AUX_BAT_AGE_CAP R 10999-10999;
+SG_MUL_VAL_ 1914 AUX_BAT_AGE_POW R 10999-10999;
+SG_MUL_VAL_ 1914 AUX_BAT_CAP R 10999-10999;
+SG_MUL_VAL_ 1914 TRON_GEN_V_ACT R 20224-20224;
+SG_MUL_VAL_ 1914 TRON_STEER_WHL_T R 21765-21765;
+SG_MUL_VAL_ 2001 R S 98-98;
+SG_MUL_VAL_ 2001 GPS_SATS_VISIBLE R 9265-9265;
+SG_MUL_VAL_ 2001 GPS_SATS_TRACKED R 9265-9265;
+SG_MUL_VAL_ 2550005883 R S 98-98;
+SG_MUL_VAL_ 2550005883 HVBAT_T_MAX R 7694-7694;
+SG_MUL_VAL_ 2550005883 HVBAT_T_MAX_ID R 7694-7694;
+SG_MUL_VAL_ 2550005883 HVBAT_T_MIN R 7695-7695;
+SG_MUL_VAL_ 2550005883 HVBAT_T_MIN_ID R 7695-7695;
+SG_MUL_VAL_ 2550005883 HVBAT_CELL_SOC_MAX R 7724-7724;
+SG_MUL_VAL_ 2550005883 HVBAT_CELL_SOC_MAX_ID R 7724-7724;
+SG_MUL_VAL_ 2550005883 HVBAT_CELL_SOC_MIN R 7725-7725;
+SG_MUL_VAL_ 2550005883 HVBAT_CELL_SOC_MIN_ID R 7725-7725;
+SG_MUL_VAL_ 2550005883 HVBAT_V R 7739-7739;
+SG_MUL_VAL_ 2550005883 MINIMUM_DISCHARGE_V R 20848-20848;
+SG_MUL_VAL_ 2550005883 MAXIMUM_CHARGE_V R 20849-20849;
+SG_MUL_VAL_ 2550005883 S22F4PID0D_VehicleSpeed R 62477-62477;

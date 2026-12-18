@@ -1,0 +1,321 @@
+# Hand-extracted from OVMS v3 vehicle module C++ code (poll tables + IncomingPollReply decoders).
+# start_byte = byte offset in the payload AFTER the response service + DID echo.
+# start_bit: 7 = MSB of the byte; big endian -> MSB of the value, little endian -> LSB of the value.
+# Response ID = request ID | 0x8 (ipace_obd_pids.h rxFlag).
+source: ovms
+repo: openvehicles/Open-Vehicle-Monitoring-System-3
+commit: 230e2de9956b74dfb92371a4ce6de0aeeabc70b2
+license: MIT
+vehicle: {key: jaguar-i-pace, make: Jaguar, model: "I-Pace"}
+requests:
+  - ecu: BECM
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x4910
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L40
+    signals:
+      - {name: HVBAT_SOC, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.01, offset: 0, unit: "%", description: "HV battery state of charge"}
+  - ecu: BECM
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x4918
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L41
+    signals:
+      - {name: HVBAT_SOH_CAPACITY, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 0.5, offset: 0, unit: "%", description: "HV battery state of health, capacity (average)"}
+  - ecu: BECM
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x4919
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L42
+    signals:
+      - {name: HVBAT_SOH_CAPACITY_MIN, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 0.5, offset: 0, unit: "%", description: "HV battery state of health, capacity (minimum)"}
+  - ecu: BECM
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x491A
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L43
+    signals:
+      - {name: HVBAT_SOH_CAPACITY_MAX, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 0.5, offset: 0, unit: "%", description: "HV battery state of health, capacity (maximum)"}
+  - ecu: BECM
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x4915
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L44
+    signals:
+      - {name: HVBAT_SOH_POWER, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 0.5, offset: 0, unit: "%", description: "HV battery state of health, power (average)"}
+  - ecu: BECM
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x4916
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L45
+    signals:
+      - {name: HVBAT_SOH_POWER_MIN, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 0.5, offset: 0, unit: "%", description: "HV battery state of health, power (minimum)"}
+  - ecu: BECM
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x4917
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L46
+    signals:
+      - {name: HVBAT_SOH_POWER_MAX, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 0.5, offset: 0, unit: "%", description: "HV battery state of health, power (maximum)"}
+  - ecu: BECM
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x4904
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L48
+    signals:
+      - {name: HVBAT_CELL_V_MIN, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Lowest cell voltage"}
+  - ecu: BECM
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x4903
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L49
+    signals:
+      - {name: HVBAT_CELL_V_MAX, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: 0, unit: "V", description: "Highest cell voltage"}
+  - ecu: BECM
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x490F
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L50
+    signals:
+      - {name: HVBAT_VOLTAGE, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.01, offset: 0, unit: "V", description: "HV battery voltage"}
+  - ecu: BECM
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x490C
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/ipace_poll_becm.cpp#L110
+    note: "Decoded in OVMS but not in its poll table"
+    signals:
+      - {name: HVBAT_CURRENT, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.025, offset: -819.2, unit: "A", description: "HV battery current ((raw - 0x8000) / 40)"}
+  - ecu: BECM
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x4906
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L51
+    signals:
+      - {name: HVBAT_TEMP_MIN, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 0.5, offset: -40, unit: "degC", description: "Lowest battery temperature"}
+  - ecu: BECM
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x4905
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L52
+    signals:
+      - {name: HVBAT_TEMP_MAX, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 0.5, offset: -40, unit: "degC", description: "Highest battery temperature"}
+  - ecu: BECM
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x4907
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L53
+    signals:
+      - {name: HVBAT_TEMP_AVG, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 0.5, offset: -40, unit: "degC", description: "Average battery temperature"}
+  - ecu: BECM
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x4913
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L54
+    signals:
+      - {name: HVBAT_MAX_REGEN, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.01, offset: 0, unit: "kW", description: "Maximum regeneration power"}
+  - ecu: BECM
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xDD01
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L55
+    signals:
+      - {name: ODOMETER, start_byte: 0, start_bit: 7, length: 24, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "km", description: "Odometer"}
+  - ecu: BECM
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xDD04
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L56
+    signals:
+      - {name: CABIN_TEMP, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: -40, unit: "degC", description: "Cabin temperature"}
+  - ecu: HVAC
+    tx_id: 0x733
+    rx_id: 0x73B
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x9924
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L60
+    signals:
+      - {name: AMBIENT_TEMP, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 0.5, offset: -40, unit: "degC", description: "Ambient temperature"}
+  - ecu: BCM
+    tx_id: 0x726
+    rx_id: 0x72E
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xDD09
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L63
+    signals:
+      - {name: SPEED, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "km/h", description: "Vehicle speed"}
+  - ecu: TPMS
+    tx_id: 0x751
+    rx_id: 0x759
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x2076
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L66
+    signals:
+      - {name: TIRE_PRESSURE_FL, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "kPa", description: "Tire pressure FL (raw value as OVMS stores it; unit assumed kPa)"}
+  - ecu: TPMS
+    tx_id: 0x751
+    rx_id: 0x759
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x2077
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L67
+    signals:
+      - {name: TIRE_PRESSURE_FR, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "kPa", description: "Tire pressure FR (raw value as OVMS stores it; unit assumed kPa)"}
+  - ecu: TPMS
+    tx_id: 0x751
+    rx_id: 0x759
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x2078
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L68
+    signals:
+      - {name: TIRE_PRESSURE_RL, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "kPa", description: "Tire pressure RL (raw value as OVMS stores it; unit assumed kPa)"}
+  - ecu: TPMS
+    tx_id: 0x751
+    rx_id: 0x759
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x2079
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L69
+    signals:
+      - {name: TIRE_PRESSURE_RR, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "kPa", description: "Tire pressure RR (raw value as OVMS stores it; unit assumed kPa)"}
+  - ecu: TPMS
+    tx_id: 0x751
+    rx_id: 0x759
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x2A0A
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L71
+    signals:
+      - {name: TIRE_TEMP_FL, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: -50, unit: "degC", description: "Tire temperature FL"}
+  - ecu: TPMS
+    tx_id: 0x751
+    rx_id: 0x759
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x2A0B
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L72
+    signals:
+      - {name: TIRE_TEMP_FR, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: -50, unit: "degC", description: "Tire temperature FR"}
+  - ecu: TPMS
+    tx_id: 0x751
+    rx_id: 0x759
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x2A0C
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L73
+    signals:
+      - {name: TIRE_TEMP_RL, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: -50, unit: "degC", description: "Tire temperature RL"}
+  - ecu: TPMS
+    tx_id: 0x751
+    rx_id: 0x759
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x2A0D
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L74
+    signals:
+      - {name: TIRE_TEMP_RR, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: -50, unit: "degC", description: "Tire temperature RR"}
+  - ecu: TCU
+    tx_id: 0x754
+    rx_id: 0x75C
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0xA0A6
+    source_ref: vehicle/OVMS.V3/components/vehicle_jaguaripace/src/vehicle_jaguaripace.cpp#L77
+    signals:
+      - {name: GPS_LONGITUDE, start_byte: 0, start_bit: 7, length: 32, byte_order: big_endian, signed: true, scale: 7.62939453125e-06, offset: 0, unit: "deg", description: "GPS longitude"}
+      - {name: GPS_LATITUDE, start_byte: 4, start_bit: 7, length: 32, byte_order: big_endian, signed: true, scale: 7.62939453125e-06, offset: 0, unit: "deg", description: "GPS latitude"}
+      - {name: GPS_SATELLITES, start_byte: 9, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "GPS satellites in use"}

@@ -1,0 +1,11 @@
+{
+"key":"kia-optima-hybrid",
+"make":"Kia",
+"model":"Optima Hybrid",
+"years":[2017,2019],
+"obd2":null,
+"uds":null,
+"can":[{"source":"opendbc","name":"hyundai_can_generated","bus":"pt","platforms":["KIA_OPTIMA_H","KIA_OPTIMA_H_G4_FL"],"years":[2017,2019],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/hyundai_can_generated.dbc","excluded":false,"modified":true,"fixes":["CM_ <id> \"...\" without object type -> CM_ BO_ <id>","Sections put in the order of the DBC format (messages, comments, attributes, value tables)"],"messages":146,"signals":1325}],
+"flags":[],
+"sources":[{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

@@ -1,0 +1,11 @@
+{
+"key":"mercedes-benz-eqa",
+"make":"Mercedes-Benz",
+"model":"EQA",
+"years":[2025],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mercedes-benz-eqa/mercedes-benz-eqa-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/mercedes-benz-eqa/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":4,"requests":32,"signals":43,"signals_obd2":0,"signals_verified":18,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Mercedes-Benz-EQA","commit":"277b4d3a192097c8302e75a245cfbb1cb8707f9b","license":"CC-BY-SA-4.0"}]
+}

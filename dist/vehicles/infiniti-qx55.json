@@ -1,0 +1,11 @@
+{
+"key":"infiniti-qx55",
+"make":"Infiniti",
+"model":"QX55",
+"years":[2023],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2023":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","0110","0111","0113","0115","011C","011F","0121","0124","012E","012F","0130","0131","0132","0133","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","014D","0151","0162","0163","018E","019D","019E","01A6"]},"request_ids_by_year":{"2023":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/infiniti-qx55/infiniti-qx55-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/infiniti-qx55/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":6,"requests":30,"signals":40,"signals_obd2":0,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/INFINITI-QX55","commit":"e6a91c628b1b492302ceccc7073c1a1df4b0aee5","license":"CC-BY-SA-4.0"}]
+}

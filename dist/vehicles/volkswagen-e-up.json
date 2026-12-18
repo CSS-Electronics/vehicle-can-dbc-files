@@ -1,0 +1,11 @@
+{
+"key":"volkswagen-e-up",
+"make":"Volkswagen",
+"model":"e-Up",
+"years":[],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/volkswagen-e-up/volkswagen-e-up-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/volkswagen-e-up/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":7,"requests":242,"signals":235,"signals_obd2":13,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Volkswagen-e-Up","commit":"0142d5e705a73d9b162cf3dd5f8dc6924072c211","license":"CC-BY-SA-4.0"}]
+}

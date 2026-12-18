@@ -1,0 +1,550 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1838 ECU_72E: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ S_726_0202_RAW m514 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ VSS_726 m56585 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ BRAKE m64810 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1850 ECU_73A: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ GEAR_SELECTOR m55592 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1897 ECU_769: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ S_197C_RAW m6524 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ D11C_RAW m53532 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 1946 ECU_79A: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ S_2A32_RAW m10802 : 31|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ S_2A33_RAW m10803 : 31|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ S_2A34_RAW m10804 : 31|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ S_2A35_RAW m10805 : 31|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ S_2A36_RAW m10806 : 31|24@0+ (1,0) [1|16777215] "" Vector__XXX
+ SG_ S_2A37_RAW m10807 : 31|24@0+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ S_2A38_RAW m10808 : 31|24@0+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ S_2A39_RAW m10809 : 31|24@0+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ S_2A3A_RAW m10810 : 31|24@0+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ S_2A3B_RAW m10811 : 31|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ S_2A3C_RAW m10812 : 31|24@0+ (1,0) [0|16777215] "" Vector__XXX
+
+BO_ 1949 ECU_79D: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ S_1E88_RAW m7816 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ S_1E89_RAW m7817 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ REAR_DIFF_TEMP m7818 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+
+BO_ 2011 ECU_7DB: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ SUSPENSION_2B12 m11026 : 31|16@0- (1,0) [-32768|32767] "mm" Vector__XXX
+ SG_ S_3B00_RAW m15104 : 31|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ RIDE_HEIGHT_STATE m15105 : 31|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ S_3B02_B0 m15106 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ S_3B02_B1 m15106 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ S_3B02_B2 m15106 : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ S_3B02_B3 m15106 : 55|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ SUSPENSION_PRES_FR m15107 : 39|8@0+ (0.2,0) [0.2|51] "psi" Vector__XXX
+ SG_ SUSPENSION_PRES_FL m15108 : 39|8@0+ (0.2,0) [0.2|51] "psi" Vector__XXX
+ SG_ SUSPENSION_PRES_RR m15109 : 39|8@0+ (0.2,0) [0.2|51] "psi" Vector__XXX
+ SG_ SUSPENSION_PRES_RL m15110 : 39|8@0+ (0.2,0) [0.2|51] "psi" Vector__XXX
+ SG_ SUSPENSION_COMPRESSOR m15111 : 31|16@0+ (1,0) [1|65535] "" Vector__XXX
+ SG_ S_3B08_RAW m15112 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ S_3B0B_RAW m15115 : 31|16@0+ (1,0) [1|65535] "" Vector__XXX
+ SG_ RIDE_HEIGHT m15164 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ S_3B4D_RAW m15181 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RIDE_HEIGHT_FRONT m15217 : 31|8@0+ (1,0) [1|255] "" Vector__XXX
+ SG_ RIDE_HEIGHT_REAR m15218 : 31|8@0+ (1,0) [1|255] "" Vector__XXX
+ SG_ D11A_RAW m53530 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2024 UDS_Engine_7E8: 34 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ FUEL_RAIL_P m830 : 31|16@0+ (1,0) [0|65535] "kPa" Vector__XXX
+ SG_ MEASURED_OIL_LEVEL m998 : 31|8@0+ (1,0) [0|255] "mm" Vector__XXX
+ SG_ ENGINE_OIL_VOLUME_GAL m1010 : 31|8@0+ (0.0264172,0) [0|6.736386] "gallons" Vector__XXX
+ SG_ ENGINE_OIL_TEMP m1011 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ CHARGE_AIR_TEMP m1312 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ MIS_CAT_DAMAGE_1 m1339 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_CAT_DAMAGE_2 m1339 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_CAT_DAMAGE_3 m1339 : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_CAT_DAMAGE_4 m1339 : 55|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_CAT_DAMAGE_5 m1339 : 63|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_CAT_DAMAGE_6 m1339 : 71|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_EMISSIONS_1 m1339 : 95|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_EMISSIONS_2 m1339 : 103|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_EMISSIONS_3 m1339 : 111|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_EMISSIONS_4 m1339 : 119|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_EMISSIONS_5 m1339 : 127|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MIS_EMISSIONS_6 m1339 : 135|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ COMBINED_MIS_FIRING m1339 : 159|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ COMBINED_MIS_FIRING_CYCLE m1339 : 175|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ COMBINED_MIS_TOT_MIS m1339 : 191|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TOT_MIS_COUNTERS m1339 : 207|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CAT_DAMAGE_OUTPUT_1 m1339 : 231|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CAT_DAMAGE_OUTPUT_2 m1339 : 239|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CAT_DAMAGE_OUTPUT_3 m1339 : 247|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CAT_DAMAGE_OUTPUT_4 m1339 : 255|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CAT_DAMAGE_OUTPUT_5 m1339 : 263|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CAT_DAMAGE_OUTPUT_6 m1339 : 271|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ IAT_B2 m1347 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ EOT_ESTIMATED m4880 : 31|16@0+ (0.01,-40) [-40|615.35] "degC" Vector__XXX
+ SG_ ODO m56577 : 31|24@0+ (1,0) [1|16777215] "km" Vector__XXX
+ SG_ S22F4PID01_MONITOR_STATUS m62465 : 31|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ S22F4PID03_FuelSystem2Status m62467 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ S22F4PID03_FuelSystem1Status m62467 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ S22F4PID04_CalcEngineLoad m62468 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F4PID05_EngineCoolantTemp m62469 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ S22F4PID06_ShortFuelTrimBank1 m62470 : 31|8@0+ (0.78125,-100) [-100|99.21875] "%" Vector__XXX
+ SG_ S22F4PID07_LongFuelTrimBank1 m62471 : 31|8@0+ (0.78125,-100) [-100|99.21875] "%" Vector__XXX
+ SG_ S22F4PID08_ShortFuelTrimBank2 m62472 : 31|8@0+ (0.78125,-100) [-100|99.21875] "%" Vector__XXX
+ SG_ S22F4PID09_LongFuelTrimBank2 m62473 : 31|8@0+ (0.78125,-100) [-100|99.21875] "%" Vector__XXX
+ SG_ S22F4PID0B_IntakeManiAbsPress m62475 : 31|8@0+ (1,0) [0|255] "kPa" Vector__XXX
+ SG_ S22F4PID0C_EngineRPM m62476 : 31|16@0+ (0.25,0) [0|16383.75] "rpm" Vector__XXX
+ SG_ S22F4PID0D_VehicleSpeed m62477 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ S22F4PID0E_TimingAdvance m62478 : 31|8@0+ (0.5,-64) [-64|63.5] "deg before TDC" Vector__XXX
+ SG_ S22F4PID0F_IntakeAirTemperature m62479 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ S22F4PID10_MAFAirFlowRate m62480 : 31|16@0+ (0.01,0) [0|655.35] "grams/sec" Vector__XXX
+ SG_ S22F4PID11_ThrottlePosition m62481 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F4PID13_O2_SENSORS_PRESENT m62483 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ S22F4PID15_OxySensor2_Volt m62485 : 31|8@0+ (0.005,0) [0|1.275] "volts" Vector__XXX
+ SG_ S22F4PID1C_OBDStandard m62492 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ S22F4PID1F_TimeSinceEngStart m62495 : 31|16@0+ (1,0) [0|65535] "seconds" Vector__XXX
+ SG_ S22F4PID21_DistanceMILOn m62497 : 31|16@0+ (1,0) [0|65535] "km" Vector__XXX
+ SG_ S22F4PID23_FuelRailGaug m62499 : 31|16@0+ (10,0) [0|655350] "kPa" Vector__XXX
+ SG_ S22F4PID2E_CmdEvapPurge m62510 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F4PID2F_FuelTankLevel m62511 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F4PID30_WaUpsSinceCodeClear m62512 : 31|8@0+ (1,0) [0|255] "count" Vector__XXX
+ SG_ S22F4PID31_DistSinceCodeClear m62513 : 31|16@0+ (1,0) [1|65535] "km" Vector__XXX
+ SG_ S22F4PID33_AbsBaroPres m62515 : 31|8@0+ (1,0) [0|255] "kPa" Vector__XXX
+ SG_ S22F4PID34_O2_LAMBDA m62516 : 31|16@0+ (3.0517578125e-05,0) [3.0518e-05|1.999969482] "" Vector__XXX
+ SG_ S22F4PID34_OxySensor1_Crnt m62516 : 47|16@0+ (0.00390625,-128) [-128|127.99609375] "mA" Vector__XXX
+ SG_ S22F4PID38_O2_LAMBDA_B2 m62520 : 31|16@0+ (3.0517578125e-05,0) [0|1.999969482] "" Vector__XXX
+ SG_ S22F4PID38_OxySensor5_Crnt m62520 : 47|16@0+ (0.00390625,-128) [-128|127.99609375] "mA" Vector__XXX
+ SG_ S22F4PID3C_CatTempBank1Sens1 m62524 : 31|16@0+ (0.1,-40) [-40|6513.5] "degC" Vector__XXX
+ SG_ S22F4PID3D_CatTempBank2Sens1 m62525 : 31|16@0+ (0.1,-40) [-40|6513.5] "degC" Vector__XXX
+ SG_ S22F4PID41_MONITOR_THIS_CYCLE m62529 : 31|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ S22F4PID42_ControlModuleVolt m62530 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ S22F4PID43_AbsLoadValue m62531 : 31|16@0+ (0.392156862745,0) [0|25700] "%" Vector__XXX
+ SG_ S22F4PID44_EQ_RATIO m62532 : 31|16@0+ (3.0517578125e-05,0) [0|1.999969482] "" Vector__XXX
+ SG_ S22F4PID45_RelThrottlePos m62533 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F4PID46_AmbientAirTemp m62534 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ S22F4PID47_AbsThrottlePosB m62535 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F4PID49_AccelPedalPosD m62537 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F4PID4A_AccelPedalPosE m62538 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F4PID4C_CmdThrottleAct m62540 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ S22F4PID51_FuelType m62545 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ S22F4PID56_LongSecOxyTrimBank1 m62550 : 31|8@0+ (0.78125,-100) [-100|99.21875] "%" Vector__XXX
+ SG_ S22F4PID58_LongSecOxyTrimBank2 m62552 : 31|8@0+ (0.78125,-100) [-100|99.21875] "%" Vector__XXX
+ SG_ S22F4PID66_MAFSensorA m62566 : 39|16@0+ (0.03125,0) [0|2047.96875] "grams/sec" Vector__XXX
+ SG_ S22F4PID66_MAFSensorB m62566 : 55|16@0+ (0.03125,0) [0|2047.96875] "grams/sec" Vector__XXX
+ SG_ S22F4PID67_CAC_COOLANT_TEMP m62567 : 47|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ S22F4PID68_IntakeAirTempB1S1 m62568 : 39|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ S22F4PID68_IntakeAirTempB1S2 m62568 : 47|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ S22F4PID70_BOOST_A m62576 : 55|16@0+ (0.03125,0) [0|2047.96875] "kPa" Vector__XXX
+
+BO_ 2025 UDS_Transmission_7E9: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ GEAR_CMD m7698 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ GEAR_ENGAGED m7711 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ S_1E68_RAW m7784 : 31|8@0+ (1,0) [1|255] "" Vector__XXX
+ SG_ GEARBOX_OIL_TEMP m7785 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ S_1E6A_RAW m7786 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TQ_CONV_T m7954 : 31|8@0+ (2,-40) [-40|470] "degC" Vector__XXX
+ SG_ DD01_RAW m56577 : 31|24@0+ (1,0) [0|16777215] "" Vector__XXX
+
+BO_ 2030 UDS_ECU_7EE: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ FL_WHL_SPD m11014 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ FR_WHL_SPD m11015 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ RL_WHL_SPD m11016 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ RR_WHL_SPD m11017 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+
+
+CM_ "UDS DBC for Land Rover LR4. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Land-Rover-LR4 (CC BY-SA 4.0).";
+CM_ BO_ 1838 "UDS responses from ECU (request ID 726). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1838 S_726_0202_RAW "726 0202 raw. The only non-identification DID ever found on module 726, from a sweep of 0000-03FF. Has only ever returned 00. Request 726 22 0202, unverified in source.";
+CM_ SG_ 1838 VSS_726 "Vehicle speed. Request 726 22 DD09, unverified in source.";
+CM_ SG_ 1838 BRAKE "Brake. Request 726 22 FD2A, unverified in source.";
+CM_ BO_ 1850 "UDS responses from ECU (request ID 732). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1850 GEAR_SELECTOR "Gear selector. Request 732 22 D928.";
+CM_ BO_ 1897 "UDS responses from ECU (request ID 761). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1897 S_197C_RAW "197C raw. Undecoded. Nine distinct values in fourteen samples, the most variable unmined DID on the truck. Request 761 22 197C, unverified in source.";
+CM_ SG_ 1897 D11C_RAW "D11C raw. Undecoded. Ranges 0x3A to 0x41, which would be a plausible temperature. Request 761 22 D11C, unverified in source.";
+CM_ BO_ 1946 "UDS responses from ECU (request ID 792). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1946 S_2A32_RAW "2A32 raw. A counter, not a constant. Held 404720 across 19 samples taken over a single morning and was written off; nine hours and 111 km later it read 420200. 2A32 through 2A37 all advance. What they count is unknown - 2A32 gained 126 per km, 2A33 4.3, 2A34 8.6, 2A35 19.5, 2A36 0.8, 2A37 0.009 - and pinning it needs several samples within one drive, which is why these now poll at 120s. Request 792 22 2A32, unverified in source.";
+CM_ SG_ 1946 S_2A33_RAW "2A33 raw. Request 792 22 2A33, unverified in source.";
+CM_ SG_ 1946 S_2A34_RAW "2A34 raw. Request 792 22 2A34, unverified in source.";
+CM_ SG_ 1946 S_2A35_RAW "2A35 raw. Request 792 22 2A35, unverified in source.";
+CM_ SG_ 1946 S_2A36_RAW "2A36 distance counter. Request 792 22 2A36, unverified in source.";
+CM_ SG_ 1946 S_2A37_RAW "2A37 raw. Request 792 22 2A37, unverified in source.";
+CM_ SG_ 1946 S_2A38_RAW "2A38 raw. Request 792 22 2A38, unverified in source.";
+CM_ SG_ 1946 S_2A39_RAW "2A39 raw. Request 792 22 2A39, unverified in source.";
+CM_ SG_ 1946 S_2A3A_RAW "2A3A raw. Request 792 22 2A3A, unverified in source.";
+CM_ SG_ 1946 S_2A3B_RAW "2A3B raw. Request 792 22 2A3B, unverified in source.";
+CM_ SG_ 1946 S_2A3C_RAW "2A3C raw. Request 792 22 2A3C, unverified in source.";
+CM_ BO_ 1949 "UDS responses from ECU (request ID 795). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1949 S_1E88_RAW "1E88 raw. Undecoded rear differential DID. Flat at 0000 on every sample so far; a lock cycle is the test. Request 795 22 1E88, unverified in source.";
+CM_ SG_ 1949 S_1E89_RAW "1E89 raw. Undecoded rear differential DID. Flat at 09C4 on every sample so far. Request 795 22 1E89, unverified in source.";
+CM_ SG_ 1949 REAR_DIFF_TEMP "Locking diff oil temp. Request 795 22 1E8A, unverified in source.";
+CM_ BO_ 2011 "UDS responses from ECU (request ID 7D3). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 2011 SUSPENSION_2B12 "Suspension height offset. Request 7D3 22 2B12, unverified in source.";
+CM_ SG_ 2011 S_3B00_RAW "3B00 raw. Undecoded. Reads 0x03 in 111 of 113 samples; the exception is 0x103, once, with the truck sitting at Access. Bit 8 looks like a height-event flag, and 3B02 carries a bit-8 flag that behaves the same way. Request 7D3 22 3B00, unverified in source.";
+CM_ SG_ 2011 RIDE_HEIGHT_STATE "Ride height state. Runs in parallel with the ride height mode PID and agrees with it. All three observed bits are measured against the front height sensor: 0x100 at a front reading around 110 (Normal), 0x400 around 85 with the truck at its highest (Off-Road), 0x800 at 133 with it at its lowest (Access). Remember the sensor is inverted. Bit 9 (0x200) sits between Normal and Off-Road and has never been seen in 142 samples; the held-Access mode, where the lower button is held and the truck stays down, is the obvious candidate and has never been captured. Request 7D3 22 3B01, unverified in source.";
+CM_ SG_ 2011 S_3B02_B0 "3B02 byte 1. Request 7D3 22 3B02, unverified in source.";
+CM_ SG_ 2011 S_3B02_B1 "3B02 byte 2. Request 7D3 22 3B02, unverified in source.";
+CM_ SG_ 2011 S_3B02_B2 "3B02 byte 3. Request 7D3 22 3B02, unverified in source.";
+CM_ SG_ 2011 S_3B02_B3 "3B02 byte 4. Request 7D3 22 3B02, unverified in source.";
+CM_ SG_ 2011 SUSPENSION_PRES_FR "Suspension pressure front right. Request 7D3 22 3B03, unverified in source.";
+CM_ SG_ 2011 SUSPENSION_PRES_FL "Suspension pressure front left. Request 7D3 22 3B04, unverified in source.";
+CM_ SG_ 2011 SUSPENSION_PRES_RR "Suspension pressure rear right. Request 7D3 22 3B05, unverified in source.";
+CM_ SG_ 2011 SUSPENSION_PRES_RL "Suspension pressure rear left. Request 7D3 22 3B06, unverified in source.";
+CM_ SG_ 2011 SUSPENSION_COMPRESSOR "Compressor activity. Request 7D3 22 3B07, unverified in source.";
+CM_ SG_ 2011 S_3B08_RAW "3B08 raw. Undecoded. Reads 0x00 in 130 of 131 samples; the exception is 0x01, once, with Off-Road engaged and the truck at its highest. One sample is not a decode, but it is not dead either. Request 7D3 22 3B08, unverified in source.";
+CM_ SG_ 2011 S_3B0B_RAW "3B0B raw. Undecoded suspension DID, narrow range around 0x3D5. Request 7D3 22 3B0B, unverified in source.";
+CM_ SG_ 2011 RIDE_HEIGHT "Ride height mode. A bitfield, not an ordinal: bit 0 Normal, bit 1 Off-Road, bit 2 Access. 0x0D is 0x01|0x04|0x08 and has only been seen with the truck part-way between Normal and Access, so bit 3 reads as movement rather than a mode of its own. Bit 3 has never been seen set on its own, which is where a held-Access mode would most likely appear. Request 7D3 22 3B3C, unverified in source.";
+CM_ SG_ 2011 S_3B4D_RAW "3B4D raw. Terrain Response candidate, and back in contention. It held a constant 0x00 across 236 samples and was written off as dead; the first short drive on which the off-road features were deliberately exercised produced 0x04, 0x01 and 0x00 within eight minutes. It does not track the ride height mode PID, so it is reporting something else. Needs one sample per selectable terrain mode to map. Request 7D3 22 3B4D, unverified in source.";
+CM_ SG_ 2011 RIDE_HEIGHT_FRONT "Front height sensor, inverted. Inverted: a falling value means the truck is rising. Request 7D3 22 3B71, unverified in source.";
+CM_ SG_ 2011 RIDE_HEIGHT_REAR "Rear height sensor, inverted. Inverted: a falling value means the truck is rising. Request 7D3 22 3B72, unverified in source.";
+CM_ SG_ 2011 D11A_RAW "D11A raw. Was called Suspension Module Voltage and scaled to volts. It is not battery voltage: across 221 paired samples its raw range spans 57 to 105, an 84% swing, while control module voltage moved only 12.51 to 14.75, an 18% swing, and the implied scale scatters by 9%. The old scaling also put it at 16.8 V, which no 12 V system reaches. Best correlation found so far is 0.58 against compressor activity, which is not enough to name it. Undecoded until something fits. Request 7D3 22 D11A, unverified in source.";
+CM_ BO_ 2024 "UDS responses from Engine (request ID 7E0). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2024 FUEL_RAIL_P "Fuel rail pressure. Request 7E0 22 033E.";
+CM_ SG_ 2024 MEASURED_OIL_LEVEL "Oil level. Request 7E0 22 03E6, unverified in source.";
+CM_ SG_ 2024 ENGINE_OIL_VOLUME_GAL "Oil volume. Request 7E0 22 03F2, unverified in source.";
+CM_ SG_ 2024 ENGINE_OIL_TEMP "Oil temp. Request 7E0 22 03F3, unverified in source.";
+CM_ SG_ 2024 CHARGE_AIR_TEMP "Charge air temp. Request 7E0 22 0520.";
+CM_ SG_ 2024 MIS_CAT_DAMAGE_1 "Misfires for catalyst damage, cylinder 1. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 MIS_CAT_DAMAGE_2 "Misfires for catalyst damage, cylinder 2. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 MIS_CAT_DAMAGE_3 "Misfires for catalyst damage, cylinder 3. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 MIS_CAT_DAMAGE_4 "Misfires for catalyst damage, cylinder 4. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 MIS_CAT_DAMAGE_5 "Misfires for catalyst damage, cylinder 5. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 MIS_CAT_DAMAGE_6 "Misfires for catalyst damage, cylinder 6. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 MIS_EMISSIONS_1 "Misfires for emissions failure, cylinder 1. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 MIS_EMISSIONS_2 "Misfires for emissions failure, cylinder 2. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 MIS_EMISSIONS_3 "Misfires for emissions failure, cylinder 3. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 MIS_EMISSIONS_4 "Misfires for emissions failure, cylinder 4. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 MIS_EMISSIONS_5 "Misfires for emissions failure, cylinder 5. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 MIS_EMISSIONS_6 "Misfires for emissions failure, cylinder 6. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 COMBINED_MIS_FIRING "Combined misfire - firing cycle counter, catalyst. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 COMBINED_MIS_FIRING_CYCLE "Combined misfire - firing cycle counter, emission. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 COMBINED_MIS_TOT_MIS "Combined misfire - total misfire counters for catalyst damage during this trip. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 TOT_MIS_COUNTERS "Total misfire counters for emission failure during this trip. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 CAT_DAMAGE_OUTPUT_1 "Catalyst damage output counter, cylinder 1. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 CAT_DAMAGE_OUTPUT_2 "Catalyst damage output counter, cylinder 2. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 CAT_DAMAGE_OUTPUT_3 "Catalyst damage output counter, cylinder 3. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 CAT_DAMAGE_OUTPUT_4 "Catalyst damage output counter, cylinder 4. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 CAT_DAMAGE_OUTPUT_5 "Catalyst damage output counter, cylinder 5. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 CAT_DAMAGE_OUTPUT_6 "Catalyst damage output counter, cylinder 6. Request 7E0 22 053B, unverified in source.";
+CM_ SG_ 2024 IAT_B2 "Intake air temperature B2. Request 7E0 22 0543, unverified in source.";
+CM_ SG_ 2024 EOT_ESTIMATED "Engine oil temperature estimated. Request 7E0 22 1310, unverified in source.";
+CM_ SG_ 2024 ODO "Odometer. Request 7E0 22 DD01, unverified in source.";
+CM_ SG_ 2024 S22F4PID01_MONITOR_STATUS "Monitor status raw. SAE J1979 PID 01: MIL state, stored DTC count and readiness monitors. Listed as supported by the ECM's own bitmask but never once requested. Top byte is the DTC count with the MIL bit; a non-zero value here is the cheapest possible check for a stored fault. Standard OBD2 PID 01 over UDS, source name MONITOR_STATUS. Request 7E0 22 F401, unverified in source.";
+CM_ SG_ 2024 S22F4PID03_FuelSystem2Status "Fuel system status B2. Bank 2 fuel system status. Has mirrored bank 1 on every sample so far. Standard OBD2 PID 03 over UDS, source name FUEL_SYS_B2. Request 7E0 22 F403, unverified in source.";
+CM_ SG_ 2024 S22F4PID03_FuelSystem1Status "Fuel system status B1. Standard OBD2 PID 03 over UDS, source name FUEL_SYS_B1. Request 7E0 22 F403, unverified in source.";
+CM_ SG_ 2024 S22F4PID04_CalcEngineLoad "Calculated load. Standard OBD2 PID 04 over UDS, source name LOAD_CALC. Request 7E0 22 F404, unverified in source.";
+CM_ SG_ 2024 S22F4PID05_EngineCoolantTemp "Coolant temp. Standard OBD2 PID 05 over UDS, source name COOLANT_TEMP. Request 7E0 22 F405, unverified in source.";
+CM_ SG_ 2024 S22F4PID06_ShortFuelTrimBank1 "Short term fuel trim B1. Standard OBD2 PID 06 over UDS, source name SHRTFT1. Request 7E0 22 F406, unverified in source.";
+CM_ SG_ 2024 S22F4PID07_LongFuelTrimBank1 "Long term fuel trim B1. Standard OBD2 PID 07 over UDS, source name LONGFT1. Request 7E0 22 F407, unverified in source.";
+CM_ SG_ 2024 S22F4PID08_ShortFuelTrimBank2 "Short term fuel trim B2. Standard OBD2 PID 08 over UDS, source name SHRTFT2. Request 7E0 22 F408, unverified in source.";
+CM_ SG_ 2024 S22F4PID09_LongFuelTrimBank2 "Long term fuel trim B2. Bank 2. There is no long-term fuel trim metric slot, so this does not surface as a connectable. Standard OBD2 PID 09 over UDS, source name LONGFT2. Request 7E0 22 F409, unverified in source.";
+CM_ SG_ 2024 S22F4PID0B_IntakeManiAbsPress "Manifold pressure. Standard OBD2 PID 0B over UDS, source name MAP. Request 7E0 22 F40B, unverified in source.";
+CM_ SG_ 2024 S22F4PID0C_EngineRPM "Engine speed. Standard OBD2 PID 0C over UDS, source name RPM. Request 7E0 22 F40C.";
+CM_ SG_ 2024 S22F4PID0D_VehicleSpeed "Vehicle speed. Standard OBD2 PID 0D over UDS, source name SPEED. Request 7E0 22 F40D, unverified in source.";
+CM_ SG_ 2024 S22F4PID0E_TimingAdvance "Timing advance. Standard OBD2 PID 0E over UDS, source name SPARK_ADV. Request 7E0 22 F40E, unverified in source.";
+CM_ SG_ 2024 S22F4PID0F_IntakeAirTemperature "Intake air temp. Standard OBD2 PID 0F over UDS, source name IAT. Request 7E0 22 F40F, unverified in source.";
+CM_ SG_ 2024 S22F4PID10_MAFAirFlowRate "Mass air flow. Standard OBD2 PID 10 over UDS, source name MAF. Request 7E0 22 F410, unverified in source.";
+CM_ SG_ 2024 S22F4PID11_ThrottlePosition "Throttle position. Standard OBD2 PID 11 over UDS, source name THROTTLE_POS. Request 7E0 22 F411, unverified in source.";
+CM_ SG_ 2024 S22F4PID13_O2_SENSORS_PRESENT "O2 sensors present raw. SAE J1979 PID 13, a bitmask of which oxygen sensor positions exist. Answered 0x77 on its one logged sample. Static, but it says exactly which O2 PIDs are worth probing. Standard OBD2 PID 13 over UDS, source name O2_SENSORS_PRESENT. Request 7E0 22 F413, unverified in source.";
+CM_ SG_ 2024 S22F4PID15_OxySensor2_Volt "O2 voltage B1S2. Standard OBD2 PID 15 over UDS, source name O2_S2_VOLTAGE. Request 7E0 22 F415, unverified in source.";
+CM_ SG_ 2024 S22F4PID1C_OBDStandard "Emissions standard raw. SAE J1979 PID 1C, which OBD standard this ECM claims. Supported per the bitmask, never requested. Static. Standard OBD2 PID 1C over UDS, source name OBD_STANDARD. Request 7E0 22 F41C, unverified in source.";
+CM_ SG_ 2024 S22F4PID1F_TimeSinceEngStart "Run time since engine start. Standard OBD2 PID 1F over UDS, source name RUN_TIME. Request 7E0 22 F41F, unverified in source.";
+CM_ SG_ 2024 S22F4PID21_DistanceMILOn "Distance with MIL on. Standard OBD2 PID 21 over UDS, source name MIL_DIST. Request 7E0 22 F421, unverified in source.";
+CM_ SG_ 2024 S22F4PID23_FuelRailGaug "Fuel rail gauge pressure. SAE J1979 PID 23, ranging 29 to 197 bar, the right shape for this engine's direct injection rail. It is not the same measurement as the proprietary DID 033E: across 157 paired samples the ratio between them drifts from 0.41 to 0.56 rather than holding constant, and in one stretch this PID sat pinned near 197 bar while 033E climbed from 79 to 110 bar. A fixed scaling error would give a fixed ratio, so these are two different quantities - plausibly a commanded rail target against a measured one. Worth sampling hard under load to separate them. Standard OBD2 PID 23 over UDS, source name FUEL_RAIL_GAUGE_P. Request 7E0 22 F423, unverified in source.";
+CM_ SG_ 2024 S22F4PID2E_CmdEvapPurge "Commanded evap purge. Standard OBD2 PID 2E over UDS, source name EVAP_PURGE. Request 7E0 22 F42E, unverified in source.";
+CM_ SG_ 2024 S22F4PID2F_FuelTankLevel "Fuel level. Standard OBD2 PID 2F over UDS, source name FUEL_LEVEL. Request 7E0 22 F42F, unverified in source.";
+CM_ SG_ 2024 S22F4PID30_WaUpsSinceCodeClear "Warm-ups since codes cleared. Saturated. The PID is a single byte and has been pinned at 255 for as long as it has been logged, so it says only that codes were cleared more than 255 warm-up cycles ago. Standard OBD2 PID 30 over UDS, source name WARMUPS. Request 7E0 22 F430, unverified in source.";
+CM_ SG_ 2024 S22F4PID31_DistSinceCodeClear "Distance since codes cleared. Standard OBD2 PID 31 over UDS, source name DIST_SINCE_CLR. Request 7E0 22 F431, unverified in source.";
+CM_ SG_ 2024 S22F4PID33_AbsBaroPres "Barometric pressure. Standard OBD2 PID 33 over UDS, source name BARO. Request 7E0 22 F433, unverified in source.";
+CM_ SG_ 2024 S22F4PID34_O2_LAMBDA "O2 lambda B1S1. Standard OBD2 PID 34 over UDS, source name O2_LAMBDA. Request 7E0 22 F434, unverified in source.";
+CM_ SG_ 2024 S22F4PID34_OxySensor1_Crnt "O2 pump current B1S1. The second word of SAE J1979 PID 34 is sensor current, not voltage; the voltage variants are PIDs 24 to 2B, which this ECM does not support. Read as voltage it sat at a meaningless flat 4.0 across 28,432 samples. Read as current it spans -0.95 to +1.36 mA with a mean of +0.16, which is what a wideband pump cell should do. Standard OBD2 PID 34 over UDS, source name O2_CURRENT. Request 7E0 22 F434, unverified in source.";
+CM_ SG_ 2024 S22F4PID38_O2_LAMBDA_B2 "O2 lambda B2S1. Bank 2 sensor 1. Rails at FFFF on roughly half of samples; treat those as invalid rather than lean. Standard OBD2 PID 38 over UDS, source name O2_LAMBDA_B2. Request 7E0 22 F438, unverified in source.";
+CM_ SG_ 2024 S22F4PID38_OxySensor5_Crnt "O2 pump current B2S1. Bank 2 counterpart. See O2 Pump Current B1S1 - PID 38 reports current, not voltage. Standard OBD2 PID 38 over UDS, source name O2_CURRENT_B2. Request 7E0 22 F438, unverified in source.";
+CM_ SG_ 2024 S22F4PID3C_CatTempBank1Sens1 "Catalyst temp B1S1. Standard OBD2 PID 3C over UDS, source name CAT_TEMP_B1. Request 7E0 22 F43C, unverified in source.";
+CM_ SG_ 2024 S22F4PID3D_CatTempBank2Sens1 "Catalyst temp B2S1. Standard OBD2 PID 3D over UDS, source name CAT_TEMP_B2. Request 7E0 22 F43D, unverified in source.";
+CM_ SG_ 2024 S22F4PID41_MONITOR_THIS_CYCLE "Monitor status this cycle raw. SAE J1979 PID 41, readiness monitors for the current drive cycle. Supported per the ECM bitmask, never requested. Changes across a drive as monitors complete, so unlike PID 01 it should not be static. Standard OBD2 PID 41 over UDS, source name MONITOR_THIS_CYCLE. Request 7E0 22 F441, unverified in source.";
+CM_ SG_ 2024 S22F4PID42_ControlModuleVolt "Battery voltage. Standard OBD2 PID 42 over UDS, source name BAT_V. Request 7E0 22 F442.";
+CM_ SG_ 2024 S22F4PID43_AbsLoadValue "Absolute load. Standard OBD2 PID 43 over UDS, source name LOAD_ABS. Request 7E0 22 F443, unverified in source.";
+CM_ SG_ 2024 S22F4PID44_EQ_RATIO "Equivalence ratio. Standard OBD2 PID 44 over UDS, source name EQ_RATIO. Request 7E0 22 F444, unverified in source.";
+CM_ SG_ 2024 S22F4PID45_RelThrottlePos "Relative throttle position. Standard OBD2 PID 45 over UDS, source name THROTTLE_REL. Request 7E0 22 F445, unverified in source.";
+CM_ SG_ 2024 S22F4PID46_AmbientAirTemp "Ambient air temp. Standard OBD2 PID 46 over UDS, source name AMBIENT_TEMP. Request 7E0 22 F446, unverified in source.";
+CM_ SG_ 2024 S22F4PID47_AbsThrottlePosB "Absolute throttle position B. Standard OBD2 PID 47 over UDS, source name THROTTLE_B. Request 7E0 22 F447, unverified in source.";
+CM_ SG_ 2024 S22F4PID49_AccelPedalPosD "Accelerator pedal D. Standard OBD2 PID 49 over UDS, source name PEDAL_D. Request 7E0 22 F449, unverified in source.";
+CM_ SG_ 2024 S22F4PID4A_AccelPedalPosE "Accelerator pedal E. Standard OBD2 PID 4A over UDS, source name PEDAL_E. Request 7E0 22 F44A, unverified in source.";
+CM_ SG_ 2024 S22F4PID4C_CmdThrottleAct "Commanded throttle. Standard OBD2 PID 4C over UDS, source name THROTTLE_CMD. Request 7E0 22 F44C, unverified in source.";
+CM_ SG_ 2024 S22F4PID51_FuelType "Fuel type raw. SAE J1979 PID 51. Supported per the ECM bitmask, never requested. Static, one sample settles it. Standard OBD2 PID 51 over UDS, source name FUEL_TYPE. Request 7E0 22 F451, unverified in source.";
+CM_ SG_ 2024 S22F4PID56_LongSecOxyTrimBank1 "Long term secondary O2 trim B1. Standard OBD2 PID 56 over UDS, source name SEC_O2_TRIM_B1. Request 7E0 22 F456, unverified in source.";
+CM_ SG_ 2024 S22F4PID58_LongSecOxyTrimBank2 "Long term secondary O2 trim B2. SAE J1979 PID 58, the bank 2 counterpart to PID 56. Previously carried as an undecoded raw byte and briefly deleted on the mistaken reading that its single logged reply was a negative response; 62F458 7F is a positive reply meaning -0.78%. Standard OBD2 PID 58 over UDS, source name SEC_O2_TRIM_B2. Request 7E0 22 F458, unverified in source.";
+CM_ SG_ 2024 S22F4PID66_MAFSensorA "Mass air flow A. One of two intake tract sensors. Across 1,474 samples A and B sum to 0.88 of the single MAF PID by least squares, but the scatter between individual pairs is large enough that the split between the two is not trustworthy at this polling rate. Use the single MAF PID for anything quantitative. Standard OBD2 PID 66 over UDS, source name MAF_A. Request 7E0 22 F466, unverified in source.";
+CM_ SG_ 2024 S22F4PID66_MAFSensorB "Mass air flow B. One of two intake tract sensors. See Mass Air Flow A. Standard OBD2 PID 66 over UDS, source name MAF_B. Request 7E0 22 F466, unverified in source.";
+CM_ SG_ 2024 S22F4PID67_CAC_COOLANT_TEMP "Charge cooler coolant temp. The AJ126 runs a separate low-temperature circuit for the supercharger intercooler. Over 135 paired samples this sat 11.7 C above ambient and 24 C below charge air temperature, which is where that circuit belongs. Sensor 1 of the same PID was dropped: it matched the engine coolant PID to 0.0 C. Standard OBD2 PID 67 over UDS, source name CAC_COOLANT_TEMP. Request 7E0 22 F467, unverified in source.";
+CM_ SG_ 2024 S22F4PID68_IntakeAirTempB1S1 "Intake air temp sensor 1. Pre-supercharger inlet air, measured 9.2 C above ambient over 135 samples. Standard OBD2 PID 68 over UDS, source name IAT_1. Request 7E0 22 F468, unverified in source.";
+CM_ SG_ 2024 S22F4PID68_IntakeAirTempB1S2 "Intake air temp sensor 2. Post-supercharger charge air. Tracks the proprietary charge air temperature DID to within 2.7 C on average, so it is close to redundant with it. Standard OBD2 PID 68 over UDS, source name IAT_2. Request 7E0 22 F468, unverified in source.";
+CM_ SG_ 2024 S22F4PID70_BOOST_A "Manifold pressure, fine. SAE J1979 PID 70 channel A. Over 525 samples it tracks the 1 kPa manifold pressure PID to within 1.3 kPa on average, so it is the same measurement at 1/32 kPa resolution, not a separate pre-throttle sensor. The other three channels the PID defines read a constant zero and have been removed. Standard OBD2 PID 70 over UDS, source name BOOST_A. Request 7E0 22 F470, unverified in source.";
+CM_ BO_ 2025 "UDS responses from Transmission (request ID 7E1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2025 GEAR_CMD "Gear, commanded. Request 7E1 22 1E12, unverified in source.";
+CM_ SG_ 2025 GEAR_ENGAGED "Gear engaged. Request 7E1 22 1E1F, unverified in source.";
+CM_ SG_ 2025 S_1E68_RAW "1E68 raw. Undecoded transmission DID, neighbour of the gearbox temperature. Request 7E1 22 1E68, unverified in source.";
+CM_ SG_ 2025 GEARBOX_OIL_TEMP "Gearbox temp. Request 7E1 22 1E69, unverified in source.";
+CM_ SG_ 2025 S_1E6A_RAW "1E6A raw. Undecoded transmission DID, neighbour of the gearbox temperature. Request 7E1 22 1E6A, unverified in source.";
+CM_ SG_ 2025 TQ_CONV_T "Torque converter temperature. Request 7E1 22 1F12, unverified in source.";
+CM_ SG_ 2025 DD01_RAW "DD01 raw. Request 7E1 22 DD01, unverified in source.";
+CM_ BO_ 2030 "UDS responses from ECU (request ID 7E6). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2030 FL_WHL_SPD "Front left wheel speed. Request 7E6 22 2B06, unverified in source.";
+CM_ SG_ 2030 FR_WHL_SPD "Front right wheel speed. Request 7E6 22 2B07, unverified in source.";
+CM_ SG_ 2030 RL_WHL_SPD "Rear left wheel speed. Request 7E6 22 2B08, unverified in source.";
+CM_ SG_ 2030 RR_WHL_SPD "Rear right wheel speed. Request 7E6 22 2B09, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Land-Rover-LR4";
+BA_ "SignalIgnore" SG_ 1838 R 1;
+BA_ "SignalIgnore" SG_ 1838 S 1;
+BA_ "VFrameFormat" BO_ 1838 0;
+BA_ "TransportProtocolType" BO_ 1838 "ISOTP";
+BA_ "SignalIgnore" SG_ 1850 R 1;
+BA_ "SignalIgnore" SG_ 1850 S 1;
+BA_ "VFrameFormat" BO_ 1850 0;
+BA_ "TransportProtocolType" BO_ 1850 "ISOTP";
+BA_ "SignalIgnore" SG_ 1897 R 1;
+BA_ "SignalIgnore" SG_ 1897 S 1;
+BA_ "VFrameFormat" BO_ 1897 0;
+BA_ "TransportProtocolType" BO_ 1897 "ISOTP";
+BA_ "SignalIgnore" SG_ 1946 R 1;
+BA_ "SignalIgnore" SG_ 1946 S 1;
+BA_ "VFrameFormat" BO_ 1946 0;
+BA_ "TransportProtocolType" BO_ 1946 "ISOTP";
+BA_ "SignalIgnore" SG_ 1949 R 1;
+BA_ "SignalIgnore" SG_ 1949 S 1;
+BA_ "VFrameFormat" BO_ 1949 0;
+BA_ "TransportProtocolType" BO_ 1949 "ISOTP";
+BA_ "SignalIgnore" SG_ 2011 R 1;
+BA_ "SignalIgnore" SG_ 2011 S 1;
+BA_ "VFrameFormat" BO_ 2011 0;
+BA_ "TransportProtocolType" BO_ 2011 "ISOTP";
+BA_ "SignalIgnore" SG_ 2024 R 1;
+BA_ "SignalIgnore" SG_ 2024 S 1;
+BA_ "VFrameFormat" BO_ 2024 0;
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+BA_ "SignalIgnore" SG_ 2025 R 1;
+BA_ "SignalIgnore" SG_ 2025 S 1;
+BA_ "VFrameFormat" BO_ 2025 0;
+BA_ "TransportProtocolType" BO_ 2025 "ISOTP";
+BA_ "SignalIgnore" SG_ 2030 R 1;
+BA_ "SignalIgnore" SG_ 2030 S 1;
+BA_ "VFrameFormat" BO_ 2030 0;
+BA_ "TransportProtocolType" BO_ 2030 "ISOTP";
+VAL_ 1850 GEAR_SELECTOR 0 "Park" 1 "Reverse" 2 "Neutral" 3 "Drive" 7 "Sport" ;
+VAL_ 2011 RIDE_HEIGHT_STATE 256 "Normal" 1024 "Off-Road" 2048 "Access" ;
+VAL_ 2011 RIDE_HEIGHT 1 "Normal" 2 "Off-Road" 4 "Access" 13 "In Transit" ;
+VAL_ 2024 S22F4PID03_FuelSystem1Status 1 "OpenLoopCold" 2 "ClosedLoop" 4 "OpenLoopLoad" 8 "OpenLoopFault" 16 "ClosedLoopFault" ;
+SG_MUL_VAL_ 1838 R S 98-98;
+SG_MUL_VAL_ 1838 S_726_0202_RAW R 514-514;
+SG_MUL_VAL_ 1838 VSS_726 R 56585-56585;
+SG_MUL_VAL_ 1838 BRAKE R 64810-64810;
+SG_MUL_VAL_ 1850 R S 98-98;
+SG_MUL_VAL_ 1850 GEAR_SELECTOR R 55592-55592;
+SG_MUL_VAL_ 1897 R S 98-98;
+SG_MUL_VAL_ 1897 S_197C_RAW R 6524-6524;
+SG_MUL_VAL_ 1897 D11C_RAW R 53532-53532;
+SG_MUL_VAL_ 1946 R S 98-98;
+SG_MUL_VAL_ 1946 S_2A32_RAW R 10802-10802;
+SG_MUL_VAL_ 1946 S_2A33_RAW R 10803-10803;
+SG_MUL_VAL_ 1946 S_2A34_RAW R 10804-10804;
+SG_MUL_VAL_ 1946 S_2A35_RAW R 10805-10805;
+SG_MUL_VAL_ 1946 S_2A36_RAW R 10806-10806;
+SG_MUL_VAL_ 1946 S_2A37_RAW R 10807-10807;
+SG_MUL_VAL_ 1946 S_2A38_RAW R 10808-10808;
+SG_MUL_VAL_ 1946 S_2A39_RAW R 10809-10809;
+SG_MUL_VAL_ 1946 S_2A3A_RAW R 10810-10810;
+SG_MUL_VAL_ 1946 S_2A3B_RAW R 10811-10811;
+SG_MUL_VAL_ 1946 S_2A3C_RAW R 10812-10812;
+SG_MUL_VAL_ 1949 R S 98-98;
+SG_MUL_VAL_ 1949 S_1E88_RAW R 7816-7816;
+SG_MUL_VAL_ 1949 S_1E89_RAW R 7817-7817;
+SG_MUL_VAL_ 1949 REAR_DIFF_TEMP R 7818-7818;
+SG_MUL_VAL_ 2011 R S 98-98;
+SG_MUL_VAL_ 2011 SUSPENSION_2B12 R 11026-11026;
+SG_MUL_VAL_ 2011 S_3B00_RAW R 15104-15104;
+SG_MUL_VAL_ 2011 RIDE_HEIGHT_STATE R 15105-15105;
+SG_MUL_VAL_ 2011 S_3B02_B0 R 15106-15106;
+SG_MUL_VAL_ 2011 S_3B02_B1 R 15106-15106;
+SG_MUL_VAL_ 2011 S_3B02_B2 R 15106-15106;
+SG_MUL_VAL_ 2011 S_3B02_B3 R 15106-15106;
+SG_MUL_VAL_ 2011 SUSPENSION_PRES_FR R 15107-15107;
+SG_MUL_VAL_ 2011 SUSPENSION_PRES_FL R 15108-15108;
+SG_MUL_VAL_ 2011 SUSPENSION_PRES_RR R 15109-15109;
+SG_MUL_VAL_ 2011 SUSPENSION_PRES_RL R 15110-15110;
+SG_MUL_VAL_ 2011 SUSPENSION_COMPRESSOR R 15111-15111;
+SG_MUL_VAL_ 2011 S_3B08_RAW R 15112-15112;
+SG_MUL_VAL_ 2011 S_3B0B_RAW R 15115-15115;
+SG_MUL_VAL_ 2011 RIDE_HEIGHT R 15164-15164;
+SG_MUL_VAL_ 2011 S_3B4D_RAW R 15181-15181;
+SG_MUL_VAL_ 2011 RIDE_HEIGHT_FRONT R 15217-15217;
+SG_MUL_VAL_ 2011 RIDE_HEIGHT_REAR R 15218-15218;
+SG_MUL_VAL_ 2011 D11A_RAW R 53530-53530;
+SG_MUL_VAL_ 2024 R S 98-98;
+SG_MUL_VAL_ 2024 FUEL_RAIL_P R 830-830;
+SG_MUL_VAL_ 2024 MEASURED_OIL_LEVEL R 998-998;
+SG_MUL_VAL_ 2024 ENGINE_OIL_VOLUME_GAL R 1010-1010;
+SG_MUL_VAL_ 2024 ENGINE_OIL_TEMP R 1011-1011;
+SG_MUL_VAL_ 2024 CHARGE_AIR_TEMP R 1312-1312;
+SG_MUL_VAL_ 2024 MIS_CAT_DAMAGE_1 R 1339-1339;
+SG_MUL_VAL_ 2024 MIS_CAT_DAMAGE_2 R 1339-1339;
+SG_MUL_VAL_ 2024 MIS_CAT_DAMAGE_3 R 1339-1339;
+SG_MUL_VAL_ 2024 MIS_CAT_DAMAGE_4 R 1339-1339;
+SG_MUL_VAL_ 2024 MIS_CAT_DAMAGE_5 R 1339-1339;
+SG_MUL_VAL_ 2024 MIS_CAT_DAMAGE_6 R 1339-1339;
+SG_MUL_VAL_ 2024 MIS_EMISSIONS_1 R 1339-1339;
+SG_MUL_VAL_ 2024 MIS_EMISSIONS_2 R 1339-1339;
+SG_MUL_VAL_ 2024 MIS_EMISSIONS_3 R 1339-1339;
+SG_MUL_VAL_ 2024 MIS_EMISSIONS_4 R 1339-1339;
+SG_MUL_VAL_ 2024 MIS_EMISSIONS_5 R 1339-1339;
+SG_MUL_VAL_ 2024 MIS_EMISSIONS_6 R 1339-1339;
+SG_MUL_VAL_ 2024 COMBINED_MIS_FIRING R 1339-1339;
+SG_MUL_VAL_ 2024 COMBINED_MIS_FIRING_CYCLE R 1339-1339;
+SG_MUL_VAL_ 2024 COMBINED_MIS_TOT_MIS R 1339-1339;
+SG_MUL_VAL_ 2024 TOT_MIS_COUNTERS R 1339-1339;
+SG_MUL_VAL_ 2024 CAT_DAMAGE_OUTPUT_1 R 1339-1339;
+SG_MUL_VAL_ 2024 CAT_DAMAGE_OUTPUT_2 R 1339-1339;
+SG_MUL_VAL_ 2024 CAT_DAMAGE_OUTPUT_3 R 1339-1339;
+SG_MUL_VAL_ 2024 CAT_DAMAGE_OUTPUT_4 R 1339-1339;
+SG_MUL_VAL_ 2024 CAT_DAMAGE_OUTPUT_5 R 1339-1339;
+SG_MUL_VAL_ 2024 CAT_DAMAGE_OUTPUT_6 R 1339-1339;
+SG_MUL_VAL_ 2024 IAT_B2 R 1347-1347;
+SG_MUL_VAL_ 2024 EOT_ESTIMATED R 4880-4880;
+SG_MUL_VAL_ 2024 ODO R 56577-56577;
+SG_MUL_VAL_ 2024 S22F4PID01_MONITOR_STATUS R 62465-62465;
+SG_MUL_VAL_ 2024 S22F4PID03_FuelSystem2Status R 62467-62467;
+SG_MUL_VAL_ 2024 S22F4PID03_FuelSystem1Status R 62467-62467;
+SG_MUL_VAL_ 2024 S22F4PID04_CalcEngineLoad R 62468-62468;
+SG_MUL_VAL_ 2024 S22F4PID05_EngineCoolantTemp R 62469-62469;
+SG_MUL_VAL_ 2024 S22F4PID06_ShortFuelTrimBank1 R 62470-62470;
+SG_MUL_VAL_ 2024 S22F4PID07_LongFuelTrimBank1 R 62471-62471;
+SG_MUL_VAL_ 2024 S22F4PID08_ShortFuelTrimBank2 R 62472-62472;
+SG_MUL_VAL_ 2024 S22F4PID09_LongFuelTrimBank2 R 62473-62473;
+SG_MUL_VAL_ 2024 S22F4PID0B_IntakeManiAbsPress R 62475-62475;
+SG_MUL_VAL_ 2024 S22F4PID0C_EngineRPM R 62476-62476;
+SG_MUL_VAL_ 2024 S22F4PID0D_VehicleSpeed R 62477-62477;
+SG_MUL_VAL_ 2024 S22F4PID0E_TimingAdvance R 62478-62478;
+SG_MUL_VAL_ 2024 S22F4PID0F_IntakeAirTemperature R 62479-62479;
+SG_MUL_VAL_ 2024 S22F4PID10_MAFAirFlowRate R 62480-62480;
+SG_MUL_VAL_ 2024 S22F4PID11_ThrottlePosition R 62481-62481;
+SG_MUL_VAL_ 2024 S22F4PID13_O2_SENSORS_PRESENT R 62483-62483;
+SG_MUL_VAL_ 2024 S22F4PID15_OxySensor2_Volt R 62485-62485;
+SG_MUL_VAL_ 2024 S22F4PID1C_OBDStandard R 62492-62492;
+SG_MUL_VAL_ 2024 S22F4PID1F_TimeSinceEngStart R 62495-62495;
+SG_MUL_VAL_ 2024 S22F4PID21_DistanceMILOn R 62497-62497;
+SG_MUL_VAL_ 2024 S22F4PID23_FuelRailGaug R 62499-62499;
+SG_MUL_VAL_ 2024 S22F4PID2E_CmdEvapPurge R 62510-62510;
+SG_MUL_VAL_ 2024 S22F4PID2F_FuelTankLevel R 62511-62511;
+SG_MUL_VAL_ 2024 S22F4PID30_WaUpsSinceCodeClear R 62512-62512;
+SG_MUL_VAL_ 2024 S22F4PID31_DistSinceCodeClear R 62513-62513;
+SG_MUL_VAL_ 2024 S22F4PID33_AbsBaroPres R 62515-62515;
+SG_MUL_VAL_ 2024 S22F4PID34_O2_LAMBDA R 62516-62516;
+SG_MUL_VAL_ 2024 S22F4PID34_OxySensor1_Crnt R 62516-62516;
+SG_MUL_VAL_ 2024 S22F4PID38_O2_LAMBDA_B2 R 62520-62520;
+SG_MUL_VAL_ 2024 S22F4PID38_OxySensor5_Crnt R 62520-62520;
+SG_MUL_VAL_ 2024 S22F4PID3C_CatTempBank1Sens1 R 62524-62524;
+SG_MUL_VAL_ 2024 S22F4PID3D_CatTempBank2Sens1 R 62525-62525;
+SG_MUL_VAL_ 2024 S22F4PID41_MONITOR_THIS_CYCLE R 62529-62529;
+SG_MUL_VAL_ 2024 S22F4PID42_ControlModuleVolt R 62530-62530;
+SG_MUL_VAL_ 2024 S22F4PID43_AbsLoadValue R 62531-62531;
+SG_MUL_VAL_ 2024 S22F4PID44_EQ_RATIO R 62532-62532;
+SG_MUL_VAL_ 2024 S22F4PID45_RelThrottlePos R 62533-62533;
+SG_MUL_VAL_ 2024 S22F4PID46_AmbientAirTemp R 62534-62534;
+SG_MUL_VAL_ 2024 S22F4PID47_AbsThrottlePosB R 62535-62535;
+SG_MUL_VAL_ 2024 S22F4PID49_AccelPedalPosD R 62537-62537;
+SG_MUL_VAL_ 2024 S22F4PID4A_AccelPedalPosE R 62538-62538;
+SG_MUL_VAL_ 2024 S22F4PID4C_CmdThrottleAct R 62540-62540;
+SG_MUL_VAL_ 2024 S22F4PID51_FuelType R 62545-62545;
+SG_MUL_VAL_ 2024 S22F4PID56_LongSecOxyTrimBank1 R 62550-62550;
+SG_MUL_VAL_ 2024 S22F4PID58_LongSecOxyTrimBank2 R 62552-62552;
+SG_MUL_VAL_ 2024 S22F4PID66_MAFSensorA R 62566-62566;
+SG_MUL_VAL_ 2024 S22F4PID66_MAFSensorB R 62566-62566;
+SG_MUL_VAL_ 2024 S22F4PID67_CAC_COOLANT_TEMP R 62567-62567;
+SG_MUL_VAL_ 2024 S22F4PID68_IntakeAirTempB1S1 R 62568-62568;
+SG_MUL_VAL_ 2024 S22F4PID68_IntakeAirTempB1S2 R 62568-62568;
+SG_MUL_VAL_ 2024 S22F4PID70_BOOST_A R 62576-62576;
+SG_MUL_VAL_ 2025 R S 98-98;
+SG_MUL_VAL_ 2025 GEAR_CMD R 7698-7698;
+SG_MUL_VAL_ 2025 GEAR_ENGAGED R 7711-7711;
+SG_MUL_VAL_ 2025 S_1E68_RAW R 7784-7784;
+SG_MUL_VAL_ 2025 GEARBOX_OIL_TEMP R 7785-7785;
+SG_MUL_VAL_ 2025 S_1E6A_RAW R 7786-7786;
+SG_MUL_VAL_ 2025 TQ_CONV_T R 7954-7954;
+SG_MUL_VAL_ 2025 DD01_RAW R 56577-56577;
+SG_MUL_VAL_ 2030 R S 98-98;
+SG_MUL_VAL_ 2030 FL_WHL_SPD R 11014-11014;
+SG_MUL_VAL_ 2030 FR_WHL_SPD R 11015-11015;
+SG_MUL_VAL_ 2030 RL_WHL_SPD R 11016-11016;
+SG_MUL_VAL_ 2030 RR_WHL_SPD R 11017-11017;

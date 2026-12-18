@@ -1,0 +1,11 @@
+{
+"key":"land-rover-discovery",
+"make":"Land Rover",
+"model":"Discovery",
+"years":[],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/land-rover-discovery/land-rover-discovery-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/land-rover-discovery/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":9,"requests":99,"signals":109,"signals_obd2":0,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Land-Rover-Discovery","commit":"f0cba4c95d4581154957dba55848db6d7eb322d5","license":"CC-BY-SA-4.0"}]
+}

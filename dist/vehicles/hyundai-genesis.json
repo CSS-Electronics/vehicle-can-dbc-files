@@ -1,0 +1,11 @@
+{
+"key":"hyundai-genesis",
+"make":"Hyundai",
+"model":"Genesis",
+"years":[2010,2012,2013,2015,2016],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2010":["0101","0103","0104","0105","0106","0107","0108","0109","010B","010C","010D","010E","010F","0110","0111","0113","0114","0115","0118","0119","011C","011F","0121","012E","012F","0130","0131","0132","0133","013C","013D","0141"],"2012":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0114","0115","011C","011F","0121","012E","012F","0130","0131","0132","0133","013C","013E","0141","0142","0143","0144"],"2013":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","012E","012F","0130","0131","0132","0133","0134","013C","013E","0141","0142","0143","0144","0145"],"2015":["0101","0103","0104","0105","0106","0107","0108","0109","010B","010C","010D","010E","010F","0111","0113","0114","0115","0118","0119","011C","011F","0121","0123","012E","012F","0130","0131","0132","0133","013C","013D","0141"]},"request_ids_by_year":{"2010":["7DF"],"2012":["7DF"],"2013":["7DF"],"2015":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/hyundai-genesis/hyundai-genesis-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/hyundai-genesis/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":4,"requests":41,"signals":236,"signals_obd2":0,"signals_verified":68,"sources":["obdb"],"validation":"PASS"},
+"can":[{"source":"opendbc","name":"hyundai_can_generated","bus":"pt","platforms":["HYUNDAI_GENESIS"],"years":[2015,2016],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/hyundai_can_generated.dbc","excluded":false,"modified":true,"fixes":["CM_ <id> \"...\" without object type -> CM_ BO_ <id>","Sections put in the order of the DBC format (messages, comments, attributes, value tables)"],"messages":146,"signals":1325}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Hyundai-Genesis","commit":"3838459c7f7936fb64edded0a5fe8a3043fbd462","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

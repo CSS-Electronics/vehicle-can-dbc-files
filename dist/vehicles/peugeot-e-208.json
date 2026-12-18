@@ -1,0 +1,11 @@
+{
+"key":"peugeot-e-208",
+"make":"Peugeot",
+"model":"e-208",
+"years":[2020,2022],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/peugeot-e-208/peugeot-e-208-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/peugeot-e-208/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":3,"requests":53,"signals":279,"signals_obd2":0,"signals_verified":279,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Peugeot-e-208","commit":"965a8b58030c87d88d6d7fc8e9d6970c4f077c51","license":"CC-BY-SA-4.0"}]
+}

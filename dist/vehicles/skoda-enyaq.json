@@ -1,0 +1,11 @@
+{
+"key":"skoda-enyaq",
+"make":"Skoda",
+"model":"Enyaq",
+"years":[2021,2022,2023,2024,2025,2026],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2021":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"],"2022":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"],"2023":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"],"2024":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"],"2025":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"],"2026":["0101","0104","0105","010C","010D","011C","0141","0142","0149","015B","019A"]},"request_ids_by_year":{"2021":["18DB33F1"],"2022":["18DB33F1"],"2023":["18DB33F1"],"2024":["18DB33F1"],"2025":["18DB33F1"],"2026":["18DB33F1"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/skoda-enyaq/skoda-enyaq-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/skoda-enyaq/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":8,"requests":235,"signals":271,"signals_obd2":4,"signals_verified":198,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Skoda-Enyaq","commit":"b446b7003c46037a5b28b8f7e40b11f17ab309ae","license":"CC-BY-SA-4.0"},{"source":"abrp","ref":"Iternio-Planning-AB/ev-obd-pids/volkswagen/MEB.json","commit":"1cb4f34b1d50208d99de5a0d019667a5340f9f25","license":"Apache-2.0"}]
+}

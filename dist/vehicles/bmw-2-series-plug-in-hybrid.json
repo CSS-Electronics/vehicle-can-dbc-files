@@ -1,0 +1,11 @@
+{
+"key":"bmw-2-series-plug-in-hybrid",
+"make":"BMW",
+"model":"2 Series Plug-in Hybrid",
+"years":[2024],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/bmw-2-series-plug-in-hybrid/bmw-2-series-plug-in-hybrid-uds-extaddr.dbc","years":null,"addressing":"extended"}],"requests_file":"cc-by-sa-4.0/uds/bmw-2-series-plug-in-hybrid/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":13,"requests":114,"signals":271,"signals_obd2":0,"signals_verified":17,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/BMW-2-Series-Plug-in-Hybrid","commit":"f8cbb1dc25475d9118172199060f3eb2835e916d","license":"CC-BY-SA-4.0"}]
+}

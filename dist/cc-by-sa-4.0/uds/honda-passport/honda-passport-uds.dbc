@@ -1,0 +1,522 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 2564485392 UDS_Engine_18DAF110: 54 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ RAW_10_2600 m9728 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_2601 m9729 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ GENERATOR m9744 : 215|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ AC_CLUTCH m9744 : 281|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ FUEL_AIR_RATIO m9745 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ AIRGAS_RATIO m9745 : 95|16@0+ (0.000448615243763,0) [0|29.4] "" Vector__XXX
+ SG_ VTEC_PSW m9746 : 193|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ VTEC_SOL m9746 : 192|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ ACTIVE_CYL m9749 : 431|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_2620 m9760 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_2621 m9761 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_2622 m9762 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_2623 m9763 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_2625 m9765 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_2630 m9776 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ODO m9824 : 375|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ RUNTM m9824 : 399|16@0+ (1,0) [0|65535] "s" Vector__XXX
+ SG_ FUELAIR_CAR m9825 : 95|16@0+ (0.000448615243763,0) [0|29.4] "" Vector__XXX
+ SG_ KNOCK_CONTROL m9826 : 111|8@0+ (0.0078431372549,0) [0|2] "" Vector__XXX
+ SG_ VTC_DUTY m9826 : 255|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ MIS_1 m9827 : 303|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_2 m9827 : 319|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_3 m9827 : 335|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MIS_4 m9827 : 351|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRE_5 m9827 : 367|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MISFIRE_6 m9827 : 383|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ RAW_10_2664 m9828 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_2665 m9829 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ELEC_MOTOR_LOAD_DA10 m9832 : 247|8@0+ (0.78431372549,-100) [-100|100] "%" Vector__XXX
+ SG_ RAW_10_266A m9834 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_266E m9838 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_266F m9839 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_2673 m9843 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_2676 m9846 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_2678 m9848 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_2679 m9849 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_267A m9850 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_267B m9851 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_267C m9852 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_267E m9854 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_267F m9855 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_2680 m9856 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_2681 m9857 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_2683 m9859 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_2684 m9860 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_2685 m9861 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_2686 m9862 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_2688 m9864 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_2689 m9865 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_268B m9867 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_268C m9868 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_268D m9869 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_268E m9870 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ FUEL_PRESSURE_PF m9870 : 79|16@0+ (10,0) [0|655350] "kPa" Vector__XXX
+ SG_ FUEL_PRESSURE_DI m9870 : 95|16@0+ (10,0) [0|655350] "kPa" Vector__XXX
+ SG_ RAW_10_2693 m9875 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_3000 m12288 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_3001 m12289 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_300C m12300 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_E411 m58385 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_E412 m58386 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_E413 m58387 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_E414 m58388 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_E415 m58389 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_E416 m58390 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_E41F m58399 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_E5FF m58879 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_E600 m58880 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_E602 m58882 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_E800 m59392 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_E801 m59393 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_10_E80E m59406 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2564485393 UDS_ECU_18DAF111: 51 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ RUNTM_V2 m9824 : 399|16@0+ (1,0) [0|65535] "s" Vector__XXX
+ SG_ KNOCK_CONTROL_V2 m9826 : 111|8@0+ (0.00780392156863,0) [0|1.99] "" Vector__XXX
+ SG_ CAT_T m9826 : 127|16@0+ (0.1,-40) [-40|6513.5] "degC" Vector__XXX
+ SG_ VTC_DUTY_DA11 m9826 : 255|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+
+BO_ 2564485406 UDS_Transmission_18DAF11E: 30 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ATF_T_VAR_4 m8705 : 239|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ ATF_T_V2 m12419 : 143|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ GEAR_V2 m12422 : 191|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2564485414 UDS_ECU_18DAF126: 31 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TP_FR m24577 : 95|16@0+ (1,0) [0|997] "kPa" Vector__XXX
+ SG_ TP_FL m24577 : 111|16@0+ (1,0) [0|997] "kPa" Vector__XXX
+ SG_ TP_RR m24577 : 127|16@0+ (1,0) [0|997] "kPa" Vector__XXX
+ SG_ TP_RL m24577 : 143|16@0+ (1,0) [0|997] "kPa" Vector__XXX
+ SG_ TT_FR m24577 : 223|8@0- (1,0) [-128|127] "degC" Vector__XXX
+ SG_ TT_FL m24577 : 231|8@0- (1,0) [-128|127] "degC" Vector__XXX
+ SG_ TT_RR m24577 : 239|8@0- (1,0) [-128|127] "degC" Vector__XXX
+ SG_ TT_RL m24577 : 247|8@0- (1,0) [-128|127] "degC" Vector__XXX
+ SG_ RAW_26_6010 m24592 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2564485416 UDS_ECU_18DAF128: 19 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ RAW_28_4000 m16384 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_28_4001 m16385 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_28_4002 m16386 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_28_4003 m16387 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ BRK_SW m16388 : 144|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ BRK_P m16389 : 87|16@0+ (1,-25) [-25|65510] "bar" Vector__XXX
+ SG_ RAW_28_4006 m16390 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_28_4007 m16391 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_28_4030 m16432 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_28_4031 m16433 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_28_4032 m16434 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_28_4033 m16435 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_28_4034 m16436 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_28_4035 m16437 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_28_4070 m16496 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_28_4071 m16497 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_28_4072 m16498 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_28_4073 m16499 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_28_E600 m58880 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_28_E602 m58882 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2564485459 UDS_ECU_18DAF153: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ RAW_53_8000 m32768 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_53_8001 m32769 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_53_8005 m32773 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_53_8010 m32784 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 2564485472 UDS_ECU_18DAF160: 21 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ RAW_60_7010 m28688 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_60_7012 m28690 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_60_7020 m28704 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_60_7021 m28705 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ODO_V3 m28706 : 79|24@0+ (1,0) [0|16777215] "mi" Vector__XXX
+ SG_ AAT m28712 : 155|12@0- (1,0) [-2048|140] "degF" Vector__XXX
+ SG_ FLV m28713 : 127|16@0+ (0.01,0) [0|655.35] "L" Vector__XXX
+ SG_ RAW_60_702A m28714 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RANGE m28714 : 127|16@0+ (1,0) [0|65535] "km" Vector__XXX
+ SG_ RAW_60_702B m28715 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_60_7068 m28776 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_60_70A8 m28840 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_60_70A9 m28841 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_60_70C0 m28864 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_60_70C1 m28865 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_60_70C2 m28866 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RAW_60_70C3 m28867 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+
+CM_ "UDS DBC for Honda Passport. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Honda-Passport (CC BY-SA 4.0).";
+CM_ BO_ 2564485392 "UDS responses from Engine (request ID 18DA10F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485392 RAW_10_2600 "Raw first byte of 10 22 2600. Captured to learn this reply's layout. Its listed contents: ECU identity / diagnostic identification. Request 18DA10F1 22 2600.";
+CM_ SG_ 2564485392 RAW_10_2601 "Raw first byte of 10 22 2601. Captured to learn this reply's layout. Its listed contents: Fixed three-byte identity. Request 18DA10F1 22 2601.";
+CM_ SG_ 2564485392 GENERATOR "Generator. Request 18DA10F1 22 2610.";
+CM_ SG_ 2564485392 AC_CLUTCH "A/C clutch. Request 18DA10F1 22 2610.";
+CM_ SG_ 2564485392 FUEL_AIR_RATIO "Fuel/air commanded equivalence ratio. Request 18DA10F1 22 2611.";
+CM_ SG_ 2564485392 AIRGAS_RATIO "Air/gas ratio. Request 18DA10F1 22 2611.";
+CM_ SG_ 2564485392 VTEC_PSW "VTEC pressure switch. Request 18DA10F1 22 2612.";
+CM_ SG_ 2564485392 VTEC_SOL "VTEC solenoid valve. Request 18DA10F1 22 2612.";
+CM_ SG_ 2564485392 ACTIVE_CYL "Active cylinders. Request 18DA10F1 22 2615.";
+CM_ SG_ 2564485392 RAW_10_2620 "Raw first byte of 10 22 2620. Captured to learn this reply's layout. Its listed contents: TP Sensor; MAF Sensor; Baro Sensor; ECT Sensor 1; Rocker Arm Oil Pressure Sensor; IAT Sensor (1); Spark Advance; Spark Advance Exhaust Side; EGR L Command; EGR Valve Position Sensor (EGR Vls); MAP Sensor; Engine Speed; REL TP Sensor; F Injector; Battery; Vehicle Speed; Vehicle Speed(PCM). Request 18DA10F1 22 2620.";
+CM_ SG_ 2564485392 RAW_10_2621 "Raw first byte of 10 22 2621. Captured to learn this reply's layout. Its listed contents: Fuel Alcohol Content Learned Condition; AF Lambda Cmd; AF B1 Lambda Cmd; AF FB Cmd B1; AF B2 Lambda Cmd; AF FB Cmd B2; AF FB Cmd; Engine Cold Start Condition; Subfuel Solenoid Operation; FSS B1; FSS B2; MAF Sensor (Hi Res); Fuel Alcohol Content Learned Value; AF FB (ST Fuel Trim); ST Fuel Trim B1; ST Fuel Trim B2; AF FB AVE (LT Fuel Trim); AF FB AVE(LT Fuel Trim) B1; AF FB AVE(LT Fuel Trim) B2;. Request 18DA10F1 22 2621.";
+CM_ SG_ 2564485392 RAW_10_2622 "Raw first byte of 10 22 2622. Captured to learn this reply's layout. Its listed contents: APP Sensor; APP Sensor A; APP Sensor B; VPS SOL; (Rocker Arm) Oil Pressure Sensor (B); Throttle VLV; TP Sensor A; TP Sensor B; Idle Target TH; Target TH VLV; F Injector Active Side; Rocker Arm Oil Pressure Switch B (Bank 1); Rocker Arm Oil Pressure Switch; Rocker Arm Oil Control Sol. 1; Solenoid 1 Return Signal; ROCKER ARM OIL CONTROL SOL. 2; SOLENOID 2 RETURN SIGNAL. Request 18DA10F1 22 2622.";
+CM_ SG_ 2564485392 RAW_10_2623 "Raw first byte of 10 22 2623. Captured to learn this reply's layout. Its listed contents: EVAP PC Duty; FTP Sensor (Fine); Fuel Level; FP Sensor; Fuel Press.; FT Sensor. Request 18DA10F1 22 2623.";
+CM_ SG_ 2564485392 RAW_10_2625 "Raw first byte of 10 22 2625. Captured to learn this reply's layout. Its listed contents: Rear Rocker Arm Oil Pressure Switch; Front Rocker Arm Oil Pressure Switch; Rocker Arm Oil Control Solenoid B; Rocker Arm Oil Control Solenoid B Return; Rocker Arm Oil Control Solenoid A; Rocker Arm Oil Control Solenoid A Return; Rocker Arm Oil Pressure Sensor A; VPS Status; Neutral Position Sensor 1; TC Boost Pressure Sensor; TC Boost Pressure. Request 18DA10F1 22 2625.";
+CM_ SG_ 2564485392 RAW_10_2630 "Raw first byte of 10 22 2630. Captured to learn this reply's layout. Its listed contents: Selected/latched confirmed Freeze DTC identifier (FRZDTC high/middle/low). Request 18DA10F1 22 2630.";
+CM_ SG_ 2564485392 ODO "Odometer. Request 18DA10F1 22 2660.";
+CM_ SG_ 2564485392 RUNTM "Time since engine start. How long it's been since the engine started. Request 18DA10F1 22 2660.";
+CM_ SG_ 2564485392 FUELAIR_CAR "Fuel/air commanded equivalence ratio. Request 18DA10F1 22 2661.";
+CM_ SG_ 2564485392 KNOCK_CONTROL "Knock control. Request 18DA10F1 22 2662.";
+CM_ SG_ 2564485392 VTC_DUTY "Variable valve timing duty. Request 18DA10F1 22 2662.";
+CM_ SG_ 2564485392 MIS_1 "Misfire count, cylinder 1. Request 18DA10F1 22 2663.";
+CM_ SG_ 2564485392 MIS_2 "Misfire count, cylinder 2. Request 18DA10F1 22 2663.";
+CM_ SG_ 2564485392 MIS_3 "Misfire count, cylinder 3. Request 18DA10F1 22 2663.";
+CM_ SG_ 2564485392 MIS_4 "Misfire count, cylinder 4. Request 18DA10F1 22 2663.";
+CM_ SG_ 2564485392 MISFIRE_5 "Misfire count, cylinder 5. Request 18DA10F1 22 2663.";
+CM_ SG_ 2564485392 MISFIRE_6 "Misfire count, cylinder 6. Request 18DA10F1 22 2663.";
+CM_ SG_ 2564485392 RAW_10_2664 "Raw first byte of 10 22 2664. Captured to learn this reply's layout. Its listed contents: Battery Fan Command; Battery Fan Return Signal; Brake Switch B; Brake Switch; Cruise Brake Sw/Idle Stop Sw; C.C Cancel History.1; C.C Cancel History.2; C.C Cancel History.3; C.C Cancel History.4; C.C Cancel History.5; C.C Cancel History.6; C.C Cancel History.7; C.C Cancel History.8; C.C Cancel History.9; C.C Cancel History.10; Cruise Control System Switch Status; Shift/Clutch Sw; Idle Stop Sw;. Request 18DA10F1 22 2664.";
+CM_ SG_ 2564485392 RAW_10_2665 "Raw first byte of 10 22 2665. Captured to learn this reply's layout. Its listed contents: CATRT-B1; CATRT-B2; Drive Time; Over Eng Tm; Mildist; EGR Flow Open Ratio; Soak Time; Knock Sensor (Circuit Diag)-B1; Knock Sensor (Circuit Diag)-B2; Max Eng Spd; Air Temp. Request 18DA10F1 22 2665.";
+CM_ SG_ 2564485392 ELEC_MOTOR_LOAD_DA10 "Electric motor load. Request 18DA10F1 22 2668.";
+CM_ SG_ 2564485392 RAW_10_266A "Raw first byte of 10 22 266A. Captured to learn this reply's layout. Its listed contents: A/F Imbalance Counter; A/F Imbalance Counter(B1); A/F Imbalance Counter(B2); A/F Imbalance Last Count; A/F Imbalance Last Count((B1); A/F Imbalance Last Count(B2); A/F Imbalance Judgement Threshold; A/F Imbalance Judgement Threshold(B1); A/F Imbalance Judgement Threshold(B2); A/F Imbalance Measurement Value; A/F Imbalance Measurement Value(B1); A/F Imbalance Measurement Value(B2). Request 18DA10F1 22 266A.";
+CM_ SG_ 2564485392 RAW_10_266E "Raw first byte of 10 22 266E. Captured to learn this reply's layout. Its listed contents: AF Heater; AF Sensor B1 Pump Cell; AF Sensor B2 Pump Cell; AF Sensor B1 Mode; AF Sensor B2 Mode; AF Sensor B1 Impedance; AF Sensor B2 Impedance; AF Sensor B1 Voltage Supply; AF Sensor B2 Voltage Supply; AF Sensor Voltage Supply; AF Sensor B1 VS Sell Signal; AF Sensor B2 VS Sell Signal. Request 18DA10F1 22 266E.";
+CM_ SG_ 2564485392 RAW_10_266F "Raw first byte of 10 22 266F. Captured to learn this reply's layout. Its listed contents: CKP A Noise; CMP Noise; CKP B Noise; CMP A No Pulse; CKP No Pulse; CMP B No Pulse; CMP 2 No Pulse; CKP Noise; CMP B Noise; CMP A Noise; CMP 2 Noise. Request 18DA10F1 22 266F.";
+CM_ SG_ 2564485392 RAW_10_2673 "Raw first byte of 10 22 2673. Captured to learn this reply's layout. Its listed contents: Cata Monitor Condition; Cata Monitor Condition B1; Cata Monitor Condition B2. Request 18DA10F1 22 2673.";
+CM_ SG_ 2564485392 RAW_10_2676 "Raw first byte of 10 22 2676. Captured to learn this reply's layout. Its listed contents: maybe PSP Switch; Brake Switch; NP Switch; Cruise Brake Sw/Idle Stop Sw; Clutch Pedal Position Switch B Status; Clutch Pedal Position Switch A. Request 18DA10F1 22 2676.";
+CM_ SG_ 2564485392 RAW_10_2678 "Raw first byte of 10 22 2678. Captured to learn this reply's layout. Its listed contents: Captured raw fuel-level data / average-rise flag / Fuel Level(Average). Request 18DA10F1 22 2678.";
+CM_ SG_ 2564485392 RAW_10_2679 "Raw first byte of 10 22 2679. Captured to learn this reply's layout. Its listed contents: Captured battery-voltage data / Battery Voltage. Request 18DA10F1 22 2679.";
+CM_ SG_ 2564485392 RAW_10_267A "Raw first byte of 10 22 267A. Captured to learn this reply's layout. Its listed contents: Captured coolant-temperature data / Engine Coolant Temperature. Request 18DA10F1 22 267A.";
+CM_ SG_ 2564485392 RAW_10_267B "Raw first byte of 10 22 267B. Captured to learn this reply's layout. Its listed contents: Fuel Tank Pressure Sensor Rationality Monitor; Equivalent Duration the Pcs Duty Control; PURGE CORRECTION FACTOR (FOR BANK2). Request 18DA10F1 22 267B.";
+CM_ SG_ 2564485392 RAW_10_267C "Raw first byte of 10 22 267C. Captured to learn this reply's layout. Its listed contents: EVAP cycle, signed delta and qualification-ratio snapshots; HDS layout alternatives retained). Request 18DA10F1 22 267C.";
+CM_ SG_ 2564485392 RAW_10_267E "Raw first byte of 10 22 267E. Captured to learn this reply's layout. Its listed contents: i-VTEC Indicator Command; APP Sensor; Genertion Direction Value to ACG. Request 18DA10F1 22 267E.";
+CM_ SG_ 2564485392 RAW_10_267F "Raw first byte of 10 22 267F. Captured to learn this reply's layout. Its listed contents: EXECMD; REQCMD; REQMD. Request 18DA10F1 22 267F.";
+CM_ SG_ 2564485392 RAW_10_2680 "Raw first byte of 10 22 2680. Captured to learn this reply's layout. Its listed contents: Generation Stop On ACG; Turn Stop On ACG; Hight Temperature Abnormal On ACG; ACG Excitation Current; Genertion Direction Value to ACG. Request 18DA10F1 22 2680.";
+CM_ SG_ 2564485392 RAW_10_2681 "Raw first byte of 10 22 2681. Captured to learn this reply's layout. Its listed contents: Reset on Battery Sensor; Survey Infomation Battery Management(3); Nonvolatile Memory Info (Battery Sensor); Current Detection Status; Battery Current (Battery Sensor); Estimated Battery Resistance (Battery Sensor); Survey Infomation Battery Management(2); Survey Infomation Battery Management(1); Temperature Detection Status; Estimated Battery Temperature; Voltage Detection Status;. Request 18DA10F1 22 2681.";
+CM_ SG_ 2564485392 RAW_10_2683 "Raw first byte of 10 22 2683. Captured to learn this reply's layout. Its listed contents: Distance Traveled (City); Distance Traveled (Highway); Integrated Value of Engine Run Time (City); Integrated Value of Engine Run Time(Highway); Integrated Value of Time (Stopping: Idling Condition Status or Idling Stop Status); Fuel Consumption (City); Fuel Consumption (Highway); Fuel Consumption (Stopping: Idling Condition Status or Idling Stop Status). Request 18DA10F1 22 2683.";
+CM_ SG_ 2564485392 RAW_10_2684 "Raw first byte of 10 22 2684. Captured to learn this reply's layout. Its listed contents: Distance Traveled Under ECON Control (City); Distance Traveled Under ECON Control (Highway); Integrated Value of Engine Run Time Under ECON Control (City); Integrated Value of Engine Run Time Under ECON Control (Highway); Fuel Consumption Under ECON Control (City); Fuel Consumption Under ECON Control (Highway). Request 18DA10F1 22 2684.";
+CM_ SG_ 2564485392 RAW_10_2685 "Raw first byte of 10 22 2685. Captured to learn this reply's layout. Its listed contents: Misfire Driving Cycle; Cyl Crank Speed #1; Cyl Crank Speed #2; Cyl Crank Speed #3; Cyl Crank Speed #4; Cyl Crank Speed #5; Cyl Crank Speed #6; Cylinder Cranking Speed Variation Test. Request 18DA10F1 22 2685.";
+CM_ SG_ 2564485392 RAW_10_2686 "Raw first byte of 10 22 2686. Captured to learn this reply's layout. Its listed contents: LAF Sensor Lean Side Deviation Learned; LAF Sensor Lean Side Deviation Learned (Bank1); LAF Sensor Learned; LAF sensor learning(Bank1); LAF sensor learning(Bank2). Request 18DA10F1 22 2686.";
+CM_ SG_ 2564485392 RAW_10_2688 "Raw first byte of 10 22 2688. Captured to learn this reply's layout. Its listed contents: After Fueling Driving Cycle #90G; After Fueling Driving Cycle #90H. Request 18DA10F1 22 2688.";
+CM_ SG_ 2564485392 RAW_10_2689 "Raw first byte of 10 22 2689. Captured to learn this reply's layout. Its listed contents: Idle Stop Prohibition by Air Conditioner.; Idle Stop Prohibition by Battery Management; Idle Stop Prohibition by DC-DC Converter.; Idle Stop Prohibition by EPS System.; Idle Stop Prohibition by Electric Brake Vacuum Pressure Management.; Idle Stop Prohibition Integration Time; Idle Stop Prohibition Integration Time When Speed Record Condition is not Correct;. Request 18DA10F1 22 2689.";
+CM_ SG_ 2564485392 RAW_10_268B "Raw first byte of 10 22 268B. Captured to learn this reply's layout. Its listed contents: Idle Stop Inhibit (HVAC); Idle Stop Inhibit (Battery Management System); Idle Stop Inhibit (Idle Stop Cancel Switch); Idle Stop Inhibit (DC-DC Converter); Idle Stop Inhibit (Drive mode); Idle Stop Inhibit (EPS Unit); Idle Stop Inhibit (Hood Open); Idle Stop Inhibit (Starting Assist Brake); Idle Stop Inhibit (Barometric Air Pressure); Idle Stop Inhibit (PCU); Idle Stop Inhibit (Driving History);. Request 18DA10F1 22 268B.";
+CM_ SG_ 2564485392 RAW_10_268C "Raw first byte of 10 22 268C. Captured to learn this reply's layout. Its listed contents: BBC -ACG Cooperation Request; 12 Volt Battery Performance Degradation; Survey Infomation Battery Management(7); 12 Volt Battery Performance Degradation Status; Charge And Discharge (Ultracapacitor); Contactor ON Failure; Contactor OFF Failure; Drive Instruction Value (Ultracapacitor); DC-DC Converter Information(Cst Output); DC-DC Converter Cst Error; DC-DC Converter Internal Error;. Request 18DA10F1 22 268C.";
+CM_ SG_ 2564485392 RAW_10_268D "Raw first byte of 10 22 268D. Captured to learn this reply's layout. Its listed contents: Idle Stop Prohibition Integration Time (Transmission Judged); Idle Stop Prohibition Integration Time (Transmission). Request 18DA10F1 22 268D.";
+CM_ SG_ 2564485392 RAW_10_268E "Raw first byte of 10 22 268E. Captured to learn this reply's layout. Its listed contents: Fuel Pressure Converted From PF Sensor; Fuel Pressure Direct Injection System; Relief Valve; Downstream Voltage of the Injector Relay; Boost Voltage for Direct Injection. Request 18DA10F1 22 268E.";
+CM_ SG_ 2564485392 FUEL_PRESSURE_PF "Fuel pressure converted from PF sensor. Placed by position and range, not confirmed against a standard PID. First of the listed contents; reads 500-1130 counts on the 2023, 5.0-11.3 MPa at 10 kPa a count, the size of the fuel rail pressure Service 01 reads there (5040-5350 kPa, untimed). Request 18DA10F1 22 268E.";
+CM_ SG_ 2564485392 FUEL_PRESSURE_DI "Direct injection fuel pressure. Placed by position and range, not confirmed against a standard PID. Second of the listed contents; within 20 counts of the PF reading in all six 2023 replies, so a second measure of the same rail. Request 18DA10F1 22 268E.";
+CM_ SG_ 2564485392 RAW_10_2693 "Raw first byte of 10 22 2693. Captured to learn this reply's layout. Its listed contents: Intake Air Sensor; Intake Temperature When System Start Up; Intake Temperature of First Time After Engine Start; Intake Temperature of First Time After Engine Start(Min); Intake Temperature of First Time After Engine Start(Max); Target Torque (Idle Speed); Idle Device Torque; Engine Torque Target (Ignition Timing); Engine Torque Target (Th Control); Estimated Crank End Engine Torque;. Request 18DA10F1 22 2693.";
+CM_ SG_ 2564485392 RAW_10_3000 "Raw first byte of 10 22 3000. Captured to learn this reply's layout. Its listed contents: Identity / version block. Request 18DA10F1 22 3000.";
+CM_ SG_ 2564485392 RAW_10_3001 "Raw first byte of 10 22 3001. Captured to learn this reply's layout. Its listed contents: Feature / version triplet. Request 18DA10F1 22 3001.";
+CM_ SG_ 2564485392 RAW_10_300C "Raw first byte of 10 22 300C. Captured to learn this reply's layout. Its listed contents: Captured snapshot DTC. Request 18DA10F1 22 300C.";
+CM_ SG_ 2564485392 RAW_10_E411 "Raw first byte of 10 22 E411. Captured to learn this reply's layout. Its listed contents: Ignition Cycle Counter(Engine Start). Request 18DA10F1 22 E411.";
+CM_ SG_ 2564485392 RAW_10_E412 "Raw first byte of 10 22 E412. Captured to learn this reply's layout. Its listed contents: RateBaseCapture PGM-FI / PGM-FI_C_IPTData. Request 18DA10F1 22 E412.";
+CM_ SG_ 2564485392 RAW_10_E413 "Raw first byte of 10 22 E413. Captured to learn this reply's layout. Its listed contents: RateBaseCapture PGM-FI / PGM-FI_C_IPTData. Request 18DA10F1 22 E413.";
+CM_ SG_ 2564485392 RAW_10_E414 "Raw first byte of 10 22 E414. Captured to learn this reply's layout. Its listed contents: RateBaseCapture PGM-FI / PGM-FI_C_IPTData. Request 18DA10F1 22 E414.";
+CM_ SG_ 2564485392 RAW_10_E415 "Raw first byte of 10 22 E415. Captured to learn this reply's layout. Its listed contents: HDS: CDRB86G(H); CDRB86G(L). Request 18DA10F1 22 E415.";
+CM_ SG_ 2564485392 RAW_10_E416 "Raw first byte of 10 22 E416. Captured to learn this reply's layout. Its listed contents: Ignition Cycle Counter(System Ready); EVAP0.02inch Canister Leak (Canister Leak); Purge flow Check; EVAP0.02inch Canister Leak (Tank Leak ); Purge Flow2 / Pcs Open; Pcs2 Open Malfunction. Request 18DA10F1 22 E416.";
+CM_ SG_ 2564485392 RAW_10_E41F "Raw first byte of 10 22 E41F. Captured to learn this reply's layout. Its listed contents: RateBaseCapture PGM-FI / PGM-FI_C_IPTData. Request 18DA10F1 22 E41F.";
+CM_ SG_ 2564485392 RAW_10_E5FF "Raw first byte of 10 22 E5FF. Captured to learn this reply's layout. Its listed contents: DBW Stuck Status. Request 18DA10F1 22 E5FF.";
+CM_ SG_ 2564485392 RAW_10_E600 "Raw first byte of 10 22 E600. Captured to learn this reply's layout. Its listed contents: Battery Voltage (related source wording; OEM record title unknown). Request 18DA10F1 22 E600.";
+CM_ SG_ 2564485392 RAW_10_E602 "Raw first byte of 10 22 E602. Captured to learn this reply's layout. Its listed contents: Engine Speed; Engine Idle Stop Mode Control. Request 18DA10F1 22 E602.";
+CM_ SG_ 2564485392 RAW_10_E800 "Raw first byte of 10 22 E800. Captured to learn this reply's layout. Its listed contents: Stored parameter readback. Request 18DA10F1 22 E800.";
+CM_ SG_ 2564485392 RAW_10_E801 "Raw first byte of 10 22 E801. Captured to learn this reply's layout. Its listed contents: FI_WRITE_PCS_DUTY parameter readback. Request 18DA10F1 22 E801.";
+CM_ SG_ 2564485392 RAW_10_E80E "Raw first byte of 10 22 E80E. Captured to learn this reply's layout. Its listed contents: Stored parameter readback. Request 18DA10F1 22 E80E.";
+CM_ BO_ 2564485393 "UDS responses from ECU (request ID 18DA11F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485393 RUNTM_V2 "Time since engine start. How long it's been since the engine started. Request 18DA11F1 22 2660.";
+CM_ SG_ 2564485393 KNOCK_CONTROL_V2 "Knock control. Request 18DA11F1 22 2662.";
+CM_ SG_ 2564485393 CAT_T "Catalyst temperature. Request 18DA11F1 22 2662.";
+CM_ SG_ 2564485393 VTC_DUTY_DA11 "Variable timing control duty. Request 18DA11F1 22 2662.";
+CM_ BO_ 2564485406 "UDS responses from Transmission (request ID 18DA1EF1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485406 ATF_T_VAR_4 "Transmission fluid temperature, variant 4. Request 18DA1EF1 22 2201.";
+CM_ SG_ 2564485406 ATF_T_V2 "Transmission fluid temperature. Request 18DA1EF1 22 3083.";
+CM_ SG_ 2564485406 GEAR_V2 "Transmission gear. Request 18DA1EF1 22 3086.";
+CM_ BO_ 2564485414 "UDS responses from ECU (request ID 18DA26F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485414 TP_FR "Front right tire pressure. Request 18DA26F1 22 6001.";
+CM_ SG_ 2564485414 TP_FL "Front left tire pressure. Request 18DA26F1 22 6001.";
+CM_ SG_ 2564485414 TP_RR "Rear right tire pressure. Request 18DA26F1 22 6001.";
+CM_ SG_ 2564485414 TP_RL "Rear left tire pressure. Request 18DA26F1 22 6001.";
+CM_ SG_ 2564485414 TT_FR "Front right tire temperature. Request 18DA26F1 22 6001.";
+CM_ SG_ 2564485414 TT_FL "Front left tire temperature. Request 18DA26F1 22 6001.";
+CM_ SG_ 2564485414 TT_RR "Rear right tire temperature. Request 18DA26F1 22 6001.";
+CM_ SG_ 2564485414 TT_RL "Rear left tire temperature. Request 18DA26F1 22 6001.";
+CM_ SG_ 2564485414 RAW_26_6010 "Raw first byte of 26 22 6010. Captured to learn this reply's layout. Its listed contents: Low Air Pressure Warning Threshold Reprogramming. Request 18DA26F1 22 6010.";
+CM_ BO_ 2564485416 "UDS responses from ECU (request ID 18DA28F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485416 RAW_28_4000 "Raw first byte of 28 22 4000. Captured to learn this reply's layout. Its listed contents: Variant capability block (unconfirmed). Request 18DA28F1 22 4000.";
+CM_ SG_ 2564485416 RAW_28_4001 "Raw first byte of 28 22 4001. Captured to learn this reply's layout. Its listed contents: Diagnostic state/support block (unconfirmed). Request 18DA28F1 22 4001.";
+CM_ SG_ 2564485416 RAW_28_4002 "Raw first byte of 28 22 4002. Captured to learn this reply's layout. Its listed contents: Scaled parameter readback (unconfirmed). Request 18DA28F1 22 4002.";
+CM_ SG_ 2564485416 RAW_28_4003 "Raw first byte of 28 22 4003. Captured to learn this reply's layout. Its listed contents: Diagnostic parameter/flag block (unconfirmed). Request 18DA28F1 22 4003.";
+CM_ SG_ 2564485416 BRK_SW "Brake switch. Request 18DA28F1 22 4004.";
+CM_ SG_ 2564485416 BRK_P "Brake pressure. Request 18DA28F1 22 4005.";
+CM_ SG_ 2564485416 RAW_28_4006 "Raw first byte of 28 22 4006. Captured to learn this reply's layout. Its listed contents: Diagnostic support/status block (unconfirmed). Request 18DA28F1 22 4006.";
+CM_ SG_ 2564485416 RAW_28_4007 "Raw first byte of 28 22 4007. Captured to learn this reply's layout. Its listed contents: Clutch Stroke Sensor Value; CRUISE CANCEL CLUTCH SWITCH STATUS; NEUTRAL SWITCH STATUS; BACK-UP LIGHT SWITCH (Input from CAN) (unconfirmed). Request 18DA28F1 22 4007.";
+CM_ SG_ 2564485416 RAW_28_4030 "Raw first byte of 28 22 4030. Captured to learn this reply's layout. Its listed contents: Stored record 0: state view (unconfirmed). Request 18DA28F1 22 4030.";
+CM_ SG_ 2564485416 RAW_28_4031 "Raw first byte of 28 22 4031. Captured to learn this reply's layout. Its listed contents: Stored record 0: data view (unconfirmed). Request 18DA28F1 22 4031.";
+CM_ SG_ 2564485416 RAW_28_4032 "Raw first byte of 28 22 4032. Captured to learn this reply's layout. Its listed contents: Stored record 0: status view (unconfirmed). Request 18DA28F1 22 4032.";
+CM_ SG_ 2564485416 RAW_28_4033 "Raw first byte of 28 22 4033. Captured to learn this reply's layout. Its listed contents: Stored record 1: state view (unconfirmed). Request 18DA28F1 22 4033.";
+CM_ SG_ 2564485416 RAW_28_4034 "Raw first byte of 28 22 4034. Captured to learn this reply's layout. Its listed contents: Stored record 1: data view (unconfirmed). Request 18DA28F1 22 4034.";
+CM_ SG_ 2564485416 RAW_28_4035 "Raw first byte of 28 22 4035. Captured to learn this reply's layout. Its listed contents: Stored record 1: status view (unconfirmed). Request 18DA28F1 22 4035.";
+CM_ SG_ 2564485416 RAW_28_4070 "Raw first byte of 28 22 4070. Captured to learn this reply's layout. Its listed contents: Stored record 0: primary view (unconfirmed). Request 18DA28F1 22 4070.";
+CM_ SG_ 2564485416 RAW_28_4071 "Raw first byte of 28 22 4071. Captured to learn this reply's layout. Its listed contents: Stored record 0: secondary view (unconfirmed). Request 18DA28F1 22 4071.";
+CM_ SG_ 2564485416 RAW_28_4072 "Raw first byte of 28 22 4072. Captured to learn this reply's layout. Its listed contents: Stored record 1: primary view (unconfirmed). Request 18DA28F1 22 4072.";
+CM_ SG_ 2564485416 RAW_28_4073 "Raw first byte of 28 22 4073. Captured to learn this reply's layout. Its listed contents: Stored record 1: secondary view (unconfirmed). Request 18DA28F1 22 4073.";
+CM_ SG_ 2564485416 RAW_28_E600 "Raw first byte of 28 22 E600. Captured to learn this reply's layout. Its listed contents: Scaled runtime scalar (unconfirmed). Request 18DA28F1 22 E600.";
+CM_ SG_ 2564485416 RAW_28_E602 "Raw first byte of 28 22 E602. Captured to learn this reply's layout. Its listed contents: Constant zero record (unconfirmed). Request 18DA28F1 22 E602.";
+CM_ BO_ 2564485459 "UDS responses from ECU (request ID 18DA53F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485459 RAW_53_8000 "Raw first byte of 53 22 8000. Captured to learn this reply's layout. Its listed contents: ECU Maker; Number of Front Passenger's Seat Weight Sensor. Request 18DA53F1 22 8000.";
+CM_ SG_ 2564485459 RAW_53_8001 "Raw first byte of 53 22 8001. Captured to learn this reply's layout. Its listed contents: Front Passenger's Airbag ON/OFF Switch Status; Left Front Seat Belt Buckle; Right Front Seat Belt Buckle; Passenger's Sitting Switch; Driver Seat Position Sensor; Passenger's Side Airbag OFF Indicator. Request 18DA53F1 22 8001.";
+CM_ SG_ 2564485459 RAW_53_8005 "Raw first byte of 53 22 8005. Captured to learn this reply's layout. Its listed contents: Front Passenger's Weight. Request 18DA53F1 22 8005.";
+CM_ SG_ 2564485459 RAW_53_8010 "Raw first byte of 53 22 8010. Captured to learn this reply's layout. Its listed contents: Left Front Airbag, Left Front/Rear Seat Belt Tensioner and/or Left Knee Airbag Deployed; Left Knee Airbag Deployed; Right Front Airbag, Right Front/Rear Seat Belt Tensioner and/or Right Knee Airbag Deployed; Right Knee Airbag Deployed; Both or Only Side Curtain Airbag and Seat Belt Tensioner Deployed;. Request 18DA53F1 22 8010.";
+CM_ BO_ 2564485472 "UDS responses from ECU (request ID 18DA60F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485472 RAW_60_7010 "Raw first byte of 60 22 7010. Captured to learn this reply's layout. Its listed contents: CVTF exchange indication implemented; Distance display unit; SmartMaintenance EU information output enable; Transmission type; Initial distance display unit; SmartMaintenance US information output enable. Request 18DA60F1 22 7010.";
+CM_ SG_ 2564485472 RAW_60_7012 "Raw first byte of 60 22 7012. Captured to learn this reply's layout. Its listed contents: Parking Sensor equipment information. Request 18DA60F1 22 7012.";
+CM_ SG_ 2564485472 RAW_60_7020 "Raw first byte of 60 22 7020. Captured to learn this reply's layout. Its listed contents: ABS Indicator; ACC(Amber) Indicator; ACC(Green) Indicator; Active Damper system trouble warn on MID; Adaptive Front-lighting system Indicator; TPMS/DWS Warning Indicator; Passenger's Airbag OFF indicator; AUTO STOP trouble Indicator; AUTO STOP operation Indicator; IMA auto-stop indicator; AT Temp trouble warn on MID; BATT Indicator; BRAKE Press Indicator; Brake(Amber) Indicator;. Request 18DA60F1 22 7020.";
+CM_ SG_ 2564485472 RAW_60_7021 "Raw first byte of 60 22 7021. Captured to learn this reply's layout. Its listed contents: BRAKE HOLD active indicator; BRAKE HOLD standby indicator; Charging cable connect indicator; Drive READY status indicator; Driving battery failure indicator; E-Call System Failure Indicator; EV Driving Status Indicator; EV Mode Indicator; H2 Leak Warning Indicator; HV Charge Mode Indicator; HV Keep/Charge Mode Common Indicator; LPG Mode Indicator; Motor/Control unit hot indicator;. Request 18DA60F1 22 7021.";
+CM_ SG_ 2564485472 ODO_V3 "Odometer, variation 3. Request 18DA60F1 22 7022.";
+CM_ SG_ 2564485472 AAT "Outside air temperature. Request 18DA60F1 22 7028.";
+CM_ SG_ 2564485472 FLV "Fuel level. Request 18DA60F1 22 7029.";
+CM_ SG_ 2564485472 RAW_60_702A "Raw first byte of 60 22 702A. Captured to learn this reply's layout. Its listed contents: Real fuel consumption to this fuel supply from the last fuel supply; Residual quantity of the fuel validated in the distance calculation which can be flown; RANGE upper indicated value; Fuel economy figures used for the distance calculation which can be flown; The actual fuel economy. Request 18DA60F1 22 702A.";
+CM_ SG_ 2564485472 RANGE "Estimated range. Placed by position and range, not confirmed against a standard PID. Tracks the fuel level read at DA60 22 7029 in proportion in timed 2019 replies (472, 470 and 469 km beside 50.6 to 50.3 L; 463 and 460 km beside 49.6 and 49.3 L), and reads 610-625 km on the 2023. Kilometers by magnitude. Request 18DA60F1 22 702A.";
+CM_ SG_ 2564485472 RAW_60_702B "Raw first byte of 60 22 702B. Captured to learn this reply's layout. Its listed contents: Instantaneous Fuel Consumption Control Mode; Instantaneous Fuel Consumption Display unit; Instantaneous Fuel Consumption Value. Request 18DA60F1 22 702B.";
+CM_ SG_ 2564485472 RAW_60_7068 "Raw first byte of 60 22 7068. Captured to learn this reply's layout. Its listed contents: item 1 function enable; Real remaining days 1; Real remaining distance 1; item 2 function enable; Real remaining days 2; Real remaining distance 2; item 3 function enable; Sub maintenance item 3 judge method; Real remaining days 3; Real remaining distance 3; item 4 function enable; Real remaining days 4; Real remaining distance 4; item 5 function enable; Real remaining days 5;. Request 18DA60F1 22 7068.";
+CM_ SG_ 2564485472 RAW_60_70A8 "Raw first byte of 60 22 70A8. Captured to learn this reply's layout. Its listed contents: ATF exchange times; Oil exchange times; Main maintenance status; Sub maintenance 1 distance when reset; Sub maintenance 2 distance when reset; Sub maintenance 3 distance when reset; Sub maintenance item 3 reset status flag; Sub maintenance 4 distance when reset; Sub maintenance 5 distance when reset; Sub maintenance 6 distance when reset; Sub maintenance 7 distance when reset;. Request 18DA60F1 22 70A8.";
+CM_ SG_ 2564485472 RAW_60_70A9 "Raw first byte of 60 22 70A9. Captured to learn this reply's layout. Its listed contents: Item A time when reset; past time; Remaining days readout status; reference timing(day); reference timing(month); reference timing(year); Item 1 exchange times; Item 2 exchange times; Item 3 exchange times; Item 4 exchange times; Item 5 exchange times; Item 6 exchange times; Item 7 exchange times; Item 8 exchange times; Item 9 exchange times. Request 18DA60F1 22 70A9.";
+CM_ SG_ 2564485472 RAW_60_70C0 "Raw first byte of 60 22 70C0. Captured to learn this reply's layout. Its listed contents: LIM button; CMBS OFF switch; cancel button; cruise control main button; res/accel button; decel/set button; DISTANCE switch; TPMS Initialization Switch; ECON switch; FCW OFF switch; Front Defroster switch; Auto Idle Stop System OFF Switch; INFORMATION switch; LKAS switch; NEXT switch; NORMAL switch; PREVIOUS switch; Seat Belt Switch; SEL/RESET switch on instrument panel;. Request 18DA60F1 22 70C0.";
+CM_ SG_ 2564485472 RAW_60_70C1 "Raw first byte of 60 22 70C1. Captured to learn this reply's layout. Its listed contents: ADS Switch; BRAKE HOLD switch; CTBA OFF Switch; EV Mode switch; FHEV Mode switch; HFL HANG-UP/BACK button; HILL CONTROL switch; IDS Switch Rotation to Left; IDS Switch Rotation to Right; ILLUMI VOL+ switch; ILLUMI VOL- switch; ILLUMI Cancel Switch; LDW OFF switch; Mode DOWN Switch; Mode Switch; Mode UP Switch; Parking Brake switch; HFL PICK-UP button; RTC OFF switch; SNOW Switch;. Request 18DA60F1 22 70C1.";
+CM_ SG_ 2564485472 RAW_60_70C2 "Raw first byte of 60 22 70C2. Captured to learn this reply's layout. Its listed contents: Steering Commander Application Switch; Left side Audio Remote Switch (VOL. DOWN); Left side Audio Remote Switch Left CH(-); Right side Audio Remote Switch Right CH(+); Left side Audio Remote Switch Right CH(+); Left side Audio Remote Switch (VOL. UP); Steering Commander Mute Switch; Right side Audio Remote Switch (VOL. DOWN); Right side Audio Remote Switch Left CH(-);. Request 18DA60F1 22 70C2.";
+CM_ SG_ 2564485472 RAW_60_70C3 "Raw first byte of 60 22 70C3. Captured to learn this reply's layout. Its listed contents: Steering Pad 4 Way Left Switch; Steering Pad 4 Way Lower Switch; Steering Pad 4 Way Right Switch; Steering Pad 4 Way Switch (Touch); Steering Pad 4 Way Upper Switch; Steering Pad Disp Switch; Steering Pad 4 Way Enter Switch; Steering Pad HUD Switch (Lower); Steering Pad HUD Switch (Upper); Steering Pad Turn to Left; Steering Pad Turn to Right; Steering Pad Switch (Slide from Left to Right);. Request 18DA60F1 22 70C3.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Honda-Passport";
+BA_ "SignalIgnore" SG_ 2564485392 R 1;
+BA_ "SignalIgnore" SG_ 2564485392 S 1;
+BA_ "VFrameFormat" BO_ 2564485392 1;
+BA_ "TransportProtocolType" BO_ 2564485392 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485393 R 1;
+BA_ "SignalIgnore" SG_ 2564485393 S 1;
+BA_ "VFrameFormat" BO_ 2564485393 1;
+BA_ "TransportProtocolType" BO_ 2564485393 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485406 R 1;
+BA_ "SignalIgnore" SG_ 2564485406 S 1;
+BA_ "VFrameFormat" BO_ 2564485406 1;
+BA_ "TransportProtocolType" BO_ 2564485406 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485414 R 1;
+BA_ "SignalIgnore" SG_ 2564485414 S 1;
+BA_ "VFrameFormat" BO_ 2564485414 1;
+BA_ "TransportProtocolType" BO_ 2564485414 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485416 R 1;
+BA_ "SignalIgnore" SG_ 2564485416 S 1;
+BA_ "VFrameFormat" BO_ 2564485416 1;
+BA_ "TransportProtocolType" BO_ 2564485416 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485459 R 1;
+BA_ "SignalIgnore" SG_ 2564485459 S 1;
+BA_ "VFrameFormat" BO_ 2564485459 1;
+BA_ "TransportProtocolType" BO_ 2564485459 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485472 R 1;
+BA_ "SignalIgnore" SG_ 2564485472 S 1;
+BA_ "VFrameFormat" BO_ 2564485472 1;
+BA_ "TransportProtocolType" BO_ 2564485472 "ISOTP";
+VAL_ 2564485392 AC_CLUTCH 0 "Off" 1 "On" ;
+VAL_ 2564485392 VTEC_PSW 0 "Off" 1 "On" ;
+VAL_ 2564485392 VTEC_SOL 0 "Off" 1 "On" ;
+VAL_ 2564485406 GEAR_V2 0 "PARK" 1 "D1" 2 "D2" 3 "D3" 4 "D4" 5 "D5" 6 "D6" 7 "D7" 8 "D8" 9 "D9" 14 "NEUTRAL" 15 "REVERSE" ;
+VAL_ 2564485416 BRK_SW 0 "Off" 1 "On" ;
+SG_MUL_VAL_ 2564485392 R S 98-98;
+SG_MUL_VAL_ 2564485392 RAW_10_2600 R 9728-9728;
+SG_MUL_VAL_ 2564485392 RAW_10_2601 R 9729-9729;
+SG_MUL_VAL_ 2564485392 GENERATOR R 9744-9744;
+SG_MUL_VAL_ 2564485392 AC_CLUTCH R 9744-9744;
+SG_MUL_VAL_ 2564485392 FUEL_AIR_RATIO R 9745-9745;
+SG_MUL_VAL_ 2564485392 AIRGAS_RATIO R 9745-9745;
+SG_MUL_VAL_ 2564485392 VTEC_PSW R 9746-9746;
+SG_MUL_VAL_ 2564485392 VTEC_SOL R 9746-9746;
+SG_MUL_VAL_ 2564485392 ACTIVE_CYL R 9749-9749;
+SG_MUL_VAL_ 2564485392 RAW_10_2620 R 9760-9760;
+SG_MUL_VAL_ 2564485392 RAW_10_2621 R 9761-9761;
+SG_MUL_VAL_ 2564485392 RAW_10_2622 R 9762-9762;
+SG_MUL_VAL_ 2564485392 RAW_10_2623 R 9763-9763;
+SG_MUL_VAL_ 2564485392 RAW_10_2625 R 9765-9765;
+SG_MUL_VAL_ 2564485392 RAW_10_2630 R 9776-9776;
+SG_MUL_VAL_ 2564485392 ODO R 9824-9824;
+SG_MUL_VAL_ 2564485392 RUNTM R 9824-9824;
+SG_MUL_VAL_ 2564485392 FUELAIR_CAR R 9825-9825;
+SG_MUL_VAL_ 2564485392 KNOCK_CONTROL R 9826-9826;
+SG_MUL_VAL_ 2564485392 VTC_DUTY R 9826-9826;
+SG_MUL_VAL_ 2564485392 MIS_1 R 9827-9827;
+SG_MUL_VAL_ 2564485392 MIS_2 R 9827-9827;
+SG_MUL_VAL_ 2564485392 MIS_3 R 9827-9827;
+SG_MUL_VAL_ 2564485392 MIS_4 R 9827-9827;
+SG_MUL_VAL_ 2564485392 MISFIRE_5 R 9827-9827;
+SG_MUL_VAL_ 2564485392 MISFIRE_6 R 9827-9827;
+SG_MUL_VAL_ 2564485392 RAW_10_2664 R 9828-9828;
+SG_MUL_VAL_ 2564485392 RAW_10_2665 R 9829-9829;
+SG_MUL_VAL_ 2564485392 ELEC_MOTOR_LOAD_DA10 R 9832-9832;
+SG_MUL_VAL_ 2564485392 RAW_10_266A R 9834-9834;
+SG_MUL_VAL_ 2564485392 RAW_10_266E R 9838-9838;
+SG_MUL_VAL_ 2564485392 RAW_10_266F R 9839-9839;
+SG_MUL_VAL_ 2564485392 RAW_10_2673 R 9843-9843;
+SG_MUL_VAL_ 2564485392 RAW_10_2676 R 9846-9846;
+SG_MUL_VAL_ 2564485392 RAW_10_2678 R 9848-9848;
+SG_MUL_VAL_ 2564485392 RAW_10_2679 R 9849-9849;
+SG_MUL_VAL_ 2564485392 RAW_10_267A R 9850-9850;
+SG_MUL_VAL_ 2564485392 RAW_10_267B R 9851-9851;
+SG_MUL_VAL_ 2564485392 RAW_10_267C R 9852-9852;
+SG_MUL_VAL_ 2564485392 RAW_10_267E R 9854-9854;
+SG_MUL_VAL_ 2564485392 RAW_10_267F R 9855-9855;
+SG_MUL_VAL_ 2564485392 RAW_10_2680 R 9856-9856;
+SG_MUL_VAL_ 2564485392 RAW_10_2681 R 9857-9857;
+SG_MUL_VAL_ 2564485392 RAW_10_2683 R 9859-9859;
+SG_MUL_VAL_ 2564485392 RAW_10_2684 R 9860-9860;
+SG_MUL_VAL_ 2564485392 RAW_10_2685 R 9861-9861;
+SG_MUL_VAL_ 2564485392 RAW_10_2686 R 9862-9862;
+SG_MUL_VAL_ 2564485392 RAW_10_2688 R 9864-9864;
+SG_MUL_VAL_ 2564485392 RAW_10_2689 R 9865-9865;
+SG_MUL_VAL_ 2564485392 RAW_10_268B R 9867-9867;
+SG_MUL_VAL_ 2564485392 RAW_10_268C R 9868-9868;
+SG_MUL_VAL_ 2564485392 RAW_10_268D R 9869-9869;
+SG_MUL_VAL_ 2564485392 RAW_10_268E R 9870-9870;
+SG_MUL_VAL_ 2564485392 FUEL_PRESSURE_PF R 9870-9870;
+SG_MUL_VAL_ 2564485392 FUEL_PRESSURE_DI R 9870-9870;
+SG_MUL_VAL_ 2564485392 RAW_10_2693 R 9875-9875;
+SG_MUL_VAL_ 2564485392 RAW_10_3000 R 12288-12288;
+SG_MUL_VAL_ 2564485392 RAW_10_3001 R 12289-12289;
+SG_MUL_VAL_ 2564485392 RAW_10_300C R 12300-12300;
+SG_MUL_VAL_ 2564485392 RAW_10_E411 R 58385-58385;
+SG_MUL_VAL_ 2564485392 RAW_10_E412 R 58386-58386;
+SG_MUL_VAL_ 2564485392 RAW_10_E413 R 58387-58387;
+SG_MUL_VAL_ 2564485392 RAW_10_E414 R 58388-58388;
+SG_MUL_VAL_ 2564485392 RAW_10_E415 R 58389-58389;
+SG_MUL_VAL_ 2564485392 RAW_10_E416 R 58390-58390;
+SG_MUL_VAL_ 2564485392 RAW_10_E41F R 58399-58399;
+SG_MUL_VAL_ 2564485392 RAW_10_E5FF R 58879-58879;
+SG_MUL_VAL_ 2564485392 RAW_10_E600 R 58880-58880;
+SG_MUL_VAL_ 2564485392 RAW_10_E602 R 58882-58882;
+SG_MUL_VAL_ 2564485392 RAW_10_E800 R 59392-59392;
+SG_MUL_VAL_ 2564485392 RAW_10_E801 R 59393-59393;
+SG_MUL_VAL_ 2564485392 RAW_10_E80E R 59406-59406;
+SG_MUL_VAL_ 2564485393 R S 98-98;
+SG_MUL_VAL_ 2564485393 RUNTM_V2 R 9824-9824;
+SG_MUL_VAL_ 2564485393 KNOCK_CONTROL_V2 R 9826-9826;
+SG_MUL_VAL_ 2564485393 CAT_T R 9826-9826;
+SG_MUL_VAL_ 2564485393 VTC_DUTY_DA11 R 9826-9826;
+SG_MUL_VAL_ 2564485406 R S 98-98;
+SG_MUL_VAL_ 2564485406 ATF_T_VAR_4 R 8705-8705;
+SG_MUL_VAL_ 2564485406 ATF_T_V2 R 12419-12419;
+SG_MUL_VAL_ 2564485406 GEAR_V2 R 12422-12422;
+SG_MUL_VAL_ 2564485414 R S 98-98;
+SG_MUL_VAL_ 2564485414 TP_FR R 24577-24577;
+SG_MUL_VAL_ 2564485414 TP_FL R 24577-24577;
+SG_MUL_VAL_ 2564485414 TP_RR R 24577-24577;
+SG_MUL_VAL_ 2564485414 TP_RL R 24577-24577;
+SG_MUL_VAL_ 2564485414 TT_FR R 24577-24577;
+SG_MUL_VAL_ 2564485414 TT_FL R 24577-24577;
+SG_MUL_VAL_ 2564485414 TT_RR R 24577-24577;
+SG_MUL_VAL_ 2564485414 TT_RL R 24577-24577;
+SG_MUL_VAL_ 2564485414 RAW_26_6010 R 24592-24592;
+SG_MUL_VAL_ 2564485416 R S 98-98;
+SG_MUL_VAL_ 2564485416 RAW_28_4000 R 16384-16384;
+SG_MUL_VAL_ 2564485416 RAW_28_4001 R 16385-16385;
+SG_MUL_VAL_ 2564485416 RAW_28_4002 R 16386-16386;
+SG_MUL_VAL_ 2564485416 RAW_28_4003 R 16387-16387;
+SG_MUL_VAL_ 2564485416 BRK_SW R 16388-16388;
+SG_MUL_VAL_ 2564485416 BRK_P R 16389-16389;
+SG_MUL_VAL_ 2564485416 RAW_28_4006 R 16390-16390;
+SG_MUL_VAL_ 2564485416 RAW_28_4007 R 16391-16391;
+SG_MUL_VAL_ 2564485416 RAW_28_4030 R 16432-16432;
+SG_MUL_VAL_ 2564485416 RAW_28_4031 R 16433-16433;
+SG_MUL_VAL_ 2564485416 RAW_28_4032 R 16434-16434;
+SG_MUL_VAL_ 2564485416 RAW_28_4033 R 16435-16435;
+SG_MUL_VAL_ 2564485416 RAW_28_4034 R 16436-16436;
+SG_MUL_VAL_ 2564485416 RAW_28_4035 R 16437-16437;
+SG_MUL_VAL_ 2564485416 RAW_28_4070 R 16496-16496;
+SG_MUL_VAL_ 2564485416 RAW_28_4071 R 16497-16497;
+SG_MUL_VAL_ 2564485416 RAW_28_4072 R 16498-16498;
+SG_MUL_VAL_ 2564485416 RAW_28_4073 R 16499-16499;
+SG_MUL_VAL_ 2564485416 RAW_28_E600 R 58880-58880;
+SG_MUL_VAL_ 2564485416 RAW_28_E602 R 58882-58882;
+SG_MUL_VAL_ 2564485459 R S 98-98;
+SG_MUL_VAL_ 2564485459 RAW_53_8000 R 32768-32768;
+SG_MUL_VAL_ 2564485459 RAW_53_8001 R 32769-32769;
+SG_MUL_VAL_ 2564485459 RAW_53_8005 R 32773-32773;
+SG_MUL_VAL_ 2564485459 RAW_53_8010 R 32784-32784;
+SG_MUL_VAL_ 2564485472 R S 98-98;
+SG_MUL_VAL_ 2564485472 RAW_60_7010 R 28688-28688;
+SG_MUL_VAL_ 2564485472 RAW_60_7012 R 28690-28690;
+SG_MUL_VAL_ 2564485472 RAW_60_7020 R 28704-28704;
+SG_MUL_VAL_ 2564485472 RAW_60_7021 R 28705-28705;
+SG_MUL_VAL_ 2564485472 ODO_V3 R 28706-28706;
+SG_MUL_VAL_ 2564485472 AAT R 28712-28712;
+SG_MUL_VAL_ 2564485472 FLV R 28713-28713;
+SG_MUL_VAL_ 2564485472 RAW_60_702A R 28714-28714;
+SG_MUL_VAL_ 2564485472 RANGE R 28714-28714;
+SG_MUL_VAL_ 2564485472 RAW_60_702B R 28715-28715;
+SG_MUL_VAL_ 2564485472 RAW_60_7068 R 28776-28776;
+SG_MUL_VAL_ 2564485472 RAW_60_70A8 R 28840-28840;
+SG_MUL_VAL_ 2564485472 RAW_60_70A9 R 28841-28841;
+SG_MUL_VAL_ 2564485472 RAW_60_70C0 R 28864-28864;
+SG_MUL_VAL_ 2564485472 RAW_60_70C1 R 28865-28865;
+SG_MUL_VAL_ 2564485472 RAW_60_70C2 R 28866-28866;
+SG_MUL_VAL_ 2564485472 RAW_60_70C3 R 28867-28867;

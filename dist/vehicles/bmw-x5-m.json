@@ -1,0 +1,11 @@
+{
+"key":"bmw-x5-m",
+"make":"BMW",
+"model":"X5 M",
+"years":[2016,2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2016":["0101","0103","0104","0105","0106","0107","0108","0109","010B","010C","010D","010E","010F","0110","0111","0113","0115","0119","011C","011F","0121","0123","012E","012F","0130","0131","0133","0134","0138","013C","013D","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","0151","0156","0158","015C","0166","0167","0168"]},"request_ids_by_year":{"2016":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/bmw-x5-m/bmw-x5-m-uds-extaddr.dbc","years":null,"addressing":"extended"}],"requests_file":"cc-by-sa-4.0/uds/bmw-x5-m/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":10,"requests":280,"signals":296,"signals_obd2":0,"signals_verified":38,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/BMW-X5-M","commit":"838b5cb38243f57ccda3d8556c36bd4425bbfb39","license":"CC-BY-SA-4.0"}]
+}

@@ -1,0 +1,11 @@
+{
+"key":"toyota-vios",
+"make":"Toyota",
+"model":"Vios",
+"years":[2011],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2011":["0101","0103","0104","0105","0106","0107","010C","010D","010E","010F","0110","0111","0113","0114","0115","011C","011F","0121","012E","0130","0131","0133","0142","0143","0144","0145","0147","0149","014A","014C"]},"request_ids_by_year":{"2011":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/toyota-vios/toyota-vios-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/toyota-vios/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":2,"requests":66,"signals":277,"signals_obd2":0,"signals_verified":3,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Toyota-Vios","commit":"7393eb665cc90d0f68083a2db2ee97cf5b25bef9","license":"CC-BY-SA-4.0"}]
+}

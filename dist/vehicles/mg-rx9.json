@@ -1,0 +1,11 @@
+{
+"key":"mg-rx9",
+"make":"MG",
+"model":"RX9",
+"years":[2025],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2025":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","0123","012E","012F","0130","0131","0133","0134","013C","0142","0143","0144","0145","0146","0147","0149","014A","014C","0156","01A6"]},"request_ids_by_year":{"2025":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mg-rx9/mg-rx9-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/mg-rx9/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":3,"requests":61,"signals":61,"signals_obd2":0,"signals_verified":60,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/MG-RX9","commit":"6898b72beb63cc97ef022e0ba4ea210fbb69e786","license":"CC-BY-SA-4.0"}]
+}

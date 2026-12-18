@@ -1,0 +1,11 @@
+{
+"key":"tesla-model-3",
+"make":"Tesla",
+"model":"Model 3",
+"years":[2019,2020,2021,2022,2023,2024,2025],
+"obd2":null,
+"uds":null,
+"can":[{"source":"opendbc","name":"tesla_model3_party","bus":"party","platforms":["TESLA_MODEL_3"],"years":[2019,2020,2021,2022,2023,2024,2025],"variants":["with HW2.5","with HW3","with HW4"],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/tesla_model3_party.dbc","excluded":false,"modified":true,"fixes":["3 signal name(s) > 32 chars shortened; full name in SystemSignalLongSymbol"],"messages":23,"signals":264},{"source":"opendbc","name":"tesla_model3_vehicle","bus":"pt","platforms":[],"years":[],"variants":[],"note":"Community DBC in opendbc, not tied to an openpilot platform (mapped in catalog/vehicles.yaml). Bus and coverage vary.","file":"mit/opendbc/tesla_model3_vehicle.dbc","excluded":false,"modified":true,"fixes":["SG_ ' : ' separator spacing normalized (CSS decoders skip signals without it)","Missing header lines added (NS_, BS_)"],"messages":11,"signals":209},{"source":"model3dbc","name":"Model3CAN","bus":"vehicle","platforms":[],"years":[],"variants":[],"note":"Tesla Model 3/Y vehicle bus (community DBC)","file":"mit/model3dbc/Model3CAN.dbc","excluded":false,"modified":false,"fixes":[],"messages":159,"signals":2752}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Tesla-Model-3","commit":"70758a04da01aa3c4627f1781b0a816668ab9c81","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"},{"source":"model3dbc","ref":"joshwardell/model3dbc","commit":"c56c113c353d09b1a5dd57677461f02fe8b7c6ca","license":"MIT"}]
+}

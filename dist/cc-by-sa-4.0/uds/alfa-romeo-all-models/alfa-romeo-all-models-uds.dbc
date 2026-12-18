@@ -1,0 +1,357 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1216 ECU_4C0: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TP_FL_AC m41121 : 31|8@0+ (1,0) [0|255] "psi" Vector__XXX
+ SG_ TP_FR_AC m41121 : 39|8@0+ (1,0) [0|255] "psi" Vector__XXX
+ SG_ TP_RR_AC m41121 : 47|8@0+ (1,0) [0|255] "psi" Vector__XXX
+ SG_ TP_RL_AC m41121 : 55|8@0+ (1,0) [0|255] "psi" Vector__XXX
+ SG_ TP_RL_VALID m41125 : 27|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TP_RR_VALID m41125 : 26|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TP_FR_VALID m41125 : 25|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TP_FL_VALID m41125 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TP_FL_V2 m41201 : 31|8@0+ (0.398,0) [0|101.49] "psi" Vector__XXX
+ SG_ TT_FL_V2 m41201 : 39|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ TP_FR_V2 m41202 : 31|8@0+ (0.398,0) [0|101.49] "psi" Vector__XXX
+ SG_ TT_FR_V2 m41202 : 39|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ TP_RR_V2 m41203 : 31|8@0+ (0.398,0) [0|101.49] "psi" Vector__XXX
+ SG_ TT_RR_V2 m41203 : 39|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ TP_RL_V2 m41204 : 31|8@0+ (0.398,0) [0|101.49] "psi" Vector__XXX
+ SG_ TT_RL_V2 m41204 : 39|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+
+BO_ 1251 ECU_4E3: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HIGHBEAMS_ON m813 : 28|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HIGHBEAMS_MODE m813 : 27|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ REAR_WIPER m813 : 35|4@0+ (1,0) [0|15] "" Vector__XXX
+
+BO_ 1323 ECU_52B: 29 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ GPS_HEADING m10242 : 183|16@0+ (1,0) [0|65535] "deg" Vector__XXX
+ SG_ GPS_SATS_TRACKED m10242 : 231|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ GPS_SATS_VISIBLE m10242 : 227|4@0+ (1,0) [0|15] "" Vector__XXX
+
+BO_ 1684 ECU_694: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_SOC m54288 : 31|16@0+ (0.001953125,0) [0|127.998046875] "%" Vector__XXX
+
+BO_ 1866 ECU_74A: 11 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TP_FL_V3 m40994 : 55|8@0+ (1,0) [0|255] "psi" Vector__XXX
+ SG_ TP_FR_V3 m40994 : 63|8@0+ (1,0) [0|255] "psi" Vector__XXX
+ SG_ TP_RL_V3 m40994 : 71|8@0+ (1,0) [0|255] "psi" Vector__XXX
+ SG_ TP_RR_V3 m40994 : 79|8@0+ (1,0) [0|255] "psi" Vector__XXX
+ SG_ TP_SPARE m40994 : 87|8@0+ (1,0) [0|255] "psi" Vector__XXX
+
+BO_ 2025 UDS_ECU_7E9: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ATF_T m1278 : 31|8@0+ (1.8,-40) [-40|419] "degF" Vector__XXX
+ SG_ GEAR m21763 : 27|4@0+ (1,0) [0|15] "" Vector__XXX
+ SG_ GEAR_TARGET m21764 : 27|4@0+ (1,0) [0|15] "" Vector__XXX
+
+BO_ 2564485400 UDS_ECU_18DAF118: 13 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ GEAR_DESIRED m1306 : 31|4@0+ (1,0) [1|12] "" Vector__XXX
+ SG_ GEAR_CURRENT m1306 : 27|4@0+ (1,0) [1|12] "" Vector__XXX
+ SG_ TIRE_SIZE m8228 : 95|16@0+ (1,0) [0|65535] "mm" Vector__XXX
+ SG_ MODEL_YEAR m61784 : 31|8@0+ (1,2000) [2000|2255] "" Vector__XXX
+
+BO_ 2564485424 UDS_ECU_18DAF130: 31 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ STEER_ANGLE m2181 : 31|16@0+ (0.1,-720) [-720|5833.5] "deg" Vector__XXX
+ SG_ LAT_G m10594 : 27|12@0+ (0.02,-40.96) [-40.96|39.98] "m/s^2" Vector__XXX
+ SG_ LNG_G m10594 : 43|12@0+ (0.02,-40.96) [-40.96|39.98] "m/s^2" Vector__XXX
+ SG_ FL_VSS m10594 : 143|16@0+ (0.0625,0) [0|4095.9375] "km/h" Vector__XXX
+ SG_ RL_VSS m10594 : 175|16@0+ (0.0625,0) [0|4095.9375] "km/h" Vector__XXX
+ SG_ FR_VSS m10594 : 207|16@0+ (0.0625,0) [0|4095.9375] "km/h" Vector__XXX
+ SG_ RR_VSS m10594 : 239|16@0+ (0.0625,0) [0|4095.9375] "km/h" Vector__XXX
+
+BO_ 2564485575 UDS_ECU_18DAF1C7: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TID_FL m291 : 31|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ TID_FR m292 : 31|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ TID_RL m293 : 31|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ TID_RR m295 : 31|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ TP_RL_INVALID m303 : 27|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TP_RR_INVALID m303 : 26|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TP_FR_INVALID m303 : 25|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TP_FL_INVALID m303 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TP_FL m316 : 31|16@0+ (0.001,0) [0.001|65.535] "bar" Vector__XXX
+ SG_ TT_FL m316 : 47|8@0+ (1,-50) [-49|205] "degC" Vector__XXX
+ SG_ TP_FR m317 : 31|16@0+ (0.001,0) [0.001|65.535] "bar" Vector__XXX
+ SG_ TT_FR m317 : 47|8@0+ (1,-50) [-49|205] "degC" Vector__XXX
+ SG_ TP_RL m318 : 31|16@0+ (0.001,0) [0.001|65.535] "bar" Vector__XXX
+ SG_ TT_RL m318 : 47|8@0+ (1,-50) [-49|205] "degC" Vector__XXX
+ SG_ TP_RR m319 : 31|16@0+ (0.001,0) [0.001|65.535] "bar" Vector__XXX
+ SG_ TT_RR m319 : 47|8@0+ (1,-50) [-49|205] "degC" Vector__XXX
+ SG_ RRD_OPEN m770 : 28|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RLD_OPEN m770 : 27|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ PASSENGER_DOOR_OPEN m770 : 26|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ DRIVER_DOOR_OPEN m770 : 25|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ TRUNK_OPEN m770 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+
+
+CM_ "UDS DBC for Alfa Romeo (all models). Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Alfa-Romeo (CC BY-SA 4.0).";
+CM_ BO_ 1216 "UDS responses from ECU (request ID 740). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1216 TP_FL_AC "Front left tire pressure, altitude compensated. Request 740 22 A0A1, unverified in source.";
+CM_ SG_ 1216 TP_FR_AC "Front right tire pressure, altitude compensated. Request 740 22 A0A1, unverified in source.";
+CM_ SG_ 1216 TP_RR_AC "Rear right tire pressure, altitude compensated. Request 740 22 A0A1, unverified in source.";
+CM_ SG_ 1216 TP_RL_AC "Rear left tire pressure, altitude compensated. Request 740 22 A0A1, unverified in source.";
+CM_ SG_ 1216 TP_RL_VALID "Rear left tire pressure, valid?. Request 740 22 A0A5, unverified in source.";
+CM_ SG_ 1216 TP_RR_VALID "Rear right tire pressure, valid?. Request 740 22 A0A5, unverified in source.";
+CM_ SG_ 1216 TP_FR_VALID "Front right tire pressure, valid?. Request 740 22 A0A5, unverified in source.";
+CM_ SG_ 1216 TP_FL_VALID "Front left tire pressure, valid?. Request 740 22 A0A5, unverified in source.";
+CM_ SG_ 1216 TP_FL_V2 "Front left tire pressure. Request 740 22 A0F1, unverified in source.";
+CM_ SG_ 1216 TT_FL_V2 "Front left tire temperature. Request 740 22 A0F1, unverified in source.";
+CM_ SG_ 1216 TP_FR_V2 "Front right tire pressure. Request 740 22 A0F2, unverified in source.";
+CM_ SG_ 1216 TT_FR_V2 "Front right tire temperature. Request 740 22 A0F2, unverified in source.";
+CM_ SG_ 1216 TP_RR_V2 "Rear right tire pressure. Request 740 22 A0F3, unverified in source.";
+CM_ SG_ 1216 TT_RR_V2 "Rear right tire temperature. Request 740 22 A0F3, unverified in source.";
+CM_ SG_ 1216 TP_RL_V2 "Rear left tire pressure. Request 740 22 A0F4, unverified in source.";
+CM_ SG_ 1216 TT_RL_V2 "Rear left tire temperature. Request 740 22 A0F4, unverified in source.";
+CM_ BO_ 1251 "UDS responses from ECU (request ID 763). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1251 HIGHBEAMS_ON "High beams. Request 763 22 032D, unverified in source.";
+CM_ SG_ 1251 HIGHBEAMS_MODE "High beam mode. Request 763 22 032D, unverified in source.";
+CM_ SG_ 1251 REAR_WIPER "Rear wiper. Request 763 22 032D, unverified in source.";
+CM_ BO_ 1323 "UDS responses from ECU (request ID 7AB). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1323 GPS_HEADING "Heading. Request 7AB 22 2802, unverified in source.";
+CM_ SG_ 1323 GPS_SATS_TRACKED "Satellites, tracked. Request 7AB 22 2802, unverified in source.";
+CM_ SG_ 1323 GPS_SATS_VISIBLE "Satellites, visible. Request 7AB 22 2802, unverified in source.";
+CM_ BO_ 1684 "UDS responses from ECU (request ID 6B4). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1684 HVBAT_SOC "HV battery charge. Request 6B4 22 D410, unverified in source.";
+CM_ BO_ 1866 "UDS responses from ECU (request ID 742). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1866 TP_FL_V3 "Front left tire pressure. Request 742 22 A022, unverified in source.";
+CM_ SG_ 1866 TP_FR_V3 "Front right tire pressure. Request 742 22 A022, unverified in source.";
+CM_ SG_ 1866 TP_RL_V3 "Rear left tire pressure. Request 742 22 A022, unverified in source.";
+CM_ SG_ 1866 TP_RR_V3 "Rear right tire pressure. Request 742 22 A022, unverified in source.";
+CM_ SG_ 1866 TP_SPARE "Spare tire pressure. Request 742 22 A022, unverified in source.";
+CM_ BO_ 2025 "UDS responses from ECU (request ID 7E1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2025 ATF_T "Transmission temperature. Request 7E1 22 04FE, unverified in source.";
+CM_ SG_ 2025 GEAR "Current gear. The automatic transmission gear. Request 7E1 22 5503, unverified in source.";
+CM_ SG_ 2025 GEAR_TARGET "Target gear. The target gear. Request 7E1 22 5504, unverified in source.";
+CM_ BO_ 2564485400 "UDS responses from ECU (request ID 18DA18F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485400 GEAR_DESIRED "Desired gear. Request 18DA18F1 22 051A, unverified in source.";
+CM_ SG_ 2564485400 GEAR_CURRENT "Current gear. Request 18DA18F1 22 051A, unverified in source.";
+CM_ SG_ 2564485400 TIRE_SIZE "Tire size. Request 18DA18F1 22 2024, unverified in source.";
+CM_ SG_ 2564485400 MODEL_YEAR "Model year. Request 18DA18F1 22 F158, unverified in source.";
+CM_ BO_ 2564485424 "UDS responses from ECU (request ID 18DA30F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485424 STEER_ANGLE "Steering wheel angle. Request 18DA30F1 22 0885, unverified in source.";
+CM_ SG_ 2564485424 LAT_G "Lateral acceleration. Request 18DA30F1 22 2962, unverified in source.";
+CM_ SG_ 2564485424 LNG_G "Longitudinal acceleration. Request 18DA30F1 22 2962, unverified in source.";
+CM_ SG_ 2564485424 FL_VSS "Front left wheel speed. Request 18DA30F1 22 2962, unverified in source.";
+CM_ SG_ 2564485424 RL_VSS "Rear left wheel speed. Request 18DA30F1 22 2962, unverified in source.";
+CM_ SG_ 2564485424 FR_VSS "Front right wheel speed. Request 18DA30F1 22 2962, unverified in source.";
+CM_ SG_ 2564485424 RR_VSS "Rear right wheel speed. Request 18DA30F1 22 2962, unverified in source.";
+CM_ BO_ 2564485575 "UDS responses from ECU (request ID 18DAC7F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485575 TID_FL "Front left tire sensor id. Request 18DAC7F1 22 0123, unverified in source.";
+CM_ SG_ 2564485575 TID_FR "Front right tire sensor id. Request 18DAC7F1 22 0124, unverified in source.";
+CM_ SG_ 2564485575 TID_RL "Rear left tire sensor id. Request 18DAC7F1 22 0125, unverified in source.";
+CM_ SG_ 2564485575 TID_RR "Rear right tire sensor id. Request 18DAC7F1 22 0127, unverified in source.";
+CM_ SG_ 2564485575 TP_RL_INVALID "Rear left tire pressure invalid?. Request 18DAC7F1 22 012F, unverified in source.";
+CM_ SG_ 2564485575 TP_RR_INVALID "Rear right tire pressure invalid?. Request 18DAC7F1 22 012F, unverified in source.";
+CM_ SG_ 2564485575 TP_FR_INVALID "Front right tire pressure invalid?. Request 18DAC7F1 22 012F, unverified in source.";
+CM_ SG_ 2564485575 TP_FL_INVALID "Front left tire pressure invalid?. Request 18DAC7F1 22 012F, unverified in source.";
+CM_ SG_ 2564485575 TP_FL "Front left tire pressure. Request 18DAC7F1 22 013C, unverified in source.";
+CM_ SG_ 2564485575 TT_FL "Front left tire temperature. Request 18DAC7F1 22 013C, unverified in source.";
+CM_ SG_ 2564485575 TP_FR "Front right tire pressure. Request 18DAC7F1 22 013D, unverified in source.";
+CM_ SG_ 2564485575 TT_FR "Front right tire temperature. Request 18DAC7F1 22 013D, unverified in source.";
+CM_ SG_ 2564485575 TP_RL "Rear left tire pressure. Request 18DAC7F1 22 013E, unverified in source.";
+CM_ SG_ 2564485575 TT_RL "Rear left tire temperature. Request 18DAC7F1 22 013E, unverified in source.";
+CM_ SG_ 2564485575 TP_RR "Rear right tire pressure. Request 18DAC7F1 22 013F, unverified in source.";
+CM_ SG_ 2564485575 TT_RR "Rear right tire temperature. Request 18DAC7F1 22 013F, unverified in source.";
+CM_ SG_ 2564485575 RRD_OPEN "Rear right door open. Request 18DAC7F1 22 0302, unverified in source.";
+CM_ SG_ 2564485575 RLD_OPEN "Rear left door open. Request 18DAC7F1 22 0302, unverified in source.";
+CM_ SG_ 2564485575 PASSENGER_DOOR_OPEN "Passenger door open. Request 18DAC7F1 22 0302, unverified in source.";
+CM_ SG_ 2564485575 DRIVER_DOOR_OPEN "Driver door open. Request 18DAC7F1 22 0302, unverified in source.";
+CM_ SG_ 2564485575 TRUNK_OPEN "Trunk open. Request 18DAC7F1 22 0302, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Alfa-Romeo";
+BA_ "SignalIgnore" SG_ 1216 R 1;
+BA_ "SignalIgnore" SG_ 1216 S 1;
+BA_ "VFrameFormat" BO_ 1216 0;
+BA_ "TransportProtocolType" BO_ 1216 "ISOTP";
+BA_ "SignalIgnore" SG_ 1251 R 1;
+BA_ "SignalIgnore" SG_ 1251 S 1;
+BA_ "VFrameFormat" BO_ 1251 0;
+BA_ "TransportProtocolType" BO_ 1251 "ISOTP";
+BA_ "SignalIgnore" SG_ 1323 R 1;
+BA_ "SignalIgnore" SG_ 1323 S 1;
+BA_ "VFrameFormat" BO_ 1323 0;
+BA_ "TransportProtocolType" BO_ 1323 "ISOTP";
+BA_ "SignalIgnore" SG_ 1684 R 1;
+BA_ "SignalIgnore" SG_ 1684 S 1;
+BA_ "VFrameFormat" BO_ 1684 0;
+BA_ "TransportProtocolType" BO_ 1684 "ISOTP";
+BA_ "SignalIgnore" SG_ 1866 R 1;
+BA_ "SignalIgnore" SG_ 1866 S 1;
+BA_ "VFrameFormat" BO_ 1866 0;
+BA_ "TransportProtocolType" BO_ 1866 "ISOTP";
+BA_ "SignalIgnore" SG_ 2025 R 1;
+BA_ "SignalIgnore" SG_ 2025 S 1;
+BA_ "VFrameFormat" BO_ 2025 0;
+BA_ "TransportProtocolType" BO_ 2025 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485400 R 1;
+BA_ "SignalIgnore" SG_ 2564485400 S 1;
+BA_ "VFrameFormat" BO_ 2564485400 1;
+BA_ "TransportProtocolType" BO_ 2564485400 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485424 R 1;
+BA_ "SignalIgnore" SG_ 2564485424 S 1;
+BA_ "VFrameFormat" BO_ 2564485424 1;
+BA_ "TransportProtocolType" BO_ 2564485424 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485575 R 1;
+BA_ "SignalIgnore" SG_ 2564485575 S 1;
+BA_ "VFrameFormat" BO_ 2564485575 1;
+BA_ "TransportProtocolType" BO_ 2564485575 "ISOTP";
+VAL_ 1216 TP_RL_VALID 0 "No" 1 "Yes" ;
+VAL_ 1216 TP_RR_VALID 0 "No" 1 "Yes" ;
+VAL_ 1216 TP_FR_VALID 0 "No" 1 "Yes" ;
+VAL_ 1216 TP_FL_VALID 0 "No" 1 "Yes" ;
+VAL_ 1251 HIGHBEAMS_ON 0 "Off" 1 "On" ;
+VAL_ 1251 HIGHBEAMS_MODE 0 "OFF" 1 "ON" 2 "HELD" ;
+VAL_ 1251 REAR_WIPER 0 "OFF" 1 "SPRAY" 2 "AUTO" 4 "ON" ;
+VAL_ 2025 GEAR 0 "NEUTRAL" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" 10 "10" 11 "REAR" 13 "PARK" ;
+VAL_ 2025 GEAR_TARGET 0 "NEUTRAL" 1 "1" 2 "2" 3 "3" 4 "4" 5 "5" 6 "6" 7 "7" 8 "8" 9 "9" 10 "10" 11 "REAR" 13 "PARK" ;
+VAL_ 2564485575 TP_RL_INVALID 0 "No" 1 "Yes" ;
+VAL_ 2564485575 TP_RR_INVALID 0 "No" 1 "Yes" ;
+VAL_ 2564485575 TP_FR_INVALID 0 "No" 1 "Yes" ;
+VAL_ 2564485575 TP_FL_INVALID 0 "No" 1 "Yes" ;
+VAL_ 2564485575 RRD_OPEN 0 "No" 1 "Yes" ;
+VAL_ 2564485575 RLD_OPEN 0 "No" 1 "Yes" ;
+VAL_ 2564485575 PASSENGER_DOOR_OPEN 0 "No" 1 "Yes" ;
+VAL_ 2564485575 DRIVER_DOOR_OPEN 0 "No" 1 "Yes" ;
+VAL_ 2564485575 TRUNK_OPEN 0 "No" 1 "Yes" ;
+SG_MUL_VAL_ 1216 R S 98-98;
+SG_MUL_VAL_ 1216 TP_FL_AC R 41121-41121;
+SG_MUL_VAL_ 1216 TP_FR_AC R 41121-41121;
+SG_MUL_VAL_ 1216 TP_RR_AC R 41121-41121;
+SG_MUL_VAL_ 1216 TP_RL_AC R 41121-41121;
+SG_MUL_VAL_ 1216 TP_RL_VALID R 41125-41125;
+SG_MUL_VAL_ 1216 TP_RR_VALID R 41125-41125;
+SG_MUL_VAL_ 1216 TP_FR_VALID R 41125-41125;
+SG_MUL_VAL_ 1216 TP_FL_VALID R 41125-41125;
+SG_MUL_VAL_ 1216 TP_FL_V2 R 41201-41201;
+SG_MUL_VAL_ 1216 TT_FL_V2 R 41201-41201;
+SG_MUL_VAL_ 1216 TP_FR_V2 R 41202-41202;
+SG_MUL_VAL_ 1216 TT_FR_V2 R 41202-41202;
+SG_MUL_VAL_ 1216 TP_RR_V2 R 41203-41203;
+SG_MUL_VAL_ 1216 TT_RR_V2 R 41203-41203;
+SG_MUL_VAL_ 1216 TP_RL_V2 R 41204-41204;
+SG_MUL_VAL_ 1216 TT_RL_V2 R 41204-41204;
+SG_MUL_VAL_ 1251 R S 98-98;
+SG_MUL_VAL_ 1251 HIGHBEAMS_ON R 813-813;
+SG_MUL_VAL_ 1251 HIGHBEAMS_MODE R 813-813;
+SG_MUL_VAL_ 1251 REAR_WIPER R 813-813;
+SG_MUL_VAL_ 1323 R S 98-98;
+SG_MUL_VAL_ 1323 GPS_HEADING R 10242-10242;
+SG_MUL_VAL_ 1323 GPS_SATS_TRACKED R 10242-10242;
+SG_MUL_VAL_ 1323 GPS_SATS_VISIBLE R 10242-10242;
+SG_MUL_VAL_ 1684 R S 98-98;
+SG_MUL_VAL_ 1684 HVBAT_SOC R 54288-54288;
+SG_MUL_VAL_ 1866 R S 98-98;
+SG_MUL_VAL_ 1866 TP_FL_V3 R 40994-40994;
+SG_MUL_VAL_ 1866 TP_FR_V3 R 40994-40994;
+SG_MUL_VAL_ 1866 TP_RL_V3 R 40994-40994;
+SG_MUL_VAL_ 1866 TP_RR_V3 R 40994-40994;
+SG_MUL_VAL_ 1866 TP_SPARE R 40994-40994;
+SG_MUL_VAL_ 2025 R S 98-98;
+SG_MUL_VAL_ 2025 ATF_T R 1278-1278;
+SG_MUL_VAL_ 2025 GEAR R 21763-21763;
+SG_MUL_VAL_ 2025 GEAR_TARGET R 21764-21764;
+SG_MUL_VAL_ 2564485400 R S 98-98;
+SG_MUL_VAL_ 2564485400 GEAR_DESIRED R 1306-1306;
+SG_MUL_VAL_ 2564485400 GEAR_CURRENT R 1306-1306;
+SG_MUL_VAL_ 2564485400 TIRE_SIZE R 8228-8228;
+SG_MUL_VAL_ 2564485400 MODEL_YEAR R 61784-61784;
+SG_MUL_VAL_ 2564485424 R S 98-98;
+SG_MUL_VAL_ 2564485424 STEER_ANGLE R 2181-2181;
+SG_MUL_VAL_ 2564485424 LAT_G R 10594-10594;
+SG_MUL_VAL_ 2564485424 LNG_G R 10594-10594;
+SG_MUL_VAL_ 2564485424 FL_VSS R 10594-10594;
+SG_MUL_VAL_ 2564485424 RL_VSS R 10594-10594;
+SG_MUL_VAL_ 2564485424 FR_VSS R 10594-10594;
+SG_MUL_VAL_ 2564485424 RR_VSS R 10594-10594;
+SG_MUL_VAL_ 2564485575 R S 98-98;
+SG_MUL_VAL_ 2564485575 TID_FL R 291-291;
+SG_MUL_VAL_ 2564485575 TID_FR R 292-292;
+SG_MUL_VAL_ 2564485575 TID_RL R 293-293;
+SG_MUL_VAL_ 2564485575 TID_RR R 295-295;
+SG_MUL_VAL_ 2564485575 TP_RL_INVALID R 303-303;
+SG_MUL_VAL_ 2564485575 TP_RR_INVALID R 303-303;
+SG_MUL_VAL_ 2564485575 TP_FR_INVALID R 303-303;
+SG_MUL_VAL_ 2564485575 TP_FL_INVALID R 303-303;
+SG_MUL_VAL_ 2564485575 TP_FL R 316-316;
+SG_MUL_VAL_ 2564485575 TT_FL R 316-316;
+SG_MUL_VAL_ 2564485575 TP_FR R 317-317;
+SG_MUL_VAL_ 2564485575 TT_FR R 317-317;
+SG_MUL_VAL_ 2564485575 TP_RL R 318-318;
+SG_MUL_VAL_ 2564485575 TT_RL R 318-318;
+SG_MUL_VAL_ 2564485575 TP_RR R 319-319;
+SG_MUL_VAL_ 2564485575 TT_RR R 319-319;
+SG_MUL_VAL_ 2564485575 RRD_OPEN R 770-770;
+SG_MUL_VAL_ 2564485575 RLD_OPEN R 770-770;
+SG_MUL_VAL_ 2564485575 PASSENGER_DOOR_OPEN R 770-770;
+SG_MUL_VAL_ 2564485575 DRIVER_DOOR_OPEN R 770-770;
+SG_MUL_VAL_ 2564485575 TRUNK_OPEN R 770-770;

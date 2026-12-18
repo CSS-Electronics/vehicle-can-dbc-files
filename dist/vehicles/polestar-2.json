@@ -1,0 +1,11 @@
+{
+"key":"polestar-2",
+"make":"Polestar",
+"model":"2",
+"years":[2020,2021,2022,2023,2024,2026],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2021":["010D","011C","0142","0146","0149","014A","0151","015B"],"2022":["010D","011C","0142","0146","0149","014A","0151","015B"],"2023":["0101","0103","0104","0105","0106","0107","010C","010D","010E","010F","0110","0111","0113","011C","011F","0121","012E","0130","0131","0133","0134","013C","013E","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","014D","014E","0151","0153","0155","0156","015B","015C","0162","0163","0165","0169","016D","018E","019A","019D","019E","01A6"],"2024":["010D","011C","0142","0146","0149","014A","0151","015B"]},"request_ids_by_year":{"2021":["18DB33F1"],"2022":["18DB33F1"],"2023":["7DF","18DB33F1"],"2024":["18DB33F1"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/polestar-2/polestar-2-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/polestar-2/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":12,"requests":92,"signals":105,"signals_obd2":2,"signals_verified":75,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Polestar-2","commit":"9cfe8f493442d76d93b1ca5cd244d2f205482ee3","license":"CC-BY-SA-4.0"}]
+}

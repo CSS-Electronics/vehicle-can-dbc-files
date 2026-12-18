@@ -1,0 +1,11 @@
+{
+"key":"toyota-hiace",
+"make":"Toyota",
+"model":"Hiace",
+"years":[2015],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/toyota-hiace/toyota-hiace-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/toyota-hiace/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":4,"requests":72,"signals":276,"signals_obd2":0,"signals_verified":139,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Toyota-Hiace","commit":"02c694a43bdcde2b549234b3e8d7f878622622d1","license":"CC-BY-SA-4.0"}]
+}

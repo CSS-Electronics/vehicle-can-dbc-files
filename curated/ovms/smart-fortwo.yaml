@@ -1,0 +1,547 @@
+# Hand-extracted from OVMS v3 vehicle module C++ code (poll tables + IncomingPollReply decoders).
+# start_byte = byte offset in the payload AFTER the response service + DID echo.
+# start_bit: 7 = MSB of the byte; big endian -> MSB of the value, little endian -> LSB of the value.
+# OVMS module: smart ED/EQ Gen.4 (453). Decoders: eq_can_poll.cpp (based on MIT-licensed MyLab-odyssey ED_BMSdiag / ED4scan).
+# Request 0x7303 answers only on the single-phase charger, the 0x50xx / 0x2001 requests only on the 22 kW one.
+source: ovms
+repo: openvehicles/Open-Vehicle-Monitoring-System-3
+commit: 230e2de9956b74dfb92371a4ce6de0aeeabc70b2
+license: MIT
+vehicle: {key: smart-fortwo, make: Smart, model: "Fortwo"}
+requests:
+  - ecu: BMS
+    tx_id: 0x79B
+    rx_id: 0x7BB
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x21
+    did: 0x07
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L43
+    signals:
+      - {name: HVBAT_CELL_V_MIN, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Lowest cell voltage"}
+      - {name: HVBAT_CELL_V_MAX, start_byte: 2, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Highest cell voltage"}
+      - {name: HVBAT_LINK_VOLTAGE, start_byte: 4, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.015625, offset: 0, unit: "V", description: "Traction link voltage"}
+      - {name: HVBAT_CELL_V_SUM, start_byte: 6, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.015625, offset: 0, unit: "V", description: "Sum of cell voltages"}
+      - {name: HVBAT_VOLTAGE, start_byte: 8, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.015625, offset: 0, unit: "V", description: "HV battery terminal voltage"}
+      - {name: HVBAT_CURRENT, start_byte: 10, start_bit: 7, length: 16, byte_order: big_endian, signed: true, scale: 0.03125, offset: 0, unit: "A", description: "HV battery current (BMS sign; OVMS inverts it)"}
+      - {name: HVBAT_CONTACTOR_STATE, start_byte: 12, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "HV contactor state", choices: {0: "Open", 1: "Precharge", 2: "Closed", 3: "SNA"}}
+      - {name: INTERLOCK_HV_PLUG, start_byte: 13, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "Interlock HV plug (1 = enabled)"}
+      - {name: INTERLOCK_SERVICE_DISC, start_byte: 14, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "Interlock service disconnect (1 = enabled)"}
+      - {name: LBC_FUSI_MODE, start_byte: 15, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "LBC FuSi mode", choices: {0: "No Error", 4: "HVBatLevel1 Fail", 6: "HVBatLevel2 Fail"}}
+      - {name: MOTOR_RPM, start_byte: 17, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.5, offset: 0, unit: "rpm", description: "Motor-generator output revolution"}
+      - {name: SAFETY_MODE_1, start_byte: 19, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "Safety mode 1 flag", choices: {0: "Not Used", 1: "No Safety Mode", 2: "Safety Mode 1 Req", 3: "Unavailable"}}
+      - {name: VEHICLE_MODE_REQUEST, start_byte: 21, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "Vehicle mode request", choices: {0: "No Request", 1: "Slow Charging", 2: "Fast Charging", 3: "Normal", 4: "Quick Drop", 5: "Cameleon", 6: "Not Used", 7: "Unavailable"}}
+      - {name: CLAMP30_VOLTAGE, start_byte: 22, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 0.125, offset: 0, unit: "V", description: "Clamp 30 (12 V system) voltage"}
+  - ecu: BMS
+    tx_id: 0x79B
+    rx_id: 0x7BB
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x21
+    did: 0x02
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L44
+    signals:
+      - {name: HV_CONTACTOR_CYCLES_LEFT, start_byte: 0, start_bit: 7, length: 32, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "HV contactor cycles remaining"}
+      - {name: HV_CONTACTOR_CYCLES_MAX, start_byte: 4, start_bit: 7, length: 32, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "HV contactor cycles maximum"}
+  - ecu: BMS
+    tx_id: 0x79B
+    rx_id: 0x7BB
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x21
+    did: 0x08
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L45
+    signals:
+      - {name: HVBAT_OCV, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.01, offset: 0, unit: "V", description: "Open circuit voltage"}
+      - {name: HVBAT_REAL_SOC_MIN, start_byte: 2, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0625, offset: 0, unit: "%", description: "Real state of charge, minimum"}
+      - {name: HVBAT_REAL_SOC_MAX, start_byte: 4, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0625, offset: 0, unit: "%", description: "Real state of charge, maximum"}
+      - {name: HVBAT_KERNEL_SOC, start_byte: 6, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0625, offset: 0, unit: "%", description: "Kernel state of charge"}
+      - {name: HVBAT_CAPACITY_LOSS, start_byte: 8, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0625, offset: 0, unit: "%", description: "Capacity loss"}
+      - {name: HVBAT_CAPACITY_INIT, start_byte: 10, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.002777777777777778, offset: 0, unit: "Ah", description: "Initial capacity (raw * 10 / 3600)"}
+      - {name: HVBAT_CAPACITY_EST, start_byte: 12, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.002777777777777778, offset: 0, unit: "Ah", description: "Estimated capacity (raw * 10 / 3600)"}
+      - {name: HVBAT_VOLTAGE_STATE, start_byte: 14, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "Voltage state", choices: {0: "Not open load", 2: "Open load voltage", 3: "Not available"}}
+  - ecu: BMS
+    tx_id: 0x79B
+    rx_id: 0x7BB
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x21
+    did: 0x25
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L46
+    signals:
+      - {name: SOC_RECAL_STATE, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "SOC recalibration state", choices: {0: "Not Running", 1: "Running", 2: "Finished OK", 3: "Failed"}}
+      - {name: HVBAT_DISPLAY_SOC, start_byte: 1, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0625, offset: 0, unit: "%", description: "Displayed state of charge"}
+  - ecu: BMS
+    tx_id: 0x79B
+    rx_id: 0x7BB
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x21
+    did: 0x61
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L47
+    signals:
+      - {name: HVBAT_CAPACITY_FULL, start_byte: 6, start_bit: 7, length: 16, byte_order: big_endian, signed: true, scale: 0.002777777777777778, offset: 0, unit: "Ah", description: "Usable maximum capacity (raw * 10 / 3600)"}
+      - {name: HVBAT_SOH, start_byte: 8, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 0.5, offset: 0, unit: "%", description: "HV battery state of health"}
+      - {name: HVBAT_BMS_MILEAGE, start_byte: 9, start_bit: 7, length: 32, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "km", description: "Total mileage stored in the BMS"}
+  - ecu: BMS
+    tx_id: 0x79B
+    rx_id: 0x7BB
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x21
+    did: 0x41
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L54
+    signals:
+      - {name: HVBAT_CELL_V_01, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 1 voltage"}
+      - {name: HVBAT_CELL_V_02, start_byte: 2, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 2 voltage"}
+      - {name: HVBAT_CELL_V_03, start_byte: 4, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 3 voltage"}
+      - {name: HVBAT_CELL_V_04, start_byte: 6, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 4 voltage"}
+      - {name: HVBAT_CELL_V_05, start_byte: 8, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 5 voltage"}
+      - {name: HVBAT_CELL_V_06, start_byte: 10, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 6 voltage"}
+      - {name: HVBAT_CELL_V_07, start_byte: 12, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 7 voltage"}
+      - {name: HVBAT_CELL_V_08, start_byte: 14, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 8 voltage"}
+      - {name: HVBAT_CELL_V_09, start_byte: 16, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 9 voltage"}
+      - {name: HVBAT_CELL_V_10, start_byte: 18, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 10 voltage"}
+      - {name: HVBAT_CELL_V_11, start_byte: 20, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 11 voltage"}
+      - {name: HVBAT_CELL_V_12, start_byte: 22, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 12 voltage"}
+      - {name: HVBAT_CELL_V_13, start_byte: 24, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 13 voltage"}
+      - {name: HVBAT_CELL_V_14, start_byte: 26, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 14 voltage"}
+      - {name: HVBAT_CELL_V_15, start_byte: 28, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 15 voltage"}
+      - {name: HVBAT_CELL_V_16, start_byte: 30, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 16 voltage"}
+      - {name: HVBAT_CELL_V_17, start_byte: 32, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 17 voltage"}
+      - {name: HVBAT_CELL_V_18, start_byte: 34, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 18 voltage"}
+      - {name: HVBAT_CELL_V_19, start_byte: 36, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 19 voltage"}
+      - {name: HVBAT_CELL_V_20, start_byte: 38, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 20 voltage"}
+      - {name: HVBAT_CELL_V_21, start_byte: 40, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 21 voltage"}
+      - {name: HVBAT_CELL_V_22, start_byte: 42, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 22 voltage"}
+      - {name: HVBAT_CELL_V_23, start_byte: 44, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 23 voltage"}
+      - {name: HVBAT_CELL_V_24, start_byte: 46, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 24 voltage"}
+      - {name: HVBAT_CELL_V_25, start_byte: 48, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 25 voltage"}
+      - {name: HVBAT_CELL_V_26, start_byte: 50, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 26 voltage"}
+      - {name: HVBAT_CELL_V_27, start_byte: 52, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 27 voltage"}
+      - {name: HVBAT_CELL_V_28, start_byte: 54, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 28 voltage"}
+      - {name: HVBAT_CELL_V_29, start_byte: 56, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 29 voltage"}
+      - {name: HVBAT_CELL_V_30, start_byte: 58, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 30 voltage"}
+      - {name: HVBAT_CELL_V_31, start_byte: 60, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 31 voltage"}
+      - {name: HVBAT_CELL_V_32, start_byte: 62, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 32 voltage"}
+      - {name: HVBAT_CELL_V_33, start_byte: 64, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 33 voltage"}
+      - {name: HVBAT_CELL_V_34, start_byte: 66, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 34 voltage"}
+      - {name: HVBAT_CELL_V_35, start_byte: 68, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 35 voltage"}
+      - {name: HVBAT_CELL_V_36, start_byte: 70, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 36 voltage"}
+      - {name: HVBAT_CELL_V_37, start_byte: 72, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 37 voltage"}
+      - {name: HVBAT_CELL_V_38, start_byte: 74, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 38 voltage"}
+      - {name: HVBAT_CELL_V_39, start_byte: 76, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 39 voltage"}
+      - {name: HVBAT_CELL_V_40, start_byte: 78, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 40 voltage"}
+      - {name: HVBAT_CELL_V_41, start_byte: 80, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 41 voltage"}
+      - {name: HVBAT_CELL_V_42, start_byte: 82, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 42 voltage"}
+      - {name: HVBAT_CELL_V_43, start_byte: 84, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 43 voltage"}
+      - {name: HVBAT_CELL_V_44, start_byte: 86, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 44 voltage"}
+      - {name: HVBAT_CELL_V_45, start_byte: 88, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 45 voltage"}
+      - {name: HVBAT_CELL_V_46, start_byte: 90, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 46 voltage"}
+      - {name: HVBAT_CELL_V_47, start_byte: 92, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 47 voltage"}
+      - {name: HVBAT_CELL_V_48, start_byte: 94, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 48 voltage"}
+  - ecu: BMS
+    tx_id: 0x79B
+    rx_id: 0x7BB
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x21
+    did: 0x42
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L55
+    signals:
+      - {name: HVBAT_CELL_V_49, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 49 voltage"}
+      - {name: HVBAT_CELL_V_50, start_byte: 2, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 50 voltage"}
+      - {name: HVBAT_CELL_V_51, start_byte: 4, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 51 voltage"}
+      - {name: HVBAT_CELL_V_52, start_byte: 6, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 52 voltage"}
+      - {name: HVBAT_CELL_V_53, start_byte: 8, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 53 voltage"}
+      - {name: HVBAT_CELL_V_54, start_byte: 10, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 54 voltage"}
+      - {name: HVBAT_CELL_V_55, start_byte: 12, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 55 voltage"}
+      - {name: HVBAT_CELL_V_56, start_byte: 14, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 56 voltage"}
+      - {name: HVBAT_CELL_V_57, start_byte: 16, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 57 voltage"}
+      - {name: HVBAT_CELL_V_58, start_byte: 18, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 58 voltage"}
+      - {name: HVBAT_CELL_V_59, start_byte: 20, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 59 voltage"}
+      - {name: HVBAT_CELL_V_60, start_byte: 22, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 60 voltage"}
+      - {name: HVBAT_CELL_V_61, start_byte: 24, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 61 voltage"}
+      - {name: HVBAT_CELL_V_62, start_byte: 26, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 62 voltage"}
+      - {name: HVBAT_CELL_V_63, start_byte: 28, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 63 voltage"}
+      - {name: HVBAT_CELL_V_64, start_byte: 30, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 64 voltage"}
+      - {name: HVBAT_CELL_V_65, start_byte: 32, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 65 voltage"}
+      - {name: HVBAT_CELL_V_66, start_byte: 34, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 66 voltage"}
+      - {name: HVBAT_CELL_V_67, start_byte: 36, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 67 voltage"}
+      - {name: HVBAT_CELL_V_68, start_byte: 38, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 68 voltage"}
+      - {name: HVBAT_CELL_V_69, start_byte: 40, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 69 voltage"}
+      - {name: HVBAT_CELL_V_70, start_byte: 42, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 70 voltage"}
+      - {name: HVBAT_CELL_V_71, start_byte: 44, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 71 voltage"}
+      - {name: HVBAT_CELL_V_72, start_byte: 46, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 72 voltage"}
+      - {name: HVBAT_CELL_V_73, start_byte: 48, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 73 voltage"}
+      - {name: HVBAT_CELL_V_74, start_byte: 50, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 74 voltage"}
+      - {name: HVBAT_CELL_V_75, start_byte: 52, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 75 voltage"}
+      - {name: HVBAT_CELL_V_76, start_byte: 54, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 76 voltage"}
+      - {name: HVBAT_CELL_V_77, start_byte: 56, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 77 voltage"}
+      - {name: HVBAT_CELL_V_78, start_byte: 58, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 78 voltage"}
+      - {name: HVBAT_CELL_V_79, start_byte: 60, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 79 voltage"}
+      - {name: HVBAT_CELL_V_80, start_byte: 62, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 80 voltage"}
+      - {name: HVBAT_CELL_V_81, start_byte: 64, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 81 voltage"}
+      - {name: HVBAT_CELL_V_82, start_byte: 66, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 82 voltage"}
+      - {name: HVBAT_CELL_V_83, start_byte: 68, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 83 voltage"}
+      - {name: HVBAT_CELL_V_84, start_byte: 70, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 84 voltage"}
+      - {name: HVBAT_CELL_V_85, start_byte: 72, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 85 voltage"}
+      - {name: HVBAT_CELL_V_86, start_byte: 74, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 86 voltage"}
+      - {name: HVBAT_CELL_V_87, start_byte: 76, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 87 voltage"}
+      - {name: HVBAT_CELL_V_88, start_byte: 78, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 88 voltage"}
+      - {name: HVBAT_CELL_V_89, start_byte: 80, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 89 voltage"}
+      - {name: HVBAT_CELL_V_90, start_byte: 82, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 90 voltage"}
+      - {name: HVBAT_CELL_V_91, start_byte: 84, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 91 voltage"}
+      - {name: HVBAT_CELL_V_92, start_byte: 86, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 92 voltage"}
+      - {name: HVBAT_CELL_V_93, start_byte: 88, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 93 voltage"}
+      - {name: HVBAT_CELL_V_94, start_byte: 90, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 94 voltage"}
+      - {name: HVBAT_CELL_V_95, start_byte: 92, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 95 voltage"}
+      - {name: HVBAT_CELL_V_96, start_byte: 94, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0009765625, offset: 0, unit: "V", description: "Cell 96 voltage"}
+  - ecu: BMS
+    tx_id: 0x79B
+    rx_id: 0x7BB
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x21
+    did: 0x04
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L58
+    note: "27 cell temperatures follow; skipped (OVMS applies a conditional -0x0A00 correction)"
+    signals:
+      - {name: HVBAT_TEMP_MIN, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: true, scale: 0.015625, offset: 0, unit: "degC", description: "Lowest battery temperature"}
+      - {name: HVBAT_TEMP_MAX, start_byte: 2, start_bit: 7, length: 16, byte_order: big_endian, signed: true, scale: 0.015625, offset: 0, unit: "degC", description: "Highest battery temperature"}
+      - {name: HVBAT_TEMP_AVG, start_byte: 4, start_bit: 7, length: 16, byte_order: big_endian, signed: true, scale: 0.015625, offset: 0, unit: "degC", description: "Average battery temperature"}
+  - ecu: BMS
+    tx_id: 0x79B
+    rx_id: 0x7BB
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x21
+    did: 0x90
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L140
+    signals:
+      - {name: BMS_PROD_YEAR, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: 2000, unit: "", description: "BMS production year"}
+      - {name: BMS_PROD_MONTH, start_byte: 1, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "BMS production month"}
+  - ecu: BCM
+    tx_id: 0x745
+    rx_id: 0x765
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x21
+    did: 0x74
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L70
+    signals:
+      - {name: TPMS_PRESSURE_W1, start_byte: 8, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.75, offset: 0, unit: "kPa", description: "Tire pressure, wheel 1"}
+      - {name: TPMS_PRESSURE_W2, start_byte: 10, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.75, offset: 0, unit: "kPa", description: "Tire pressure, wheel 2"}
+      - {name: TPMS_PRESSURE_W3, start_byte: 12, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.75, offset: 0, unit: "kPa", description: "Tire pressure, wheel 3"}
+      - {name: TPMS_PRESSURE_W4, start_byte: 14, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.75, offset: 0, unit: "kPa", description: "Tire pressure, wheel 4"}
+      - {name: TPMS_TEMP_W1, start_byte: 16, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: -30, unit: "degC", description: "Tire temperature, wheel 1"}
+      - {name: TPMS_TEMP_W2, start_byte: 17, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: -30, unit: "degC", description: "Tire temperature, wheel 2"}
+      - {name: TPMS_TEMP_W3, start_byte: 18, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: -30, unit: "degC", description: "Tire temperature, wheel 3"}
+      - {name: TPMS_TEMP_W4, start_byte: 19, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 1, offset: -30, unit: "degC", description: "Tire temperature, wheel 4"}
+      - {name: TPMS_LOW_BATT_W1, start_byte: 21, start_bit: 0, length: 1, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "TPMS sensor low battery, wheel 1"}
+      - {name: TPMS_LOW_BATT_W2, start_byte: 21, start_bit: 1, length: 1, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "TPMS sensor low battery, wheel 2"}
+      - {name: TPMS_LOW_BATT_W3, start_byte: 21, start_bit: 2, length: 1, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "TPMS sensor low battery, wheel 3"}
+      - {name: TPMS_LOW_BATT_W4, start_byte: 21, start_bit: 3, length: 1, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "TPMS sensor low battery, wheel 4"}
+  - ecu: BCM
+    tx_id: 0x745
+    rx_id: 0x765
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x21
+    did: 0x79
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L71
+    signals:
+      - {name: TPMS_MISSING_W1, start_byte: 25, start_bit: 0, length: 1, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "TPMS transmitter missing, wheel 1"}
+      - {name: TPMS_MISSING_W2, start_byte: 25, start_bit: 1, length: 1, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "TPMS transmitter missing, wheel 2"}
+      - {name: TPMS_MISSING_W3, start_byte: 25, start_bit: 2, length: 1, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "TPMS transmitter missing, wheel 3"}
+      - {name: TPMS_MISSING_W4, start_byte: 25, start_bit: 3, length: 1, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "TPMS transmitter missing, wheel 4"}
+  - ecu: EVC
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x339D
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L77
+    signals:
+      - {name: CHARGE_PLUG_DETECTED, start_byte: 0, start_bit: 3, length: 4, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "Charging plug detected (> 0 = yes)"}
+  - ecu: EVC
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x320C
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L78
+    signals:
+      - {name: HVBAT_ENERGY, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.005, offset: 0, unit: "kWh", description: "HV battery energy"}
+  - ecu: EVC
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x34CB
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L79
+    signals:
+      - {name: CABIN_BLOWER, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 2, offset: 0, unit: "%", description: "Cabin blower command"}
+  - ecu: EVC
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x3022
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L87
+    signals:
+      - {name: DCDC_ACTIVATION_REQ, start_byte: 0, start_bit: 7, length: 1, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "", description: "DC-DC activation request"}
+  - ecu: EVC
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x3023
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L88
+    signals:
+      - {name: DCDC_VOLTAGE_REQ, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 0.05, offset: 12, unit: "V", description: "14 V DC-DC voltage request"}
+  - ecu: EVC
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x3024
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L89
+    signals:
+      - {name: DCDC_VOLTAGE, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 0.1, offset: 4, unit: "V", description: "14 V DC-DC voltage"}
+  - ecu: EVC
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x3025
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L90
+    signals:
+      - {name: DCDC_CURRENT, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 0.1, offset: 0, unit: "A", description: "14 V DC-DC current"}
+  - ecu: EVC
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x3494
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L91
+    signals:
+      - {name: DCDC_POWER, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 10, offset: 0, unit: "W", description: "DC-DC power"}
+  - ecu: EVC
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x3495
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L92
+    signals:
+      - {name: DCDC_LOAD, start_byte: 0, start_bit: 7, length: 8, byte_order: big_endian, signed: false, scale: 0.390625, offset: 0, unit: "%", description: "DC-DC load (0xFE/0xFF = invalid)"}
+  - ecu: EVC
+    tx_id: 0x7E4
+    rx_id: 0x7EC
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x2005
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L94
+    signals:
+      - {name: LV_BATTERY_VOLTAGE, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.01, offset: 0, unit: "V", description: "14 V battery voltage"}
+  - ecu: TDB
+    tx_id: 0x743
+    rx_id: 0x763
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x200C
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L100
+    signals:
+      - {name: AMBIENT_TEMP, start_byte: 2, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.1, offset: -40, unit: "degC", description: "Ambient temperature"}
+  - ecu: TDB
+    tx_id: 0x743
+    rx_id: 0x763
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x01A0
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L101
+    signals:
+      - {name: TRIP_START_DISTANCE, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "km", description: "Distance at trip start"}
+  - ecu: TDB
+    tx_id: 0x743
+    rx_id: 0x763
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x2104
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L102
+    signals:
+      - {name: TRIP_TIME, start_byte: 0, start_bit: 7, length: 24, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "s", description: "Trip time"}
+  - ecu: TDB
+    tx_id: 0x743
+    rx_id: 0x763
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x01A2
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L103
+    signals:
+      - {name: TRIP_START_TIME, start_byte: 0, start_bit: 7, length: 24, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "s", description: "Time at trip start"}
+  - ecu: TDB
+    tx_id: 0x743
+    rx_id: 0x763
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x0204
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L104
+    signals:
+      - {name: SERVICE_DAYS, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "d", description: "Days to next service"}
+  - ecu: TDB
+    tx_id: 0x743
+    rx_id: 0x763
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x0203
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L105
+    signals:
+      - {name: SERVICE_DISTANCE, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 1, offset: 0, unit: "km", description: "Distance to next service"}
+  - ecu: OBL
+    tx_id: 0x792
+    rx_id: 0x793
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x7303
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L113
+    signals:
+      - {name: OBL_AC_VOLTAGE, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.1, offset: 0, unit: "V", description: "Charger AC voltage (>= 0xEA00 = invalid)"}
+      - {name: OBL_AC_CURRENT_1, start_byte: 6, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.1, offset: 0, unit: "A", description: "Charger AC current, rail 1 (>= 0xEA00 = invalid)"}
+      - {name: OBL_AC_CURRENT_2, start_byte: 8, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.1, offset: 0, unit: "A", description: "Charger AC current, rail 2 (>= 0xEA00 = invalid)"}
+      - {name: OBL_AC_POWER_1, start_byte: 12, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0005, offset: 0, unit: "kW", description: "Charger AC power 1 (>= 0xEA00 = invalid)"}
+      - {name: OBL_AC_POWER_2, start_byte: 14, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0005, offset: 0, unit: "kW", description: "Charger AC power 2 (>= 0xEA00 = invalid)"}
+  - ecu: OBL
+    tx_id: 0x792
+    rx_id: 0x793
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x503F
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L119
+    signals:
+      - {name: OBL_PH12_VOLTAGE, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.5, offset: 0, unit: "V", description: "Mains phase 1-2 RMS voltage (22 kW charger)"}
+  - ecu: OBL
+    tx_id: 0x792
+    rx_id: 0x793
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x5041
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L120
+    signals:
+      - {name: OBL_PH23_VOLTAGE, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.5, offset: 0, unit: "V", description: "Mains phase 2-3 RMS voltage (22 kW charger)"}
+  - ecu: OBL
+    tx_id: 0x792
+    rx_id: 0x793
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x5042
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L121
+    signals:
+      - {name: OBL_PH31_VOLTAGE, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.5, offset: 0, unit: "V", description: "Mains phase 3-1 RMS voltage (22 kW charger)"}
+  - ecu: OBL
+    tx_id: 0x792
+    rx_id: 0x793
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x2001
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L122
+    signals:
+      - {name: OBL_PH1_CURRENT, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0625, offset: -200, unit: "A", description: "Mains phase 1 RMS current (22 kW charger)"}
+  - ecu: OBL
+    tx_id: 0x792
+    rx_id: 0x793
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x503A
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L123
+    signals:
+      - {name: OBL_PH2_CURRENT, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0625, offset: -200, unit: "A", description: "Mains phase 2 RMS current (22 kW charger)"}
+  - ecu: OBL
+    tx_id: 0x792
+    rx_id: 0x793
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x503B
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L124
+    signals:
+      - {name: OBL_PH3_CURRENT, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0625, offset: -200, unit: "A", description: "Mains phase 3 RMS current (22 kW charger)"}
+  - ecu: OBL
+    tx_id: 0x792
+    rx_id: 0x793
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x504A
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L125
+    signals:
+      - {name: OBL_MAINS_POWER, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.001, offset: -20, unit: "kW", description: "Mains active power consumed (22 kW charger)"}
+  - ecu: OBL
+    tx_id: 0x792
+    rx_id: 0x793
+    extended_id: false
+    tx_ext_addr: null
+    rx_ext_addr: null
+    service: 0x22
+    did: 0x5049
+    source_ref: vehicle/OVMS.V3/components/vehicle_smarteq/src/eq_poller.h#L126
+    signals:
+      - {name: OBL_MAINS_FREQUENCY, start_byte: 0, start_bit: 7, length: 16, byte_order: big_endian, signed: false, scale: 0.0078125, offset: 10, unit: "Hz", description: "Mains phase frequency (22 kW charger)"}

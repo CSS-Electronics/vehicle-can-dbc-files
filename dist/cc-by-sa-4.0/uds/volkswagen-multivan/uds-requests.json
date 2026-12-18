@@ -1,0 +1,24 @@
+{
+"schema":"vehicle-can-dbc-files/uds-requests/1",
+"vehicle":"volkswagen-multivan",
+"make":"Volkswagen",
+"model":"Multivan",
+"dbc_files":[{"file":"volkswagen-multivan-uds.dbc","years":null,"addressing":"normal"}],
+"license_tree":"cc-by-sa-4.0",
+"sources":[{"source":"obdb","ref":"OBDb/Volkswagen-Multivan","commit":"0491ba0fd8c016156a93a87dca7bc54cb9f971e2"}],
+"requests":[
+{"ecu":"ECU_77A","tx_id":"710","rx_id":"77A","service":"22","did":"1512","fc_required":true,"response_length":8,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"HVBAT_ENERGY","unit":"kWh","description":"High voltage battery energy information","group":"Battery"},{"name":"NV_ENERGY","unit":"kWh","description":"NV energy requirement","group":"Engine"},{"name":"HIGH_V_EM_HVBAT","unit":"kWh","description":"High voltage battery energy information","group":"Battery"}]},
+{"ecu":"ECU_77A","tx_id":"710","rx_id":"77A","service":"22","did":"22E4","response_length":5,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"ENERGY_CONTENT","unit":"kWh","description":"Energy content","group":"Engine"}]},
+{"ecu":"ECU_77A","tx_id":"710","rx_id":"77A","service":"22","did":"2A00","response_length":4,"suggested_period_s":1,"unverified_years":{"from":2007,"to":2005},"confirmed_years":[2006],"source":"obdb","signals":[{"name":"SSB_VT","unit":"V","description":"Start/stop battery target voltage","group":"Battery"}]},
+{"ecu":"ECU_77A","tx_id":"710","rx_id":"77A","service":"22","did":"2A07","response_length":5,"suggested_period_s":5,"unverified_years":{"from":2007,"to":2005},"confirmed_years":[2006],"source":"obdb","signals":[{"name":"BAT_V_2A07","unit":"V","description":"Battery voltage","group":"Battery"}]},
+{"ecu":"ECU_77A","tx_id":"710","rx_id":"77A","service":"22","did":"2A09","response_length":7,"suggested_period_s":1,"unverified_years":{"from":2007,"to":2005},"confirmed_years":[2006],"source":"obdb","signals":[{"name":"BAT_I","unit":"A","description":"Battery current","group":"Battery"}]},
+{"ecu":"ECU_77A","tx_id":"710","rx_id":"77A","service":"22","did":"2A0B","response_length":4,"suggested_period_s":5,"unverified_years":{"from":2007,"to":2005},"confirmed_years":[2006],"source":"obdb","signals":[{"name":"BAT_T","unit":"degC","description":"Battery temperature","group":"Battery"}]},
+{"ecu":"ECU_77A","tx_id":"710","rx_id":"77A","service":"22","did":"2A0C","response_length":4,"suggested_period_s":10,"unverified_years":{"from":2007,"to":2005},"confirmed_years":[2006],"source":"obdb","signals":[{"name":"BAT_SOC","unit":"%","description":"Battery charge level","group":"Battery"}]},
+{"ecu":"ECU_77A","tx_id":"710","rx_id":"77A","service":"22","did":"2A0E","response_length":4,"suggested_period_s":5,"unverified_years":{"from":2007,"to":2005},"confirmed_years":[2006],"source":"obdb","signals":[{"name":"BAT_INT_R","description":"Battery internal resistance","group":"Battery"}]},
+{"ecu":"ECU_77A","tx_id":"710","rx_id":"77A","service":"22","did":"2A0F","response_length":4,"suggested_period_s":5,"unverified_years":{"from":2007,"to":2005},"confirmed_years":[2006],"source":"obdb","signals":[{"name":"USE_BAT_CHG","unit":"Ah","description":"Usable battery charge","group":"Battery"}]},
+{"ecu":"ECU_77A","tx_id":"710","rx_id":"77A","service":"22","did":"2A10","response_length":4,"suggested_period_s":5,"unverified_years":{"from":2007,"to":2005},"confirmed_years":[2006],"source":"obdb","signals":[{"name":"BAT_V_AT_REST","unit":"V","description":"Battery voltage at rest","group":"Battery"}]},
+{"ecu":"ECU_77A","tx_id":"710","rx_id":"77A","service":"22","did":"2A1C","response_length":5,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"GEN_CURRENT","unit":"A","description":"Generator current","group":"Engine"}]},
+{"ecu":"ECU_77A","tx_id":"710","rx_id":"77A","service":"22","did":"2A25","response_length":4,"suggested_period_s":1,"unverified":true,"source":"obdb","signals":[{"name":"BAT_INTERNAL_RES_RAW","description":"Battery internal resistance, raw","group":"Battery"}]},
+{"ecu":"ECU_77A","tx_id":"710","rx_id":"77A","service":"22","did":"2A61","fc_required":true,"response_length":11,"suggested_period_s":1,"unverified_years":{"from":2007,"to":2005},"confirmed_years":[2006],"source":"obdb","signals":[{"name":"SSB_TOTAL_CHARGE","unit":"Ah","description":"Start/stop battery total charge","group":"Battery"},{"name":"SSB_TOTAL_DISCHARGE","unit":"Ah","description":"Start/stop battery total discharge","group":"Battery"}]}
+]
+}

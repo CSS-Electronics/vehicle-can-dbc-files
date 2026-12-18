@@ -1,0 +1,16 @@
+{
+"schema":"vehicle-can-dbc-files/uds-requests/1",
+"vehicle":"ford-crown-victoria",
+"make":"Ford",
+"model":"Crown Victoria",
+"dbc_files":[{"file":"ford-crown-victoria-uds.dbc","years":null,"addressing":"normal"}],
+"license_tree":"cc-by-sa-4.0",
+"sources":[{"source":"obdb","ref":"OBDb/Ford-Crown-Victoria","commit":"f8f0a2f7da5adb4e9eb2757675bc25601825b430"}],
+"requests":[
+{"ecu":"ECU_728","tx_id":"720","rx_id":"728","service":"22","did":"6185","response_length":4,"suggested_period_s":1,"unverified_years":{"from":2010,"to":2005},"confirmed_years":[2006,2007,2008,2009],"source":"obdb","signals":[{"name":"FLI_ALT","unit":"%","description":"Fuel level, alternate","group":"Fuel"}]},
+{"ecu":"UDS_ECU_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"091A","response_length":5,"suggested_period_s":0.25,"unverified_years":{"from":2007,"to":2005},"confirmed_years":[2006],"source":"obdb","signals":[{"name":"ETC_ANG_DES","unit":"deg","description":"Throttle angle, desired","group":"Engine"}]},
+{"ecu":"UDS_ECU_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"093C","response_length":5,"suggested_period_s":0.25,"unverified_years":{"from":2007,"to":2005},"confirmed_years":[2006],"source":"obdb","signals":[{"name":"ETC_ANG_ACT","unit":"deg","description":"Throttle angle, actual","group":"Engine"}]},
+{"ecu":"UDS_ECU_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"1126","response_length":4,"suggested_period_s":30,"unverified_years":{"from":2007,"to":2005},"confirmed_years":[2006],"source":"obdb","signals":[{"name":"ERT","unit":"s","description":"Engine run time","group":"Engine"}]},
+{"ecu":"UDS_ECU_7E8","tx_id":"7E0","rx_id":"7E8","service":"22","did":"116B","response_length":5,"suggested_period_s":0.25,"unverified_years":{"from":2007,"to":2005},"confirmed_years":[2006],"source":"obdb","signals":[{"name":"IGN_TIM_CYL1","unit":"deg","description":"Ignition timing, cylinder 1","group":"Engine"}]}
+]
+}

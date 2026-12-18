@@ -1,0 +1,385 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1869 ECU_74D: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVAC_P_745 m4206 : 31|8@0+ (0.05,0) [0|12.75] "kW" Vector__XXX
+ SG_ CTRL_MODE m4305 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CHG_P m4308 : 31|16@0+ (0.01,-327.68) [-327.68|327.67] "kW" Vector__XXX
+ SG_ AC_P_TGT m5657 : 31|16@0+ (0.01,-327.68) [-327.68|327.67] "kW" Vector__XXX
+ SG_ AC_A_LIMIT m5657 : 55|16@0+ (0.01,-327.68) [-327.68|327.67] "A" Vector__XXX
+ SG_ CHGR_OP m5657 : 47|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CHG_V_TYPE m5660 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CHG_IN_P m5661 : 31|16@0+ (0.005,0) [0|327.675] "kW" Vector__XXX
+ SG_ CHGR_OUT_P m5662 : 31|16@0+ (0.005,0) [0|327.675] "kW" Vector__XXX
+ SG_ CHGR_OUT_P_TGT m5662 : 47|16@0+ (0.005,0) [0|327.675] "kW" Vector__XXX
+ SG_ CHG_LID m5669 : 33|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ AC_P_USABLE m5733 : 31|8@0+ (0.01,0) [0|2.55] "kW" Vector__XXX
+ SG_ HLC m5734 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CHG_STOP_REQ m5735 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ PISW m5737 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ DC_STA_P_MAX m5738 : 31|16@0+ (0.01,0) [0|655.35] "kW" Vector__XXX
+ SG_ DC_STA_V m5739 : 31|16@0+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ DC_STA_A m5740 : 31|16@0+ (1,0) [0|65535] "A" Vector__XXX
+ SG_ CHG_A_TGT m5741 : 31|16@0+ (1,0) [0|65535] "A" Vector__XXX
+ SG_ DC_STA_A_MAX m5753 : 31|16@0+ (1,0) [0|65535] "A" Vector__XXX
+ SG_ DC_STA_V_MAX m5761 : 31|16@0+ (1,0) [0|65535] "V" Vector__XXX
+ SG_ AC_OP m5764 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ CHG_OUTCOME m5768 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ MY_ROOM m5778 : 32|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CHG_P_PERMIT m5793 : 31|16@0- (0.01,0) [-327.68|327.67] "kW" Vector__XXX
+ SG_ SOC_745 m5944 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ HVBAT_SOC_DISPLAY m5945 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+
+BO_ 1871 ECU_74F: 19 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ODO_RAW m259 : 39|24@0+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ ODO_UNIT m259 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HVBAT_CMU01_VOLT m6190 : 31|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ HVBAT_CMU02_VOLT m6190 : 47|16@0+ (7.62951094835e-05,0) [0|5] "V" Vector__XXX
+ SG_ CAP_1 m7486 : 31|16@0+ (0.01,0) [0|655.35] "Ah" Vector__XXX
+ SG_ CAP_2 m7486 : 47|16@0+ (0.01,0) [0|655.35] "Ah" Vector__XXX
+ SG_ CAP_3 m7486 : 63|16@0+ (0.01,0) [0|655.35] "Ah" Vector__XXX
+ SG_ CAP_4 m7486 : 79|16@0+ (0.01,0) [0|655.35] "Ah" Vector__XXX
+ SG_ CAP_5 m7486 : 95|16@0+ (0.01,0) [0|655.35] "Ah" Vector__XXX
+ SG_ CAP_6 m7486 : 111|16@0+ (0.01,0) [0|655.35] "Ah" Vector__XXX
+ SG_ CAP_7 m7486 : 127|16@0+ (0.01,0) [0|655.35] "Ah" Vector__XXX
+ SG_ CAP_8 m7486 : 143|16@0+ (0.01,0) [0|655.35] "Ah" Vector__XXX
+ SG_ SOC_747 m8027 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+
+BO_ 1976 ECU_7B8: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ MASTER_CYL_TEMP m4102 : 31|8@0+ (1,-80) [-80|175] "degC" Vector__XXX
+ SG_ EPB m4165 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ BRAKE_STROKE m4172 : 31|8@0+ (1,0) [0|255] "mm" Vector__XXX
+
+BO_ 1979 ECU_7BB: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ STEERING_ANGLE_V2 m4100 : 31|16@0- (1.5,0) [-49152|49150.5] "deg" Vector__XXX
+
+BO_ 1992 ECU_7C8: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BATTERY_VOLTAGE_V2 m4129 : 31|8@0+ (0.1,0) [0.1|25.5] "V" Vector__XXX
+
+BO_ 2010 ECU_7DA: 15 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ODO_7D2_RAW m259 : 39|24@0+ (1,0) [0|16777215] "" Vector__XXX
+ SG_ ODO_7D2_UNIT m259 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ DRIVE_MODE m4100 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ APP m4192 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ SHIFT m4193 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HVBAT_SOC_MAX m4204 : 39|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ HVBAT_SOC_MIN m4204 : 47|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ HVAC_P m4206 : 31|8@0+ (0.05,0) [0|12.75] "kW" Vector__XXX
+ SG_ FR_WHEEL_VSS m4213 : 31|16@0+ (0.01,-327.68) [-327.68|327.67] "km/h" Vector__XXX
+ SG_ FL_WHEEL_VSS m4213 : 47|16@0+ (0.01,-327.68) [-327.68|327.67] "km/h" Vector__XXX
+ SG_ RR_WHEEL_VSS m4213 : 63|16@0+ (0.01,-327.68) [-327.68|327.67] "km/h" Vector__XXX
+ SG_ RL_WHEEL_VSS m4213 : 79|16@0+ (0.01,-327.68) [-327.68|327.67] "km/h" Vector__XXX
+ SG_ READY m4214 : 32|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ AWD_MODE m4231 : 39|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ RPM m4257 : 31|16@0+ (1,-32768) [-32768|32767] "rpm" Vector__XXX
+ SG_ TQ m4257 : 79|16@0+ (0.125,-4096) [-4096|4095.875] "Nm" Vector__XXX
+ SG_ RM_TQ_REQ m4258 : 31|16@0+ (1,-32768) [-32768|32767] "Nm" Vector__XXX
+ SG_ RM_TQ m4258 : 79|16@0+ (0.125,-4096) [-4096|4095.875] "Nm" Vector__XXX
+ SG_ RM_INVRT_COOL_T m4262 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ M_INVRT_MAX_T m4262 : 47|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ INVRT_COOLANT_T m4274 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ S_12V_CAP m5605 : 31|8@0+ (0.5,0) [0|127.5] "Ah" Vector__XXX
+ SG_ S_12V_AH_IN m5608 : 31|32@0+ (0.1,0) [0|429496729.5] "Ah" Vector__XXX
+ SG_ S_12V_AH_OUT m5608 : 63|32@0+ (0.1,0) [0|429496729.5] "Ah" Vector__XXX
+ SG_ READY_HOURS m5608 : 111|16@0+ (1,0) [0|65535] "h" Vector__XXX
+ SG_ S_12V_V m5614 : 31|8@0+ (0.31448,0.0125) [0.0125|80.2049] "V" Vector__XXX
+ SG_ S_12V_C m5623 : 31|16@0+ (0.0038147,-125) [-125|124.9963645] "A" Vector__XXX
+ SG_ S_12V_T m5624 : 31|16@0+ (0.1,-40) [-40|6513.5] "degC" Vector__XXX
+ SG_ HVBAT_CHRG_V m5641 : 31|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ HVBAT_MAX_T m6185 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_MIN_T m6186 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ VSS m7949 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ AAT m8006 : 31|8@0+ (1,-40) [-39|215] "degC" Vector__XXX
+ SG_ ACC_PEDAL_POS_1 m8009 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ ACC_PEDAL_POS_2 m8010 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ HVBAT_SOC m8027 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+ SG_ HVBAT_V m8090 : 47|16@0+ (0.015625,0) [0|1023.984375] "V" Vector__XXX
+ SG_ HVBAT_C m8090 : 63|16@0- (0.1,0) [-3276.8|3276.7] "A" Vector__XXX
+ SG_ ODO_1FA6 m8102 : 31|32@0+ (0.1,0) [0|429496729.5] "km" Vector__XXX
+
+
+CM_ "UDS DBC for Lexus RZ-450e. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Lexus-RZ-450e (CC BY-SA 4.0).";
+CM_ BO_ 1869 "UDS responses from ECU (request ID 745). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1869 HVAC_P_745 "Climate power, charging control. Request 745 22 106E, unverified in source.";
+CM_ SG_ 1869 CTRL_MODE "Control system mode. Request 745 22 10D1, unverified in source.";
+CM_ SG_ 1869 CHG_P "Battery charging power. Request 745 22 10D4, unverified in source.";
+CM_ SG_ 1869 AC_P_TGT "AC target power. Request 745 22 1619, unverified in source.";
+CM_ SG_ 1869 AC_A_LIMIT "AC current limit. Request 745 22 1619, unverified in source.";
+CM_ SG_ 1869 CHGR_OP "Charger operation status. Request 745 22 1619, unverified in source.";
+CM_ SG_ 1869 CHG_V_TYPE "Charger supply voltage type. Request 745 22 161C, unverified in source.";
+CM_ SG_ 1869 CHG_IN_P "Charger input power. Request 745 22 161D, unverified in source.";
+CM_ SG_ 1869 CHGR_OUT_P "Charger output power. Request 745 22 161E, unverified in source.";
+CM_ SG_ 1869 CHGR_OUT_P_TGT "Charger output power, target. Request 745 22 161E, unverified in source.";
+CM_ SG_ 1869 CHG_LID "Charging lid open. Request 745 22 1625, unverified in source.";
+CM_ SG_ 1869 AC_P_USABLE "AC usable power. Request 745 22 1665, unverified in source.";
+CM_ SG_ 1869 HLC "DC high level communication state. Request 745 22 1666, unverified in source.";
+CM_ SG_ 1869 CHG_STOP_REQ "Charge stop request code. Request 745 22 1667, unverified in source.";
+CM_ SG_ 1869 PISW "Plug-in switch status. Request 745 22 1669, unverified in source.";
+CM_ SG_ 1869 DC_STA_P_MAX "DC charger maximum power. Request 745 22 166A, unverified in source.";
+CM_ SG_ 1869 DC_STA_V "DC charger present voltage. Request 745 22 166B, unverified in source.";
+CM_ SG_ 1869 DC_STA_A "DC charger present current. Request 745 22 166C, unverified in source.";
+CM_ SG_ 1869 CHG_A_TGT "Target charging current. Request 745 22 166D, unverified in source.";
+CM_ SG_ 1869 DC_STA_A_MAX "DC charger maximum current. Request 745 22 1679, unverified in source.";
+CM_ SG_ 1869 DC_STA_V_MAX "DC charger maximum voltage. Request 745 22 1681, unverified in source.";
+CM_ SG_ 1869 AC_OP "AC charging operation status. Request 745 22 1684, unverified in source.";
+CM_ SG_ 1869 CHG_OUTCOME "Last charge outcome code. Request 745 22 1688, unverified in source.";
+CM_ SG_ 1869 MY_ROOM "Cabin mode active while parked. Request 745 22 1692, unverified in source.";
+CM_ SG_ 1869 CHG_P_PERMIT "Minimum permission power. Request 745 22 16A1, unverified in source.";
+CM_ SG_ 1869 SOC_745 "State of charge, charging control. Request 745 22 1738, unverified in source.";
+CM_ SG_ 1869 HVBAT_SOC_DISPLAY "HV battery displayed charge. Request 745 22 1739.";
+CM_ BO_ 1871 "UDS responses from ECU (request ID 747). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1871 ODO_RAW "Odometer, in the cluster's unit. Request 747 22 0103.";
+CM_ SG_ 1871 ODO_UNIT "Odometer unit. Request 747 22 0103.";
+CM_ SG_ 1871 HVBAT_CMU01_VOLT "HV battery module 01 voltage. Request 747 22 182E.";
+CM_ SG_ 1871 HVBAT_CMU02_VOLT "HV battery module 02 voltage. Request 747 22 182E.";
+CM_ SG_ 1871 CAP_1 "Full charge capacity 1. Request 747 22 1D3E, unverified in source.";
+CM_ SG_ 1871 CAP_2 "Full charge capacity 2. Request 747 22 1D3E, unverified in source.";
+CM_ SG_ 1871 CAP_3 "Full charge capacity 3. Request 747 22 1D3E, unverified in source.";
+CM_ SG_ 1871 CAP_4 "Full charge capacity 4. Request 747 22 1D3E, unverified in source.";
+CM_ SG_ 1871 CAP_5 "Full charge capacity 5. Request 747 22 1D3E, unverified in source.";
+CM_ SG_ 1871 CAP_6 "Full charge capacity 6. Request 747 22 1D3E, unverified in source.";
+CM_ SG_ 1871 CAP_7 "Full charge capacity 7. Request 747 22 1D3E, unverified in source.";
+CM_ SG_ 1871 CAP_8 "Full charge capacity 8. Request 747 22 1D3E, unverified in source.";
+CM_ SG_ 1871 SOC_747 "State of charge, battery ECU. Request 747 22 1F5B, unverified in source.";
+CM_ BO_ 1976 "UDS responses from ECU (request ID 7B0). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1976 MASTER_CYL_TEMP "Master cylinder sensor temperature. Request 7B0 22 1006.";
+CM_ SG_ 1976 EPB "Parking brake actuator status. Request 7B0 22 1045, unverified in source.";
+CM_ SG_ 1976 BRAKE_STROKE "Brake pedal stroke. Request 7B0 22 104C, unverified in source.";
+CM_ BO_ 1979 "UDS responses from ECU (request ID 7B3). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1979 STEERING_ANGLE_V2 "Steering angle. Request 7B3 22 1004.";
+CM_ BO_ 1992 "UDS responses from ECU (request ID 7C0). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1992 BATTERY_VOLTAGE_V2 "Battery voltage. Request 7C0 22 1021.";
+CM_ BO_ 2010 "UDS responses from ECU (request ID 7D2). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 2010 ODO_7D2_RAW "Odometer, in the cluster's unit. Request 7D2 22 0103.";
+CM_ SG_ 2010 ODO_7D2_UNIT "Odometer unit. Request 7D2 22 0103.";
+CM_ SG_ 2010 DRIVE_MODE "Drive mode. Request 7D2 22 1004, unverified in source.";
+CM_ SG_ 2010 APP "Accelerator pedal position. Request 7D2 22 1060, unverified in source.";
+CM_ SG_ 2010 SHIFT "Shift position. Request 7D2 22 1061, unverified in source.";
+CM_ SG_ 2010 HVBAT_SOC_MAX "HV battery maximum charge. Request 7D2 22 106C.";
+CM_ SG_ 2010 HVBAT_SOC_MIN "HV battery minimum charge. Request 7D2 22 106C.";
+CM_ SG_ 2010 HVAC_P "Climate power. Request 7D2 22 106E, unverified in source.";
+CM_ SG_ 2010 FR_WHEEL_VSS "Front right wheel speed. Request 7D2 22 1075.";
+CM_ SG_ 2010 FL_WHEEL_VSS "Front left wheel speed. Request 7D2 22 1075.";
+CM_ SG_ 2010 RR_WHEEL_VSS "Rear right wheel speed. Request 7D2 22 1075.";
+CM_ SG_ 2010 RL_WHEEL_VSS "Rear left wheel speed. Request 7D2 22 1075.";
+CM_ SG_ 2010 READY "Ready to drive. Request 7D2 22 1076, unverified in source.";
+CM_ SG_ 2010 AWD_MODE "All-wheel drive mode. Request 7D2 22 1087, unverified in source.";
+CM_ SG_ 2010 RPM "Motor RPM. Request 7D2 22 10A1.";
+CM_ SG_ 2010 TQ "Motor torque. Request 7D2 22 10A1.";
+CM_ SG_ 2010 RM_TQ_REQ "Rear motor torque, requested. Request 7D2 22 10A2.";
+CM_ SG_ 2010 RM_TQ "Rear motor torque. Request 7D2 22 10A2.";
+CM_ SG_ 2010 RM_INVRT_COOL_T "Rear motor inverter, coolant temperature. Request 7D2 22 10A6.";
+CM_ SG_ 2010 M_INVRT_MAX_T "Motor inverter, maximum temperature. Request 7D2 22 10A6.";
+CM_ SG_ 2010 INVRT_COOLANT_T "Inverter coolant temperature. Request 7D2 22 10B2.";
+CM_ SG_ 2010 S_12V_CAP "12V battery full charge capacity. Request 7D2 22 15E5, unverified in source.";
+CM_ SG_ 2010 S_12V_AH_IN "12V battery charge, total. Request 7D2 22 15E8, unverified in source.";
+CM_ SG_ 2010 S_12V_AH_OUT "12V battery discharge, total. Request 7D2 22 15E8, unverified in source.";
+CM_ SG_ 2010 READY_HOURS "Ready-on time, total. Request 7D2 22 15E8, unverified in source.";
+CM_ SG_ 2010 S_12V_V "12V battery voltage. Request 7D2 22 15EE.";
+CM_ SG_ 2010 S_12V_C "12V battery current. Request 7D2 22 15F7.";
+CM_ SG_ 2010 S_12V_T "12V battery temperature. Request 7D2 22 15F8.";
+CM_ SG_ 2010 HVBAT_CHRG_V "HV battery charge voltage. Request 7D2 22 1609.";
+CM_ SG_ 2010 HVBAT_MAX_T "HV battery maximum temperature. Request 7D2 22 1829.";
+CM_ SG_ 2010 HVBAT_MIN_T "HV battery minimum temperature. Request 7D2 22 182A.";
+CM_ SG_ 2010 VSS "Vehicle speed. Request 7D2 22 1F0D.";
+CM_ SG_ 2010 AAT "Ambient temperature. Request 7D2 22 1F46.";
+CM_ SG_ 2010 ACC_PEDAL_POS_1 "Accelerator pedal, position 1. Request 7D2 22 1F49.";
+CM_ SG_ 2010 ACC_PEDAL_POS_2 "Accelerator pedal, position 2. Request 7D2 22 1F4A.";
+CM_ SG_ 2010 HVBAT_SOC "HV battery charge. Request 7D2 22 1F5B.";
+CM_ SG_ 2010 HVBAT_V "HV battery voltage. Request 7D2 22 1F9A.";
+CM_ SG_ 2010 HVBAT_C "HV battery current. Request 7D2 22 1F9A.";
+CM_ SG_ 2010 ODO_1FA6 "Odometer. Request 7D2 22 1FA6, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Lexus-RZ-450e";
+BA_ "SignalIgnore" SG_ 1869 R 1;
+BA_ "SignalIgnore" SG_ 1869 S 1;
+BA_ "VFrameFormat" BO_ 1869 0;
+BA_ "TransportProtocolType" BO_ 1869 "ISOTP";
+BA_ "SignalIgnore" SG_ 1871 R 1;
+BA_ "SignalIgnore" SG_ 1871 S 1;
+BA_ "VFrameFormat" BO_ 1871 0;
+BA_ "TransportProtocolType" BO_ 1871 "ISOTP";
+BA_ "SignalIgnore" SG_ 1976 R 1;
+BA_ "SignalIgnore" SG_ 1976 S 1;
+BA_ "VFrameFormat" BO_ 1976 0;
+BA_ "TransportProtocolType" BO_ 1976 "ISOTP";
+BA_ "SignalIgnore" SG_ 1979 R 1;
+BA_ "SignalIgnore" SG_ 1979 S 1;
+BA_ "VFrameFormat" BO_ 1979 0;
+BA_ "TransportProtocolType" BO_ 1979 "ISOTP";
+BA_ "SignalIgnore" SG_ 1992 R 1;
+BA_ "SignalIgnore" SG_ 1992 S 1;
+BA_ "VFrameFormat" BO_ 1992 0;
+BA_ "TransportProtocolType" BO_ 1992 "ISOTP";
+BA_ "SignalIgnore" SG_ 2010 R 1;
+BA_ "SignalIgnore" SG_ 2010 S 1;
+BA_ "VFrameFormat" BO_ 2010 0;
+BA_ "TransportProtocolType" BO_ 2010 "ISOTP";
+VAL_ 1869 CTRL_MODE 0 "NONE" 1 "DRIVING" 3 "CHARGING" ;
+VAL_ 1869 CHGR_OP 0 "STANDBY" 1 "READY" 2 "STOP" 3 "ROB_STOP" ;
+VAL_ 1869 CHG_V_TYPE 0 "NONE" 1 "V100" 2 "V200" ;
+VAL_ 1869 CHG_LID 0 "No" 1 "Yes" ;
+VAL_ 1869 AC_OP 0 "STOP" 1 "STARTUP" 2 "RUNNING" 3 "FINISHING" ;
+VAL_ 1869 MY_ROOM 0 "No" 1 "Yes" ;
+VAL_ 1871 ODO_UNIT 1 "KM" 2 "MI" ;
+VAL_ 1976 EPB 0 "APPLIED" ;
+VAL_ 2010 ODO_7D2_UNIT 1 "KM" 2 "MI" ;
+VAL_ 2010 DRIVE_MODE 0 "NORMAL" 1 "POWER" 2 "SPORT" 3 "SPORT_S" 4 "SPORT_S_PLUS" 5 "COMFORT" 6 "ECO" 9 "RANGE" 11 "CHAUFFEUR" ;
+VAL_ 2010 SHIFT 0 "P" 2 "R" 4 "N" 6 "D" ;
+VAL_ 2010 READY 0 "No" 1 "Yes" ;
+VAL_ 2010 AWD_MODE 0 "NORMAL" 2 "SNOW_DIRT" 3 "DEEP_SNOW_MUD" 4 "SNOW_DIRT_PAUSED" 5 "DEEP_SNOW_MUD_PA" ;
+SG_MUL_VAL_ 1869 R S 98-98;
+SG_MUL_VAL_ 1869 HVAC_P_745 R 4206-4206;
+SG_MUL_VAL_ 1869 CTRL_MODE R 4305-4305;
+SG_MUL_VAL_ 1869 CHG_P R 4308-4308;
+SG_MUL_VAL_ 1869 AC_P_TGT R 5657-5657;
+SG_MUL_VAL_ 1869 AC_A_LIMIT R 5657-5657;
+SG_MUL_VAL_ 1869 CHGR_OP R 5657-5657;
+SG_MUL_VAL_ 1869 CHG_V_TYPE R 5660-5660;
+SG_MUL_VAL_ 1869 CHG_IN_P R 5661-5661;
+SG_MUL_VAL_ 1869 CHGR_OUT_P R 5662-5662;
+SG_MUL_VAL_ 1869 CHGR_OUT_P_TGT R 5662-5662;
+SG_MUL_VAL_ 1869 CHG_LID R 5669-5669;
+SG_MUL_VAL_ 1869 AC_P_USABLE R 5733-5733;
+SG_MUL_VAL_ 1869 HLC R 5734-5734;
+SG_MUL_VAL_ 1869 CHG_STOP_REQ R 5735-5735;
+SG_MUL_VAL_ 1869 PISW R 5737-5737;
+SG_MUL_VAL_ 1869 DC_STA_P_MAX R 5738-5738;
+SG_MUL_VAL_ 1869 DC_STA_V R 5739-5739;
+SG_MUL_VAL_ 1869 DC_STA_A R 5740-5740;
+SG_MUL_VAL_ 1869 CHG_A_TGT R 5741-5741;
+SG_MUL_VAL_ 1869 DC_STA_A_MAX R 5753-5753;
+SG_MUL_VAL_ 1869 DC_STA_V_MAX R 5761-5761;
+SG_MUL_VAL_ 1869 AC_OP R 5764-5764;
+SG_MUL_VAL_ 1869 CHG_OUTCOME R 5768-5768;
+SG_MUL_VAL_ 1869 MY_ROOM R 5778-5778;
+SG_MUL_VAL_ 1869 CHG_P_PERMIT R 5793-5793;
+SG_MUL_VAL_ 1869 SOC_745 R 5944-5944;
+SG_MUL_VAL_ 1869 HVBAT_SOC_DISPLAY R 5945-5945;
+SG_MUL_VAL_ 1871 R S 98-98;
+SG_MUL_VAL_ 1871 ODO_RAW R 259-259;
+SG_MUL_VAL_ 1871 ODO_UNIT R 259-259;
+SG_MUL_VAL_ 1871 HVBAT_CMU01_VOLT R 6190-6190;
+SG_MUL_VAL_ 1871 HVBAT_CMU02_VOLT R 6190-6190;
+SG_MUL_VAL_ 1871 CAP_1 R 7486-7486;
+SG_MUL_VAL_ 1871 CAP_2 R 7486-7486;
+SG_MUL_VAL_ 1871 CAP_3 R 7486-7486;
+SG_MUL_VAL_ 1871 CAP_4 R 7486-7486;
+SG_MUL_VAL_ 1871 CAP_5 R 7486-7486;
+SG_MUL_VAL_ 1871 CAP_6 R 7486-7486;
+SG_MUL_VAL_ 1871 CAP_7 R 7486-7486;
+SG_MUL_VAL_ 1871 CAP_8 R 7486-7486;
+SG_MUL_VAL_ 1871 SOC_747 R 8027-8027;
+SG_MUL_VAL_ 1976 R S 98-98;
+SG_MUL_VAL_ 1976 MASTER_CYL_TEMP R 4102-4102;
+SG_MUL_VAL_ 1976 EPB R 4165-4165;
+SG_MUL_VAL_ 1976 BRAKE_STROKE R 4172-4172;
+SG_MUL_VAL_ 1979 R S 98-98;
+SG_MUL_VAL_ 1979 STEERING_ANGLE_V2 R 4100-4100;
+SG_MUL_VAL_ 1992 R S 98-98;
+SG_MUL_VAL_ 1992 BATTERY_VOLTAGE_V2 R 4129-4129;
+SG_MUL_VAL_ 2010 R S 98-98;
+SG_MUL_VAL_ 2010 ODO_7D2_RAW R 259-259;
+SG_MUL_VAL_ 2010 ODO_7D2_UNIT R 259-259;
+SG_MUL_VAL_ 2010 DRIVE_MODE R 4100-4100;
+SG_MUL_VAL_ 2010 APP R 4192-4192;
+SG_MUL_VAL_ 2010 SHIFT R 4193-4193;
+SG_MUL_VAL_ 2010 HVBAT_SOC_MAX R 4204-4204;
+SG_MUL_VAL_ 2010 HVBAT_SOC_MIN R 4204-4204;
+SG_MUL_VAL_ 2010 HVAC_P R 4206-4206;
+SG_MUL_VAL_ 2010 FR_WHEEL_VSS R 4213-4213;
+SG_MUL_VAL_ 2010 FL_WHEEL_VSS R 4213-4213;
+SG_MUL_VAL_ 2010 RR_WHEEL_VSS R 4213-4213;
+SG_MUL_VAL_ 2010 RL_WHEEL_VSS R 4213-4213;
+SG_MUL_VAL_ 2010 READY R 4214-4214;
+SG_MUL_VAL_ 2010 AWD_MODE R 4231-4231;
+SG_MUL_VAL_ 2010 RPM R 4257-4257;
+SG_MUL_VAL_ 2010 TQ R 4257-4257;
+SG_MUL_VAL_ 2010 RM_TQ_REQ R 4258-4258;
+SG_MUL_VAL_ 2010 RM_TQ R 4258-4258;
+SG_MUL_VAL_ 2010 RM_INVRT_COOL_T R 4262-4262;
+SG_MUL_VAL_ 2010 M_INVRT_MAX_T R 4262-4262;
+SG_MUL_VAL_ 2010 INVRT_COOLANT_T R 4274-4274;
+SG_MUL_VAL_ 2010 S_12V_CAP R 5605-5605;
+SG_MUL_VAL_ 2010 S_12V_AH_IN R 5608-5608;
+SG_MUL_VAL_ 2010 S_12V_AH_OUT R 5608-5608;
+SG_MUL_VAL_ 2010 READY_HOURS R 5608-5608;
+SG_MUL_VAL_ 2010 S_12V_V R 5614-5614;
+SG_MUL_VAL_ 2010 S_12V_C R 5623-5623;
+SG_MUL_VAL_ 2010 S_12V_T R 5624-5624;
+SG_MUL_VAL_ 2010 HVBAT_CHRG_V R 5641-5641;
+SG_MUL_VAL_ 2010 HVBAT_MAX_T R 6185-6185;
+SG_MUL_VAL_ 2010 HVBAT_MIN_T R 6186-6186;
+SG_MUL_VAL_ 2010 VSS R 7949-7949;
+SG_MUL_VAL_ 2010 AAT R 8006-8006;
+SG_MUL_VAL_ 2010 ACC_PEDAL_POS_1 R 8009-8009;
+SG_MUL_VAL_ 2010 ACC_PEDAL_POS_2 R 8010-8010;
+SG_MUL_VAL_ 2010 HVBAT_SOC R 8027-8027;
+SG_MUL_VAL_ 2010 HVBAT_V R 8090-8090;
+SG_MUL_VAL_ 2010 HVBAT_C R 8090-8090;
+SG_MUL_VAL_ 2010 ODO_1FA6 R 8102-8102;

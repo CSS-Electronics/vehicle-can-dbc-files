@@ -1,0 +1,224 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1153 ECU_481: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ODO_IC m1 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+
+BO_ 2024 UDS_ECU_7E8: 41 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BOOST_AIR_T m355 : 79|16@0+ (0.1,-273.1) [-273.1|6280.4] "degC" Vector__XXX
+ SG_ BOOST_P m355 : 151|16@0- (1,0) [-32768|32767] "" Vector__XXX
+ SG_ ODO m363 : 319|16@0+ (2,0) [0|131070] "km" Vector__XXX
+ SG_ FUEL_T m367 : 159|16@0+ (0.1,-273) [-273|6280.5] "degC" Vector__XXX
+ SG_ RADIATOR_T m8215 : 31|16@0+ (0.84375,32) [32|55327.15625] "degF" Vector__XXX
+ SG_ FUEL_TANK_LEVEL m8240 : 31|16@0+ (0.099934824,0) [0|6549.22869084] "L" Vector__XXX
+ SG_ FUEL_RAIL_P m8305 : 31|16@0+ (0.4998701,0) [0|32758.9870035] "kPa" Vector__XXX
+ SG_ EOT m8341 : 31|8@0+ (1.35,-54) [-54|290.25] "degF" Vector__XXX
+
+BO_ 2025 UDS_ECU_7E9: 15 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ R21 m97M : 15|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TQ_CONV_SLIP m48 : 31|8@0+ (1,0) [0|255] "rpm" Vector__XXX
+ SG_ CURRENT_GEAR m48 : 103|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ATF_T_VAR_1 m48 : 111|8@0+ (1.8,-58) [-58|401] "degF" Vector__XXX
+ SG_ ATF_T_VAR_3 m52 : 95|16@0- (0.1,0) [-3276.8|3276.7] "degC" Vector__XXX
+ SG_ ATF_T_VAR_2 m560 : 119|8@0+ (1.8,-58) [-58|401] "degF" Vector__XXX
+ SG_ ATF_T_VAR_4 m564 : 55|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+
+BO_ 2026 UDS_ECU_7EA: 23 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TIRE_FL_VSS m8193 : 31|16@0+ (0.01,0) [0|655.33] "km/h" Vector__XXX
+ SG_ TIRE_FR_VSS m8193 : 47|16@0+ (0.01,0) [0|655.33] "km/h" Vector__XXX
+ SG_ TIRE_RL_VSS m8193 : 63|16@0+ (0.01,0) [0|655.33] "km/h" Vector__XXX
+ SG_ TIRE_RR_VSS m8193 : 79|16@0+ (0.01,0) [0|655.33] "km/h" Vector__XXX
+ SG_ LON_ACC m8194 : 39|16@0- (5e-05,0) [-1.6384|1.63835] "g" Vector__XXX
+ SG_ LAT_ACC m8194 : 55|16@0- (0.015625,0) [-512|511.984375] "g" Vector__XXX
+ SG_ YAW_RATE m8194 : 79|16@0- (6.1037018952e-05,0) [-2.000061037|2] "rad" Vector__XXX
+ SG_ STEER_ANGLE m8194 : 103|16@0- (0.1,0) [-3276.8|3276.7] "deg" Vector__XXX
+ SG_ MCYL_BRAKE_P m8194 : 127|16@0- (0.0153001495415,0) [-501.355300175|501.340000025] "bar" Vector__XXX
+ SG_ BRAKE_VACUUM_P m8194 : 175|16@0+ (0.001,0) [0|65.535] "bar" Vector__XXX
+
+BO_ 2029 UDS_ECU_7ED: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ AUX_V m8197 : 31|8@0+ (0.101568627451,0) [0|25.9] "V" Vector__XXX
+ SG_ KLEMME_87_FEEDBACK m8198 : 31|16@0+ (0.019531,0) [0|1279.964085] "V" Vector__XXX
+ SG_ KLEMME_15_STAT m12296 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ KLEMME_50_STAT m13573 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CLT_PMP_V_M13_5 m21764 : 31|8@0+ (0.125,0) [0|31.875] "V" Vector__XXX
+ SG_ CLT_PMP_V_M43_1 m21766 : 31|8@0+ (0.125,0) [0|31.875] "V" Vector__XXX
+ SG_ RADIATOR_GRILL_M2_39_POS m21775 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ RADIATOR_GRILL_M2_39 m21776 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ S_48V_V m24693 : 31|16@0+ (0.025,0) [0|1638.375] "V" Vector__XXX
+ SG_ KLEMME_87_STAT m53287 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ FAN_MOTOR_DUTY_M4_7 m54538 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+
+
+CM_ "UDS DBC for Mercedes-Benz S Class. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Mercedes-Benz-S-Class (CC BY-SA 4.0).";
+CM_ BO_ 1153 "UDS responses from ECU (request ID 60A). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1153 ODO_IC "Odometer. Request 60A 22 0001, unverified in source.";
+CM_ BO_ 2024 "UDS responses from ECU (request ID 7E0). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2024 BOOST_AIR_T "Boost air temperature. Request 7E0 22 0163, unverified in source.";
+CM_ SG_ 2024 BOOST_P "Boost pressure. Request 7E0 22 0163, unverified in source.";
+CM_ SG_ 2024 ODO "Odometer. Request 7E0 22 016B, unverified in source.";
+CM_ SG_ 2024 FUEL_T "Fuel temperature. Request 7E0 22 016F, unverified in source.";
+CM_ SG_ 2024 RADIATOR_T "Radiator temperature. Request 7E0 22 2017, unverified in source.";
+CM_ SG_ 2024 FUEL_TANK_LEVEL "Fuel tank level. Request 7E0 22 2030, unverified in source.";
+CM_ SG_ 2024 FUEL_RAIL_P "Fuel rail pressure. Request 7E0 22 2071, unverified in source.";
+CM_ SG_ 2024 EOT "Engine oil temperature. Request 7E0 22 2095, unverified in source.";
+CM_ BO_ 2025 "UDS responses from ECU (request ID 7E1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2025 TQ_CONV_SLIP "Torque converter slip. Request 7E1 21 30, unverified in source.";
+CM_ SG_ 2025 CURRENT_GEAR "Current gear. Request 7E1 21 30, unverified in source.";
+CM_ SG_ 2025 ATF_T_VAR_1 "Transmission fluid temperature, variant 1. Request 7E1 21 30, unverified in source.";
+CM_ SG_ 2025 ATF_T_VAR_3 "Transmission fluid temperature, variant 3. Request 7E1 21 34, unverified in source.";
+CM_ SG_ 2025 ATF_T_VAR_2 "Transmission fluid temperature, variant 2. Request 7E1 22 0230, unverified in source.";
+CM_ SG_ 2025 ATF_T_VAR_4 "Transmission fluid temperature, variant 4. Request 7E1 22 0234, unverified in source.";
+CM_ BO_ 2026 "UDS responses from ECU (request ID 7E2). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2026 TIRE_FL_VSS "Front left wheel speed. Request 7E2 22 2001.";
+CM_ SG_ 2026 TIRE_FR_VSS "Front right wheel speed. Request 7E2 22 2001.";
+CM_ SG_ 2026 TIRE_RL_VSS "Rear left wheel speed. Request 7E2 22 2001.";
+CM_ SG_ 2026 TIRE_RR_VSS "Rear right wheel speed. Request 7E2 22 2001.";
+CM_ SG_ 2026 LON_ACC "Longitudinal acceleration. Request 7E2 22 2002.";
+CM_ SG_ 2026 LAT_ACC "Lateral acceleration. Request 7E2 22 2002.";
+CM_ SG_ 2026 YAW_RATE "Yaw rate. The angular velocity of the car around its vertical axis. Indicates how quickly the car is rotating to its left or right. Request 7E2 22 2002.";
+CM_ SG_ 2026 STEER_ANGLE "Steering wheel angle. Positive is rotated to the right, negative is rotated to the left. Request 7E2 22 2002.";
+CM_ SG_ 2026 MCYL_BRAKE_P "Master brake cylinder pressure. Request 7E2 22 2002.";
+CM_ SG_ 2026 BRAKE_VACUUM_P "Brake booster vacuum pressure. Request 7E2 22 2002.";
+CM_ BO_ 2029 "UDS responses from ECU (request ID 7E5). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2029 AUX_V "12 V battery voltage. Request 7E5 22 2005.";
+CM_ SG_ 2029 KLEMME_87_FEEDBACK "Terminal 87 feedback. Request 7E5 22 2006, unverified in source.";
+CM_ SG_ 2029 KLEMME_15_STAT "Terminal 15 status. Request 7E5 22 3008, unverified in source.";
+CM_ SG_ 2029 KLEMME_50_STAT "Terminal 50 status. Request 7E5 22 3505, unverified in source.";
+CM_ SG_ 2029 CLT_PMP_V_M13_5 "Coolant pump voltage, M13/5. Request 7E5 22 5504, unverified in source.";
+CM_ SG_ 2029 CLT_PMP_V_M43_1 "Coolant pump voltage, M43/1. Request 7E5 22 5506, unverified in source.";
+CM_ SG_ 2029 RADIATOR_GRILL_M2_39_POS "Radiator grill, M2/39 position. Request 7E5 22 550F, unverified in source.";
+CM_ SG_ 2029 RADIATOR_GRILL_M2_39 "Radiator grill, M2/39 status, closing. Request 7E5 22 5510, unverified in source.";
+CM_ SG_ 2029 S_48V_V "48V system voltage. Request 7E5 22 6075.";
+CM_ SG_ 2029 KLEMME_87_STAT "Terminal 87 status. Request 7E5 22 D027, unverified in source.";
+CM_ SG_ 2029 FAN_MOTOR_DUTY_M4_7 "Fan motor duty, M4/7. Request 7E5 22 D50A, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Mercedes-Benz-S-Class";
+BA_ "SignalIgnore" SG_ 1153 R 1;
+BA_ "SignalIgnore" SG_ 1153 S 1;
+BA_ "VFrameFormat" BO_ 1153 0;
+BA_ "TransportProtocolType" BO_ 1153 "ISOTP";
+BA_ "SignalIgnore" SG_ 2024 R 1;
+BA_ "SignalIgnore" SG_ 2024 S 1;
+BA_ "VFrameFormat" BO_ 2024 0;
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+BA_ "SignalIgnore" SG_ 2025 R 1;
+BA_ "SignalIgnore" SG_ 2025 R21 1;
+BA_ "SignalIgnore" SG_ 2025 S 1;
+BA_ "VFrameFormat" BO_ 2025 0;
+BA_ "TransportProtocolType" BO_ 2025 "ISOTP";
+BA_ "SignalIgnore" SG_ 2026 R 1;
+BA_ "SignalIgnore" SG_ 2026 S 1;
+BA_ "VFrameFormat" BO_ 2026 0;
+BA_ "TransportProtocolType" BO_ 2026 "ISOTP";
+BA_ "SignalIgnore" SG_ 2029 R 1;
+BA_ "SignalIgnore" SG_ 2029 S 1;
+BA_ "VFrameFormat" BO_ 2029 0;
+BA_ "TransportProtocolType" BO_ 2029 "ISOTP";
+VAL_ 2029 KLEMME_15_STAT 0 "Off" 1 "On" ;
+VAL_ 2029 KLEMME_50_STAT 0 "Off" 1 "On" ;
+VAL_ 2029 KLEMME_87_STAT 0 "Off" 1 "On" ;
+SG_MUL_VAL_ 1153 R S 98-98;
+SG_MUL_VAL_ 1153 ODO_IC R 1-1;
+SG_MUL_VAL_ 2024 R S 98-98;
+SG_MUL_VAL_ 2024 BOOST_AIR_T R 355-355;
+SG_MUL_VAL_ 2024 BOOST_P R 355-355;
+SG_MUL_VAL_ 2024 ODO R 363-363;
+SG_MUL_VAL_ 2024 FUEL_T R 367-367;
+SG_MUL_VAL_ 2024 RADIATOR_T R 8215-8215;
+SG_MUL_VAL_ 2024 FUEL_TANK_LEVEL R 8240-8240;
+SG_MUL_VAL_ 2024 FUEL_RAIL_P R 8305-8305;
+SG_MUL_VAL_ 2024 EOT R 8341-8341;
+SG_MUL_VAL_ 2025 R S 98-98;
+SG_MUL_VAL_ 2025 R21 S 97-97;
+SG_MUL_VAL_ 2025 TQ_CONV_SLIP R21 48-48;
+SG_MUL_VAL_ 2025 CURRENT_GEAR R21 48-48;
+SG_MUL_VAL_ 2025 ATF_T_VAR_1 R21 48-48;
+SG_MUL_VAL_ 2025 ATF_T_VAR_3 R21 52-52;
+SG_MUL_VAL_ 2025 ATF_T_VAR_2 R 560-560;
+SG_MUL_VAL_ 2025 ATF_T_VAR_4 R 564-564;
+SG_MUL_VAL_ 2026 R S 98-98;
+SG_MUL_VAL_ 2026 TIRE_FL_VSS R 8193-8193;
+SG_MUL_VAL_ 2026 TIRE_FR_VSS R 8193-8193;
+SG_MUL_VAL_ 2026 TIRE_RL_VSS R 8193-8193;
+SG_MUL_VAL_ 2026 TIRE_RR_VSS R 8193-8193;
+SG_MUL_VAL_ 2026 LON_ACC R 8194-8194;
+SG_MUL_VAL_ 2026 LAT_ACC R 8194-8194;
+SG_MUL_VAL_ 2026 YAW_RATE R 8194-8194;
+SG_MUL_VAL_ 2026 STEER_ANGLE R 8194-8194;
+SG_MUL_VAL_ 2026 MCYL_BRAKE_P R 8194-8194;
+SG_MUL_VAL_ 2026 BRAKE_VACUUM_P R 8194-8194;
+SG_MUL_VAL_ 2029 R S 98-98;
+SG_MUL_VAL_ 2029 AUX_V R 8197-8197;
+SG_MUL_VAL_ 2029 KLEMME_87_FEEDBACK R 8198-8198;
+SG_MUL_VAL_ 2029 KLEMME_15_STAT R 12296-12296;
+SG_MUL_VAL_ 2029 KLEMME_50_STAT R 13573-13573;
+SG_MUL_VAL_ 2029 CLT_PMP_V_M13_5 R 21764-21764;
+SG_MUL_VAL_ 2029 CLT_PMP_V_M43_1 R 21766-21766;
+SG_MUL_VAL_ 2029 RADIATOR_GRILL_M2_39_POS R 21775-21775;
+SG_MUL_VAL_ 2029 RADIATOR_GRILL_M2_39 R 21776-21776;
+SG_MUL_VAL_ 2029 S_48V_V R 24693-24693;
+SG_MUL_VAL_ 2029 KLEMME_87_STAT R 53287-53287;
+SG_MUL_VAL_ 2029 FAN_MOTOR_DUTY_M4_7 R 54538-54538;

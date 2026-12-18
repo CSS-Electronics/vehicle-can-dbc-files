@@ -1,0 +1,11 @@
+{
+"key":"nissan-leaf",
+"make":"Nissan",
+"model":"Leaf",
+"years":[2012,2013,2014,2015,2017,2018,2019,2020,2021,2022,2023,2024],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/nissan-leaf/nissan-leaf-uds-up-to-2017.dbc","years":"<=2017","addressing":"normal"},{"file":"cc-by-sa-4.0/uds/nissan-leaf/nissan-leaf-uds-2018-on.dbc","years":"2018+","addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/nissan-leaf/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":10,"requests":129,"signals":309,"signals_obd2":0,"signals_verified":57,"sources":["obdb"],"validation":"PASS"},
+"can":[{"source":"opendbc","name":"nissan_leaf_2018_generated","bus":"pt","platforms":["NISSAN_LEAF"],"years":[2018,2019,2020,2021,2022,2023],"variants":[],"note":"openpilot harness bus (camera/ADAS). Often not visible on the OBD2 connector behind the gateway; a contactless CAN reader on the vehicle bus may be needed.","file":"mit/opendbc/nissan_leaf_2018_generated.dbc","excluded":false,"modified":true,"fixes":["Sections put in the order of the DBC format (messages, comments, attributes, value tables)","Missing header lines added (VERSION, NS_, BS_, BU_)","3 signal name(s) > 32 chars shortened; full name in SystemSignalLongSymbol"],"messages":20,"signals":134}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Nissan-Leaf","commit":"70925dad557ba91f2411326e16b28de82630f82e","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

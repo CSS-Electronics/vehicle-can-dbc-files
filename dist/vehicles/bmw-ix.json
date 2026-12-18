@@ -1,0 +1,11 @@
+{
+"key":"bmw-ix",
+"make":"BMW",
+"model":"iX",
+"years":[2022,2023,2024,2026],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/bmw-ix/bmw-ix-uds-extaddr.dbc","years":null,"addressing":"extended"}],"requests_file":"cc-by-sa-4.0/uds/bmw-ix/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":12,"requests":71,"signals":228,"signals_obd2":0,"signals_verified":54,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/BMW-iX","commit":"b0e4b1f80b58c21d24be070ba058ebc42c89ff62","license":"CC-BY-SA-4.0"}]
+}

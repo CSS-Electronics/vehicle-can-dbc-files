@@ -1,0 +1,315 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 1838 ECU_72E: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TP_FL m10259 : 31|16@0+ (0.05,0) [0|3276.75] "psi" Vector__XXX
+ SG_ TP_FR m10260 : 31|16@0+ (0.05,0) [0|3276.75] "psi" Vector__XXX
+ SG_ TP_RRO m10261 : 31|16@0+ (0.05,0) [0|3276.75] "psi" Vector__XXX
+ SG_ TP_RLO m10262 : 31|16@0+ (0.05,0) [0|3276.75] "psi" Vector__XXX
+ SG_ S_12V_AGE m16423 : 31|16@0+ (24,0) [0|1572840] "h" Vector__XXX
+ SG_ S_12V_SOC m16424 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ S_12V_T m16425 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ S_12V_V m16426 : 31|8@0+ (0.05,6) [6|18.75] "V" Vector__XXX
+ SG_ EXTERIOR_LIGHT_STATE m16510 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ S_12V_V_LOW m16809 : 28|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ S_12V_SOC_LOW m16809 : 27|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ S_12V_REFRESH m16809 : 33|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HIGHBEAM_STATUS m29009 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TRUNK_OPEN m49488 : 36|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RRD_OPEN m49488 : 35|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RLD_OPEN m49488 : 34|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ DRIVER_DOOR_OPEN m49488 : 47|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ PASSENGER_DOOR_OPEN m49488 : 46|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ HOOD_OPEN m49492 : 31|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CENTRAL_LOCK_STATUS m49753 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ ODO m56577 : 31|24@0+ (1,0) [0|16777215] "km" Vector__XXX
+ SG_ CAR_T m56580 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+
+BO_ 1896 ECU_768: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BRK_HYD_KPA m8244 : 31|16@0+ (33.3,0) [0|2182315.5] "kPa" Vector__XXX
+ SG_ BRK_PDL_PCT m10275 : 31|16@0- (0.01,0) [-327.68|327.67] "%" Vector__XXX
+ SG_ PARKING_BRAKE m11008 : 31|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ FR_VSS m11014 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ FL_VSS m11015 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ RR_VSS m11016 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ RL_VSS m11017 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ LAT_G m11025 : 31|16@0- (0.02,0) [-655.36|655.34] "" Vector__XXX
+ SG_ S22F4PID0D_VehicleSpeed m62477 : 31|8@0+ (1,0) [0|255] "km/h" Vector__XXX
+
+BO_ 2010 ECU_7DA: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CPLR_TEMP_A m18568 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+
+BO_ 2024 UDS_ECU_7E8: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ APP1_V m2324 : 31|16@0+ (0.0009765625,0) [0|63.999023438] "V" Vector__XXX
+ SG_ GEAR_POS m7715 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ PTC_HTR_DUTY m39001 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ EXT_TEMP m56581 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+
+BO_ 2026 UDS_ECU_7EA: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ CHG_OUT_V m18506 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ CHG_SPEED_REAL m18510 : 31|16@0+ (0.005,0) [0|327.675] "kW" Vector__XXX
+ SG_ CHG_OUT_A m18512 : 31|16@0+ (0.01,0) [0|655.35] "A" Vector__XXX
+ SG_ EVSE_TYPE m18513 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ AC_LINE_V m18526 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ AC_LINE_A m18527 : 31|8@0+ (1,0) [0|255] "A" Vector__XXX
+ SG_ PILOT_DUTY m18529 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+
+BO_ 2028 UDS_ECU_7EC: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ HVBAT_T m18432 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_SOC m18433 : 31|16@0+ (0.002,0) [0|131.07] "%" Vector__XXX
+ SG_ CONTACTOR_V_TOT m18439 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ HVBAT_T_MAX m18440 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_T_MIN m18440 : 39|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_T_AVG m18440 : 55|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ HVBAT_A m18443 : 31|16@0- (0.02,0) [-655.36|655.34] "A" Vector__XXX
+ SG_ HVBAT_V m18445 : 31|16@0+ (0.01,0) [0|655.35] "V" Vector__XXX
+ SG_ HV_ISOLATION_KOHM m18451 : 31|16@0+ (25,0) [0|1638375] "" Vector__XXX
+ SG_ HVBAT_VAR_MOD_V m18495 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ HVBAT_MIN_MOD_V m18496 : 31|16@0+ (0.001,0) [0|65.535] "V" Vector__XXX
+ SG_ BAT_CHA_DISPL m18501 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ BAT_COOL_IN_T m18502 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ BAT_TO_EMPTY_KWH m18504 : 31|16@0+ (0.002,0) [0|131.07] "kWh" Vector__XXX
+ SG_ LPACK_COOL_IN_T m18505 : 31|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ LPACK_COOL_OUT_T m18505 : 39|8@0+ (1,-50) [-50|205] "degC" Vector__XXX
+ SG_ CHRG_STATE m18509 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+
+
+CM_ "UDS DBC for Ford Focus Electric. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Ford-Focus-Electric (CC BY-SA 4.0).";
+CM_ BO_ 1838 "UDS responses from ECU (request ID 726). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1838 TP_FL "Front left tire pressure. Request 726 22 2813.";
+CM_ SG_ 1838 TP_FR "Front right tire pressure. Request 726 22 2814.";
+CM_ SG_ 1838 TP_RRO "Rear right outer tire pressure. Request 726 22 2815.";
+CM_ SG_ 1838 TP_RLO "Rear left outer tire pressure. Request 726 22 2816.";
+CM_ SG_ 1838 S_12V_AGE "12V battery age. Request 726 22 4027.";
+CM_ SG_ 1838 S_12V_SOC "12V battery state of charge. Request 726 22 4028.";
+CM_ SG_ 1838 S_12V_T "12V battery temperature. Request 726 22 4029.";
+CM_ SG_ 1838 S_12V_V "12V battery voltage. Request 726 22 402A.";
+CM_ SG_ 1838 EXTERIOR_LIGHT_STATE "Exterior lighting state. Request 726 22 407E.";
+CM_ SG_ 1838 S_12V_V_LOW "12V battery voltage too low. Request 726 22 41A9.";
+CM_ SG_ 1838 S_12V_SOC_LOW "12V battery SOC too low. Request 726 22 41A9.";
+CM_ SG_ 1838 S_12V_REFRESH "12V refresh cycle in progress. Request 726 22 41A9.";
+CM_ SG_ 1838 HIGHBEAM_STATUS "Highbeam Status. Request 726 22 7151.";
+CM_ SG_ 1838 TRUNK_OPEN "Trunk Ajar?. Request 726 22 C150.";
+CM_ SG_ 1838 RRD_OPEN "Rear Right Door Ajar?. Request 726 22 C150.";
+CM_ SG_ 1838 RLD_OPEN "Rear Left Door Ajar?. Request 726 22 C150.";
+CM_ SG_ 1838 DRIVER_DOOR_OPEN "Driver Door Ajar. Request 726 22 C150.";
+CM_ SG_ 1838 PASSENGER_DOOR_OPEN "Passenger Door Ajar?. Request 726 22 C150.";
+CM_ SG_ 1838 HOOD_OPEN "Hood Ajar?. Request 726 22 C154.";
+CM_ SG_ 1838 CENTRAL_LOCK_STATUS "Lock Status. Request 726 22 C259.";
+CM_ SG_ 1838 ODO "Odometer (Instrument panel). Request 726 22 DD01.";
+CM_ SG_ 1838 CAR_T "In car temperature. Request 726 22 DD04.";
+CM_ BO_ 1896 "UDS responses from ECU (request ID 760). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 1896 BRK_HYD_KPA "Brake fluid line hydraulic pressure. Request 760 22 2034.";
+CM_ SG_ 1896 BRK_PDL_PCT "Brake pedal position. Request 760 22 2823.";
+CM_ SG_ 1896 PARKING_BRAKE "Focus Parking Brake State. Request 760 22 2B00.";
+CM_ SG_ 1896 FR_VSS "Front right wheel speed. Request 760 22 2B06.";
+CM_ SG_ 1896 FL_VSS "Front left wheel speed. Request 760 22 2B07.";
+CM_ SG_ 1896 RR_VSS "Rear right wheel speed. Request 760 22 2B08.";
+CM_ SG_ 1896 RL_VSS "Rear left wheel speed. Request 760 22 2B09.";
+CM_ SG_ 1896 LAT_G "Lateral acceleration. Request 760 22 2B11.";
+CM_ SG_ 1896 S22F4PID0D_VehicleSpeed "Vehicle speed. Standard OBD2 PID 0D over UDS, source name VSS. Request 760 22 F40D.";
+CM_ BO_ 2010 "UDS responses from ECU (request ID 7D2). ISO-TP payload: byte 0 = service, then DID, then data.";
+CM_ SG_ 2010 CPLR_TEMP_A "Charge port coupler temp A. Request 7D2 22 4888.";
+CM_ BO_ 2024 "UDS responses from ECU (request ID 7E0). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2024 APP1_V "Accelerator pedal position sensor 1 voltage. Request 7E0 22 0914.";
+CM_ SG_ 2024 GEAR_POS "Gear position. Request 7E0 22 1E23.";
+CM_ SG_ 2024 PTC_HTR_DUTY "Cabin PTC heater output control. Request 7E0 22 9859.";
+CM_ SG_ 2024 EXT_TEMP "Exterior ambient temperature. Request 7E0 22 DD05.";
+CM_ BO_ 2026 "UDS responses from ECU (request ID 7E2). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2026 CHG_OUT_V "Charger DC output voltage. Request 7E2 22 484A.";
+CM_ SG_ 2026 CHG_SPEED_REAL "Available charger input power. Request 7E2 22 484E.";
+CM_ SG_ 2026 CHG_OUT_A "Charger DC output current. Request 7E2 22 4850.";
+CM_ SG_ 2026 EVSE_TYPE "Charger type. Request 7E2 22 4851.";
+CM_ SG_ 2026 AC_LINE_V "Charger AC input voltage. Request 7E2 22 485E.";
+CM_ SG_ 2026 AC_LINE_A "Charger AC input current. Request 7E2 22 485F.";
+CM_ SG_ 2026 PILOT_DUTY "Control pilot duty cycle. Request 7E2 22 4861.";
+CM_ BO_ 2028 "UDS responses from ECU (request ID 7E4). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2028 HVBAT_T "HV battery temperature. Request 7E4 22 4800.";
+CM_ SG_ 2028 HVBAT_SOC "HV battery charge. Request 7E4 22 4801.";
+CM_ SG_ 2028 CONTACTOR_V_TOT "Contactor voltage total. Request 7E4 22 4807.";
+CM_ SG_ 2028 HVBAT_T_MAX "HV battery temperature, maximum. Request 7E4 22 4808.";
+CM_ SG_ 2028 HVBAT_T_MIN "HV battery temperature, minimum. Request 7E4 22 4808.";
+CM_ SG_ 2028 HVBAT_T_AVG "HV battery temperature, average. Request 7E4 22 4808.";
+CM_ SG_ 2028 HVBAT_A "HV battery current. Request 7E4 22 480B.";
+CM_ SG_ 2028 HVBAT_V "HV battery voltage. Request 7E4 22 480D.";
+CM_ SG_ 2028 HV_ISOLATION_KOHM "HV isolation resistance. Request 7E4 22 4813.";
+CM_ SG_ 2028 HVBAT_VAR_MOD_V "HV battery module voltage variation. Request 7E4 22 483F.";
+CM_ SG_ 2028 HVBAT_MIN_MOD_V "HV battery minimum module voltage. Request 7E4 22 4840.";
+CM_ SG_ 2028 BAT_CHA_DISPL "HV battery charge, displayed. Request 7E4 22 4845.";
+CM_ SG_ 2028 BAT_COOL_IN_T "HV battery coolant inlet temp. Request 7E4 22 4846.";
+CM_ SG_ 2028 BAT_TO_EMPTY_KWH "HV battery energy remaining. Request 7E4 22 4848.";
+CM_ SG_ 2028 LPACK_COOL_IN_T "Lower pack coolant inlet temp. Request 7E4 22 4849.";
+CM_ SG_ 2028 LPACK_COOL_OUT_T "Lower pack coolant outlet temp. Request 7E4 22 4849.";
+CM_ SG_ 2028 CHRG_STATE "Charging state. Request 7E4 22 484D.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Ford-Focus-Electric";
+BA_ "SignalIgnore" SG_ 1838 R 1;
+BA_ "SignalIgnore" SG_ 1838 S 1;
+BA_ "VFrameFormat" BO_ 1838 0;
+BA_ "TransportProtocolType" BO_ 1838 "ISOTP";
+BA_ "SignalIgnore" SG_ 1896 R 1;
+BA_ "SignalIgnore" SG_ 1896 S 1;
+BA_ "VFrameFormat" BO_ 1896 0;
+BA_ "TransportProtocolType" BO_ 1896 "ISOTP";
+BA_ "SignalIgnore" SG_ 2010 R 1;
+BA_ "SignalIgnore" SG_ 2010 S 1;
+BA_ "VFrameFormat" BO_ 2010 0;
+BA_ "TransportProtocolType" BO_ 2010 "ISOTP";
+BA_ "SignalIgnore" SG_ 2024 R 1;
+BA_ "SignalIgnore" SG_ 2024 S 1;
+BA_ "VFrameFormat" BO_ 2024 0;
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+BA_ "SignalIgnore" SG_ 2026 R 1;
+BA_ "SignalIgnore" SG_ 2026 S 1;
+BA_ "VFrameFormat" BO_ 2026 0;
+BA_ "TransportProtocolType" BO_ 2026 "ISOTP";
+BA_ "SignalIgnore" SG_ 2028 R 1;
+BA_ "SignalIgnore" SG_ 2028 S 1;
+BA_ "VFrameFormat" BO_ 2028 0;
+BA_ "TransportProtocolType" BO_ 2028 "ISOTP";
+VAL_ 1838 EXTERIOR_LIGHT_STATE 0 "OFF" 216 "ON" ;
+VAL_ 1838 S_12V_V_LOW 0 "Off" 1 "On" ;
+VAL_ 1838 S_12V_SOC_LOW 0 "Off" 1 "On" ;
+VAL_ 1838 S_12V_REFRESH 0 "Off" 1 "On" ;
+VAL_ 1838 TRUNK_OPEN 0 "No" 1 "Yes" ;
+VAL_ 1838 RRD_OPEN 0 "No" 1 "Yes" ;
+VAL_ 1838 RLD_OPEN 0 "No" 1 "Yes" ;
+VAL_ 1838 DRIVER_DOOR_OPEN 0 "No" 1 "Yes" ;
+VAL_ 1838 PASSENGER_DOOR_OPEN 0 "No" 1 "Yes" ;
+VAL_ 1838 HOOD_OPEN 0 "No" 1 "Yes" ;
+VAL_ 1838 CENTRAL_LOCK_STATUS 0 "UNLOCKED" 2 "LOCKED" ;
+VAL_ 1896 PARKING_BRAKE 0 "Off" 1 "On" ;
+VAL_ 2024 GEAR_POS 20 "LOW" 21 "LOW 21" 22 "LOW 22" 23 "LOW 23" 40 "DRIVE" 41 "DRIVE 41" 42 "DRIVE 42" 43 "DRIVE 43" 44 "DRIVE 44" 45 "DRIVE 45" 46 "DRIVE 46" 50 "NEUTRAL" 60 "REVERSE" 70 "PARK" ;
+VAL_ 2026 EVSE_TYPE 0 "UNPLUGGED" 1 "PLUGGED_L1" 2 "PLUGGED_L2" 3 "PLUGGED_DC" 4 "PLUGGED_BASIC" 5 "PLUGGED_HILVL" 11 "FAULT" ;
+VAL_ 2028 CHRG_STATE 0 "NOT_CHARGING" 1 "WAIT" 2 "READY" 3 "CHARGING" 4 "DONE" 5 "FAULT" ;
+SG_MUL_VAL_ 1838 R S 98-98;
+SG_MUL_VAL_ 1838 TP_FL R 10259-10259;
+SG_MUL_VAL_ 1838 TP_FR R 10260-10260;
+SG_MUL_VAL_ 1838 TP_RRO R 10261-10261;
+SG_MUL_VAL_ 1838 TP_RLO R 10262-10262;
+SG_MUL_VAL_ 1838 S_12V_AGE R 16423-16423;
+SG_MUL_VAL_ 1838 S_12V_SOC R 16424-16424;
+SG_MUL_VAL_ 1838 S_12V_T R 16425-16425;
+SG_MUL_VAL_ 1838 S_12V_V R 16426-16426;
+SG_MUL_VAL_ 1838 EXTERIOR_LIGHT_STATE R 16510-16510;
+SG_MUL_VAL_ 1838 S_12V_V_LOW R 16809-16809;
+SG_MUL_VAL_ 1838 S_12V_SOC_LOW R 16809-16809;
+SG_MUL_VAL_ 1838 S_12V_REFRESH R 16809-16809;
+SG_MUL_VAL_ 1838 HIGHBEAM_STATUS R 29009-29009;
+SG_MUL_VAL_ 1838 TRUNK_OPEN R 49488-49488;
+SG_MUL_VAL_ 1838 RRD_OPEN R 49488-49488;
+SG_MUL_VAL_ 1838 RLD_OPEN R 49488-49488;
+SG_MUL_VAL_ 1838 DRIVER_DOOR_OPEN R 49488-49488;
+SG_MUL_VAL_ 1838 PASSENGER_DOOR_OPEN R 49488-49488;
+SG_MUL_VAL_ 1838 HOOD_OPEN R 49492-49492;
+SG_MUL_VAL_ 1838 CENTRAL_LOCK_STATUS R 49753-49753;
+SG_MUL_VAL_ 1838 ODO R 56577-56577;
+SG_MUL_VAL_ 1838 CAR_T R 56580-56580;
+SG_MUL_VAL_ 1896 R S 98-98;
+SG_MUL_VAL_ 1896 BRK_HYD_KPA R 8244-8244;
+SG_MUL_VAL_ 1896 BRK_PDL_PCT R 10275-10275;
+SG_MUL_VAL_ 1896 PARKING_BRAKE R 11008-11008;
+SG_MUL_VAL_ 1896 FR_VSS R 11014-11014;
+SG_MUL_VAL_ 1896 FL_VSS R 11015-11015;
+SG_MUL_VAL_ 1896 RR_VSS R 11016-11016;
+SG_MUL_VAL_ 1896 RL_VSS R 11017-11017;
+SG_MUL_VAL_ 1896 LAT_G R 11025-11025;
+SG_MUL_VAL_ 1896 S22F4PID0D_VehicleSpeed R 62477-62477;
+SG_MUL_VAL_ 2010 R S 98-98;
+SG_MUL_VAL_ 2010 CPLR_TEMP_A R 18568-18568;
+SG_MUL_VAL_ 2024 R S 98-98;
+SG_MUL_VAL_ 2024 APP1_V R 2324-2324;
+SG_MUL_VAL_ 2024 GEAR_POS R 7715-7715;
+SG_MUL_VAL_ 2024 PTC_HTR_DUTY R 39001-39001;
+SG_MUL_VAL_ 2024 EXT_TEMP R 56581-56581;
+SG_MUL_VAL_ 2026 R S 98-98;
+SG_MUL_VAL_ 2026 CHG_OUT_V R 18506-18506;
+SG_MUL_VAL_ 2026 CHG_SPEED_REAL R 18510-18510;
+SG_MUL_VAL_ 2026 CHG_OUT_A R 18512-18512;
+SG_MUL_VAL_ 2026 EVSE_TYPE R 18513-18513;
+SG_MUL_VAL_ 2026 AC_LINE_V R 18526-18526;
+SG_MUL_VAL_ 2026 AC_LINE_A R 18527-18527;
+SG_MUL_VAL_ 2026 PILOT_DUTY R 18529-18529;
+SG_MUL_VAL_ 2028 R S 98-98;
+SG_MUL_VAL_ 2028 HVBAT_T R 18432-18432;
+SG_MUL_VAL_ 2028 HVBAT_SOC R 18433-18433;
+SG_MUL_VAL_ 2028 CONTACTOR_V_TOT R 18439-18439;
+SG_MUL_VAL_ 2028 HVBAT_T_MAX R 18440-18440;
+SG_MUL_VAL_ 2028 HVBAT_T_MIN R 18440-18440;
+SG_MUL_VAL_ 2028 HVBAT_T_AVG R 18440-18440;
+SG_MUL_VAL_ 2028 HVBAT_A R 18443-18443;
+SG_MUL_VAL_ 2028 HVBAT_V R 18445-18445;
+SG_MUL_VAL_ 2028 HV_ISOLATION_KOHM R 18451-18451;
+SG_MUL_VAL_ 2028 HVBAT_VAR_MOD_V R 18495-18495;
+SG_MUL_VAL_ 2028 HVBAT_MIN_MOD_V R 18496-18496;
+SG_MUL_VAL_ 2028 BAT_CHA_DISPL R 18501-18501;
+SG_MUL_VAL_ 2028 BAT_COOL_IN_T R 18502-18502;
+SG_MUL_VAL_ 2028 BAT_TO_EMPTY_KWH R 18504-18504;
+SG_MUL_VAL_ 2028 LPACK_COOL_IN_T R 18505-18505;
+SG_MUL_VAL_ 2028 LPACK_COOL_OUT_T R 18505-18505;
+SG_MUL_VAL_ 2028 CHRG_STATE R 18509-18509;

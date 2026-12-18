@@ -1,0 +1,11 @@
+{
+"key":"lincoln-mkc",
+"make":"Lincoln",
+"model":"MKC",
+"years":[2019],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2019":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","0123","012E","012F","0130","0131","0133","013C","0141","0142","0143","0144","0145","0146"]},"request_ids_by_year":{"2019":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/lincoln-mkc/lincoln-mkc-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/lincoln-mkc/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":2,"requests":104,"signals":88,"signals_obd2":16,"signals_verified":36,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Lincoln-MKC","commit":"505e6ab82edb2d0d977985fc0b165a53c7e34df3","license":"CC-BY-SA-4.0"}]
+}

@@ -1,0 +1,11 @@
+{
+"key":"dodge-hornet",
+"make":"Dodge",
+"model":"Hornet",
+"years":[2023,2024],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2023":["0101","0103","0104","0105","0106","0107","010A","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","012C","012D","012E","012F","0130","0131","0132","0133","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","014F","0151","015E"],"2024":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","014F","0151","0156","015B","015E","0162","0163","019A"]},"request_ids_by_year":{"2023":["18DB33F1"],"2024":["18DB33F1"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/dodge-hornet/dodge-hornet-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/dodge-hornet/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":3,"requests":46,"signals":47,"signals_obd2":0,"signals_verified":20,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Dodge-Hornet","commit":"6447d9c9abdd0e24cd6e72c2e1aef4df57ab0c4d","license":"CC-BY-SA-4.0"}]
+}

@@ -1,0 +1,11 @@
+{
+"key":"renault-laguna",
+"make":"Renault",
+"model":"Laguna",
+"years":[2012,2013],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2012":["0101","0104","0105","010B","010C","010D","010F","0110","0111","011C","0121","0123","0130","0131"],"2013":["0101","0104","0105","010B","010C","010D","010F","0110","0111","0113","011C","0121","0123","0124","0130","0131","0141"]},"request_ids_by_year":{"2012":["7DF"],"2013":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/renault-laguna/renault-laguna-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/renault-laguna/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":2,"requests":108,"signals":126,"signals_obd2":1,"signals_verified":0,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Renault-Laguna","commit":"a957026fc7d536b06085e67a32ed65e8df2cd12f","license":"CC-BY-SA-4.0"}]
+}

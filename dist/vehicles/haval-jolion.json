@@ -1,0 +1,11 @@
+{
+"key":"haval-jolion",
+"make":"Haval",
+"model":"Jolion",
+"years":[2024],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2024":["0101","0102","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","012C","012D","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146","0149","014A","016B","019A"]},"request_ids_by_year":{"2024":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/haval-jolion/haval-jolion-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/haval-jolion/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":6,"requests":89,"signals":96,"signals_obd2":0,"signals_verified":28,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Haval-Jolion","commit":"522e9d9ef33c5fcd6d8086436afb82bf2cc1de33","license":"CC-BY-SA-4.0"}]
+}

@@ -1,0 +1,134 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 2029 UDS_ECU_7ED: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ KLEMME_87_FEEDBACK m8198 : 31|16@0+ (0.019531,0) [0|1279.964085] "V" Vector__XXX
+ SG_ POWER_ELEC_UNIT_T_5 m9509 : 31|16@0- (0.125,0) [-4096|4095.875] "degC" Vector__XXX
+ SG_ HV_COOLANT_T m9510 : 31|16@0- (0.125,0) [-4096|4095.875] "degC" Vector__XXX
+ SG_ KLEMME_15_STAT m12296 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ KLEMME_50_STAT m13573 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ CLT_PMP_V_M13_5 m21764 : 31|8@0+ (0.125,0) [0|31.875] "V" Vector__XXX
+ SG_ CLT_PMP_V_M43_1 m21766 : 31|8@0+ (0.125,0) [0|31.875] "V" Vector__XXX
+ SG_ HIGH_V_PTC_HEATER_V_5 m21770 : 31|16@0+ (0.025,0) [0|1638.375] "V" Vector__XXX
+ SG_ HIGH_V_PTC_HEATER_ST_5 m21772 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ RADIATOR_GRILL_M2_39_POS m21775 : 31|8@0+ (1,0) [0|255] "%" Vector__XXX
+ SG_ RADIATOR_GRILL_M2_39 m21776 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ HV_SOC m24656 : 31|16@0+ (0.01,0) [0|655.35] "%" Vector__XXX
+ SG_ HV_A m24659 : 31|16@0- (0.1,0) [-3276.8|3276.7] "A" Vector__XXX
+ SG_ CNVRTR_REQ_V m24689 : 31|16@0+ (0.025,0) [0|1638.375] "V" Vector__XXX
+ SG_ DC_DC_MODULE_ST m24692 : 31|8@0+ (1,0) [0|255] "A" Vector__XXX
+ SG_ HV_V m24693 : 31|16@0+ (0.025,0) [0|1638.375] "V" Vector__XXX
+ SG_ REMAINING_OP_TIME m25859 : 31|16@0+ (1,-2048) [-2048|63487] "" Vector__XXX
+ SG_ SERVICE_DIST m25860 : 31|16@0+ (1,0) [0|65535] "km" Vector__XXX
+ SG_ KLEMME_87_STAT m53287 : 24|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ FAN_MOTOR_DUTY_M4_7 m54538 : 31|8@0+ (0.392156862745,0) [0|100] "%" Vector__XXX
+
+
+CM_ "UDS DBC for Mercedes-Benz EQV. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Mercedes-Benz-EQV (CC BY-SA 4.0).";
+CM_ BO_ 2029 "UDS responses from ECU (request ID 7E5). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2029 KLEMME_87_FEEDBACK "Terminal 87 feedback. Request 7E5 22 2006, unverified in source.";
+CM_ SG_ 2029 POWER_ELEC_UNIT_T_5 "Power electric unit temperature sensor, B11/5. Request 7E5 22 2525, unverified in source.";
+CM_ SG_ 2029 HV_COOLANT_T "HV battery coolant temperature. Request 7E5 22 2526.";
+CM_ SG_ 2029 KLEMME_15_STAT "Terminal 15 status. Request 7E5 22 3008, unverified in source.";
+CM_ SG_ 2029 KLEMME_50_STAT "Terminal 50 status. Request 7E5 22 3505, unverified in source.";
+CM_ SG_ 2029 CLT_PMP_V_M13_5 "Coolant pump voltage, M13/5. Request 7E5 22 5504, unverified in source.";
+CM_ SG_ 2029 CLT_PMP_V_M43_1 "Coolant pump voltage, M43/1. Request 7E5 22 5506, unverified in source.";
+CM_ SG_ 2029 HIGH_V_PTC_HEATER_V_5 "High voltage PTC heater voltage, N33/5. Request 7E5 22 550A, unverified in source.";
+CM_ SG_ 2029 HIGH_V_PTC_HEATER_ST_5 "High voltage PTC heater state, N33/5. Request 7E5 22 550C, unverified in source.";
+CM_ SG_ 2029 RADIATOR_GRILL_M2_39_POS "Radiator grill, M2/39 position. Request 7E5 22 550F, unverified in source.";
+CM_ SG_ 2029 RADIATOR_GRILL_M2_39 "Radiator grill, M2/39 status, closing. Request 7E5 22 5510, unverified in source.";
+CM_ SG_ 2029 HV_SOC "HV battery state of charge. Request 7E5 22 6050.";
+CM_ SG_ 2029 HV_A "HV battery amperage. Request 7E5 22 6053.";
+CM_ SG_ 2029 CNVRTR_REQ_V "DC converter requested voltage. Request 7E5 22 6071.";
+CM_ SG_ 2029 DC_DC_MODULE_ST "DC/DC module state, boost. Request 7E5 22 6074, unverified in source.";
+CM_ SG_ 2029 HV_V "HV battery voltage. Request 7E5 22 6075.";
+CM_ SG_ 2029 REMAINING_OP_TIME "Remaining operating time. Request 7E5 22 6503, unverified in source.";
+CM_ SG_ 2029 SERVICE_DIST "Distance to next service. Request 7E5 22 6504.";
+CM_ SG_ 2029 KLEMME_87_STAT "Terminal 87 status. Request 7E5 22 D027, unverified in source.";
+CM_ SG_ 2029 FAN_MOTOR_DUTY_M4_7 "Fan motor duty, M4/7. Request 7E5 22 D50A, unverified in source.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Mercedes-Benz-EQV";
+BA_ "SignalIgnore" SG_ 2029 R 1;
+BA_ "SignalIgnore" SG_ 2029 S 1;
+BA_ "VFrameFormat" BO_ 2029 0;
+BA_ "TransportProtocolType" BO_ 2029 "ISOTP";
+VAL_ 2029 KLEMME_15_STAT 0 "Off" 1 "On" ;
+VAL_ 2029 KLEMME_50_STAT 0 "Off" 1 "On" ;
+VAL_ 2029 HIGH_V_PTC_HEATER_ST_5 0 "Off" 1 "On" ;
+VAL_ 2029 KLEMME_87_STAT 0 "Off" 1 "On" ;
+SG_MUL_VAL_ 2029 R S 98-98;
+SG_MUL_VAL_ 2029 KLEMME_87_FEEDBACK R 8198-8198;
+SG_MUL_VAL_ 2029 POWER_ELEC_UNIT_T_5 R 9509-9509;
+SG_MUL_VAL_ 2029 HV_COOLANT_T R 9510-9510;
+SG_MUL_VAL_ 2029 KLEMME_15_STAT R 12296-12296;
+SG_MUL_VAL_ 2029 KLEMME_50_STAT R 13573-13573;
+SG_MUL_VAL_ 2029 CLT_PMP_V_M13_5 R 21764-21764;
+SG_MUL_VAL_ 2029 CLT_PMP_V_M43_1 R 21766-21766;
+SG_MUL_VAL_ 2029 HIGH_V_PTC_HEATER_V_5 R 21770-21770;
+SG_MUL_VAL_ 2029 HIGH_V_PTC_HEATER_ST_5 R 21772-21772;
+SG_MUL_VAL_ 2029 RADIATOR_GRILL_M2_39_POS R 21775-21775;
+SG_MUL_VAL_ 2029 RADIATOR_GRILL_M2_39 R 21776-21776;
+SG_MUL_VAL_ 2029 HV_SOC R 24656-24656;
+SG_MUL_VAL_ 2029 HV_A R 24659-24659;
+SG_MUL_VAL_ 2029 CNVRTR_REQ_V R 24689-24689;
+SG_MUL_VAL_ 2029 DC_DC_MODULE_ST R 24692-24692;
+SG_MUL_VAL_ 2029 HV_V R 24693-24693;
+SG_MUL_VAL_ 2029 REMAINING_OP_TIME R 25859-25859;
+SG_MUL_VAL_ 2029 SERVICE_DIST R 25860-25860;
+SG_MUL_VAL_ 2029 KLEMME_87_STAT R 53287-53287;
+SG_MUL_VAL_ 2029 FAN_MOTOR_DUTY_M4_7 R 54538-54538;

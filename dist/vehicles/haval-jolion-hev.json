@@ -1,0 +1,11 @@
+{
+"key":"haval-jolion-hev",
+"make":"Haval",
+"model":"Jolion HEV",
+"years":[2021,2024],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2021":["0101","0102","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","012C","012D","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","014D","014E","0156","016B","019A"],"2024":["0101","0102","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0111","0113","0115","011C","011F","0121","012C","012D","012E","012F","0130","0131","0133","0134","013C","0141","0142","0143","0144","0145","0146","0147","0149","014A","014C","014D","014E","0156","016B","019A"]},"request_ids_by_year":{"2021":["7DF"],"2024":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/haval-jolion-hev/haval-jolion-hev-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/haval-jolion-hev/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":5,"requests":99,"signals":103,"signals_obd2":0,"signals_verified":62,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Haval-Jolion-HEV","commit":"a3fa4a944906ef7613e84c0ebc714f131c025740","license":"CC-BY-SA-4.0"}]
+}

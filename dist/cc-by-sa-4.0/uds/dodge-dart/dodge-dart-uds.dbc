@@ -1,0 +1,146 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 2564485392 UDS_Engine_18DAF110: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ENGINE_STATUS m4098 : 31|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ECT_ECU m4099 : 31|16@0+ (0.02,-40) [-39.98|1270.7] "degC" Vector__XXX
+ SG_ WATER_FUEL_DIST m4105 : 31|16@0+ (1,0) [0|65535] "km" Vector__XXX
+
+BO_ 2564485400 UDS_Transmission_18DAF118: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ATF_T m1278 : 31|8@0+ (1,-40) [-40|215] "degC" Vector__XXX
+ SG_ GEAR_RAW_CNT m1306 : 31|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ TCM_TORQUE m4120 : 31|16@0+ (1,-500) [-500|65035] "Nm" Vector__XXX
+
+BO_ 2564485424 UDS_ECU_18DAF130: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ STEER_ANGLE m2181 : 31|16@0+ (0.1,-720) [-720|5833.5] "deg" Vector__XXX
+
+BO_ 2564485440 UDS_ECU_18DAF140: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BATT_V_BCM m4100 : 31|8@0+ (0.16,0) [0|40.8] "V" Vector__XXX
+
+BO_ 2564485575 UDS_ECU_18DAF1C7: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ TID_FL m291 : 31|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ TID_FR m292 : 31|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ TID_RL m293 : 31|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+ SG_ TID_RR m295 : 31|32@0+ (1,0) [0|4294967295] "" Vector__XXX
+
+
+CM_ "UDS DBC for Dodge Dart. Provided by CSS Electronics (www.csselectronics.com). Converted from: https://github.com/OBDb/Dodge-Dart (CC BY-SA 4.0).";
+CM_ BO_ 2564485392 "UDS responses from Engine (request ID 18DA10F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485392 ENGINE_STATUS "Engine operational status. Request 18DA10F1 22 1002.";
+CM_ SG_ 2564485392 ECT_ECU "Coolant temperature. Request 18DA10F1 22 1003, unverified in source.";
+CM_ SG_ 2564485392 WATER_FUEL_DIST "Distance with water in fuel warning. Request 18DA10F1 22 1009.";
+CM_ BO_ 2564485400 "UDS responses from Transmission (request ID 18DA18F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485400 ATF_T "Transmission fluid temperature. Request 18DA18F1 22 04FE.";
+CM_ SG_ 2564485400 GEAR_RAW_CNT "Gear, raw count. Request 18DA18F1 22 051A.";
+CM_ SG_ 2564485400 TCM_TORQUE "Transmission-reported torque. Request 18DA18F1 22 1018.";
+CM_ BO_ 2564485424 "UDS responses from ECU (request ID 18DA30F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485424 STEER_ANGLE "Steering wheel angle. Request 18DA30F1 22 0885.";
+CM_ BO_ 2564485440 "UDS responses from ECU (request ID 18DA40F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485440 BATT_V_BCM "Battery voltage, body computer. Request 18DA40F1 22 1004.";
+CM_ BO_ 2564485575 "UDS responses from ECU (request ID 18DAC7F1). ISO-TP payload: byte 0 = service, then DID, then data. This CAN ID also carries standard OBD2 responses (service 01): decode those with the CSS Electronics OBD2 DBC.";
+CM_ SG_ 2564485575 TID_FL "Front left tire sensor id. Request 18DAC7F1 22 0123, unverified in source.";
+CM_ SG_ 2564485575 TID_FR "Front right tire sensor id. Request 18DAC7F1 22 0124, unverified in source.";
+CM_ SG_ 2564485575 TID_RL "Rear left tire sensor id. Request 18DAC7F1 22 0125.";
+CM_ SG_ 2564485575 TID_RR "Rear right tire sensor id. Request 18DAC7F1 22 0127.";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG";
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_  "DatabaseCompiler" STRING ;
+BA_DEF_  "DatabaseSource" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "VFrameFormat" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_DEF_DEF_  "DatabaseCompiler" "";
+BA_DEF_DEF_  "DatabaseSource" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "DatabaseCompiler" "CSS Electronics (www.csselectronics.com)";
+BA_ "DatabaseSource" "https://github.com/OBDb/Dodge-Dart";
+BA_ "SignalIgnore" SG_ 2564485392 R 1;
+BA_ "SignalIgnore" SG_ 2564485392 S 1;
+BA_ "VFrameFormat" BO_ 2564485392 1;
+BA_ "TransportProtocolType" BO_ 2564485392 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485400 R 1;
+BA_ "SignalIgnore" SG_ 2564485400 S 1;
+BA_ "VFrameFormat" BO_ 2564485400 1;
+BA_ "TransportProtocolType" BO_ 2564485400 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485424 R 1;
+BA_ "SignalIgnore" SG_ 2564485424 S 1;
+BA_ "VFrameFormat" BO_ 2564485424 1;
+BA_ "TransportProtocolType" BO_ 2564485424 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485440 R 1;
+BA_ "SignalIgnore" SG_ 2564485440 S 1;
+BA_ "VFrameFormat" BO_ 2564485440 1;
+BA_ "TransportProtocolType" BO_ 2564485440 "ISOTP";
+BA_ "SignalIgnore" SG_ 2564485575 R 1;
+BA_ "SignalIgnore" SG_ 2564485575 S 1;
+BA_ "VFrameFormat" BO_ 2564485575 1;
+BA_ "TransportProtocolType" BO_ 2564485575 "ISOTP";
+SG_MUL_VAL_ 2564485392 R S 98-98;
+SG_MUL_VAL_ 2564485392 ENGINE_STATUS R 4098-4098;
+SG_MUL_VAL_ 2564485392 ECT_ECU R 4099-4099;
+SG_MUL_VAL_ 2564485392 WATER_FUEL_DIST R 4105-4105;
+SG_MUL_VAL_ 2564485400 R S 98-98;
+SG_MUL_VAL_ 2564485400 ATF_T R 1278-1278;
+SG_MUL_VAL_ 2564485400 GEAR_RAW_CNT R 1306-1306;
+SG_MUL_VAL_ 2564485400 TCM_TORQUE R 4120-4120;
+SG_MUL_VAL_ 2564485424 R S 98-98;
+SG_MUL_VAL_ 2564485424 STEER_ANGLE R 2181-2181;
+SG_MUL_VAL_ 2564485440 R S 98-98;
+SG_MUL_VAL_ 2564485440 BATT_V_BCM R 4100-4100;
+SG_MUL_VAL_ 2564485575 R S 98-98;
+SG_MUL_VAL_ 2564485575 TID_FL R 291-291;
+SG_MUL_VAL_ 2564485575 TID_FR R 292-292;
+SG_MUL_VAL_ 2564485575 TID_RL R 293-293;
+SG_MUL_VAL_ 2564485575 TID_RR R 295-295;

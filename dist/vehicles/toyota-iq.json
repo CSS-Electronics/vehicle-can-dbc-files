@@ -1,0 +1,11 @@
+{
+"key":"toyota-iq",
+"make":"Toyota",
+"model":"iQ",
+"years":[],
+"obd2":null,
+"uds":null,
+"can":[{"source":"opendbc","name":"toyota_iQ_2009_can","bus":"pt","platforms":[],"years":[2009],"variants":[],"note":"Community DBC in opendbc, not tied to an openpilot platform (mapped in catalog/vehicles.yaml). Bus and coverage vary.","file":"mit/opendbc/toyota_iQ_2009_can.dbc","excluded":false,"modified":false,"fixes":[],"messages":26,"signals":72}],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Toyota-iQ","commit":"a7ef5b2b60a1e5f104e4c58181c238906b7aca35","license":"CC-BY-SA-4.0"},{"source":"opendbc","ref":"commaai/opendbc","commit":"8dfad633185787d992a6a36338124e0620210083","license":"MIT"}]
+}

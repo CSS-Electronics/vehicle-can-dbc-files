@@ -1,0 +1,11 @@
+{
+"key":"bmw-i3s",
+"make":"BMW",
+"model":"i3s",
+"years":[2019,2021],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/bmw-i3s/bmw-i3s-uds-extaddr.dbc","years":null,"addressing":"extended"}],"requests_file":"cc-by-sa-4.0/uds/bmw-i3s/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":12,"requests":45,"signals":137,"signals_obd2":0,"signals_verified":62,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/BMW-i3s","commit":"050b0384ca3d71bfe752133d6de649124dc56523","license":"CC-BY-SA-4.0"}]
+}

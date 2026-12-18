@@ -1,0 +1,11 @@
+{
+"key":"hyundai-ioniq-9",
+"make":"Hyundai",
+"model":"IONIQ 9",
+"years":[2026],
+"obd2":null,
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/hyundai-ioniq-9/hyundai-ioniq-9-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/hyundai-ioniq-9/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":13,"requests":48,"signals":389,"signals_obd2":0,"signals_verified":380,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Hyundai-IONIQ-9","commit":"92cd2afd952fdeb41951ae616576df359082666c","license":"CC-BY-SA-4.0"}]
+}

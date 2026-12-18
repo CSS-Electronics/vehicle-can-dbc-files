@@ -1,0 +1,11 @@
+{
+"key":"chevrolet-orlando",
+"make":"Chevrolet",
+"model":"Orlando",
+"years":[2012],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2012":["0101","0103","0104","0105","010B","010C","010D","010F","0110","0111","0113","011C","011F","0121","0123","0124","012C","012D","012F","0130","0131","0133","013C","013E","0141","0142","0145","0146","0149","014A","014C","014D","014E","0151","015A"]},"request_ids_by_year":{"2012":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/chevrolet-orlando/chevrolet-orlando-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/chevrolet-orlando/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":3,"requests":103,"signals":103,"signals_obd2":0,"signals_verified":2,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/Chevrolet-Orlando","commit":"bc99763e2eacc812ce5e2043a3c6aecb14eff7bd","license":"CC-BY-SA-4.0"}]
+}

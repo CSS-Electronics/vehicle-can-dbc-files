@@ -1,0 +1,11 @@
+{
+"key":"mg-mg-gt",
+"make":"MG",
+"model":"MG GT",
+"years":[2022,2023],
+"obd2":{"source":"obdb","supported_pids_by_year":{"2022":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F"],"2023":["0101","0103","0104","0105","0106","0107","010B","010C","010D","010E","010F","0110","0111","0113","0115","011C","011F","0121","0123","012E","0130","0131","0133","0134","013C","0142","0143","0144","0145","0146","0147","0149","014A","014C","0156","0167","01A4","01A6"]},"request_ids_by_year":{"2022":["7DF"],"2023":["7DF"]}},
+"uds":{"dbc_files":[{"file":"cc-by-sa-4.0/uds/mg-mg-gt/mg-mg-gt-uds.dbc","years":null,"addressing":"normal"}],"requests_file":"cc-by-sa-4.0/uds/mg-mg-gt/uds-requests.json","license_tree":"cc-by-sa-4.0","ecus":3,"requests":12,"signals":12,"signals_obd2":0,"signals_verified":3,"sources":["obdb"],"validation":"PASS"},
+"can":[],
+"flags":[],
+"sources":[{"source":"obdb","ref":"OBDb/MG-MG-GT","commit":"0fc6c6bee21bf94c6341164f8208f7f3ffb9970a","license":"CC-BY-SA-4.0"}]
+}
