@@ -85,9 +85,9 @@ Not looking for car-specific data? See our other DBC files:
 
 ## Contribute
 
-- **Car data:** Add or fix it in the source, e.g. [OBDb](https://github.com/OBDb) (UDS) or [opendbc](https://github.com/commaai/opendbc) (broadcast CAN). All sources: [ATTRIBUTION.md](ATTRIBUTION.md). Our next rebuild includes it
+- **Car data:** Add or fix it in the [source](ATTRIBUTION.md), e.g. [OBDb](https://github.com/OBDb) or [opendbc](https://github.com/commaai/opendbc). Our next rebuild includes it
 - **Your own DBC files:** Add them in `contrib/`, under MIT, see [contrib/README.md](contrib/README.md)
-- **Reverse engineer your car:** Record its CAN data with a [CANsub](https://www.csselectronics.com/pages/can-bus-hardware-products#can-interfaces) and decode it with our [AI CAN bus reverse engineering skills](https://www.csselectronics.com/pages/can-bus-reverse-engineering-ai-llm-claude)
+- **Reverse engineering:** Use a [CANsub](https://www.csselectronics.com/pages/can-bus-hardware-products#can-interfaces) with our [AI reverse engineering skills](https://www.csselectronics.com/pages/can-bus-reverse-engineering-ai-llm-claude)
 - **How we build the files:** Open an issue or pull request here
 - **The web app:** Its code is not in this repository, but feedback is welcome as an issue here
 
