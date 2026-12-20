@@ -1,6 +1,6 @@
 {
 "schema":"vehicle-can-dbc-files/index/1",
-"release":"2026.12.1",
+"release":"2026.12.2",
 "make_aliases":{"Chevrolet":["Chevy"],"Mercedes-Benz":["Mercedes","Benz"],"Opel":["Vauxhall"],"Volkswagen":["VW"]},
 "vehicles":[
 {"key":"abarth-595","make":"Abarth","model":"595","years":[2017,2017],"obd2_pids":[35,35],"uds_signals":0,"uds_signals_obd2":0,"uds_requests":0,"can_signals":0,"can_dbcs":0,"flags":[],"file":"vehicles/abarth-595.json"},
@@ -310,7 +310,7 @@
 {"key":"hyundai-genesis","make":"Hyundai","model":"Genesis","years":[2010,2016],"obd2_pids":[30,32],"uds_signals":236,"uds_signals_obd2":0,"uds_requests":41,"can_signals":1325,"can_dbcs":1,"flags":[],"file":"vehicles/hyundai-genesis.json"},
 {"key":"hyundai-hb20","make":"Hyundai","model":"HB20","years":[2020,2020],"obd2_pids":[30,30],"uds_signals":325,"uds_signals_obd2":0,"uds_requests":60,"can_signals":0,"can_dbcs":0,"flags":[],"file":"vehicles/hyundai-hb20.json"},
 {"key":"hyundai-hb20s","make":"Hyundai","model":"HB20S","years":[2017,2017],"obd2_pids":[30,30],"uds_signals":325,"uds_signals_obd2":0,"uds_requests":60,"can_signals":0,"can_dbcs":0,"flags":[],"file":"vehicles/hyundai-hb20s.json"},
-{"key":"hyundai-i10","make":"Hyundai","model":"i10","years":[2015,2024],"obd2_pids":[2,34],"uds_signals":460,"uds_signals_obd2":0,"uds_requests":98,"can_signals":0,"can_dbcs":0,"flags":[],"file":"vehicles/hyundai-i10.json"},
+{"key":"hyundai-i10","make":"Hyundai","model":"i10","years":[2015,2024],"obd2_pids":[2,34],"uds_signals":460,"uds_signals_obd2":0,"uds_requests":98,"can_signals":10,"can_dbcs":1,"flags":[],"file":"vehicles/hyundai-i10.json"},
 {"key":"hyundai-i20","make":"Hyundai","model":"i20","years":[2015,2023],"obd2_pids":[18,47],"uds_signals":438,"uds_signals_obd2":0,"uds_requests":95,"can_signals":0,"can_dbcs":0,"flags":[],"file":"vehicles/hyundai-i20.json"},
 {"key":"hyundai-i30","make":"Hyundai","model":"i30","years":[2009,2024],"obd2_pids":[32,57],"uds_signals":454,"uds_signals_obd2":0,"uds_requests":97,"can_signals":1737,"can_dbcs":2,"flags":[],"file":"vehicles/hyundai-i30.json"},
 {"key":"hyundai-i40","make":"Hyundai","model":"i40","years":[2016,2017],"obd2_pids":[38,48],"uds_signals":384,"uds_signals_obd2":0,"uds_requests":77,"can_signals":0,"can_dbcs":0,"flags":[],"file":"vehicles/hyundai-i40.json"},

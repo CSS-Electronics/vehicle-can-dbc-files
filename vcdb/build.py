@@ -29,7 +29,7 @@ import cantools
 import yaml
 
 from . import dbcfix, dbcmeta, obd2, oracle, validate
-from .adapters import abrp, curated, mg, obdb, opendbc, psa
+from .adapters import abrp, contrib, curated, mg, obdb, opendbc, psa
 from .common import (DIST, REPORTS, ROOT, load_catalog, load_lock, load_release, load_sources, slug, vendor_dir,
                      write_json)
 from .emit_dbc import build_uds_dbc, fmt_years
@@ -47,8 +47,10 @@ LICENSE_NAMES = {"CC-BY-SA-4.0": "CC BY-SA 4.0"}  # as written in the DBC files
 # ------------------------------------------------------------------ helpers
 @lru_cache(maxsize=1)
 def _checker_version() -> bytes:
-    """Results of older linter versions must not be used."""
-    return b"".join((dbcfix.LINT.parent / n).read_bytes() for n in ("dbc_lint.py", "dbc_syntax.py"))
+    """Results of older linter or check versions must not be used."""
+    tools = validate.CHECK_DBC.parent
+    return b"".join([(dbcfix.LINT.parent / n).read_bytes() for n in ("dbc_lint.py", "dbc_syntax.py")]
+                    + [(tools / n).read_bytes() for n in ("check_dbc.py", "dbc_editor_check.mts", "webcan_check.mts")])
 
 
 def cached_checks(path: Path, candb: bool) -> dict:
@@ -57,6 +59,8 @@ def cached_checks(path: Path, candb: bool) -> dict:
     if f.exists():
         return json.loads(f.read_text(encoding="utf-8"))
     res = validate.run_checks(path, candb=candb)
+    if any(v["summary"] == "failed" for v in res.values()):
+        return res  # also when a check tool could not run (e.g. moved): never cache that
     f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text(json.dumps(res), encoding="utf-8")
     return res
@@ -205,7 +209,8 @@ def build_uds(ve: dict) -> dict:
     for csrc, by_key in _ctx["curated_reqs"].items():
         for ck in al.get(f"curated_{csrc}", []):
             reqs += copy.deepcopy(by_key.get(ck, []))
-            uds_sources.append((csrc, f"{sources[csrc]['repo']}#curated/{csrc}/{ck}.yaml"))
+            uds_sources.append((csrc, f"{sources[csrc]['repo']}#" + (f"contrib/{ck}" if csrc == "contrib"
+                                                                      else f"curated/{csrc}/{ck}.yaml")))
     years |= ve.get("curated_years", set())
     years |= ve.get("psa_years", set())
     prio = {n: s.get("priority", 9) for n, s in sources.items()}
@@ -338,6 +343,16 @@ def build(all_vehicles: bool, candb: bool) -> int:
             if cv["years"]:
                 ve.setdefault("curated_years", set()).update(range(cv["years"][0], cv["years"][1] + 1))
 
+    # direct contributions (contrib/<car key>/, MIT): UDS requests merge like curated ones, broadcast DBCs below
+    contrib_cars = {c["key"]: c for c in contrib.load(log)}
+    curated_reqs["contrib"] = {k: c["uds"] for k, c in contrib_cars.items() if c["uds"]}
+    for k, c in contrib_cars.items():
+        ve = vehicle(k, c["make"], c["model"])
+        if c["uds"]:
+            ve["aliases"]["curated_contrib"].append(k)
+            ve.setdefault("curated_years", set()).update(y for r in c["uds"] if r.years
+                                                         for y in range(r.years["from"], r.years["to"] + 1))
+
     # PSA-RE (Peugeot / Citroen / DS / Opel ...): broadcast DBCs per architecture + bus, UDS / KWP requests per ECU
     # module (shared by the cars that may have it)
     psa_data = psa.load(log) if sources["psa_re"]["role"] == "data" else {"vehicles": [], "modules": {}}
@@ -358,7 +373,7 @@ def build(all_vehicles: bool, candb: bool) -> int:
             ve.setdefault("psa_years", set()).update(range(y0, (y1 or 2026) + 1))
 
     excluded = set(cat.get("exclude", []))
-    selected = sorted(k for k in vehicles if (all_vehicles or k in pilot) and k not in excluded)
+    selected = sorted(k for k in vehicles if (all_vehicles or k in pilot or k in contrib_cars) and k not in excluded)
 
     # ---- outputs
     if DIST.exists():
@@ -526,6 +541,17 @@ def build(all_vehicles: bool, candb: bool) -> int:
                               **{k: v for k, v in info.items() if k in (
                                   "file", "excluded", "reason", "modified", "messages", "signals", "fixes")}})
 
+        cc = contrib_cars.get(key, {"can": []})
+        for c in cc["can"]:
+            info = publish_broadcast("contrib", c["name"], c["text"], c["file"], "MIT")
+            years |= set(c["years"])
+            by = f"Contributed by {', '.join(cc['contributors'])}."
+            vj["can"].append({"source": "contrib", "name": c["name"], "bus": c["bus"], "platforms": [],
+                              "years": c["years"], "variants": [],
+                              "note": f"{c['note'].rstrip('.')}. {by}" if c["note"] else by,
+                              **{k: v for k, v in info.items() if k in (
+                                  "file", "excluded", "reason", "modified", "messages", "signals", "fixes")}})
+
         # ---- sources + summary
         if al.get("psa"):
             uds_sources.append(("psa_re", sources["psa_re"]["repo"]))
@@ -539,6 +565,9 @@ def build(all_vehicles: bool, candb: bool) -> int:
         if al.get("tesla_boggyver"):
             vj["sources"].append({"source": "tesla_boggyver", "ref": sources["tesla_boggyver"]["repo"],
                                   "commit": lock.get(sources["tesla_boggyver"]["repo"]), "license": "MIT"})
+        if cc["can"] and not any(s == "contrib" for s, _ in uds_sources):
+            vj["sources"].append({"source": "contrib", "ref": f"{sources['contrib']['repo']}#contrib/{key}",
+                                  "commit": None, "license": "MIT"})
         if al.get("model3dbc"):
             vj["sources"].append({"source": "model3dbc", "ref": sources["model3dbc"]["repo"],
                                   "commit": lock.get(sources["model3dbc"]["repo"]), "license": "MIT"})
@@ -632,10 +661,11 @@ def publish_modules(used: set[str], data: dict, repo: str, lock: dict, candb: bo
 # ------------------------------------------------------------------ license trees + report
 def write_license_trees():
     lic = ROOT / "LICENSES"
-    for tree, files in {"mit": ["opendbc-MIT.txt", "model3dbc-MIT.txt", "ovms-MIT.txt", "boggyver-opendbc-MIT.txt"], "apache-2.0": ["Apache-2.0.txt", "NOTICE-apache-sources.md"],
+    for tree, files in {"mit": ["opendbc-MIT.txt", "model3dbc-MIT.txt", "ovms-MIT.txt", "boggyver-opendbc-MIT.txt", "contrib-MIT.txt"],
+                        "apache-2.0": ["Apache-2.0.txt", "NOTICE-apache-sources.md", "contrib-MIT.txt"],
                         # UDS files here also hold requests merged in from the Apache-2.0 and MIT (OVMS) sources
                         "cc-by-sa-4.0": ["CC-BY-SA-4.0.txt", "NOTICE-obdb.md", "Apache-2.0.txt",
-                                         "NOTICE-apache-sources.md", "ovms-MIT.txt"]}.items():
+                                         "NOTICE-apache-sources.md", "ovms-MIT.txt", "contrib-MIT.txt"]}.items():
         d = DIST / tree
         if not d.exists():
             continue

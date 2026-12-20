@@ -7,7 +7,7 @@
 # priority: lower wins when two sources define the same UDS signal for a vehicle.
 
 # Data release (year.month, then .1, .2 for more in one month), written to dist/index.json. Bump it for every published data update.
-release: "2026.12.1"
+release: "2026.12.2"
 
 sources:
   opendbc:
@@ -87,6 +87,17 @@ sources:
     url: https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3
     # Poll tables live in C++ code: extracted once by hand into curated/ovms/*.yaml (pinned commit + file refs);
     # the fetch is only for re-checking the extraction when OVMS changes.
+
+  contrib:
+    repo: CSS-Electronics/vehicle-can-dbc-files
+    local: true               # contrib/ in this repository: nothing to fetch
+    license: MIT
+    license_tree: mit
+    role: data
+    adapter: contrib
+    priority: 5
+    url: https://github.com/CSS-Electronics/vehicle-can-dbc-files/tree/main/contrib
+    # Broadcast and UDS DBC files contributed directly to this repository (contrib/<car key>/, MIT)
 
   # --- cross-check only (GPL or no license) ---
   leaf_can_bus_messages:

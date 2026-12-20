@@ -1,0 +1,7 @@
+make: Hyundai
+model: i10
+contributors: [CSS Electronics]
+can:
+  - file: hyundai-i10-can.dbc
+    bus: pt
+    note: Engine data on the OBD2 connector, reverse engineered against OBD2 PIDs

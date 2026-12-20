@@ -84,6 +84,7 @@ Not looking for car-specific data? See our other DBC files:
 ## Contribute
 
 - **Car data:** Add or fix it in the source, e.g. [OBDb](https://github.com/OBDb) (UDS) or [opendbc](https://github.com/commaai/opendbc) (broadcast CAN). All sources: [ATTRIBUTION.md](ATTRIBUTION.md). Our next rebuild includes it
+- **Your own DBC files:** Add them in `contrib/`, under MIT, see [contrib/README.md](contrib/README.md)
 - **How we build the files:** Open an issue or pull request here
 - **The web app:** Its code is not in this repository, but feedback is welcome as an issue here
 
@@ -94,7 +95,7 @@ The code is [MIT](LICENSE) licensed. The data keeps the license of its source, s
 | Folder | License | Source |
 |---|---|---|
 | `dist/cc-by-sa-4.0/` | CC BY-SA 4.0 | OBDb, with additions from ev-obd-pids, MG-EV-OBD-PID and OVMS |
-| `dist/mit/` | MIT | opendbc, BogGyver's opendbc fork, model3dbc, OVMS |
+| `dist/mit/` | MIT | opendbc, BogGyver's opendbc fork, model3dbc, OVMS, contributions in `contrib/` |
 | `dist/vehicles/`, `dist/*.json` | CC BY-SA 4.0 | Contains OBDb data |
 
 ## Rebuild

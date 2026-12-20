@@ -1,0 +1,23 @@
+name: Check contributions
+
+on:
+  pull_request:
+    paths: ["contrib/**", "vcdb/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install cantools pyyaml
+      - name: Check contrib/
+        run: python -m vcdb.contrib
+      - name: Self test (our UDS DBCs read with the same reader)
+        run: python -m vcdb.contrib --selftest

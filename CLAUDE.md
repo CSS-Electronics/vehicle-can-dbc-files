@@ -13,6 +13,7 @@ python vehicle_dbc.py <make model> [--year ...] [--find ...] [--out ...] [--cane
 python -m vcdb.transmit <vehicle> [--signals ...] [--year ...] [--addressing ...] [--cansub]
 python -m vcdb.modules [vehicle] [--part ...]   # PSA ECU modules of a car, part number lookup
 python -m vcdb.isotp_decode <log.MF4|csv> <uds.dbc>  # decode a log incl. ISO-TP extended addressing
+python -m vcdb.contrib [folders] [--selftest]   # check contributions (also on GitHub: .github/workflows/contrib.yml)
 ```
 
 `--candb` opens CANdb++ (GUI) and closes running instances: ask first. Not needed for a normal build: `dbc_syntax.py` in the
@@ -22,6 +23,9 @@ canedge-dbc skill checks the same rules without it.
 
 - `curated/<source>/*.yaml`: hand extractions from sources whose data lives in code (OVMS); each request has a
   source_ref to the upstream line at the pinned commit. Re-check against upstream when bumping that pin.
+- `contrib/<car key>/`: DBC files contributed directly (MIT), format in `contrib/README.md`, read by
+  `vcdb/adapters/contrib.py`. `_` folders are templates: checked, never built. `--selftest` reads our own UDS DBCs with the
+  same reader, so the documented layout stays ours.
 - `sources.yaml` (hand-edited), `sources.lock.json` (pins, written by fetch), `catalog/vehicles.yaml` (keys, aliases, pilot list)
 - `vcdb/adapters/*` -> IR (`vcdb/ir.py`) -> `emit_dbc.py` / `emit_requests.py`; `build.py` orchestrates
 - `oracle.py`: decodes OBDb's captured test responses with our UDS DBC, must stay at 0 fails
@@ -47,6 +51,7 @@ canedge-dbc skill checks the same rules without it.
 - UDS DBC layout = CSS ISO-TP layout (byte 0 service, DID, data; `TransportProtocolType` ISOTP), CRLF line endings.
 - ISO-TP extended addressing requests (BMW 6F1, Toyota 750) only in `*-uds-extaddr*.dbc` (IsoTp* message attributes):
   CSS MF4 decoders / webCAN cannot reassemble them, so the normal UDS DBC must not contain them.
+- `contrib/` holds MIT data only: never copy upstream data (other sources, GPL, no license) into it.
 - PSA-RE is `role: disabled` in `sources.yaml` (left out of the first release). When enabled: diagnostics are published per
   ECU module (`dist/apache-2.0/psa-re/modules/`), never merged into a car's UDS DBC:
   alternative modules define the same DID differently. Powertrain filter: `BEV` / `COMBUSTION_NODES` / `EV_NODES` in

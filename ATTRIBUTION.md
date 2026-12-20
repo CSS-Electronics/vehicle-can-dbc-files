@@ -13,6 +13,7 @@ Thank you to everyone who contributes to them.
 | [joshwardell/model3dbc](https://github.com/joshwardell/model3dbc) | MIT | Tesla Model 3 / Y vehicle bus DBC | `dist/mit/model3dbc/` |
 | [BogGyver/opendbc](https://github.com/BogGyver/opendbc/tree/tesla_unity_dev) (fork of opendbc, branch `tesla_unity_dev`) | MIT | Extended Tesla Model S / X DBCs, published as a marked variant | `dist/mit/opendbc-boggyver/` |
 | [openvehicles/Open-Vehicle-Monitoring-System-3](https://github.com/openvehicles/Open-Vehicle-Monitoring-System-3) (OVMS) | MIT | EV poll tables (Jaguar I-Pace, BYD Atto 3, Smart EQ, Fiat e-Doblo, Maxus, Mitsubishi i-MiEV), extracted by hand into `curated/ovms/` | merged into the UDS DBCs |
+| [Contributions](contrib/) in this repository (`contrib/<car key>/vehicle.yaml` names the contributors) | MIT | Broadcast and UDS DBC files contributed directly | `dist/mit/contrib/`, merged into the UDS DBCs |
 | [Iternio-Planning-AB/ev-obd-pids](https://github.com/Iternio-Planning-AB/ev-obd-pids) (ABRP) | Apache-2.0 | EV UDS requests and equations | merged into the UDS DBCs |
 | [peternixon/MG-EV-OBD-PID](https://github.com/peternixon/MG-EV-OBD-PID) | Apache-2.0 | MG ZS EV UDS requests | merged into the UDS DBCs |
 
@@ -36,6 +37,8 @@ repositories). Comments that opendbc's file generator adds are removed.
 - **OVMS**: The poll tables and decode formulas in the C++ vehicle modules were transcribed by hand into
   `curated/ovms/*.yaml` (each request links to its source line at a pinned commit). Only linear decodes were taken.
   Modules whose data is derived from GPL sources (BMW i3 / MINI SE) were not used.
+- **Contributions**: Checked by `python -m vcdb.contrib`. Broadcast DBCs get the same metadata and minimal fixes as opendbc;
+  UDS DBCs are read and rebuilt like the other UDS sources.
 
 Each `dist/<license>/` folder carries the license texts and notices of its sources.
 

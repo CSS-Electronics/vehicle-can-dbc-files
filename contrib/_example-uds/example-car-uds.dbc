@@ -1,0 +1,57 @@
+VERSION ""
+
+
+NS_ :
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    BA_DEF_DEF_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 2024 BMS_7E8: 16 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ BatterySoc m257 : 31|8@0+ (0.5,0) [0|127.5] "%" Vector__XXX
+ SG_ BatteryVoltage m257 : 39|16@0+ (0.1,0) [0|6553.5] "V" Vector__XXX
+ SG_ BatteryCurrent m258 : 31|16@0- (0.1,0) [-3276.8|3276.7] "A" Vector__XXX
+
+BO_ 1979 Charger_7BB: 8 Vector__XXX
+ SG_ S M : 7|8@0+ (1,0) [0|255] "" Vector__XXX
+ SG_ R m98M : 15|16@0+ (1,0) [0|65535] "" Vector__XXX
+ SG_ ChargePlug m4096 : 24|1@1+ (1,0) [0|1] "" Vector__XXX
+
+CM_ "Example UDS DBC for contributions: Made-up IDs and DIDs.";
+CM_ SG_ 2024 BatterySoc "State of charge of the high voltage battery";
+CM_ SG_ 2024 BatteryVoltage "High voltage battery voltage";
+CM_ SG_ 2024 BatteryCurrent "High voltage battery current, negative = charging";
+CM_ SG_ 1979 ChargePlug "Charging cable plugged in";
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","reserved","J1939PG";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "TransportProtocolType" STRING ;
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "TransportProtocolType" "";
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
+BA_ "TransportProtocolType" BO_ 2024 "ISOTP";
+BA_ "TransportProtocolType" BO_ 1979 "ISOTP";
+BA_ "SignalIgnore" SG_ 2024 R 1;
+BA_ "SignalIgnore" SG_ 1979 R 1;
+VAL_ 1979 ChargePlug 0 "Unplugged" 1 "Plugged" ;
+SG_MUL_VAL_ 2024 R S 98-98;
+SG_MUL_VAL_ 2024 BatterySoc R 257-257;
+SG_MUL_VAL_ 2024 BatteryVoltage R 257-257;
+SG_MUL_VAL_ 2024 BatteryCurrent R 258-258;
+SG_MUL_VAL_ 1979 R S 98-98;
+SG_MUL_VAL_ 1979 ChargePlug R 4096-4096;

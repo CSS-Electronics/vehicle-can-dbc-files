@@ -313,7 +313,7 @@ Vehicles selected: 950, published: 806
 | Hyundai Genesis | 2010-2016 | 30-32 | 41 / 236 | 0 | 1 / 1325 |  |
 | Hyundai HB20 | 2020-2020 | 30 | 60 / 325 | 0 | 0 / 0 |  |
 | Hyundai HB20S | 2017-2017 | 30 | 60 / 325 | 0 | 0 / 0 |  |
-| Hyundai i10 | 2015-2024 | 2-34 | 98 / 460 | 0 | 0 / 0 |  |
+| Hyundai i10 | 2015-2024 | 2-34 | 98 / 460 | 0 | 1 / 10 |  |
 | Hyundai i20 | 2015-2023 | 18-47 | 95 / 438 | 0 | 0 / 0 |  |
 | Hyundai i30 | 2009-2024 | 32-57 | 97 / 454 | 0 | 2 / 1737 |  |
 | Hyundai i40 | 2016-2017 | 38-48 | 77 / 384 | 0 | 0 / 0 |  |
@@ -2314,6 +2314,7 @@ Vehicles selected: 950, published: 806
 | cc-by-sa-4.0/uds/volvo-xc40/volvo-xc40-uds.dbc | own |  | 0 | ok | ok | ok | ok | ok |
 | cc-by-sa-4.0/uds/volvo-xc60/volvo-xc60-uds.dbc | own |  | 0 | ok | ok | ok | ok | ok |
 | cc-by-sa-4.0/uds/volvo-xc90/volvo-xc90-uds.dbc | own |  | 0 | ok | ok | ok | ok | ok |
+| mit/contrib/hyundai-i10-can.dbc | pass-through |  | 0 | ok | ok | ok | 1 err | ok |
 | mit/model3dbc/Model3CAN.dbc | pass-through |  | 0 | ok | 1 err | ok | 1 err | 1725 err |
 | mit/opendbc-boggyver/tesla_can.dbc | pass-through |  | 0 | ok | 1 err | ok | 1 err | 327 err |
 | mit/opendbc-boggyver/tesla_can_pre1916.dbc | pass-through |  | 0 | ok | 1 err | ok | 1 err | 236 err |

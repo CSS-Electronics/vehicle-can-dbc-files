@@ -10,7 +10,8 @@ Built by `python -m vcdb.build` from the pinned sources in `../sources.lock.json
 |---|---|---|
 | `index.json`, `vehicles/`, `obd2-pids.json` | Vehicle overview: OBD2 PIDs, UDS, CAN DBCs per vehicle | CC BY-SA 4.0 (contains OBDb-derived data) |
 | `cc-by-sa-4.0/uds/<vehicle>/` | UDS DBC + `uds-requests.json` built from OBDb (plus Apache-2.0 / MIT sources) | CC BY-SA 4.0, see NOTICE-obdb.md |
-| `mit/uds/<vehicle>/` | UDS DBC + requests built only from OVMS | MIT, see ovms-MIT.txt |
+| `mit/uds/<vehicle>/` | UDS DBC + requests built only from OVMS or contributions | MIT, see ovms-MIT.txt, contrib-MIT.txt |
+| `mit/contrib/` | Broadcast CAN DBCs contributed directly to this repository (`../contrib/`) | MIT, see contrib-MIT.txt |
 | `mit/opendbc/`, `mit/opendbc-boggyver/`, `mit/model3dbc/` | Broadcast CAN DBCs, messages and signals as published upstream (minimal fixes only where a file would not load in the CSS tools; listed in `vehicles/*.json` -> `can[].fixes`) | MIT (upstream copyright notices included) |
 
 ## Read the data from a script or web page

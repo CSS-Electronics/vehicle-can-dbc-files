@@ -119,7 +119,7 @@ def main(argv=None) -> int:
     wanted: list[tuple[str, str]] = []  # (source name, owner/repo)
     branches = {s["repo"]: s["branch"] for s in sources.values() if s.get("repo") and s.get("branch")}
     for name, src in sources.items():
-        if (a.only and name not in a.only) or src["role"] == "disabled":
+        if (a.only and name not in a.only) or src["role"] == "disabled" or src.get("local"):
             continue
         if "org" in src:
             mode = a.obdb or src.get("repos", "pilot")

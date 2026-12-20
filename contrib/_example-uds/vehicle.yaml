@@ -1,0 +1,10 @@
+# Template for a UDS contribution: Folders starting with "_" are checked but never published.
+# Copy this folder to contrib/<car key>/ and rename the DBC to start with the car key.
+make: Example
+model: Car
+contributors: [your-github-user]
+uds:
+  file: example-car-uds.dbc
+  years: [2020, 2023]
+  request_ids: {"7BB": "79B"}    # response ID: request ID. Not needed for 7E8-7EF and 18DAF1xx
+  sessions: {"7BB": "03"}        # optional: diagnostic session to enter first

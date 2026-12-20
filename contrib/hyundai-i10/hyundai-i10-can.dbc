@@ -1,0 +1,70 @@
+VERSION ""
+
+
+NS_ :
+    NS_DESC_
+    CM_
+    BA_DEF_
+    BA_
+    VAL_
+    CAT_DEF_
+    CAT_
+    FILTER
+    BA_DEF_DEF_
+    EV_DATA_
+    ENVVAR_DATA_
+    SGTYPE_
+    SGTYPE_VAL_
+    BA_DEF_SGTYPE_
+    BA_SGTYPE_
+    SIG_TYPE_REF_
+    VAL_TABLE_
+    SIG_GROUP_
+    SIG_VALTYPE_
+    SIGTYPE_VALTYPE_
+    BO_TX_BU_
+    BA_DEF_REL_
+    BA_REL_
+    BA_DEF_DEF_REL_
+    BU_SG_REL_
+    BU_EV_REL_
+    BU_BO_REL_
+    SG_MUL_VAL_
+
+BS_:
+
+BU_:
+
+
+BO_ 790 MSG_0x316: 8 Vector__XXX
+ SG_ vehicle_speed : 48|8@1+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ engine_rpm : 16|16@1+ (0.25,0) [0|16383.75] "rpm" Vector__XXX
+
+BO_ 809 MSG_0x329: 8 Vector__XXX
+ SG_ throttle_position : 40|8@1+ (0.3446,-7) [-7|80.873] "%" Vector__XXX
+ SG_ coolant_temp : 8|8@1+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+
+BO_ 161 MSG_0xA1: 8 Vector__XXX
+ SG_ intake_manifold_pressure : 32|8@1+ (1,0) [0|255] "kPa" Vector__XXX
+
+BO_ 672 MSG_0x2A0: 8 Vector__XXX
+ SG_ intake_air_temp : 16|8@1+ (0.75,-48) [-48|143.25] "degC" Vector__XXX
+
+BO_ 160 MSG_0xA0: 8 Vector__XXX
+ SG_ throttle_position_a0 : 40|8@1+ (0.392,0) [0|99.96] "%" Vector__XXX
+ SG_ vehicle_speed_a0 : 32|8@1+ (1,0) [0|255] "km/h" Vector__XXX
+ SG_ engine_rpm_a0 : 16|16@1+ (0.25,0) [0|16383.75] "rpm" Vector__XXX
+ SG_ coolant_temp_a0 : 8|8@1+ (1,-40) [-40|215] "degC" Vector__XXX
+
+CM_ "Hyundai i10 engine data on the OBD2 connector, reverse engineered against OBD2 PIDs.";
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","reserved","J1939PG";
+BA_DEF_ SG_  "SignalIgnore" INT 0 1;
+BA_DEF_ BO_  "MessageIgnore" INT 0 1;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_DEF_  "SignalIgnore" 0;
+BA_DEF_DEF_  "MessageIgnore" 0;
+BA_DEF_DEF_  "BusType" "";
+BA_DEF_DEF_  "ProtocolType" "";
+BA_ "BusType" "CAN";
+BA_ "ProtocolType" "";
