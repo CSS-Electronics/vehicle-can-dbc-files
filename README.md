@@ -1,7 +1,5 @@
 # Vehicle CAN DBC files
 
-![CANedge and CANsub](assets/canedge-cansub-can-bus-products.jpg)
-
 DBC files and request lists for 800+ cars. They help users of the
 [CANedge](https://www.csselectronics.com/pages/can-bus-hardware-products#can-loggers-canedge) CAN bus data loggers and
 [CANsub](https://www.csselectronics.com/pages/can-bus-hardware-products#can-interfaces) CAN bus interfaces from
@@ -17,6 +15,8 @@ speed, state of charge or tire pressure.
 | **UDS** | Car-specific signals: DBC file and request list | Send requests via the OBD2 connector |
 | **CAN** | Car-specific signals: DBC file | No requests, may need a [contactless reader](https://www.csselectronics.com/products/contactless-can-bus-reader-adapter) |
 | **OBD2** | Supported PIDs per year, for our [OBD2 DBC](https://www.csselectronics.com/pages/obd2-dbc-file) | Send requests via the OBD2 connector |
+
+![CANedge and CANsub](assets/canedge-cansub-can-bus-products.jpg)
 
 ## Web app
 
