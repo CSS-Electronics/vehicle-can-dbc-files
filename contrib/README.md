@@ -1,6 +1,6 @@
 # Contribute your own DBC files
 
-Share DBC files for a car here, e.g. from your own reverse engineering. You publish them under the MIT license. With our
+Share DBC files for a car here, e.g. from your own reverse engineering (see our [AI CAN bus reverse engineering skills](https://www.csselectronics.com/pages/can-bus-reverse-engineering-ai-llm-claude)). You publish them under the MIT license. With our
 next data release, they appear in `dist/` and in the [Vehicle DBC lookup](https://www.csselectronics.com/pages/vehicle-dbc-file-lookup):
 Broadcast DBCs in `dist/mit/contrib/`, UDS data in the car's UDS DBC.
 

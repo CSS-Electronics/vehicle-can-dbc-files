@@ -1,5 +1,7 @@
 # Vehicle CAN DBC files
 
+![CANedge and CANsub](assets/canedge-cansub-can-bus-products.jpg)
+
 DBC files and request lists for 800+ cars. They help users of the
 [CANedge](https://www.csselectronics.com/pages/can-bus-hardware-products#can-loggers-canedge) CAN bus data loggers and
 [CANsub](https://www.csselectronics.com/pages/can-bus-hardware-products#can-interfaces) CAN bus interfaces from
@@ -85,6 +87,7 @@ Not looking for car-specific data? See our other DBC files:
 
 - **Car data:** Add or fix it in the source, e.g. [OBDb](https://github.com/OBDb) (UDS) or [opendbc](https://github.com/commaai/opendbc) (broadcast CAN). All sources: [ATTRIBUTION.md](ATTRIBUTION.md). Our next rebuild includes it
 - **Your own DBC files:** Add them in `contrib/`, under MIT, see [contrib/README.md](contrib/README.md)
+- **Reverse engineer your car:** Record its CAN data with a [CANsub](https://www.csselectronics.com/pages/can-bus-hardware-products#can-interfaces) and decode it with our [AI CAN bus reverse engineering skills](https://www.csselectronics.com/pages/can-bus-reverse-engineering-ai-llm-claude)
 - **How we build the files:** Open an issue or pull request here
 - **The web app:** Its code is not in this repository, but feedback is welcome as an issue here
 
